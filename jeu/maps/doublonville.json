@@ -23910,7 +23910,7 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-entrees-souterrain-1",
@@ -23926,7 +23926,7 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-entrees-souterrain-2",
@@ -23942,7 +23942,7 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-entrees-souterrain-3",
@@ -23958,7 +23958,7 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-maisons-0",
@@ -25498,7 +25498,7 @@
       },
       {
         "id": "doublonville-arbre-0",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 59.0,
           "y": 1.0,
@@ -25510,11 +25510,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-1",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 59.0,
           "y": 1.0,
@@ -25526,11 +25526,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-2",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 59.0,
           "y": 1.0,
@@ -25542,11 +25542,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-3",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 59.0,
           "y": 1.0,
@@ -25558,11 +25558,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-4",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 61.0,
           "y": 1.0,
@@ -25574,11 +25574,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-5",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 61.0,
           "y": 1.0,
@@ -25590,11 +25590,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-6",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 61.0,
           "y": 1.0,
@@ -25606,11 +25606,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-7",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 61.0,
           "y": 1.0,
@@ -25622,11 +25622,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-8",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 63.0,
           "y": 1.0,
@@ -25638,11 +25638,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-9",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 63.0,
           "y": 1.0,
@@ -25654,11 +25654,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-10",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 63.0,
           "y": 1.0,
@@ -25670,11 +25670,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-11",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 63.0,
           "y": 1.0,
@@ -25686,11 +25686,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-12",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 65.0,
           "y": 1.0,
@@ -25702,11 +25702,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-13",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 65.0,
           "y": 1.0,
@@ -25718,11 +25718,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-14",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 65.0,
           "y": 1.0,
@@ -25734,11 +25734,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-15",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 65.0,
           "y": 1.0,
@@ -25750,11 +25750,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-16",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 67.0,
           "y": 1.0,
@@ -25766,11 +25766,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-17",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 67.0,
           "y": 1.0,
@@ -25782,11 +25782,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-18",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 67.0,
           "y": 1.0,
@@ -25798,11 +25798,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-19",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 67.0,
           "y": 1.0,
@@ -25814,11 +25814,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-20",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 67.0,
           "y": 1.0,
@@ -25830,11 +25830,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-21",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 67.0,
           "y": 1.0,
@@ -25846,11 +25846,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-22",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 67.0,
           "y": 1.0,
@@ -25862,11 +25862,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-23",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 67.0,
           "y": 1.0,
@@ -25878,11 +25878,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-24",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 82.0,
           "y": 1.0,
@@ -25894,11 +25894,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-25",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 82.0,
           "y": 1.0,
@@ -25910,11 +25910,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-26",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 84.0,
           "y": 1.0,
@@ -25926,11 +25926,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-27",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 84.0,
           "y": 1.0,
@@ -25942,11 +25942,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-28",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 86.0,
           "y": 1.0,
@@ -25958,11 +25958,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-29",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 88.0,
           "y": 1.0,
@@ -25974,11 +25974,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-30",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 90.0,
           "y": 1.0,
@@ -25990,11 +25990,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-31",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 92.0,
           "y": 1.0,
@@ -26006,11 +26006,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-32",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 94.0,
           "y": 1.0,
@@ -26022,11 +26022,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-33",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 96.0,
           "y": 1.0,
@@ -26038,11 +26038,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "doublonville-arbre-34",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 96.0,
           "y": 1.0,
@@ -26054,7 +26054,7 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "border3d_eee442de363ed0f6a2cbcaee8811e934",
@@ -36858,7 +36858,7 @@
           {
             "id": "doublonville-contour-1",
             "name": "Contour natif — doublonville — 2",
-            "blueprintId": "hgss-contour-93c74020add3a0ad100d",
+            "blueprintId": "hgss-contour-67034089c9f18d1b9ec4",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -36887,7 +36887,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:e8f2c8b736e2c7f581c8393fbce5fe3a3a3f3e023e320e2fbcf6d9598e54d792",
+                  "blueprint": "sha256:385109550714c68533b881f5a9ed828773d178e36d670870147bfe3c998994f8",
                   "geometryAndSeed": "sha256:ba3c07457ed547bc87792af258681eb40a5a26d4e0dbbfec692cc1807336caa0",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -36895,7 +36895,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:87e8296a5d00e653996a5beba8842b5b34a015c5d2389c014ea256bd68926417"
                 },
-                "inputFingerprint": "sha256:99f4642b2fc997c8d455952b3f1dcc50bf8bfb3ee2226d8fc6d94f864f684ea7",
+                "inputFingerprint": "sha256:d0218114ba4f8dd99fd3b89034c638670e2973fba671df2c2c1bc608debe499c",
                 "outputFingerprint": "sha256:994c0409049cb09366864bff0d40d55186fe20fa0ab7a40bc4e645c0582e1bc1"
               },
               "targetsSpatialScene": true,
@@ -36974,7 +36974,7 @@
           {
             "id": "doublonville-contour-3",
             "name": "Contour natif — doublonville — 4",
-            "blueprintId": "hgss-contour-fa3939aad3b2456bf583",
+            "blueprintId": "hgss-contour-6aaf7e350337957f7377",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -37003,7 +37003,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:aa0991718140c17d8553769fd38392e623d8db70653e386a1b3874d0a7f2d3dc",
+                  "blueprint": "sha256:a8327124e9c13347f00435662f6e13ba855af7891f88149f40d4eb2d23a1e1b4",
                   "geometryAndSeed": "sha256:cc6c7bd1fb18b2b48546700dea0baca49b3b15d74df84a4020723e31c8455576",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -37011,7 +37011,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:eebc68c92f47af0ac1bc871426be6c935901dfa7fc9e16c866c57b416bbf5fb6"
                 },
-                "inputFingerprint": "sha256:0402b4e96c5515fc82472a88dfbdfc21133d71d33cb6bfa19ca09a7a4dbd9f6d",
+                "inputFingerprint": "sha256:8ed833812c4a7ae7a1891c940ab401e58c3ce7f46f143b916f902f7a7aa23450",
                 "outputFingerprint": "sha256:d4adc866aee86bd6b6a1380d3153d267bf182cf2b5074948468eafec583def21"
               },
               "targetsSpatialScene": true,
@@ -37291,18 +37291,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:2f8ec2c7ef9a6a94ffda0c4beee706ee1c8c8b400703e3b60221358afe9ee88e",
+                  "blueprint": "sha256:94448a840d129570c20024e9e5b759e978be612ac56868baae58dd5991c46b9a",
                   "geometryAndSeed": "sha256:8394d708338570883fab00672635d652300d64345f6ec1f982e92cc2c7acd640",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:9f951773bc6ab24349a554ab26919d4d2c7924a281d7e13dc6fc39184059d976"
+                  "visualSnapshots": "sha256:df18e5cca5be41e665978ca83a5f95a7ed65eb0fc80370b8783e03a2251d55fd"
                 },
-                "inputFingerprint": "sha256:4abe353c75ad5a3236cfd85cdef132f4f8fc01451c45725bf50238fb554c34b7",
-                "outputFingerprint": "sha256:ee17efbda4b91b31734f30768e304da0846739d8f1721f315d8b4efdf961ee76"
+                "inputFingerprint": "sha256:8e073106ddb162b07076c0f5dd78966f4b5c4de14ff6fd17eb9496cb96ccd06b",
+                "outputFingerprint": "sha256:001770df2f49defd346eec88a7c684e0c1eea973b82a4d4f812edc110067806e"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -37349,18 +37349,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:2f53101d996e0ba85d6d81dbbf9d75c912c4073f36b7ca9e0ff9c9e9199eec81",
+                  "blueprint": "sha256:d6275963d065ba643f692f834aac06313b5fba004ec5e2389fe4e767e6934f69",
                   "geometryAndSeed": "sha256:a5f0b1b7050d2d0ced9e15babe46624617e3596cc0d6ddbfbda888ff2d25a247",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:96589d2a7ea866d269c40f4611774e5b97b9dcd189b9353f7fbb0ad510258747"
+                  "visualSnapshots": "sha256:72b42d3bdc26c76b8e8eb475ffa01f92f21590c6245a844ef27fad152a667364"
                 },
-                "inputFingerprint": "sha256:cd491a68eacbce3f08f99335a6b586744294d68854c6fb3895a4898a26802816",
-                "outputFingerprint": "sha256:32d1a9302d81b20d812ae9999c4cc9c53653c3f11713f38346825afaa28bdb56"
+                "inputFingerprint": "sha256:54a149b4d3f5cc7ca688f4dd2bd101d5acddce3f6dcb32465909cd40c372f646",
+                "outputFingerprint": "sha256:3dc44482589168fb1374be49524839f30351b57aa5fcec95bf4b8ac100133559"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -37407,18 +37407,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:504eebed33330c3835204a78f874becf37b66f48e7960e475cd794aa06943bf8",
+                  "blueprint": "sha256:f12858147fa12db50b01adf5f52678e969045719f5e11348a50864186bf4c572",
                   "geometryAndSeed": "sha256:adfc72893fa129fba45248f045166e3a796c255c962b0188bfa8ceb25bd7f533",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:aa235d2662a0f6e6957e006503c0bf21cb0d470b6e0c5372ac90c3789a8ee7dc"
+                  "visualSnapshots": "sha256:d04ee15c3e9b0635e633343155d2405b9ceedb3866798cdd49fed721721bb252"
                 },
-                "inputFingerprint": "sha256:283adf38e99551a850cf986e5e3093ca6d3eadd46401b5ce0882f3cb1206b6d0",
-                "outputFingerprint": "sha256:482be08ee71eda7ea864a5e5b3c0eceaa716cbf444e5c392f0ffe51467c42128"
+                "inputFingerprint": "sha256:471aeb6b145118b75c146911de71d4cecb64423b6029e951dd81bfed79ff3fab",
+                "outputFingerprint": "sha256:d3e3a2d4ff30b63b83491483ac05579597cc5e632c035dc6d0f2bad2d5c8456d"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -37496,7 +37496,7 @@
           {
             "id": "doublonville-contour-12",
             "name": "Contour natif — doublonville — 13",
-            "blueprintId": "hgss-contour-93c74020add3a0ad100d",
+            "blueprintId": "hgss-contour-3ffffeb02761f5deeec9",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -37525,7 +37525,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:e8f2c8b736e2c7f581c8393fbce5fe3a3a3f3e023e320e2fbcf6d9598e54d792",
+                  "blueprint": "sha256:f9c3d5cd0fa019de00790a215aec38fda95a05b4aa70cef422b19ed99549f2ec",
                   "geometryAndSeed": "sha256:1c86ebbda2bf09b5528e9b2072bed34526cc806d5f6d294137a72b93db7e2ba2",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -37533,7 +37533,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:87e8296a5d00e653996a5beba8842b5b34a015c5d2389c014ea256bd68926417"
                 },
-                "inputFingerprint": "sha256:33f60586b33840ae5416af9a79e39589cf51ad76a13c6a2abc23f65ca6963545",
+                "inputFingerprint": "sha256:c0b770ec3352e679443006d3b359c94ae10036313059b8f3f1e0240113d0d1cb",
                 "outputFingerprint": "sha256:8de531eb4556fdef6e88a8612f1f7c23ca78358df23691e23c3a41824a93663a"
               },
               "targetsSpatialScene": true,
@@ -37554,7 +37554,7 @@
           {
             "id": "doublonville-contour-13",
             "name": "Contour natif — doublonville — 14",
-            "blueprintId": "hgss-contour-8f572082e3f4323cccbb",
+            "blueprintId": "hgss-contour-d9b697bdc725002364e4",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -37583,7 +37583,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d32cf8bbfdc3f3c8fa8f813792de39a962f773a2a9a3c91b26756664f75360a6",
+                  "blueprint": "sha256:0d42f1e71b99e873fa1699f5e1430bc5030a1dc519019042d4d2889ffdd88cb6",
                   "geometryAndSeed": "sha256:7dac49f7b63924261d698d437e57f80284dee11ba549a698be4760e6ad7fdb66",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -37591,7 +37591,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:0341d2c88285e3807228e20d9c8990fb668bba7b795eacd74990a0fce1768de8"
                 },
-                "inputFingerprint": "sha256:0142c42ba6dfd337789766ac62a0caa4fee2fd9998594abc9686dcac87efbf55",
+                "inputFingerprint": "sha256:8c34125ec95233b49f111596a43a5a4546d08291dc119b71f93e028cb496aca5",
                 "outputFingerprint": "sha256:7ad5b5012a48258c41b6937fd1c00423ac1fb416cdd1bea05084866a1e1baf1b"
               },
               "targetsSpatialScene": true,
@@ -37670,7 +37670,7 @@
           {
             "id": "doublonville-contour-15",
             "name": "Contour natif — doublonville — 16",
-            "blueprintId": "hgss-contour-e7d73a427ada1ae2fb22",
+            "blueprintId": "hgss-contour-150db9685fef0813a72d",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -37699,7 +37699,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:13d13c4e2ec76666acf8f009ffa3eca4555b4ceb5647067bf601062e3eee5fd4",
+                  "blueprint": "sha256:697796d589dbce70cbdc573962d014ff58e4da005954942f1d368127e46eb2fd",
                   "geometryAndSeed": "sha256:ee21506870e767589b18ed9b058711dc798bafc70e42008876b4540d3049b111",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -37707,7 +37707,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:5a3dbe9887c9695b198808a576cc5be58287110c3e4497b7b65f6d1f6b12bfd0"
                 },
-                "inputFingerprint": "sha256:cc37a364e80b96b52a0493bd5796d6d0bafc99a638794d6f0a7bdd142c825d32",
+                "inputFingerprint": "sha256:2da9a8125ad6b2abecd7d78aee2876148074b40dd47b072f503cf4ef5ceeedeb",
                 "outputFingerprint": "sha256:b2c68310c8727347f93834b7a2aeff3ed288c54cb456838ab9064ee195c8e518"
               },
               "targetsSpatialScene": true,
@@ -37728,7 +37728,7 @@
           {
             "id": "doublonville-contour-16",
             "name": "Contour natif — doublonville — 17",
-            "blueprintId": "hgss-contour-97f702c00e33159ee116",
+            "blueprintId": "hgss-contour-6c8f4425575c959a80c7",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -37757,7 +37757,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:efee68b9ec4f26a8ac1721c8a2e3f8c5621ac0831618ddf1b211fd38a744a948",
+                  "blueprint": "sha256:2b27e5179ae801466d592c3346448d601b5c19d5c959baad87262fe686e1aba1",
                   "geometryAndSeed": "sha256:d5823e0fd7fc13874e0d23bf97feb30ad6b5c1b5c0c614ca0cae3d3adc2081c2",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -37765,7 +37765,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:f6e31f94029009c693b45336af2b88313abf32a878c384337ac8714f0b5de754"
                 },
-                "inputFingerprint": "sha256:1d71399e0884906a54fa253cfc6fd1bd1bcc51b98a8579cf414bd8ae2cb78aef",
+                "inputFingerprint": "sha256:78156f1b46b78b1962b28f5b6b778dd6d0bc30760da322a29fb8c6da6ed62842",
                 "outputFingerprint": "sha256:2a6347d83324ee8d7159c1f3eef7508787bed9d9f9b0bc306f5c3eac1be213d7"
               },
               "targetsSpatialScene": true,
@@ -37786,7 +37786,7 @@
           {
             "id": "doublonville-contour-17",
             "name": "Contour natif — doublonville — 18",
-            "blueprintId": "hgss-contour-93c74020add3a0ad100d",
+            "blueprintId": "hgss-contour-c03677e1cae30260535f",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -37815,7 +37815,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:e8f2c8b736e2c7f581c8393fbce5fe3a3a3f3e023e320e2fbcf6d9598e54d792",
+                  "blueprint": "sha256:c6ba10bec0c57fc0598f3a735770ddebd62eb85008ac830e76aa5fc8036f334e",
                   "geometryAndSeed": "sha256:0fa31c6e0db913a04f238a602b0c8919ec00e329d0ae56744b9acbd818dd5ca9",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -37823,7 +37823,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:87e8296a5d00e653996a5beba8842b5b34a015c5d2389c014ea256bd68926417"
                 },
-                "inputFingerprint": "sha256:95f1ad3c1a377d1e29492bd452212e35748e988c04b7f33180b2ad7297e31fb1",
+                "inputFingerprint": "sha256:d5596718625ab3d95b9eb9d90b8c001cdb7dd39eb93576e84df10b916a269a6e",
                 "outputFingerprint": "sha256:f6d2318238331c098aa8542143ad44615cd8f0bd5dda5fad8018121b3b107b96"
               },
               "targetsSpatialScene": true,
@@ -37960,7 +37960,7 @@
           {
             "id": "doublonville-contour-20",
             "name": "Contour natif — doublonville — 21",
-            "blueprintId": "hgss-contour-d6012159180971e1772e",
+            "blueprintId": "hgss-contour-798ed121000cffc36476",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -37989,7 +37989,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:03d6bc45d0794937cac157b523f410c3c708d7c01d657cd645f558c12169ddce",
+                  "blueprint": "sha256:7f923110bcfceba00b7e4d2e1e7cf75768da84b197bb488a6d3ecb0150d0a56d",
                   "geometryAndSeed": "sha256:4da9aa17dd2898233b265d11d08cdc1326ef1fbeb7c0831f0ce1880d9b688907",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -37997,7 +37997,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:c459666349ae5e2294117c1c5b6a273c42403a3ea22d7e7532286ab3e3b76b7e"
                 },
-                "inputFingerprint": "sha256:013fd3c5b34f9e33bdd74c0895de7248795d6312ded20a2840787b9168952fab",
+                "inputFingerprint": "sha256:fd9e462fe7e9e275f29992a66f518568b3719c69820235877af6ec3083c7e1ea",
                 "outputFingerprint": "sha256:ef5389b3f267b5a325941f143d95b5c35921642a1dd60d33e1bc928c8bdccdc5"
               },
               "targetsSpatialScene": true,
@@ -38281,18 +38281,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:ed251da61ad74fb4b4c1879af6ad02a7b76f111ca38e4227c1c5ca420c6c8eb4",
+                  "blueprint": "sha256:62e69157bbc39bdaa1510772ab6ca053910c697deea1010c191b80397f0f999f",
                   "geometryAndSeed": "sha256:f39d93f27004a0cd779220646027dd75398a810019035c5e9abeab74898d8ad3",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:a221f972a61473c44d7d6c6504a1abfd1d94b4d38e91e872e44a2387d3c40d65"
+                  "visualSnapshots": "sha256:6659e1fac9e3200e7307fbf310ded16d0a8c40aedb0c39df74f46942eb18bb52"
                 },
-                "inputFingerprint": "sha256:2b8c50d7adb57f7264119443f88a52d531f23efe990f1daa106214e723eeba68",
-                "outputFingerprint": "sha256:78cd3bada0c7590a7158ddceef391a2d7606150d3e9b053884290cf74bdc25f5"
+                "inputFingerprint": "sha256:4d9a17db75268a990fec9cc5d569d643aea4c9ad719c165d302e529b60b876c5",
+                "outputFingerprint": "sha256:634a7ec898ce4ee6cf1e314dc884e22d3a62fec5e110ad9901c8fad2d6f043e5"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -38634,18 +38634,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:e1fc956726a39cb66d5f28cfb94e1aa9bcb42f343f7962686c0d61adbf524e68",
+                  "blueprint": "sha256:89d55e0da02f51e47ab91d2043e12193ec4865e6940823f2fc50913468307983",
                   "geometryAndSeed": "sha256:774961ab7ff033700e61af0fa3ff8f4a6c766789b9527f40de3a799b8a623384",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:1929f2e4857ec0ebafa0094a4b96e2754b17778791a5986e5064cbbb7bebb09c"
+                  "visualSnapshots": "sha256:9288709da656df4120b2ff4b317b038fe2ef075d61a6139c3266ed50e0cf93cf"
                 },
-                "inputFingerprint": "sha256:0805d3a8d1c6c44f45941ba1f4eb349f4cb30498c5a9738d66a2c9c75a6130ad",
-                "outputFingerprint": "sha256:61f1ecb97bb505b8819d2b23920d8d8d7afd36fea0002ce0a0eb1a038916ff6c"
+                "inputFingerprint": "sha256:fded8a0088bdc25c83b86436df6d03e76ceb41b142391dabb8fe6530144c3edc",
+                "outputFingerprint": "sha256:a96c8fd54efb7ce1164313c08581364eac09f927c4df05d58dcf389a520cf17b"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -38924,18 +38924,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:5c34f0097c722ad4fefbbf7a92cd08e90f2615404ca2526aec89be5aba703b1a",
+                  "blueprint": "sha256:b36e640e11be0c24a232276f2b2fb0f0ec7ba81b23661e03e3825f7dd68d4d16",
                   "geometryAndSeed": "sha256:1f671641fa388a514b76dc3e5f653582ddb9a09b1a90c9dcd3f15bc67a5cd31b",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:ff10d613f4601c43d53a072691ae9d1f24ffde169d61a57bab4263a3baedd68b"
+                  "visualSnapshots": "sha256:6fdda43a205cd1c700db8cfd3215dc4db6afd65795f61c54917bfc19fe6f2ba7"
                 },
-                "inputFingerprint": "sha256:954da7f15d2967e6723ca1b177ab8d00ae654683285fb9a57acc5450d0fa2c86",
-                "outputFingerprint": "sha256:4105a0165d8dfeb4ec33a41621ff583372353f54addf506ff287b57a4a49b23b"
+                "inputFingerprint": "sha256:7f49b809984f6908d0d430881cb8ad6e25b2933999a06a4588ccb05b998f6d34",
+                "outputFingerprint": "sha256:8fe71516677a495e165c6d875bf00c114a5f3c3dc3d94f3410888320c779bcc0"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -38982,18 +38982,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:11e0cb0df93de7d1fcb2411191ea8439dd3e36387dced400d567fff78d01f440",
+                  "blueprint": "sha256:255c1781d3973b88d8171c323d72853d3c10631a9178355fb82b8c0cf564d633",
                   "geometryAndSeed": "sha256:94253cd6cba55d018e7618d6c22f8a2db49b0a7a5081c0f891ef6a5f382dcde4",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:1a76ea7fbd76460fade4d5eba21c7de9b83e2cfda14fee446c450d91a5d14d97"
+                  "visualSnapshots": "sha256:12e4a4fe46f914f6151f7f435b0bf17b3f9ac5390c8b36a18d402e3f61b99420"
                 },
-                "inputFingerprint": "sha256:8b316fe51a4258f2159618870c90091289c2a663a3024cbda27393d80bac0d54",
-                "outputFingerprint": "sha256:27c859817040f66b40f2cf6299092f76dbc35a4152e15a93cebdfb6cd83437df"
+                "inputFingerprint": "sha256:6a6610f551990c51b6f675513d9e79f4e0314392a573555dc100ef6aaf38dce5",
+                "outputFingerprint": "sha256:3f2a93616b6162bdf797b687adfc3c133cbbbe38ab5b335733257fcc3f4d3aad"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -39129,7 +39129,7 @@
           {
             "id": "doublonville-contour-31",
             "name": "Contour natif — doublonville — 32",
-            "blueprintId": "hgss-contour-b5ea3c6356c75acf9ec4",
+            "blueprintId": "hgss-contour-054b19dd50125424ae6a",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -39158,7 +39158,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:00e096f04310ed89cb8f3c8199806b8dce07ce27d46ea0c75f49dfe6ebfbb497",
+                  "blueprint": "sha256:b38999f40fb706ddfc5f048b9cf559b257f39be079ab0af9a3e3041641a1f27d",
                   "geometryAndSeed": "sha256:c2379f381c948f69e5f153c39643c6fbd5f9eddc4df4d459c2a079abb8901db2",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -39166,7 +39166,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:b7989b7493f21621f1d3e636847251103b353e7ed88441ff0ecb847ba991ffb7"
                 },
-                "inputFingerprint": "sha256:765920f87a6edda093b6f2d90b58ef36c66f620b96a08db601ec912bc7d5a582",
+                "inputFingerprint": "sha256:d029a33af898494e88a3098fd8eb5512b631a824e1962d44cd923a450a16fa9c",
                 "outputFingerprint": "sha256:7287c0fd6bae7de1578ab7e1bfd66c43ada5f65646878cad6c7a4ab8411fbdca"
               },
               "targetsSpatialScene": true,
@@ -39187,7 +39187,7 @@
           {
             "id": "doublonville-contour-32",
             "name": "Contour natif — doublonville — 33",
-            "blueprintId": "hgss-contour-1c66786ccc03a834d54e",
+            "blueprintId": "hgss-contour-6cbdb492cf3be2aca96d",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -39216,7 +39216,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:a3fc7f752316dd5c319bccdbc25083e64529a87d0105c7bef81b74a49221390b",
+                  "blueprint": "sha256:797bf2e5ce4cbfdb42cf263a3a24633fee5374347192d8ce43b13aedba432be9",
                   "geometryAndSeed": "sha256:888eedb32ea651195300309b966ed20b96e4e0a30c20f037a461d2be2b815f8a",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -39224,7 +39224,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:00c2eaf3c77fa156d9cd4dcabfacda768bad603bf842740e1ee98410f618a09c"
                 },
-                "inputFingerprint": "sha256:f65c7ee2cf6e54890e65d8f19ef8edae684058b2339b3c73ec99a57cc7e69e21",
+                "inputFingerprint": "sha256:4dede3f6d369b38461c6a3d4d9382eb3e6338f3fbc48120bf90f250a7551c7a9",
                 "outputFingerprint": "sha256:1f4d8ac0d6fa653e03e5a2da6a5e25c2882c39f7476ce0bac8df5854a52a111f"
               },
               "targetsSpatialScene": true,
@@ -39468,18 +39468,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:b34aa9cf5f41551b6bbd89d638d765e2da62d37cf3bb0e5151e8760641911eed",
+                  "blueprint": "sha256:12a4de84009f2a4d91c98d86d75781209d430409d3ce022f9a3a9af5892485d1",
                   "geometryAndSeed": "sha256:83e98e3a82f224f06e135871632ca428459efe9d1091a27ebcf2afe750a610fc",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:56704ba3ec0de49f07696c22ecf802eef4b899b9dccdcb02c47a68f587b7479d"
+                  "visualSnapshots": "sha256:90b96b1e7b9dc8c1b55e15b8f22ec551a7bfc6d31f620dc992f5ce500611da98"
                 },
-                "inputFingerprint": "sha256:d80e1b433f7fb3741a5e9bedd60a1f955a1a1e6bcdf73941d3f19aebc725b597",
-                "outputFingerprint": "sha256:0a9d4a43af6e37affca450c01f3b3dfcf81e77c353f05b6e1967315184a8c560"
+                "inputFingerprint": "sha256:de10f25de37b0cf339c357218816598b30a2c49f86360dddbb98dd726ae2587f",
+                "outputFingerprint": "sha256:881c016127070c777381f6dc9afd6536385070f27d8278abbcc417ba37f61590"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -40089,18 +40089,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:bcb86902cce4a756c31cd31acc18da0e6eb41d3635f003cb8c5626359b1bdd9a",
+                  "blueprint": "sha256:aac4191fcf2e98ae8babdf585d98c84f90673c6bf934538d88dbfb6b6eddb2cb",
                   "geometryAndSeed": "sha256:f464f57556ac05ec79ad45cd101503b9047ff440189ff3431ba457eb2f32783c",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:aec87b346e702c21829e61e16ed1026ea5a59c9279a3db039e57c7c6a151b30e"
+                  "visualSnapshots": "sha256:bb76f5692ec37dcdf71da5154f57bda1e13f1ceca4abfe1938368d2fb629d53f"
                 },
-                "inputFingerprint": "sha256:43c8c64858ddb900bd4b0d54ba3f31538330578f8763134976d345c1cdf4dbdc",
-                "outputFingerprint": "sha256:b7311f64fed091ebef0457697b8c7850b43365de28ac4d2f89a215eebcd9ee6a"
+                "inputFingerprint": "sha256:a74f41b97039f18529562e0a18c5a06995322aba1c4a962412f3e67e20e41a2e",
+                "outputFingerprint": "sha256:13906b133d39ee85131f13dcb080b3e4e69d45d863a48ba79cc4a89eea0934f6"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -40735,18 +40735,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:6c34341400d740b3dca2d4a7160804b757a2245715214b050f3c5efc037529b0",
+                  "blueprint": "sha256:e3a16e5c10d04751140f41b6407dea529ed4af7b3d22d0b786934a84102bc154",
                   "geometryAndSeed": "sha256:b102a2228009dc1db80c89d8fe517409a3c12495953d33cb05c52e10a9488e93",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:2e8af01972af4ec91c734526277e1dafaba4229c3e00b2e8ec120f8279095858"
+                  "visualSnapshots": "sha256:6f7f200911506e6f77f7385e0bc609e8a60703a6b11b3a0a0357b44083858292"
                 },
-                "inputFingerprint": "sha256:2729e7e7ee195017e1b4329ccf142b08692781f250fad6b732492176d3e64c1b",
-                "outputFingerprint": "sha256:a9a5893f926e078c6d510316305bcc035178953b3fc87693a35321851c7e8d7a"
+                "inputFingerprint": "sha256:5b80806e1b3ee8dc207e435f9b52f781a767f504faa1f556b2d7ee5ef89623c7",
+                "outputFingerprint": "sha256:a7009e02771a3b4182a88e53d9c93e6c5cdc5c67b15b870f0f4ea94cf331968a"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -40793,18 +40793,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:29c47fdf968fb2f24c9df358d511d5144e1f961a1910101432a9db81d052bf01",
+                  "blueprint": "sha256:d9580f38f4c30e87551697fb233191d58f7de0baca93712cbfc93f556f55795d",
                   "geometryAndSeed": "sha256:4f5dda7e18c1ed5d6a43a974f61017a2706556c8427f3dc90934ae326f44016b",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:61feb159de2a42a30686128cf96361b04aba4870d9e7c50daa7ae443bc687025"
+                  "visualSnapshots": "sha256:288d43bf723dc62de32af0d90cbaa4715bc0b51e51505a432906b35027a933fb"
                 },
-                "inputFingerprint": "sha256:3d2cb5e1e85a2eb48fbea70e2f3efc1a40d9232e94aa6445374a46c78fb6ed14",
-                "outputFingerprint": "sha256:2b054e8ea77aa48741bb9ed46dcebda92a31f4fafa702bc40b2559cbaf314494"
+                "inputFingerprint": "sha256:b7b481986a10ed0232a916aecb79c481d3194f5e3f644449a26558d3026b2454",
+                "outputFingerprint": "sha256:a11e04792c98b0c69f4e38e74afdcc4b4bb92d29d4bc58c2004f5f60fa208826"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -40824,7 +40824,7 @@
           {
             "id": "doublonville-contour-43",
             "name": "Contour natif — doublonville — 44",
-            "blueprintId": "hgss-contour-0f6cb7c130a12551785c",
+            "blueprintId": "hgss-contour-6e316636d413e5abcd65",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -40853,7 +40853,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:be62ff5e28daa3e9e14ed4a4f6a4b3b71d01982052d82a52d68c6aff40e6b377",
+                  "blueprint": "sha256:364c67bd15182a61446e8a317bda492190f27262f1ad62ec0f73fa8971ebea03",
                   "geometryAndSeed": "sha256:3d0b09b9c9e78dc637c9e3ad305827490b0cbff950e3bd02f69ec28ffff8982d",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -40861,7 +40861,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:01fef30e9d3bef71b8fba816822bba3d3b3c61b32315f9f43c5d062335be8017"
                 },
-                "inputFingerprint": "sha256:1a933a285ea01fdf7e0ad9c261fd209a455dee3cb366754df2b92b3cf10b4a78",
+                "inputFingerprint": "sha256:19ea9190d985a73fcfce31fb299bb7c14eebd882e7527189b7f054ae228a33ad",
                 "outputFingerprint": "sha256:2e668dee4c949204514fba08aa0a439765d2a1630b1c20e84f340f41a2c70377"
               },
               "targetsSpatialScene": true,
@@ -40882,7 +40882,7 @@
           {
             "id": "doublonville-contour-44",
             "name": "Contour natif — doublonville — 45",
-            "blueprintId": "hgss-contour-9fb77fc58e715058a26f",
+            "blueprintId": "hgss-contour-7b79d1e6e19b7135a5d2",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -40911,7 +40911,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:09f1d60403e1bbc6805aaaffd3ee7c82d4888ca5ebf4539aa176bbde5c2cfffd",
+                  "blueprint": "sha256:dbe279058b134993a99ace217196ca191a38d858cbaf55f3000cd935e2dbf57d",
                   "geometryAndSeed": "sha256:bd5617b022e3888031af9b182649e72c875d694c43c7c7b706212a8c98d7b96e",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -40919,7 +40919,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:ccefeccf80b8e92fd2e0ffdb5b3675b26ad09b64331266bcc90dbbe5920a7346"
                 },
-                "inputFingerprint": "sha256:79c5e2f41ffb5293d47ae162e180289e741e4559006092d2a24ada7b418ca928",
+                "inputFingerprint": "sha256:7835ffa6e1221474d7076fb08f7e510ff6ea59bbbb0369f5af5539dee68e16b0",
                 "outputFingerprint": "sha256:d9bd57a48dd2aa8f7a5ff53fa60e2564339e0622f1a07dad8f64253b21b70ce5"
               },
               "targetsSpatialScene": true,
@@ -41025,18 +41025,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:7ee260d4a6b42c3b8b9a0ce24e13f94270a4bf12c4cb9c84b9e1813907618ecd",
+                  "blueprint": "sha256:bde8ccc8feab07128cdd16b86034b96c16eae6572272a3c049851fd66309f0ff",
                   "geometryAndSeed": "sha256:f8e70e453c04b9136483222cf31fae22b69f78f007fac32bfb83b22ea656c70c",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:7a44426d14e79372a94cd16a2e781b98dda5b1c227cc97b2b14aaaf416206020"
+                  "visualSnapshots": "sha256:98be01f04432e825f063e33081eac02b04c1ca17d40cbea049e14e024f7ef1a4"
                 },
-                "inputFingerprint": "sha256:fd476ae4e0b701abaf5c32ba0c39438e30e8e8e0a8095cd549866617d8b92d60",
-                "outputFingerprint": "sha256:706b603b5d0469647ca9654fe466e81131786bdb3c6dbe706b3fa30e0f42a31f"
+                "inputFingerprint": "sha256:042964cfe58005ad968c9c8690d0b9452a60aa305f87b6c3fa968b251f8e0a57",
+                "outputFingerprint": "sha256:3af692b269da5dc9ba53b24a0af906eeddd673ec28d4dff6501e7d416e02923a"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -41737,7 +41737,7 @@
           {
             "id": "doublonville-contour-53",
             "name": "Contour natif — doublonville — 54",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-45997a37b40e6a9a3a9c",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -41766,7 +41766,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:5c241457d0897508dd1ea417bca067108c62d2c13f75095f4d56276ea9791529",
                   "geometryAndSeed": "sha256:2eba44283f9a375ca9aca21042146d3874c92e282bd74ef8009634bf8c6ed0fc",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -41774,7 +41774,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:a994a1b79070da23c1822ac8492cce677e4110f145c4d838095df3573829403a",
+                "inputFingerprint": "sha256:a3b81ed00c3dd4a81d47c3b1b8bfea99140f6b0ad09032fcd75eee27e32ac8ff",
                 "outputFingerprint": "sha256:28782fc1eb968409a8be3bcf79294091fab095a44644d647a22001885d2fdf68"
               },
               "targetsSpatialScene": true,
@@ -41795,7 +41795,7 @@
           {
             "id": "doublonville-contour-54",
             "name": "Contour natif — doublonville — 55",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-16a129a1ddea76cf6ded",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -41824,7 +41824,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:d7a106377b26f36c65929807dcc6ccdde32dbc4a523aea4b90d39b2b1bfebc49",
                   "geometryAndSeed": "sha256:0c0a88a19f1150ad517b9c8a8003610000265d15d5f6f419249cb0a6f747f1a0",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -41832,7 +41832,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:ae49eb58ee85423fbb770dc6e098daaefecc11157ff4c3f209b511fa27b6ac92",
+                "inputFingerprint": "sha256:0abce6202368d19a74e1d8b1183d2291eff6e16b5eed3b361ef5117b0344356d",
                 "outputFingerprint": "sha256:0a6047d4b922a685b282d64a7973974efa24eea9797008f219a4acaa227e9ff6"
               },
               "targetsSpatialScene": true,
@@ -41853,7 +41853,7 @@
           {
             "id": "doublonville-contour-55",
             "name": "Contour natif — doublonville — 56",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-16210ee6fc364d58cff9",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -41882,7 +41882,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:c49c598f26c422ed7eb440f039dc6d3494cad00eca2ad4b40408045cff19ade8",
                   "geometryAndSeed": "sha256:4401abe690859c0128d541688c63d43617582899051ed9fa99edce646200f479",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -41890,7 +41890,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:e771fc26964dd4bd7fb0adf7ca8deac837d400684a37b35799c2dd5576e5f729",
+                "inputFingerprint": "sha256:9869945bc889b848f6b33bfa380db5c3247b511b1500496daedd8fe4266a65c1",
                 "outputFingerprint": "sha256:aba8bbddf20112f98d5058bd3c3142314d4cd622733e595da3ef60b53f009e4a"
               },
               "targetsSpatialScene": true,
@@ -41911,7 +41911,7 @@
           {
             "id": "doublonville-contour-56",
             "name": "Contour natif — doublonville — 57",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-6be0663f94153bc2b8c2",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -41940,7 +41940,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:4b32f397b255871c754a8c7c5dd6408353324f600772504aed1814ea161f84c3",
                   "geometryAndSeed": "sha256:df6bde2be6dc588679b93169f1f998c15f0135bbbe005f52fc6111e01eb5b6af",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -41948,7 +41948,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:993a18c24dd510583c80c2554d69f641949c70c11f2b3cde792520b2eecbc3ef",
+                "inputFingerprint": "sha256:14460082a3a8285615e5b0a779769f1d2ef72dddf04fcbfa00599840ab412576",
                 "outputFingerprint": "sha256:da60de875942214ef478a49952b0b55c0493fb3654bb577840a9b1d360764e4b"
               },
               "targetsSpatialScene": true,
@@ -41969,7 +41969,7 @@
           {
             "id": "doublonville-contour-57",
             "name": "Contour natif — doublonville — 58",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-6d250f24a667e2343c2a",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -41998,7 +41998,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:22cac522ab017b543ce5a064dbc0f9144b82f8c5f7eb9042e79ed03d7bb1508a",
                   "geometryAndSeed": "sha256:779092e061a699de2d6d2b47e5bb329b0fa15d1f0199f5e95eb833d2f14aa0ad",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42006,7 +42006,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:1ded6430bd8b1c950a8c11aad57d23c56bb8e89b0ccf91c6a6b19997de8054ec",
+                "inputFingerprint": "sha256:d55a836e21c4bc09113ba7ea81e98e4e693d61811cfc1c2ceb60b0a5a61b4598",
                 "outputFingerprint": "sha256:d77e164c469f2c5adab4b8b8f0ce54a2806246cf26ab680229da6904faff4e62"
               },
               "targetsSpatialScene": true,
@@ -42027,7 +42027,7 @@
           {
             "id": "doublonville-contour-58",
             "name": "Contour natif — doublonville — 59",
-            "blueprintId": "hgss-contour-d6012159180971e1772e",
+            "blueprintId": "hgss-contour-7e4c948d82d3a8ebda81",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42056,7 +42056,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:03d6bc45d0794937cac157b523f410c3c708d7c01d657cd645f558c12169ddce",
+                  "blueprint": "sha256:2cbdfe9f89141e7b563946d544d74b450cf20c5b80b18e3367621184de567cb5",
                   "geometryAndSeed": "sha256:d40e3083706849fb89db4b0d8465a2963c9a571541d392f9ed5de06ad4627cbd",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42064,7 +42064,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:c459666349ae5e2294117c1c5b6a273c42403a3ea22d7e7532286ab3e3b76b7e"
                 },
-                "inputFingerprint": "sha256:8aacd3b62a120278deb062fb1e8e59caca7ff165e6a10ab225978bb8a01ace2a",
+                "inputFingerprint": "sha256:d7c6540b6c294f5a166c4ed0bf50173bbd847c426563e346bdf1c56ece39acbe",
                 "outputFingerprint": "sha256:8f588106d0180c10e86fe01cd6b5e9a0765ed40d64dcbb96d94b7da26d85944e"
               },
               "targetsSpatialScene": true,
@@ -42085,7 +42085,7 @@
           {
             "id": "doublonville-contour-59",
             "name": "Contour natif — doublonville — 60",
-            "blueprintId": "hgss-contour-e8cb9a88eef362296392",
+            "blueprintId": "hgss-contour-58c9c254e170a654ce26",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42114,7 +42114,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:78b0c24698f347c3423dc3141203ede306d582a6a9bedf5463194efd83e4ee84",
+                  "blueprint": "sha256:954b94345a9e6af2dfa3e5306a625a85efba0275de4b40653256439e7f60ebed",
                   "geometryAndSeed": "sha256:ec463458588db7a70fa1189eb9c9a71499039d943494efbb3aad03e34d8c4291",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42122,7 +42122,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:ef68a13f4380ce3d3fbb803aa9093b0735e2320341e44facd38e38a7a396440e"
                 },
-                "inputFingerprint": "sha256:0c3f5f6d115ee603149569a5ef5baff5f84941ee0b4ce8882e10cf4885c47a36",
+                "inputFingerprint": "sha256:5c5be4ec825b3e2214e1b537b0b9bc3f4a2c017ae1c69dc8008bd08a085d9382",
                 "outputFingerprint": "sha256:8cdfbb9d00b793dd25e428db4c21e1b3cf1325e934e0d0c8eefe9237eb5a5a31"
               },
               "targetsSpatialScene": true,
@@ -42143,7 +42143,7 @@
           {
             "id": "doublonville-contour-60",
             "name": "Contour natif — doublonville — 61",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-44b6094f4cc0272b185c",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42172,7 +42172,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:8ea09d8c48e2b891605608d0382aa25c66041ec0603c3accd12e6d2225123c2b",
                   "geometryAndSeed": "sha256:3239c4ee4631083639621a4b05bf5d85209b168fd82d484948a79bce53191c94",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42180,7 +42180,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:ef8f8854276a807531853128a9cf70060b7e438d2416ae3a0a29859a5feed4fc",
+                "inputFingerprint": "sha256:020c02395fb39657ce7a93ae15c819efcf09fc8bdb614c6fd0eeb3abd6aace60",
                 "outputFingerprint": "sha256:bf6826902938a6d33264ca4fafe2fffe2ed3b587fb2d806fa576f8a622443656"
               },
               "targetsSpatialScene": true,
@@ -42201,7 +42201,7 @@
           {
             "id": "doublonville-contour-61",
             "name": "Contour natif — doublonville — 62",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-58a06d37fba620126c9d",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42230,7 +42230,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:a0247cfa3430db04762412c60b845f602c70caf95e696a8a5b72aeffab18648a",
                   "geometryAndSeed": "sha256:237f49b0408cbd6780bde1e85dd3e158bd28c9a526da1e2facce023cfed7b871",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42238,7 +42238,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:16ee653b0c9e72e9c91ffcef781e4baf5be268d78b06b03c9ea6112b69aaf1ac",
+                "inputFingerprint": "sha256:7ed5c2d4ae425048df1d89903e06f42b66f0626ce15c52545c85e1eeb1a894e7",
                 "outputFingerprint": "sha256:16e9e86750f4bebc0ac5b4892114498bb42839ef65f6696f1de5ef997a2f7f1b"
               },
               "targetsSpatialScene": true,
@@ -42259,7 +42259,7 @@
           {
             "id": "doublonville-contour-62",
             "name": "Contour natif — doublonville — 63",
-            "blueprintId": "hgss-contour-d6012159180971e1772e",
+            "blueprintId": "hgss-contour-ec4ea28e582b108a36dc",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42288,7 +42288,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:03d6bc45d0794937cac157b523f410c3c708d7c01d657cd645f558c12169ddce",
+                  "blueprint": "sha256:034ac08c0c00823ca8d931541305bc1ead25548d32be5d678177f6f705428af4",
                   "geometryAndSeed": "sha256:04ba885ccec7be37a2c3491e796718f2d5ff7ba9de6e52e40bb7d1328709950a",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42296,7 +42296,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:c459666349ae5e2294117c1c5b6a273c42403a3ea22d7e7532286ab3e3b76b7e"
                 },
-                "inputFingerprint": "sha256:86be7a7f2b4b8841d30c97f93ef27b940963cdd6867c44630a6548eba288f7e2",
+                "inputFingerprint": "sha256:d58e60daae77b271685901ad04db7a8ba6ee50902b6ea895d7cd4db3b66655bc",
                 "outputFingerprint": "sha256:38b66e8106918aca98c5fd0b346db54ee3e752f3f9b6c9804d23f8623b482275"
               },
               "targetsSpatialScene": true,
@@ -42375,7 +42375,7 @@
           {
             "id": "doublonville-contour-64",
             "name": "Contour natif — doublonville — 65",
-            "blueprintId": "hgss-contour-e8cb9a88eef362296392",
+            "blueprintId": "hgss-contour-705fd002e54d9c762229",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42404,7 +42404,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:78b0c24698f347c3423dc3141203ede306d582a6a9bedf5463194efd83e4ee84",
+                  "blueprint": "sha256:dab4130737c4823a482e06e317e58411a9eb6eca070a8b89e970c2191ec616b6",
                   "geometryAndSeed": "sha256:f40a5985468871b6dbf8c40953e2a9fb71548ddadcc462f49799260116d4bd18",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42412,7 +42412,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:ef68a13f4380ce3d3fbb803aa9093b0735e2320341e44facd38e38a7a396440e"
                 },
-                "inputFingerprint": "sha256:b3e0232c0a52cc87db894cc9b598096ece3485ecc713fc2e4b527ce451ad2cb1",
+                "inputFingerprint": "sha256:45a00d64a27ec771a64705463974e71da2a7983139809c34b6d1666413a88348",
                 "outputFingerprint": "sha256:803e06b72ba290bf6efa0931b72447d8d1569cb68f6467cf9ba09799103103ab"
               },
               "targetsSpatialScene": true,
@@ -42433,7 +42433,7 @@
           {
             "id": "doublonville-contour-65",
             "name": "Contour natif — doublonville — 66",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-55b3759d90fe0876f03c",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42462,7 +42462,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:97dbd767c7df0eb4345dea33c070875498fd4c1678845540b7dc01e1f93f6d01",
                   "geometryAndSeed": "sha256:0e4683e925daa60cf4b4c1929e4bce6a9fc521464d89836ed5eb457525a431b6",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42470,7 +42470,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:f24307509586f526fb3a3f1a6e51f7029963bafd1878b04d7399848cca2c5745",
+                "inputFingerprint": "sha256:4d046deda97418228b1f33f1d09ec5ec142138f7e8d3c12f096c4d2919d9e1a1",
                 "outputFingerprint": "sha256:288a108d23629532e2194edbd5ab293b2d6b7c2d87caec83b4869ce572a57094"
               },
               "targetsSpatialScene": true,
@@ -42549,7 +42549,7 @@
           {
             "id": "doublonville-contour-67",
             "name": "Contour natif — doublonville — 68",
-            "blueprintId": "hgss-contour-a31aa67a2c7fe484be24",
+            "blueprintId": "hgss-contour-e75bb4b5532bcd109e28",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42578,7 +42578,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 3,
                 "components": {
-                  "blueprint": "sha256:3c723f4627b8841902ddc9ed1a2e11d0d5962b65e8101b54ca3cbdeb6b1026d8",
+                  "blueprint": "sha256:b9e8e10af3f9dcc91aae04f691ff77fec9fe02bfc9c3a97fe5bbba66e67c51f2",
                   "geometryAndSeed": "sha256:d25ba9b6a79173a20c0c46481f36b3ffad7a9e17e74d22de4a225101b47b2e84",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42586,7 +42586,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:3d075775983effb34cd51128c9510c5836ec7b6eee2d3dbf64c2cfe455e0b810",
+                "inputFingerprint": "sha256:f11877a5ecf7e68a6a7c61014b7319048695752c061937357712aba5541f6c03",
                 "outputFingerprint": "sha256:7b60bf5fc439647924dae18d052a7cfc14aff5ebb32f785f7a6e443c610a24cb"
               },
               "targetsSpatialScene": true,
@@ -42607,7 +42607,7 @@
           {
             "id": "doublonville-contour-68",
             "name": "Contour natif — doublonville — 69",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-0c2cb23278a7bbfdeeae",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42636,7 +42636,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:ba4026e06708fa472741168268eaf56ede4def2b652b8b5201b59a36d06ec973",
                   "geometryAndSeed": "sha256:7fa2fdd7c872687fd04ea107c8614253893cdc1c09a8cc3f365cb8690cb64a83",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42644,7 +42644,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:c2ba0a4433ac54b4df3d96d19dc5ee671005b6eecfce8258eadb27fd9f4d9eac",
+                "inputFingerprint": "sha256:ed02c30d16bb917493ec129bf23c1c824ee3eb378c7ed55f231df57b84fb71ba",
                 "outputFingerprint": "sha256:8b10743f5e1fbddeb31576289024493539807309992f5427a79b5775ee7fb967"
               },
               "targetsSpatialScene": true,
@@ -42665,7 +42665,7 @@
           {
             "id": "doublonville-contour-69",
             "name": "Contour natif — doublonville — 70",
-            "blueprintId": "hgss-contour-a31aa67a2c7fe484be24",
+            "blueprintId": "hgss-contour-f4d172e7df11dfeb08d5",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42694,7 +42694,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 3,
                 "components": {
-                  "blueprint": "sha256:3c723f4627b8841902ddc9ed1a2e11d0d5962b65e8101b54ca3cbdeb6b1026d8",
+                  "blueprint": "sha256:5a6826a0eccd0029f76b9e9c5e202030de6f22c0375495fd71645c2adf89ec4a",
                   "geometryAndSeed": "sha256:d70a73355cffd002864d7ce0014d66b3f3f5054448939a1ffacdba0c9b08c1cd",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42702,7 +42702,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:444dbaa3cf2e6f97942a0fe8f761c15529d3bef2b067bc789ad774086828e63d",
+                "inputFingerprint": "sha256:c13377a5d3c156a8511a5a156a8e6402cce6974d4f29b1afef71ec919e402593",
                 "outputFingerprint": "sha256:ae7207a957ab36e0aea0d80a4f9d4281f1dcd776264371ecf84c1fa4fe6ee037"
               },
               "targetsSpatialScene": true,
@@ -42723,7 +42723,7 @@
           {
             "id": "doublonville-contour-70",
             "name": "Contour natif — doublonville — 71",
-            "blueprintId": "hgss-contour-d6012159180971e1772e",
+            "blueprintId": "hgss-contour-b7f4a6a93530e0bd5410",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42752,7 +42752,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:03d6bc45d0794937cac157b523f410c3c708d7c01d657cd645f558c12169ddce",
+                  "blueprint": "sha256:9dd50439ea9a37904940763da3f6562593bab346c4f68c544835f56f3ed579a4",
                   "geometryAndSeed": "sha256:adb9a8bb05af492242d1c299e941068f35ac74cb6a23de8fd88b6c0b10ef1358",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42760,7 +42760,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:c459666349ae5e2294117c1c5b6a273c42403a3ea22d7e7532286ab3e3b76b7e"
                 },
-                "inputFingerprint": "sha256:8809efbdad33e72b73015316ef15fce0629f6b6abc29b85d3b4f9d0cde9b5732",
+                "inputFingerprint": "sha256:57dd859007730aa6bdedc15e6110b551ebfe3781c2ead5e40fbab27eb98335c7",
                 "outputFingerprint": "sha256:35c77a2e2f98cc86b5ce178d4c9caad985dbf3bb99b3f49a73254845aab4d863"
               },
               "targetsSpatialScene": true,
@@ -42781,7 +42781,7 @@
           {
             "id": "doublonville-contour-71",
             "name": "Contour natif — doublonville — 72",
-            "blueprintId": "hgss-contour-e8cb9a88eef362296392",
+            "blueprintId": "hgss-contour-701da9f695399a0fd7aa",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42810,7 +42810,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:78b0c24698f347c3423dc3141203ede306d582a6a9bedf5463194efd83e4ee84",
+                  "blueprint": "sha256:4bfc21734049f3ec961b97fe97d35573f147fe0134f3ba1baddc32dc3776abd8",
                   "geometryAndSeed": "sha256:27b7cade115700233a8163481724eb3fcd0d42753a5756ce6a0d5e983b8de622",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42818,7 +42818,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:ef68a13f4380ce3d3fbb803aa9093b0735e2320341e44facd38e38a7a396440e"
                 },
-                "inputFingerprint": "sha256:debde4ea7f66b349185f8f364959b8d593c125cb39d79172b22749842b373468",
+                "inputFingerprint": "sha256:0ebdc7f48f638b930e1153bc5440b9916f582955096dd34b88979add8b038a25",
                 "outputFingerprint": "sha256:6a67430e1440d87ad25bd8b0f04703d44355a6e5500b3cc8999236f466a6e073"
               },
               "targetsSpatialScene": true,
@@ -42839,7 +42839,7 @@
           {
             "id": "doublonville-contour-72",
             "name": "Contour natif — doublonville — 73",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-4e012d8167589862cd51",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42868,7 +42868,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:13ca6a6f019e54763c567aa002cc295f994c0555ad696ce50f4c753ed9cab68c",
                   "geometryAndSeed": "sha256:83d9d1dbd5328cf1c5bbfd6fb8984af1702dac28b3b4d4d243fdd151ca5044f7",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42876,7 +42876,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:4da410c33f499ae9730ceb7b9012755695edd559905a01a1cf11339f3d70ada7",
+                "inputFingerprint": "sha256:1be8e25633cc7968e517fe69a28b9bc273dcebd2f61b78b49cc1c99f6c42d8dc",
                 "outputFingerprint": "sha256:dc3d9bad4b3cb4a353e32aa0209eb38fee52ef73a0d6856ee65aaca098c88b61"
               },
               "targetsSpatialScene": true,
@@ -42897,7 +42897,7 @@
           {
             "id": "doublonville-contour-73",
             "name": "Contour natif — doublonville — 74",
-            "blueprintId": "hgss-contour-a31aa67a2c7fe484be24",
+            "blueprintId": "hgss-contour-d4b841fa4715578dd5b0",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42926,7 +42926,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 3,
                 "components": {
-                  "blueprint": "sha256:3c723f4627b8841902ddc9ed1a2e11d0d5962b65e8101b54ca3cbdeb6b1026d8",
+                  "blueprint": "sha256:794ed287a70f6860dcd27bc7c76415e6b593831501033e878e2b2a749ef052dd",
                   "geometryAndSeed": "sha256:f2a8c8c69e77da72791c35b0b8a1a3b719cfc9d3a07baf20380860916929fd85",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42934,7 +42934,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:c1711f7a77062c2a5dbeb4a5ec119d3ced7fa672f7c5ca42a0fcc280ab377907",
+                "inputFingerprint": "sha256:3994172d7187a239b2949de9f7c61bf21518ee7576502cc4b32091c41e69ebac",
                 "outputFingerprint": "sha256:ddb8d73d55705ecb582a66564983c2dbcb0e004d3baede5a7ebd80855ab91659"
               },
               "targetsSpatialScene": true,
@@ -42955,7 +42955,7 @@
           {
             "id": "doublonville-contour-74",
             "name": "Contour natif — doublonville — 75",
-            "blueprintId": "hgss-contour-d6012159180971e1772e",
+            "blueprintId": "hgss-contour-356e323a0300fd1baeb0",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -42984,7 +42984,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:03d6bc45d0794937cac157b523f410c3c708d7c01d657cd645f558c12169ddce",
+                  "blueprint": "sha256:95a2b5d7d1e5d0fd4a3f7d0930f5b749d07ed75a96c85de0cea726870b255892",
                   "geometryAndSeed": "sha256:dc70ca75089815dc006bfb76cbef17549230eb4d5d93ccea21331dfe3516b4e6",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -42992,7 +42992,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:c459666349ae5e2294117c1c5b6a273c42403a3ea22d7e7532286ab3e3b76b7e"
                 },
-                "inputFingerprint": "sha256:a162614924b509aa2e5c932027817ca979b3ce9fc776c2e9f5657fd1bfcd1e72",
+                "inputFingerprint": "sha256:d0cef8d5000699f1abc694014d35f568d70c1df13140cadba3f69ebca52efc73",
                 "outputFingerprint": "sha256:11e3ead8aad07d8c1744e440dce4c103f574ec1d3b4bbf8261e16b3d0509f363"
               },
               "targetsSpatialScene": true,
@@ -43013,7 +43013,7 @@
           {
             "id": "doublonville-contour-75",
             "name": "Contour natif — doublonville — 76",
-            "blueprintId": "hgss-contour-519f007fc57051e5a8ce",
+            "blueprintId": "hgss-contour-f4f49d1e14d5dee0fad1",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -43042,7 +43042,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:f4577eff812c02f3b94aaa661a73a9b9881d9f377b84269b6df00639619f9394",
+                  "blueprint": "sha256:89531258f03a5e8aeb1dd374c80359096b759cd94a10d236750fe045e8cd546b",
                   "geometryAndSeed": "sha256:c4c047d75b3cb5c238eec9562bc5416cc9853fb6ebcc4e857f7849e9d3ac8e07",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -43050,7 +43050,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:2cf7d2e9a8a771cf0dd5f95f693bc726b0fe4a7fd9f78c366910e8a10171dae0"
                 },
-                "inputFingerprint": "sha256:d8b495ab28ff4be452efa05bc0365a78a181328f13b8b8f61aed17ea8cdcc4d5",
+                "inputFingerprint": "sha256:331dfd4a6dd1f8f264e2dcd87990c5dae176b5ef03ac89b57e7663ff79afa3ea",
                 "outputFingerprint": "sha256:ae8499bf2414759aeeb0fb710f9dcd8e8236a83ea2ae2ddb32ade1c117780457"
               },
               "targetsSpatialScene": true,
@@ -43071,7 +43071,7 @@
           {
             "id": "doublonville-contour-76",
             "name": "Contour natif — doublonville — 77",
-            "blueprintId": "hgss-contour-519f007fc57051e5a8ce",
+            "blueprintId": "hgss-contour-d9d3a651af2a11e657dc",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -43100,7 +43100,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:f4577eff812c02f3b94aaa661a73a9b9881d9f377b84269b6df00639619f9394",
+                  "blueprint": "sha256:6cb2f30424034068000dfa5dc5221b98b4ba6f706869ce4635a8a01a36fdfdc3",
                   "geometryAndSeed": "sha256:ef0b5bc0d2cee96d8faecba8763835633bb94e37dd0da2a6b6d020863c28f974",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -43108,7 +43108,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:2cf7d2e9a8a771cf0dd5f95f693bc726b0fe4a7fd9f78c366910e8a10171dae0"
                 },
-                "inputFingerprint": "sha256:5927d01cf667139aca9db601a7b91ac0165ba3f33418d0fed68ccce740cd8d94",
+                "inputFingerprint": "sha256:6756257cac6249ebc98bd6b54d48e03c3a7ac1f13b071b07f6b87f6ca1a3d3f2",
                 "outputFingerprint": "sha256:ad85cde3e51160a9df135536683fa7e5239daa9fb8c9e3acc01db7915ec312c3"
               },
               "targetsSpatialScene": true,
@@ -43129,7 +43129,7 @@
           {
             "id": "doublonville-contour-77",
             "name": "Contour natif — doublonville — 78",
-            "blueprintId": "hgss-contour-e8cb9a88eef362296392",
+            "blueprintId": "hgss-contour-967ab5dd43fa514d3f56",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -43158,7 +43158,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:78b0c24698f347c3423dc3141203ede306d582a6a9bedf5463194efd83e4ee84",
+                  "blueprint": "sha256:8e49d25df16966fd9e0a89845c9f85539cc37bb12f63b72b222bf4650568a202",
                   "geometryAndSeed": "sha256:2f4679ae632f3b3ccbd45c3a806d2efcaa6685bf8bf2c01e4dc2bb2f0b9796f0",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -43166,7 +43166,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:ef68a13f4380ce3d3fbb803aa9093b0735e2320341e44facd38e38a7a396440e"
                 },
-                "inputFingerprint": "sha256:1e3d5205b3eb76dc9b6e9df81a9dd6b7d041f680a38c37ffca053ad4f2e4d1c5",
+                "inputFingerprint": "sha256:84b0b5d195195020ae36ba15fe15b52391dd647fec05dce1e029ab7a3066a508",
                 "outputFingerprint": "sha256:e80c1e1c73038fa33295613c23e5af578e26293d0c2081ce304fac11c956df90"
               },
               "targetsSpatialScene": true,
@@ -43187,7 +43187,7 @@
           {
             "id": "doublonville-contour-78",
             "name": "Contour natif — doublonville — 79",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-1f710dfb0df9d0d46bfb",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -43216,7 +43216,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:dd686d7a4ecffc6b244d11c1d70e817b0a11506c068f397f23be5d25235eedac",
                   "geometryAndSeed": "sha256:fb60c7db6b8e44c1680c86908f39d55839336cd205320b3e5e81a209a7a031dc",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -43224,7 +43224,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:63bbe19ec17e1890782bfea80988034a6db52bd944e14e54dc928b6dd34cf444",
+                "inputFingerprint": "sha256:71f89623955d00f325a5b56c078a0f820f8e91c65b4ce55b78b770793470242f",
                 "outputFingerprint": "sha256:09db0224fc67d681103b70272e97046aae236989ce9a2b642be9cd318924278d"
               },
               "targetsSpatialScene": true,
@@ -43245,7 +43245,7 @@
           {
             "id": "doublonville-contour-79",
             "name": "Contour natif — doublonville — 80",
-            "blueprintId": "hgss-contour-0cf590f8936224085c65",
+            "blueprintId": "hgss-contour-530651d0c9187c6bcece",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -43274,7 +43274,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d87a85d7a4f6c0e51d023aa2420b8333114eb7c203876d08a02b2b7a24e34588",
+                  "blueprint": "sha256:26e0d20b4038d3eece43754c7a26a649b1f1774ea057fb3952e7e1a54060d215",
                   "geometryAndSeed": "sha256:dac715ead97cfa52a96277634386d22eb7c08adce1f482fc05b9dfa7294703de",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -43282,7 +43282,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:381a7ab7df0bd7c17ea352bcc57084a2788ba30e52ddb933a3e5ce67f0758c49",
+                "inputFingerprint": "sha256:1bec2fdeeff47a6d792d9f512806b7e128e4abe31bce9758fe6a726befc1748c",
                 "outputFingerprint": "sha256:9932a642ef2f6961fba2492b7a660dc7d11a620a96c4d057855faa7ed509f116"
               },
               "targetsSpatialScene": true,
@@ -43303,7 +43303,7 @@
           {
             "id": "doublonville-contour-80",
             "name": "Contour natif — doublonville — 81",
-            "blueprintId": "hgss-contour-a31aa67a2c7fe484be24",
+            "blueprintId": "hgss-contour-e37a3e9e54a6c4db6b92",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -43332,7 +43332,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 3,
                 "components": {
-                  "blueprint": "sha256:3c723f4627b8841902ddc9ed1a2e11d0d5962b65e8101b54ca3cbdeb6b1026d8",
+                  "blueprint": "sha256:fd1a997ae3b2a40b652b265cb49c3c0eda1a136353c5622a461e649849dedad2",
                   "geometryAndSeed": "sha256:a2e686b0d56a856afedade4964df00ab29a277d3f63335d2bd8b3c2668241d12",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -43340,7 +43340,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:d595f94731a84c3c7fa103bf4a8d990b2f4d49f8ac81877b5ef16ae345760727"
                 },
-                "inputFingerprint": "sha256:bada0e7f1df8b13c7ec0e9c3c06cf5f2c8ee37831c9809eb1cdde1f6bf1fbbd0",
+                "inputFingerprint": "sha256:75dcadf23b4e1787e83a7882d2a9a52ed36e297dc708f61b86047ec7daadb96d",
                 "outputFingerprint": "sha256:02f984d0c37b9817027e2c092a65fa4a8cbbff2f382c67ab1e6f36e9f01f519e"
               },
               "targetsSpatialScene": true,
@@ -43361,7 +43361,7 @@
           {
             "id": "doublonville-contour-81",
             "name": "Contour natif — doublonville — 82",
-            "blueprintId": "hgss-contour-d6012159180971e1772e",
+            "blueprintId": "hgss-contour-632b698ae5d3d253d5d5",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -43390,7 +43390,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:03d6bc45d0794937cac157b523f410c3c708d7c01d657cd645f558c12169ddce",
+                  "blueprint": "sha256:d8525916ab166e4c8a14d80bca96627625dbe579d4cbfd6f93a6c61f92a0f2ca",
                   "geometryAndSeed": "sha256:ad5a164942f60451a810ad68739cf6026af39cb265dbdc00cd757e0195814a3e",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -43398,7 +43398,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:c459666349ae5e2294117c1c5b6a273c42403a3ea22d7e7532286ab3e3b76b7e"
                 },
-                "inputFingerprint": "sha256:f531286719d09c51efba8a3c97ec9b5d30c8f14e45bcb59aac32220df52d6099",
+                "inputFingerprint": "sha256:b49434e04882ba0aea2a68bb48cc752f64a37ee9146ce61383c9e033d46938dc",
                 "outputFingerprint": "sha256:27b9f1036cc7e1fcc34420c9fb1947195b0db745569a976d2b02180354805b13"
               },
               "targetsSpatialScene": true,
@@ -43419,7 +43419,7 @@
           {
             "id": "doublonville-contour-82",
             "name": "Contour natif — doublonville — 83",
-            "blueprintId": "hgss-contour-e8cb9a88eef362296392",
+            "blueprintId": "hgss-contour-bf6970c3a5ae0e2d799e",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -43448,7 +43448,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:78b0c24698f347c3423dc3141203ede306d582a6a9bedf5463194efd83e4ee84",
+                  "blueprint": "sha256:b4084b01648a6e6519aa512e8e530d54f4367d55442590fa513bd6369fb3e6e8",
                   "geometryAndSeed": "sha256:1f2b1cbf1dbdac87f047754fe1b3ec7ec712ee5b4c4b7d8c0b2e2feceea16191",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -43456,7 +43456,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:ef68a13f4380ce3d3fbb803aa9093b0735e2320341e44facd38e38a7a396440e"
                 },
-                "inputFingerprint": "sha256:cb6e44c1c88720ae0df07f2094e1e97903ccd95a1b7c0fb4c7bd00b7a3b54ce9",
+                "inputFingerprint": "sha256:8d2a2186cd8a70f8b3cef41fd89094f574aece01c33b18415dbdb3012bf9db1c",
                 "outputFingerprint": "sha256:e20c394af7d713178980181a8a7c500f88963cb5a3ad4ca18d7ffd23e5039905"
               },
               "targetsSpatialScene": true,
@@ -43477,7 +43477,7 @@
           {
             "id": "doublonville-contour-83",
             "name": "Contour natif — doublonville — 84",
-            "blueprintId": "hgss-contour-d6012159180971e1772e",
+            "blueprintId": "hgss-contour-a5899f6b5e16ecbd5d19",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -43506,7 +43506,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:03d6bc45d0794937cac157b523f410c3c708d7c01d657cd645f558c12169ddce",
+                  "blueprint": "sha256:95d230ed99a02a8516c478093bce09051e3707571fb3f73069e9a6cce26148b0",
                   "geometryAndSeed": "sha256:6c27c9c3831531eb92da76cd077986266a23543b62eb323006ca8ed7ce0db45a",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -43514,7 +43514,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:c459666349ae5e2294117c1c5b6a273c42403a3ea22d7e7532286ab3e3b76b7e"
                 },
-                "inputFingerprint": "sha256:eba3297f58edcbc60aee1c8e7bb72063288578bcfe5d51a95d196223ba6aaecf",
+                "inputFingerprint": "sha256:9e47488a3e20e7ee37d39cc7b537a429b27b2dd4735d8e7f9c41383981c6acbe",
                 "outputFingerprint": "sha256:da6e8442f3c64a8247c05e03eb75df0809b4932f205d287ef11a6356b398633c"
               },
               "targetsSpatialScene": true,
@@ -45189,7 +45189,7 @@
           {
             "id": "doublonville-lisieres-contour-3",
             "name": "Contour natif — doublonville-lisieres — 4",
-            "blueprintId": "hgss-contour-e7db11d8dd95b830a482",
+            "blueprintId": "hgss-contour-569cc689f22610dcc2d4",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -45217,7 +45217,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:2c176f3ce54a3438aa2fe23609b360780f121cd78b8ee871cbd2f8c202c929d6",
+                  "blueprint": "sha256:1dbbfa94cf1dd4a222936ff86b91b8bc12f9ea292a3c1bfc0b0c3a64dd0d45cd",
                   "geometryAndSeed": "sha256:2e77bb3b9924102b181466a20ef9d99e7177cfd54ba6388cbcbbb6b9d9250e78",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -45225,7 +45225,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:41bf199258801d02ac47aa5a5a7c7bb70f97a8b678ab6a174a2d99e130278b2a"
                 },
-                "inputFingerprint": "sha256:52d132c66a3f003adb19d5a58ef50387d01fd9fbafbd3d0cbb438e4dd84045f2",
+                "inputFingerprint": "sha256:f06f4f4874b89fdbf09932794c5378f2fc3da69f1f3359771274c465303b419e",
                 "outputFingerprint": "sha256:6d2d165d410d1b5e15513002d862fe5c17886a8093c07a9bdaf67c5bc5d8359f"
               },
               "targetsSpatialScene": true,
@@ -45387,7 +45387,7 @@
           {
             "id": "doublonville-lisieres-contour-6",
             "name": "Contour natif — doublonville-lisieres — 7",
-            "blueprintId": "hgss-contour-440823f6186c1d107b20",
+            "blueprintId": "hgss-contour-2e3b6447c7c490a11012",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -45419,7 +45419,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:a4b9e2540a80abfe49703a601a36a1274d177158c51f32155dd66868c1f1f54c",
+                  "blueprint": "sha256:bbbe1eec323fa039c3137c8392b9ef3945ee366829a14e3e21b59495e5e0e97e",
                   "geometryAndSeed": "sha256:4bce1af1a7c20fcc6a15677ef9ad9b26c565e604788576205ff73591a85eeb4a",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -45427,7 +45427,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:bf247f2e7156c8522d445aacbaf95e22e005eba3a57075417c5793672e998bb6"
                 },
-                "inputFingerprint": "sha256:9da0de545dbdca71daeee3f66b1502ff1b4b721b1f49d1c1fbd29d768743a2a8",
+                "inputFingerprint": "sha256:80d69bc8f2fe95802aa047fc68a0717266d4ded60926b49ecf9670aca84d1d65",
                 "outputFingerprint": "sha256:ba5478afefde6f2944136cfaf0c68dc8fcd0901aa09ad9527b8843eac7f2ba9e"
               },
               "targetsSpatialScene": true,
@@ -45453,7 +45453,7 @@
           {
             "id": "doublonville-lisieres-contour-7",
             "name": "Contour natif — doublonville-lisieres — 8",
-            "blueprintId": "hgss-contour-785345a67e7eefd7ae3b",
+            "blueprintId": "hgss-contour-8c9b6aed239289bd0073",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -45489,7 +45489,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:2407e84ec471cc799ec848dea61a0124aeed10bf25b9d4ea4ecb9bd74c645bef",
+                  "blueprint": "sha256:cd2e8bcdee664137d4d2eb827420d3a68a0d484f4cda89ccddf74183e7fbe2b3",
                   "geometryAndSeed": "sha256:5fd852bead6279cb1970b907873502fc7bd9474c5eec2e97e70b4f211b2b8e31",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -45497,7 +45497,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:b490b393cd3846e3c36fb4bd4cb937b0d8cb08f33d4a35f051b13e742ea7d13d"
                 },
-                "inputFingerprint": "sha256:f191fb4683149a0be73b42272135c3e2ac1d4ec3cc908b0254ae6e5997ebcbc6",
+                "inputFingerprint": "sha256:0856fe35af0f8cbe8ab2ccb3e061865657b3c517869f8a1607c26e99c6fd8235",
                 "outputFingerprint": "sha256:9b04ecd9c22e5d25fa51618148a879de6ee4ba10ce5e9a157f423fda0788831f"
               },
               "targetsSpatialScene": true,
@@ -45528,7 +45528,7 @@
           {
             "id": "doublonville-lisieres-contour-8",
             "name": "Contour natif — doublonville-lisieres — 9",
-            "blueprintId": "hgss-contour-e7db11d8dd95b830a482",
+            "blueprintId": "hgss-contour-2f35768a095d8f03175f",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -45556,7 +45556,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:2c176f3ce54a3438aa2fe23609b360780f121cd78b8ee871cbd2f8c202c929d6",
+                  "blueprint": "sha256:a911e26871c7832b2a540d3567f1588684a5959a285e2e053c1b0c8f3bb76c1b",
                   "geometryAndSeed": "sha256:38c67f0b17699ef3405462b00edf96e3bd7385d0bbfb12b3a98b24dac920a5ad",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -45564,7 +45564,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:41bf199258801d02ac47aa5a5a7c7bb70f97a8b678ab6a174a2d99e130278b2a"
                 },
-                "inputFingerprint": "sha256:f146fb10c871e4db790000b5392b21d4087975ccd097dbf289ad2da61f094a93",
+                "inputFingerprint": "sha256:869d2967dfc2fc7be48ea8a501fcf3b8680c4b324c2b8b5f9d62c9bf06da0394",
                 "outputFingerprint": "sha256:c60071a59aec9c4c5d4c451b89d3098b288e25194f28151c2e5c5edbce0e70c6"
               },
               "targetsSpatialScene": true,
@@ -45683,18 +45683,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:747990b5dbdbca5881887a6fa00fbde68c35ed48416233f0e9fca2c6c2b111fa",
+                  "blueprint": "sha256:9aa8b8457bc0600fc022fb1279a5774947a54a15d1ec52b52d3caff7c4a9d0b0",
                   "geometryAndSeed": "sha256:50dbe7881edb8200a65dd7ee4bf01c089443999b5cbbc55cba7ed461b120f2d5",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:946e688104283466a9f8b055ef65185cd62a9b410aa54fa9547a3620bdbf91c3"
+                  "visualSnapshots": "sha256:dc28ee28a920cf39c5f1c456aaa3932fb3a41fbaaebdd77eb3416d8acf7a3af0"
                 },
-                "inputFingerprint": "sha256:3d288fc8eebaca0597f95e49c278156020c6119c03c507bb2933f1bef3e3cfdb",
-                "outputFingerprint": "sha256:eddbe7feaecee2192737621a94cf79379b4b3ee6e93a1f374d6f8421e4033b81"
+                "inputFingerprint": "sha256:2a29628731236012923e19985f27b5f6e079536b636155eb33b35701988eb75f",
+                "outputFingerprint": "sha256:6c921a01d39fa09ad819b766f980fe73cbdbe888e20e94a31a0da9162b009811"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -45874,18 +45874,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:c4377b441adcb027d674dcedd11556e9100c55e75f7d26f20b019103a68c2feb",
+                  "blueprint": "sha256:7405523e55a1fc6f64733ee65fa5cc690d73256199c0270a750f8dcd8624d5bb",
                   "geometryAndSeed": "sha256:7fe09ce2556a4d429d45022f9e98e53f96aa30fb6e7463b7927d1a2faa4d1eb6",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
-                  "visualSnapshots": "sha256:9ca7049c8bb585b82662728bf414271ba20d988b9e0b04edf3d4e6f3effbc777"
+                  "visualSnapshots": "sha256:524182aea2d76d8520eda8d07b1a53d3f9102d06b2abdb661e799040c2a87b8f"
                 },
-                "inputFingerprint": "sha256:cd80071bee49d1e2e6dabba674ce4df65f30b080a1d961326ea91223d6fbc5d7",
-                "outputFingerprint": "sha256:06b039ec1f390acbe60a6586b0cc46d820ea9504db9d7faac37181f805229dd8"
+                "inputFingerprint": "sha256:c8a569f069825d7d713f5201ce71335f7f4a1423739906fdf6f51b7c2643dc3b",
+                "outputFingerprint": "sha256:2d9ab5967a713c5685bcb6a12333dabddd7056660f3aab1ad13fa4edf8c89191"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -45960,7 +45960,7 @@
           {
             "id": "doublonville-lisieres-contour-11",
             "name": "Contour natif — doublonville-lisieres — 12",
-            "blueprintId": "hgss-contour-e7db11d8dd95b830a482",
+            "blueprintId": "hgss-contour-315806d8e6c61788ffdd",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -45988,7 +45988,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:2c176f3ce54a3438aa2fe23609b360780f121cd78b8ee871cbd2f8c202c929d6",
+                  "blueprint": "sha256:fa6f1919f6376875a26e01e11b8067a0484ade23baecbf87860aa50f55606a2e",
                   "geometryAndSeed": "sha256:c4e3156441934467326a2cdeea1aef228300e06315b7a827f699d0157860e976",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -45996,7 +45996,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:41bf199258801d02ac47aa5a5a7c7bb70f97a8b678ab6a174a2d99e130278b2a"
                 },
-                "inputFingerprint": "sha256:c48fb80272b0af438cf41a13b92cc3169a1a81beaa4229348cd75b217871bd51",
+                "inputFingerprint": "sha256:38b923fc82d03470c74b51ced16639d5c6f95ece201c295118b511d38c1f32b0",
                 "outputFingerprint": "sha256:d6ba4f81c7aea33db2f09b1a72443263d351f5192b0fe38de5eee13a4b8a3f55"
               },
               "targetsSpatialScene": true,
@@ -46611,7 +46611,7 @@
           {
             "id": "doublonville-lisieres-contour-15",
             "name": "Contour natif — doublonville-lisieres — 16",
-            "blueprintId": "hgss-contour-785345a67e7eefd7ae3b",
+            "blueprintId": "hgss-contour-b2ec9c60471d2d21e9f1",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -46647,7 +46647,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:2407e84ec471cc799ec848dea61a0124aeed10bf25b9d4ea4ecb9bd74c645bef",
+                  "blueprint": "sha256:77386fda7765edca83871cb3efc3bf71e73d4e225e14a708116e1df49598c554",
                   "geometryAndSeed": "sha256:0e27250ee17b6e1ef82232e84f92b9e74664c25369103fbc0f7f8ba6f0b990b2",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -46655,7 +46655,7 @@
                   "mapContext": "sha256:40382922c0ede2da0f0cc4f52433507383697c4861a55775fcd169d9c51153ea",
                   "visualSnapshots": "sha256:b490b393cd3846e3c36fb4bd4cb937b0d8cb08f33d4a35f051b13e742ea7d13d"
                 },
-                "inputFingerprint": "sha256:ca16d310b473cb8321efe74184ad9c2651b33ea51b9b0355040cb53c269784f6",
+                "inputFingerprint": "sha256:c5ed47c43853d3b895db7a03f1d3d8c6f835e9b14b477f4b2e73661e2df48adb",
                 "outputFingerprint": "sha256:bdcde57c35b0f9dcbd6eb710defc98b440bfb9d5732d454d10b412025d474322"
               },
               "targetsSpatialScene": true,
@@ -265216,7 +265216,7 @@
           {
             "id": "arbres",
             "name": "Arbres entiers de Johto",
-            "presetId": "hgss-ecorcia-arbres-suite3",
+            "presetId": "hgss-route34-doublonville-arbres-source",
             "mask": {
               "width": 104,
               "height": 72,
@@ -272800,78 +272800,6 @@
   "connections": [],
   "warps": [
     {
-      "id": "hgss-ch8-doublonville-2",
-      "pos": {
-        "x": 82,
-        "y": 18
-      },
-      "targetMapId": "doublonville-arene",
-      "targetPos": {
-        "x": 10,
-        "y": 28
-      },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [],
-      "triggerPadding": {
-        "top": 0,
-        "right": 0,
-        "bottom": 0,
-        "left": 0
-      },
-      "transition": {
-        "type": "hgss",
-        "durationSeconds": 0.2
-      }
-    },
-    {
-      "id": "hgss-ch8-doublonville-4",
-      "pos": {
-        "x": 87,
-        "y": 16
-      },
-      "targetMapId": "doublonville-fleuriste",
-      "targetPos": {
-        "x": 9,
-        "y": 12
-      },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [],
-      "triggerPadding": {
-        "top": 0,
-        "right": 0,
-        "bottom": 0,
-        "left": 0
-      },
-      "transition": {
-        "type": "hgss",
-        "durationSeconds": 0.2
-      }
-    },
-    {
-      "id": "hgss-ch8-doublonville-7",
-      "pos": {
-        "x": 58,
-        "y": 33
-      },
-      "targetMapId": "doublonville-tour-radio-rdc",
-      "targetPos": {
-        "x": 6,
-        "y": 17
-      },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [],
-      "triggerPadding": {
-        "top": 0,
-        "right": 0,
-        "bottom": 0,
-        "left": 0
-      },
-      "transition": {
-        "type": "hgss",
-        "durationSeconds": 0.2
-      }
-    },
-    {
       "id": "hgss-ch8-limite-doublonville-5",
       "pos": {
         "x": 73,
@@ -273108,6 +273036,424 @@
       },
       "transition": {
         "type": "none",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-0",
+      "pos": {
+        "x": 74,
+        "y": 9
+      },
+      "targetMapId": "passage-doublonville-route35",
+      "targetPos": {
+        "x": 9,
+        "y": 16
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-1",
+      "pos": {
+        "x": 75,
+        "y": 9
+      },
+      "targetMapId": "passage-doublonville-route35",
+      "targetPos": {
+        "x": 9,
+        "y": 16
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south",
+        "west"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-ch8-doublonville-2",
+      "pos": {
+        "x": 82,
+        "y": 18
+      },
+      "targetMapId": "doublonville-arene",
+      "targetPos": {
+        "x": 10,
+        "y": 28
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-3",
+      "pos": {
+        "x": 86,
+        "y": 58
+      },
+      "targetMapId": "doublonville-magasin-velos",
+      "targetPos": {
+        "x": 10,
+        "y": 14
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-ch8-doublonville-4",
+      "pos": {
+        "x": 87,
+        "y": 16
+      },
+      "targetMapId": "doublonville-fleuriste",
+      "targetPos": {
+        "x": 9,
+        "y": 12
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-5",
+      "pos": {
+        "x": 68,
+        "y": 52
+      },
+      "targetMapId": "doublonville-centre-pokemon",
+      "targetPos": {
+        "x": 12,
+        "y": 22
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-6",
+      "pos": {
+        "x": 67,
+        "y": 44
+      },
+      "targetMapId": "doublonville-casino",
+      "targetPos": {
+        "x": 15,
+        "y": 18
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-ch8-doublonville-7",
+      "pos": {
+        "x": 58,
+        "y": 33
+      },
+      "targetMapId": "doublonville-tour-radio-rdc",
+      "targetPos": {
+        "x": 6,
+        "y": 17
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-8",
+      "pos": {
+        "x": 81,
+        "y": 52
+      },
+      "targetMapId": "doublonville-centre-commercial-rdc",
+      "targetPos": {
+        "x": 16,
+        "y": 14
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-9",
+      "pos": {
+        "x": 64,
+        "y": 33
+      },
+      "targetMapId": "doublonville-gare-rdc",
+      "targetPos": {
+        "x": 10,
+        "y": 21
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-10",
+      "pos": {
+        "x": 63,
+        "y": 18
+      },
+      "targetMapId": "doublonville-tunnel-rdc",
+      "targetPos": {
+        "x": 9,
+        "y": 12
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-11",
+      "pos": {
+        "x": 63,
+        "y": 58
+      },
+      "targetMapId": "doublonville-tunnel-rdc",
+      "targetPos": {
+        "x": 9,
+        "y": 33
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-12",
+      "pos": {
+        "x": 57,
+        "y": 50
+      },
+      "targetMapId": "doublonville-maison-leo",
+      "targetPos": {
+        "x": 8,
+        "y": 11
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-13",
+      "pos": {
+        "x": 89,
+        "y": 46
+      },
+      "targetMapId": "doublonville-maison-evaluatrice-bonheur",
+      "targetPos": {
+        "x": 8,
+        "y": 11
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-14",
+      "pos": {
+        "x": 92,
+        "y": 19
+      },
+      "targetMapId": "doublonville-maison-nord-est",
+      "targetPos": {
+        "x": 8,
+        "y": 11
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-76-15",
+      "pos": {
+        "x": 68,
+        "y": 18
+      },
+      "targetMapId": "doublonville-maison-specialiste-noms",
+      "targetPos": {
+        "x": 9,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
         "durationSeconds": 0.2
       }
     }

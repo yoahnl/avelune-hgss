@@ -350,21 +350,6 @@
         "blocksMovement": false
       },
       {
-        "id": "griotte-maison-sud-est-piece-215-mur-est",
-        "modelId": "hgss-piece-215-mur-est",
-        "position": {
-          "x": 8.5,
-          "y": -0.125,
-          "z": 6.75
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
         "id": "griotte-maison-sud-est-objet-215-000",
         "modelId": "hgss-modele-efb749b4d0d5449bdd5e",
         "position": {
@@ -498,6 +483,336 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false
+      },
+      {
+        "id": "border3d_4e00e6b2145b4e63e76afcd8cdde11c1",
+        "modelId": "hgss-johto-finition-d91299264541614968f9070f",
+        "position": {
+          "x": 4.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_30db0fd6c9a53173521d521afab0f926",
+        "modelId": "hgss-johto-finition-590f595187a85460723397f1",
+        "position": {
+          "x": 4.0,
+          "y": 0.0,
+          "z": 9.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_92a93f25621b60894cd2784021b3ef82",
+        "modelId": "hgss-johto-finition-00e7fd7da1e92c8fb772fc63",
+        "position": {
+          "x": 4.0,
+          "y": 0.0,
+          "z": 8.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_3007f68d25e4f15eed6d9fe63e26f4ec",
+        "modelId": "hgss-johto-finition-89b9fb03fb44781360e22fdd",
+        "position": {
+          "x": 4.0,
+          "y": 0.0,
+          "z": 7.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_509b5fe8d464fed6470d581ed566d344",
+        "modelId": "hgss-johto-finition-9d8b323de406dcadb60f7cba",
+        "position": {
+          "x": 4.0,
+          "y": 0.0,
+          "z": 6.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_398bc3d5f946d9f0d4000c6c8b412d22",
+        "modelId": "hgss-johto-finition-faa4f81f749d19bb710dda7e",
+        "position": {
+          "x": 4.0,
+          "y": 0.0,
+          "z": 5.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_613e7886a0a6e8e62a3c3ab10820964e",
+        "modelId": "hgss-johto-finition-0f50924d3baca2926bbe5e57",
+        "position": {
+          "x": 4.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_180eb37245df061e08bf0ca6fd16761b",
+        "modelId": "hgss-johto-finition-129dee93dd62f5b766cd9a65",
+        "position": {
+          "x": 5.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_872a4417d48d248c2da4be33f31fbfe3",
+        "modelId": "hgss-johto-finition-126518a56d4f8fe18cadf9b6",
+        "position": {
+          "x": 6.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_4eb2883058c349c33c3c3ec1e44a321c",
+        "modelId": "hgss-johto-finition-0cc224e2c58d94a866993003",
+        "position": {
+          "x": 7.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_4452a92e0d8355561c1c5eb1ab68c09b",
+        "modelId": "hgss-johto-finition-54e6c211e31dd7bbf9f0ed31",
+        "position": {
+          "x": 8.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_0d997ddf02a2cc08c2fffdd4fac1588e",
+        "modelId": "hgss-johto-finition-fd464eaed7a49d700d41ce46",
+        "position": {
+          "x": 9.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_20a75735fe96fce689605d1531d98d31",
+        "modelId": "hgss-johto-finition-4e69eea3938f46401fa48bd8",
+        "position": {
+          "x": 10.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_375e8766e364dbeab3ece0b588cb0d4a",
+        "modelId": "hgss-johto-finition-8e49a96c6662c28cf7ac9724",
+        "position": {
+          "x": 11.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_c709724b44440e1d6f5acf977ab420d9",
+        "modelId": "hgss-johto-finition-7581127362877696c6b54d55",
+        "position": {
+          "x": 12.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_62cc32661a27a519d44271331dca21f9",
+        "modelId": "hgss-johto-finition-7d2f72c8ff3ae10a625a8f20",
+        "position": {
+          "x": 13.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_3cc175e2891376e5ee5f6b8a18a78679",
+        "modelId": "hgss-johto-finition-f58a0df920f73b79c2179413",
+        "position": {
+          "x": 13.0,
+          "y": 0.0,
+          "z": 5.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_34bb1d660eba166d7ec0a12dc7b28dd7",
+        "modelId": "hgss-johto-finition-8c9c7d210007e3d885133d35",
+        "position": {
+          "x": 13.0,
+          "y": 0.0,
+          "z": 6.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_ab8ab6c4dfe6d6af0052676ca8ddf74e",
+        "modelId": "hgss-johto-finition-5f4a3dfc3ec0b64bf167602d",
+        "position": {
+          "x": 13.0,
+          "y": 0.0,
+          "z": 7.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_b100c4aa008ff18a1bbe9775c068fdbf",
+        "modelId": "hgss-johto-finition-2a825904f9816b0a2b1838d1",
+        "position": {
+          "x": 13.0,
+          "y": 0.0,
+          "z": 8.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_9a4e0916ad80972ea716c836f6cd159b",
+        "modelId": "hgss-johto-finition-aa3a7f9b4da4f332d7249edf",
+        "position": {
+          "x": 13.0,
+          "y": 0.0,
+          "z": 9.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_23a10cdd5c2aa96240ca65ea425f61eb",
+        "modelId": "hgss-johto-finition-28029e8c574ed619a62bcff0",
+        "position": {
+          "x": 13.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
       }
     ],
     "camera": {
@@ -564,6 +879,412 @@
   },
   "tilesetId": "",
   "layers": [
+    {
+      "id": "griotte-maison-sud-est-parois-natives",
+      "name": "Parois HGSS — Borders",
+      "isVisible": true,
+      "opacity": 1.0,
+      "content": {
+        "formatVersion": 4,
+        "features": [
+          {
+            "id": "griotte-maison-sud-est-paroi-0",
+            "name": "Contour natif — griotte-maison-sud-est — 1",
+            "blueprintId": "hgss-finition-bord-46913d114086b8115af5",
+            "seed": "0",
+            "geometry": {
+              "kind": "stroke",
+              "alignment": "gridEdges",
+              "strokes": [
+                {
+                  "id": "trace",
+                  "points": [
+                    {
+                      "x": 4,
+                      "y": 10
+                    },
+                    {
+                      "x": 4,
+                      "y": 9
+                    },
+                    {
+                      "x": 4,
+                      "y": 8
+                    },
+                    {
+                      "x": 4,
+                      "y": 7
+                    },
+                    {
+                      "x": 4,
+                      "y": 6
+                    },
+                    {
+                      "x": 4,
+                      "y": 5
+                    },
+                    {
+                      "x": 4,
+                      "y": 4
+                    },
+                    {
+                      "x": 5,
+                      "y": 4
+                    },
+                    {
+                      "x": 6,
+                      "y": 4
+                    },
+                    {
+                      "x": 7,
+                      "y": 4
+                    },
+                    {
+                      "x": 8,
+                      "y": 4
+                    },
+                    {
+                      "x": 9,
+                      "y": 4
+                    },
+                    {
+                      "x": 10,
+                      "y": 4
+                    },
+                    {
+                      "x": 11,
+                      "y": 4
+                    },
+                    {
+                      "x": 12,
+                      "y": 4
+                    },
+                    {
+                      "x": 13,
+                      "y": 4
+                    },
+                    {
+                      "x": 13,
+                      "y": 5
+                    },
+                    {
+                      "x": 13,
+                      "y": 6
+                    },
+                    {
+                      "x": 13,
+                      "y": 7
+                    },
+                    {
+                      "x": 13,
+                      "y": 8
+                    },
+                    {
+                      "x": 13,
+                      "y": 9
+                    },
+                    {
+                      "x": 13,
+                      "y": 10
+                    }
+                  ],
+                  "closed": false
+                }
+              ]
+            },
+            "overrides": [
+              {
+                "slotKey": "border3d-slot:9c04dd755a827ea45969c7f8a296c2feaa59bcdc5b4e1ab962bdaada8f028a82",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-0-lineCap-axis"
+              },
+              {
+                "slotKey": "border3d-slot:0d690c6c85c84f5e827373542c404ba1db953ad89b298fd35e29ddc4c097420e",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-1-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:6b0271bd7b04383abc6d080d97338de18923d72347a7bca6ed5640e50482a299",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-2-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:ee77e503b113b7139ace34e7c7e838b5264380b1bce8b66852cf63d0c7883389",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-3-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:e8dab8c76cd0bcea9e59850958cdd0c6d0129a6f6ab2a2a46bf00525c45f42d0",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-4-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:4e20fcabeb369b26546f4e0890fc2a58f5ecb0d873334c23d8daee1340685e5c",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-5-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:b9d4c6be83b58492019e23e74aefeee2d4a76343895d816e723c43c0c78e8523",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-6-lineCorner-right"
+              },
+              {
+                "slotKey": "border3d-slot:2b9abd74b3425edbaedf78eb1f756139797db4afc0e513e8d927b5cc23b3c5a7",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-7-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:97ccf8ca41568c1e6a7b7958bfbf2bde2559ea343e5029c1f7acb23155a99996",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-8-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:1efddfa1cb72c78dbb47745b432b7baac32f939019368248bf620be265c4de63",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-9-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:a669068ffb871be4547b19b4fd7d0f7b353267ae35743a59bf67f2ce2e7f2f59",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-10-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:f96be650bb988ebc2c99b910cb751274acdf6f9f89d1fd3a3f16f2ff27744d13",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-11-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:453781e850f092a6a3017cb97b046c0df79bcd02d3934f4cd6b53c63e2a605ba",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-12-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:1902f90945f7601a0e6b67bd2cda492937957957295cf599ec6f23297bd19fb4",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-13-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:53121a344286519d0860cf8f8db11d4761963a1c9f0ca484269135f189641330",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-14-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:89a3e1b64126f05aab8ee0f248f10f21b25dc1604f964b1af6ee790fbf2e80ca",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-15-lineCorner-right"
+              },
+              {
+                "slotKey": "border3d-slot:2583cfa0a9b0f42d450b383beca120187afbf64a4432a8412adc779932ac3802",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-16-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:604e1a501e1c4c69173c30e0349038f0be1a97c7efebe8a4d9cbd37b61e242a9",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-17-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:6583eac0ccb5d357b523656fc1a974acdec59823a77ad0a89e693df33e7b22bc",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-18-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:038b78b9e1385b2765a607b5aad1973ab9c1abfb86807514114bcfd2b71170bc",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-19-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:a3fedfcabfcc9487531a9a3023052d6e16e426de947b289969cd48313a6163cc",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-20-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:fa0e028fc9ada74f781c91e9a1249c98f7dac25f2c9191fedd9e752c96df75d5",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-21-lineCap-axis"
+              }
+            ],
+            "keepOutRegions": [],
+            "materialization": {
+              "receipt": {
+                "resolverVersion": 4,
+                "blueprintRevision": 1,
+                "components": {
+                  "blueprint": "sha256:4e8378259edceee2d713396567d8cef8524b29a54b50361a52ff61d038eef176",
+                  "geometryAndSeed": "sha256:b531eb59ba359659c438f889101cd7fba15b530da2d7bd83c3ee35c764397e45",
+                  "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
+                  "overrides": "sha256:95ec1d866939d53e309bdc87c6622d49869ab117ef85c882c8dc4cbd591bcfe9",
+                  "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                  "mapContext": "sha256:54fa6b0e92e3d3b69b78eb3619d6d20b843e004e0e1de631c762f6eab57c159e",
+                  "visualSnapshots": "sha256:cd57c0308f675b73c4cb49eb247982cf9389dc3d338810cb218528a930268db3"
+                },
+                "inputFingerprint": "sha256:ad026683c28a6ec81074d947fd6b83a7ec5315cce6bed4e34b0bda13431d149c",
+                "outputFingerprint": "sha256:2a2ad02db27007379e075c38fb0331dee14cdb01c1f6ed049d1e1d35b06f24c5"
+              },
+              "targetsSpatialScene": true,
+              "spatialPlacements": [
+                {
+                  "slotKey": "border3d-slot:9c04dd755a827ea45969c7f8a296c2feaa59bcdc5b4e1ab962bdaada8f028a82",
+                  "primitiveId": "p0-0-lineCap-axis",
+                  "instanceId": "border3d_4e00e6b2145b4e63e76afcd8cdde11c1"
+                },
+                {
+                  "slotKey": "border3d-slot:0d690c6c85c84f5e827373542c404ba1db953ad89b298fd35e29ddc4c097420e",
+                  "primitiveId": "p0-1-lineStraight-axis",
+                  "instanceId": "border3d_30db0fd6c9a53173521d521afab0f926"
+                },
+                {
+                  "slotKey": "border3d-slot:6b0271bd7b04383abc6d080d97338de18923d72347a7bca6ed5640e50482a299",
+                  "primitiveId": "p0-2-lineStraight-axis",
+                  "instanceId": "border3d_92a93f25621b60894cd2784021b3ef82"
+                },
+                {
+                  "slotKey": "border3d-slot:ee77e503b113b7139ace34e7c7e838b5264380b1bce8b66852cf63d0c7883389",
+                  "primitiveId": "p0-3-lineStraight-axis",
+                  "instanceId": "border3d_3007f68d25e4f15eed6d9fe63e26f4ec"
+                },
+                {
+                  "slotKey": "border3d-slot:e8dab8c76cd0bcea9e59850958cdd0c6d0129a6f6ab2a2a46bf00525c45f42d0",
+                  "primitiveId": "p0-4-lineStraight-axis",
+                  "instanceId": "border3d_509b5fe8d464fed6470d581ed566d344"
+                },
+                {
+                  "slotKey": "border3d-slot:4e20fcabeb369b26546f4e0890fc2a58f5ecb0d873334c23d8daee1340685e5c",
+                  "primitiveId": "p0-5-lineStraight-axis",
+                  "instanceId": "border3d_398bc3d5f946d9f0d4000c6c8b412d22"
+                },
+                {
+                  "slotKey": "border3d-slot:b9d4c6be83b58492019e23e74aefeee2d4a76343895d816e723c43c0c78e8523",
+                  "primitiveId": "p0-6-lineCorner-right",
+                  "instanceId": "border3d_613e7886a0a6e8e62a3c3ab10820964e"
+                },
+                {
+                  "slotKey": "border3d-slot:2b9abd74b3425edbaedf78eb1f756139797db4afc0e513e8d927b5cc23b3c5a7",
+                  "primitiveId": "p0-7-lineStraight-axis",
+                  "instanceId": "border3d_180eb37245df061e08bf0ca6fd16761b"
+                },
+                {
+                  "slotKey": "border3d-slot:97ccf8ca41568c1e6a7b7958bfbf2bde2559ea343e5029c1f7acb23155a99996",
+                  "primitiveId": "p0-8-lineStraight-axis",
+                  "instanceId": "border3d_872a4417d48d248c2da4be33f31fbfe3"
+                },
+                {
+                  "slotKey": "border3d-slot:1efddfa1cb72c78dbb47745b432b7baac32f939019368248bf620be265c4de63",
+                  "primitiveId": "p0-9-lineStraight-axis",
+                  "instanceId": "border3d_4eb2883058c349c33c3c3ec1e44a321c"
+                },
+                {
+                  "slotKey": "border3d-slot:a669068ffb871be4547b19b4fd7d0f7b353267ae35743a59bf67f2ce2e7f2f59",
+                  "primitiveId": "p0-10-lineStraight-axis",
+                  "instanceId": "border3d_4452a92e0d8355561c1c5eb1ab68c09b"
+                },
+                {
+                  "slotKey": "border3d-slot:f96be650bb988ebc2c99b910cb751274acdf6f9f89d1fd3a3f16f2ff27744d13",
+                  "primitiveId": "p0-11-lineStraight-axis",
+                  "instanceId": "border3d_0d997ddf02a2cc08c2fffdd4fac1588e"
+                },
+                {
+                  "slotKey": "border3d-slot:453781e850f092a6a3017cb97b046c0df79bcd02d3934f4cd6b53c63e2a605ba",
+                  "primitiveId": "p0-12-lineStraight-axis",
+                  "instanceId": "border3d_20a75735fe96fce689605d1531d98d31"
+                },
+                {
+                  "slotKey": "border3d-slot:1902f90945f7601a0e6b67bd2cda492937957957295cf599ec6f23297bd19fb4",
+                  "primitiveId": "p0-13-lineStraight-axis",
+                  "instanceId": "border3d_375e8766e364dbeab3ece0b588cb0d4a"
+                },
+                {
+                  "slotKey": "border3d-slot:53121a344286519d0860cf8f8db11d4761963a1c9f0ca484269135f189641330",
+                  "primitiveId": "p0-14-lineStraight-axis",
+                  "instanceId": "border3d_c709724b44440e1d6f5acf977ab420d9"
+                },
+                {
+                  "slotKey": "border3d-slot:89a3e1b64126f05aab8ee0f248f10f21b25dc1604f964b1af6ee790fbf2e80ca",
+                  "primitiveId": "p0-15-lineCorner-right",
+                  "instanceId": "border3d_62cc32661a27a519d44271331dca21f9"
+                },
+                {
+                  "slotKey": "border3d-slot:2583cfa0a9b0f42d450b383beca120187afbf64a4432a8412adc779932ac3802",
+                  "primitiveId": "p0-16-lineStraight-axis",
+                  "instanceId": "border3d_3cc175e2891376e5ee5f6b8a18a78679"
+                },
+                {
+                  "slotKey": "border3d-slot:604e1a501e1c4c69173c30e0349038f0be1a97c7efebe8a4d9cbd37b61e242a9",
+                  "primitiveId": "p0-17-lineStraight-axis",
+                  "instanceId": "border3d_34bb1d660eba166d7ec0a12dc7b28dd7"
+                },
+                {
+                  "slotKey": "border3d-slot:6583eac0ccb5d357b523656fc1a974acdec59823a77ad0a89e693df33e7b22bc",
+                  "primitiveId": "p0-18-lineStraight-axis",
+                  "instanceId": "border3d_ab8ab6c4dfe6d6af0052676ca8ddf74e"
+                },
+                {
+                  "slotKey": "border3d-slot:038b78b9e1385b2765a607b5aad1973ab9c1abfb86807514114bcfd2b71170bc",
+                  "primitiveId": "p0-19-lineStraight-axis",
+                  "instanceId": "border3d_b100c4aa008ff18a1bbe9775c068fdbf"
+                },
+                {
+                  "slotKey": "border3d-slot:a3fedfcabfcc9487531a9a3023052d6e16e426de947b289969cd48313a6163cc",
+                  "primitiveId": "p0-20-lineStraight-axis",
+                  "instanceId": "border3d_9a4e0916ad80972ea716c836f6cd159b"
+                },
+                {
+                  "slotKey": "border3d-slot:fa0e028fc9ada74f781c91e9a1249c98f7dac25f2c9191fedd9e752c96df75d5",
+                  "primitiveId": "p0-21-lineCap-axis",
+                  "instanceId": "border3d_23a10cdd5c2aa96240ca65ea425f61eb"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "properties": {},
+      "runtimeType": "border"
+    },
     {
       "id": "hgss-griotte-maison-sud-est-revetement-02",
       "name": "Tapis et revêtement intérieur",

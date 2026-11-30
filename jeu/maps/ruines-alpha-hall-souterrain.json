@@ -2829,6 +2829,2136 @@
         "animationSpeed": 1.0,
         "blocksMovement": false,
         "castsShadows": false
+      },
+      {
+        "id": "alpha-hall-mur-a9b7ce21b5159c8efb9be09816b80e08",
+        "modelId": "hgss-alpha-profil-mur-salle-right",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-4b1d0592a82b67d12f62fe8098c01776",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 5.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-d0cf85151c9b053ec482c735ebe8188f",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 6.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-ee540b92c13d217784e0ee91718680c9",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 7.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-abf443e6ef53e1d1758bb2c53170ca6f",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 8.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-250b16352ab6729deb68078e57405ea7",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 9.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-9a35ba142ec42cace0eb73a93d15ba24",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 10.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-7fcd15c6f8d084a009abafa4f18fd4ea",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 11.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-291a9ca8b045679efdf75e0ca55ce4f0",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 12.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-0b250dd7d213dd29b4a458c634dac34d",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 13.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-d51a672e453b0de49cc4384ad5b93fb6",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 14.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-f5e1f735fa7a451af85087b5c05c1174",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 15.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-bb039821a5fbd453aaead758a5249f40",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 16.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-f8526c0656c20675652e479ffcb65001",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 17.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-3b1d86dd7800570160d2cc1aff9c26c8",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 18.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-2ff0b72ac60a0a211eab483add1e02cb",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 19.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-d010211a499271153aa14c7ea125a4b9",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 20.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-70fd2b2f7d4b614cc173976499387508",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 21.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-e02571a4cb89fdd0dcd47bb34eaa84a4",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 22.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-50ddff894ac6be0bd5988d5c9f6567d6",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 23.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-9e1ecd95a3041b32b0c6452ef0efe60b",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 24.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-63dce27ee146041881c5ea5787e11183",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 25.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-ec25fadf16931ccf539f4d5aacd1554e",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 26.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-91d1acb801cdfb28259a21089d9958ec",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 27.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-4acd9a9397bce19c589d7a2769a4ed4e",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 28.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-870b182aff97008ce211fbdce2fb9a10",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 29.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-97c7c2d11a437365017065847b9594bf",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 30.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-524bb9df2152d1835ea632c70f183276",
+        "modelId": "hgss-alpha-profil-mur-salle-right",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 2.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-105f6efa84eb8cd0402d90647871a624",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 3.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-4822e18f9921e513d35ad33d873c1724",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 4.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-2d49322fca76e4c9f9d9ea60cdbf2f10",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 5.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-40eedb39d38dd10c233758ea3f0dfc6a",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 6.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-83070956915aa4b3eecba7fe49a0c453",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 7.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-093eed9cc0b795a3b1b909cff03956f8",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 8.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-8d8310ef38fdcdc349a1e2325f79def2",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 9.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-1ad9bf733eb40dc1aae380f9ea2db024",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 10.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-98266ae43fd4f479704ca167ec1bb926",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 11.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-409c95ec52a814ee5dcc98003c4393bc",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 12.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-b6bb9bed2fe7b607cd5b41f4d7501187",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 13.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-52e471a29221474b3a97111d67992e87",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 14.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-0765569ff5d07d6ab9abd6a50bbf66e3",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 15.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-a387b31a346aa9300d791ab70d81a8b7",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 16.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-35e9705212cf0b1a9d6c66887dbcafc0",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 17.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-affa255ec20331965481d73bf24d8bea",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 18.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-4075626170ee589e581eb35be3ba936e",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 19.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-43341f3dd49a52c4d604d62311ec9ccc",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 20.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-b508b1f79841505647b547ffc4debcf6",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 21.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-43dd5c7ecac8ddc642edf769abdd56a6",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 22.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-a5e4887c4258857420946fa647974b1c",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 23.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-86583e58dd7ba1ce5d8266f750483a67",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 24.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-9c14e0f46541a3096eaa9df717444d3b",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 25.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-046e36c9451ff8a26efdb70bb421932a",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 26.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-69ef57c8c55fdca5f7f8bb903e847719",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 27.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-b1e071293190f6bf851f8418ef33ec93",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 28.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-fff2454d6aea58aec23900db3ff7d55a",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 29.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-ea49a107d25ebe7b7a851d7abff99f06",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 30.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-56fd0bb5fb9e45f7dda0518acaac17d6",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 31.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-2291e3a4732970e705c60e0cc14b2fcc",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 32.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-c8bdba6254741d4863bd145603fc59ac",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 33.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-04fab15033311440bd169576791ae7c8",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 34.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-eff90e167790277d276f50af73379348",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 35.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-8567f16cb9594510b4fc951bd5be4617",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 36.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-42b4bacb1bb844d36f5e3fe4aca26034",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 37.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-e4e081c40d4c25c9d6a7d08dcaae8608",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 38.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-5b0277c6d473acbe55664374f11ad9fa",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 39.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-5fd6ba0e352ae5b2b7515e5dab53ccd2",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 40.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-4f2f231f963f830aaffca46e82e1612d",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 41.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-359b8ec2d088854b99a726b699120121",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 42.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-a01237dec001831b1784b9dd3faba681",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 43.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-120effce92237abd0fff483ac0347039",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 44.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-039e33e94200a70cf1270285b3cc0e7e",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 45.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-de404f5f040f71cb4ed475dd7e7959d9",
+        "modelId": "hgss-alpha-profil-mur-salle-right",
+        "position": {
+          "x": 31.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -90.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-474df94aa09ddfe66d9c82d89635540e",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 30.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-8d9b39e28801d1e778ca81c3d18a8a21",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 29.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-106a196e99b427c24821c949d5410b70",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 28.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-35381639dd8644a0c796b8915b1e96ab",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 27.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-ddcb635832c8eb2f9f57606cef4629ff",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 26.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-d3f8f8614d572a2d1c78a791fee0021f",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 25.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-c60e6a2bcf1ad958ec6411e1a27e728c",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 24.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-cf20ccf8252f0bf3562691a354515215",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 23.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-682d4b33c75d27bbac291ad33625e54c",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 22.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-9d5d599de2915885d1075b1ac8f1ba6c",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 21.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-654efa62c67ccce95acd746a081bb345",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 20.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-702609f5eddc256ee9c9235a5bb648e7",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 19.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-1c61fb0cf942805eff6218428de40775",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 18.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-a79054f16352bce51606704f056b172e",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 17.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-d21b07cff594b46b604fcce52a3f6a4b",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 16.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-790ed2c87904963cf9d86e577fb4a617",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 15.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-8962eb7d44dd725b012df41ceb8569fe",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 14.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-e11de45e4d65a5ebdd1d268fbb65f997",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 13.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-d91f51548cdc69535e69d3e2c0582a35",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 12.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-aade0372286b87f3801043eab60f90bf",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 11.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-b915f83dd59300917a84f18886dd4231",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 10.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-dc2442a8aae3b7d393b9b02c7f477fcc",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 9.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-70830349612bd148bb945b09af82101f",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 8.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-99370ac2ee1d114adc65471b512f1506",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 7.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-8203e358072e6fb9237cda2fb7aef359",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 6.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-597d95930e6ecc40563056bea85fea9a",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 5.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-c16e2f41dd013b494942f038282788d6",
+        "modelId": "hgss-alpha-profil-mur-salle-right",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 46.0
+        },
+        "rotationDegrees": -180.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-ada7136007dd27e72d3f00ce7333ead3",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 45.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-db3b65407534d74f85634818b202f6be",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 44.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-02a01e02f3420716b44eddb858d8ff59",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 43.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-509dab396438cad4b4ada6373f88a3c1",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 42.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-14f3573a58dc3e7808819dfee405722a",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 41.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-da56b88c52d4bb9f4e3e85e006179960",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 40.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-658e9e6e0fd9201b21ef0abb22fa3e33",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 39.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-6a0ee4b6a4ab9f9a821e26d6aa5a0d65",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 38.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-ac51988b21574501ef1b0bb0e93a95e6",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 37.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-8b74324c66046a7ca3bb2266018fc69a",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 36.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-8eb4141ab52fe51baf0d4f1a93fa47c8",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 35.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-2ae3245d0f5358d01680449c6b3fd0ac",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 34.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-a4612f82ca262b8e5ee195ea69e01a69",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 33.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-72a86a591dd0f82418493feea5e5084c",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 32.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-5c18f7437006cb83d39d0777f1999911",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 31.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-bb8fbb211d55ea2965db2e5fa7084cff",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 30.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-68054f1f687275f6db0bfd6da8539537",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 29.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-141135156f44fc4ad16a214def0cd7f9",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 28.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-272c988d5dd43311f006dbf1b93eff6d",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 27.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-b99915dc3fdba403ad4627a0ca6399db",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 26.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-14e516d0e9289012d5bf2f81e21ef116",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 25.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-3a4c12d4f07ca317e283a93e25159487",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 24.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-a3ea6426f9b4b0c765bae6e82ab67b0e",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 23.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-9fc6a6c9a54ea68256ce9d22dfbe2af6",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 22.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-c108e4e4974d9216c12bd056838a121f",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 21.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-7683b881760d383a0c5208c35fa62dbc",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 20.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-b08ee01b7ada014912178842fbe923ab",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 19.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-ebcce1c00504aea7730a8eea287ec2e3",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 18.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-ccbda241e46b26338e87e651425f23d0",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 17.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-42fa1fb589b8d55f8d3c1c56cc6e419d",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 16.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-4d9980bda5fae681ba3024a4c25c7a90",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 15.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-a710339b5e90d727e6645d13d4401578",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 14.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-6b497037c52c85e5d8c8980487fdeebb",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 13.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-6b1d15465582f87bf09e34dbf6be89c5",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 12.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-99fe458ed26b9eb465fb7303155dbdf1",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 11.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-329c22ff951eba0129b7d5a4856def3d",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 10.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-01c08edc364e79c0fbbaeb3682811d40",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 9.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-d6ccabc79e30fd479e7667c956733599",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 8.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-5d97b049d332820983e34414531c9692",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 7.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-de5be6649b436d779ab204990c2ec113",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 6.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-7cc41fdc41edd3cf77250070c41578ad",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 5.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-31a05fd645730086d01bd37f99215826",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 4.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "alpha-hall-mur-048e7b620fa37d35547eed3c0c9235c1",
+        "modelId": "hgss-alpha-profil-mur-salle-droite",
+        "position": {
+          "x": 4.0,
+          "y": 2.0,
+          "z": 3.0
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
       }
     ],
     "camera": {
@@ -2842,12 +4972,37 @@
     },
     "navigation": {
       "spawn": {
-        "x": 0.5,
-        "z": 0.5
+        "x": 20.5,
+        "z": 25.5
       },
       "allowDiagonalMovement": false,
       "ramps": [],
-      "blockedAreas": []
+      "blockedAreas": [
+        {
+          "x": 0.0,
+          "z": 0.0,
+          "width": 35.0,
+          "depth": 2.0
+        },
+        {
+          "x": 0.0,
+          "z": 46.0,
+          "width": 35.0,
+          "depth": 18.0
+        },
+        {
+          "x": 0.0,
+          "z": 2.0,
+          "width": 4.0,
+          "depth": 44.0
+        },
+        {
+          "x": 31.0,
+          "z": 2.0,
+          "width": 4.0,
+          "depth": 44.0
+        }
+      ]
     }
   },
   "tilesetId": "",
@@ -5252,8 +7407,8 @@
   "mapMetadata": {
     "displayName": "",
     "mapType": "route",
-    "musicPath": null,
-    "musicVolume": null,
+    "musicPath": "assets/audio/johto/ruines-alpha/hall-kunning-fox.wav",
+    "musicVolume": 0.8,
     "battleMusicPath": null,
     "weather": "none",
     "isIndoor": true,

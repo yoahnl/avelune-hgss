@@ -1,7 +1,10 @@
 title: Start
 ---
+<<portrait hgss-ch7-personnage-347 perplexe>>
 Pêcheur à la Canne: C’est un célèbre coin de pêche. Tu as vu tous ces pêcheurs?
+<<portrait hgss-ch7-personnage-347 perplexe>>
 Pêcheur à la Canne: Tu veux essayer, toi aussi?
+<<portrait hgss-ch7-personnage-347 neutre>>
 Pêcheur à la Canne: Si tu veux, je peux te donner une de mes Cannes!
 -> Oui
     <<outcome yes>>

@@ -1,8 +1,12 @@
 title: Start
 ---
+<<portrait hgss-ch7-personnage-346 neutre>>
 Elisabeth: Ah! Tu voyages! Tu dois voir plein de choses!
+<<portrait hgss-ch7-personnage-346 perplexe>>
 Elisabeth: Dis, tu voudrais pas me donner ton numéro?
+<<portrait hgss-ch7-personnage-346 neutre>>
 Elisabeth: On pourrait devenir une paire d’amis!
+<<portrait hgss-ch7-personnage-346 neutre>>
 Elisabeth: Je veux tout savoir de ce que tu découvres!
 -> Oui
     <<outcome yes>>

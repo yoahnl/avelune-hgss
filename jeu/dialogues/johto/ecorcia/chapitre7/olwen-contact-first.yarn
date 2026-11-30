@@ -1,9 +1,14 @@
 title: Start
 ---
+<<portrait hgss-ch7-personnage-333 neutre>>
 Olwen: Au fait, je suis un Montagnard. Je vais donc sur les chemins et dans
+<<portrait hgss-ch7-personnage-333 neutre>>
 Olwen: les grottes.
+<<portrait hgss-ch7-personnage-333 neutre>>
 Olwen: Mais presque jamais dans les villes. Toi par contre, tu dois y aller souvent.
+<<portrait hgss-ch7-personnage-333 neutre>>
 Olwen: Si on échange nos numéros, on pourra se donner
+<<portrait hgss-ch7-personnage-333 surpris>>
 Olwen: plein de tuyaux, hein?
 -> Oui
     <<outcome yes>>

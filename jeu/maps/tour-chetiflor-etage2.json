@@ -8562,6 +8562,86 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false
+      },
+      {
+        "id": "tour-chetiflor-etage2-nez-18-37",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 9.0,
+          "y": 0.8125,
+          "z": 18.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage2-nez-20-37",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 10.0,
+          "y": 0.8125,
+          "z": 18.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage2-nez-42-37",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 21.0,
+          "y": 0.8125,
+          "z": 18.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage2-nez-44-37",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 22.0,
+          "y": 0.8125,
+          "z": 18.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage2-finition-fosse",
+        "modelId": "johto-doublure-fosse-carree",
+        "position": {
+          "x": 15.5,
+          "y": 0.809,
+          "z": 18.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
       }
     ],
     "camera": {

@@ -1,7 +1,11 @@
 title: Start
 ---
+<<portrait hgss-orme neutre>>
 Professeur Orme: Allô, {{ player_name }}?
+<<portrait hgss-orme surpris>>
 Professeur Orme: On a découvert quelque chose!
+<<portrait hgss-orme neutre>>
 Professeur Orme: Je ne peux pas t’en dire plus, mais je voudrais te confier l’Oeuf.
+<<portrait hgss-orme neutre>>
 Professeur Orme: Va voir mon assistant à la Boutique Pokémon de Mauville. Il te le remettra!
 ===

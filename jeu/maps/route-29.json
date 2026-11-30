@@ -3274,6 +3274,24 @@
                 "x": 0.0,
                 "z": 32.0
               }
+            ],
+            [
+              {
+                "x": 27.0,
+                "z": 5.0
+              },
+              {
+                "x": 28.0,
+                "z": 5.0
+              },
+              {
+                "x": 28.0,
+                "z": 6.0
+              },
+              {
+                "x": 27.0,
+                "z": 6.0
+              }
             ]
           ]
         },
@@ -6869,7 +6887,7 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": true,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "r29-modele-coupe-b",
@@ -6886,7 +6904,7 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": true,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "r29-modele-noigrumier",

@@ -20774,7 +20774,7 @@
       },
       {
         "id": "route-34-arbre-0",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 3.0,
           "y": 1.0,
@@ -20786,11 +20786,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-1",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 3.0,
           "y": 1.0,
@@ -20802,11 +20802,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-2",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 5.0,
           "y": 1.0,
@@ -20818,11 +20818,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-3",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 5.0,
           "y": 1.0,
@@ -20834,11 +20834,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-4",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 7.0,
           "y": 1.0,
@@ -20850,11 +20850,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-5",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 7.0,
           "y": 1.0,
@@ -20866,11 +20866,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-6",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 9.0,
           "y": 1.0,
@@ -20882,11 +20882,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-7",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 9.0,
           "y": 1.0,
@@ -20898,11 +20898,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-8",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 9.0,
           "y": 1.0,
@@ -20914,11 +20914,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-9",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 9.0,
           "y": 1.0,
@@ -20930,11 +20930,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-10",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 9.0,
           "y": 1.0,
@@ -20946,11 +20946,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-11",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 9.0,
           "y": 1.0,
@@ -20962,11 +20962,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-12",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 9.0,
           "y": 1.0,
@@ -20978,11 +20978,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-13",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -20994,11 +20994,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-14",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21010,11 +21010,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-15",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21026,11 +21026,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-16",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21042,11 +21042,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-17",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21058,11 +21058,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-18",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21074,11 +21074,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-19",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21090,11 +21090,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-20",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21106,11 +21106,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-21",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21122,11 +21122,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-22",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21138,11 +21138,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-23",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21154,11 +21154,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-24",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21170,11 +21170,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-25",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21186,11 +21186,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-26",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21202,11 +21202,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-27",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21218,11 +21218,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-28",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21234,11 +21234,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-29",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21250,11 +21250,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-30",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21266,11 +21266,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-31",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21282,11 +21282,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-32",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21298,11 +21298,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-33",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 13.0,
           "y": 1.0,
@@ -21314,11 +21314,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-34",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 13.0,
           "y": 1.0,
@@ -21330,11 +21330,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-35",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 13.0,
           "y": 1.0,
@@ -21346,11 +21346,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-36",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 13.0,
           "y": 1.0,
@@ -21362,11 +21362,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-37",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 13.0,
           "y": 1.0,
@@ -21378,11 +21378,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-38",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 13.0,
           "y": 1.0,
@@ -21394,11 +21394,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-39",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 15.0,
           "y": 1.0,
@@ -21410,11 +21410,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-40",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 15.0,
           "y": 1.0,
@@ -21426,11 +21426,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-41",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 15.0,
           "y": 1.0,
@@ -21442,11 +21442,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-42",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 15.0,
           "y": 1.0,
@@ -21458,11 +21458,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-43",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 15.0,
           "y": 1.0,
@@ -21474,11 +21474,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-44",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 15.0,
           "y": 1.0,
@@ -21490,11 +21490,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-45",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21506,11 +21506,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-46",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21522,11 +21522,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-47",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21538,11 +21538,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-48",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21554,11 +21554,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-49",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21570,11 +21570,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-50",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21586,11 +21586,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-51",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21602,11 +21602,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-52",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21618,11 +21618,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-53",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21634,11 +21634,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-54",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21650,11 +21650,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-55",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21666,11 +21666,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-56",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21682,11 +21682,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-57",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21698,11 +21698,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-58",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21714,11 +21714,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-59",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21730,11 +21730,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-60",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21746,11 +21746,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-61",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -21762,11 +21762,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-62",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21778,11 +21778,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-63",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21794,11 +21794,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-64",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21810,11 +21810,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-65",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21826,11 +21826,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-66",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21842,11 +21842,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-67",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21858,11 +21858,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-68",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21874,11 +21874,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-69",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21890,11 +21890,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-70",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21906,11 +21906,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-71",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21922,11 +21922,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-72",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21938,11 +21938,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-73",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21954,11 +21954,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-74",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21970,11 +21970,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-75",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -21986,11 +21986,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-76",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 19.0,
           "y": 1.0,
@@ -22002,11 +22002,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-77",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22018,11 +22018,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-78",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22034,11 +22034,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-79",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22050,11 +22050,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-80",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22066,11 +22066,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-81",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22082,11 +22082,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-82",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22098,11 +22098,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-83",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22114,11 +22114,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-84",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22130,11 +22130,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-85",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22146,11 +22146,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-86",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22162,11 +22162,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-87",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22178,11 +22178,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-88",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22194,11 +22194,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-89",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22210,11 +22210,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-90",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22226,11 +22226,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-91",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22242,11 +22242,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-92",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22258,11 +22258,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-93",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22274,11 +22274,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-94",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22290,11 +22290,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-95",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22306,11 +22306,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-96",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22322,11 +22322,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-97",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22338,11 +22338,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-98",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22354,11 +22354,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-99",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22370,11 +22370,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-100",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22386,11 +22386,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-101",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22402,11 +22402,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-102",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22418,11 +22418,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-103",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22434,11 +22434,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-104",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22450,11 +22450,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-105",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22466,11 +22466,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-106",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22482,11 +22482,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-107",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22498,11 +22498,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-108",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22514,11 +22514,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-109",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22530,11 +22530,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-110",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22546,11 +22546,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-111",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22562,11 +22562,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-112",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22578,11 +22578,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-113",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22594,11 +22594,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-114",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22610,11 +22610,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-115",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22626,11 +22626,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-116",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22642,11 +22642,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-117",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22658,11 +22658,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-118",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22674,11 +22674,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-119",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22690,11 +22690,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-120",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22706,11 +22706,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-121",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22722,11 +22722,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-122",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22738,11 +22738,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-123",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22754,11 +22754,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-124",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22770,11 +22770,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-125",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22786,11 +22786,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-126",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22802,11 +22802,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-127",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22818,11 +22818,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-128",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22834,11 +22834,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-129",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22850,11 +22850,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-130",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22866,11 +22866,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-131",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22882,11 +22882,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-132",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22898,11 +22898,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-133",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22914,11 +22914,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-134",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -22930,11 +22930,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-135",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -22946,11 +22946,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-136",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -22962,11 +22962,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-137",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -22978,11 +22978,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-138",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -22994,11 +22994,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-139",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -23010,11 +23010,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-140",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -23026,11 +23026,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-141",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -23042,11 +23042,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-142",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -23058,11 +23058,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-143",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -23074,11 +23074,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-144",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -23090,11 +23090,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-145",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23106,11 +23106,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-146",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23122,11 +23122,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-147",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23138,11 +23138,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-148",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23154,11 +23154,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-149",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23170,11 +23170,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-150",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23186,11 +23186,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-151",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23202,11 +23202,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-152",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23218,11 +23218,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-153",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23234,11 +23234,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-154",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23250,11 +23250,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-155",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23266,11 +23266,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-156",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23282,11 +23282,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-157",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23298,11 +23298,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-158",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23314,11 +23314,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-159",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23330,11 +23330,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-160",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23346,11 +23346,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-161",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23362,11 +23362,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-162",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23378,11 +23378,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-163",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23394,11 +23394,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-164",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23410,11 +23410,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-165",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23426,11 +23426,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-166",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23442,11 +23442,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-167",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23458,11 +23458,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-168",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23474,11 +23474,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-169",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23490,11 +23490,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-170",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23506,11 +23506,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-171",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23522,11 +23522,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-172",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23538,11 +23538,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-173",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23554,11 +23554,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-174",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23570,11 +23570,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-175",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23586,11 +23586,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-176",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23602,11 +23602,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-177",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23618,11 +23618,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-178",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23634,11 +23634,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-179",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23650,11 +23650,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-180",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23666,11 +23666,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-181",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23682,11 +23682,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-182",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23698,11 +23698,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-183",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -23714,11 +23714,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-184",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23730,11 +23730,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-185",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23746,11 +23746,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-186",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23762,11 +23762,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-187",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23778,11 +23778,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-188",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23794,11 +23794,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-189",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23810,11 +23810,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-190",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23826,11 +23826,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-191",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23842,11 +23842,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-192",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23858,11 +23858,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-193",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23874,11 +23874,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-194",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23890,11 +23890,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-195",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23906,11 +23906,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-196",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23922,11 +23922,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-197",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23938,11 +23938,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-198",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23954,11 +23954,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-199",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23970,11 +23970,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-200",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -23986,11 +23986,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-201",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24002,11 +24002,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-202",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24018,11 +24018,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-203",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24034,11 +24034,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-204",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24050,11 +24050,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-205",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24066,11 +24066,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-206",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24082,11 +24082,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-207",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24098,11 +24098,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-208",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24114,11 +24114,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-209",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24130,11 +24130,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-210",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24146,11 +24146,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-211",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24162,11 +24162,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-212",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24178,11 +24178,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-213",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -24194,11 +24194,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-214",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24210,11 +24210,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-215",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24226,11 +24226,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-216",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24242,11 +24242,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-217",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24258,11 +24258,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-218",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24274,11 +24274,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-219",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24290,11 +24290,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-220",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24306,11 +24306,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-221",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24322,11 +24322,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-222",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24338,11 +24338,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-223",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24354,11 +24354,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-224",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24370,11 +24370,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-225",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24386,11 +24386,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-226",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24402,11 +24402,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-227",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24418,11 +24418,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-228",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24434,11 +24434,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-229",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24450,11 +24450,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-230",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24466,11 +24466,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-231",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24482,11 +24482,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-232",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24498,11 +24498,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-233",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24514,11 +24514,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-234",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24530,11 +24530,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-235",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24546,11 +24546,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-236",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24562,11 +24562,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-237",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24578,11 +24578,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-238",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24594,11 +24594,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-239",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24610,11 +24610,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-240",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24626,11 +24626,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-241",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24642,11 +24642,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-242",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24658,11 +24658,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-243",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24674,11 +24674,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-244",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24690,11 +24690,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-245",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24706,11 +24706,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-246",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24722,11 +24722,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-247",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24738,11 +24738,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-248",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -24754,11 +24754,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-249",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24770,11 +24770,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-250",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24786,11 +24786,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-251",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24802,11 +24802,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-252",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24818,11 +24818,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-253",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24834,11 +24834,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-254",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24850,11 +24850,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-255",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24866,11 +24866,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-256",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24882,11 +24882,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-257",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24898,11 +24898,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-258",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24914,11 +24914,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-259",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24930,11 +24930,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-260",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24946,11 +24946,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-261",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24962,11 +24962,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-262",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24978,11 +24978,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-263",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -24994,11 +24994,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-264",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25010,11 +25010,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-265",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25026,11 +25026,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-266",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25042,11 +25042,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-267",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25058,11 +25058,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-268",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25074,11 +25074,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-269",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25090,11 +25090,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-270",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25106,11 +25106,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-271",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25122,11 +25122,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-272",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25138,11 +25138,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-273",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25154,11 +25154,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-274",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25170,11 +25170,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-275",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25186,11 +25186,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-276",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25202,11 +25202,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-277",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25218,11 +25218,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-278",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25234,11 +25234,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-279",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25250,11 +25250,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-280",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25266,11 +25266,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-281",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25282,11 +25282,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-282",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25298,11 +25298,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-283",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25314,11 +25314,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-284",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25330,11 +25330,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-285",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25346,11 +25346,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-286",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25362,11 +25362,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-287",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25378,11 +25378,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-288",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -25394,11 +25394,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-289",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25410,11 +25410,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-290",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25426,11 +25426,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-291",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25442,11 +25442,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-292",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25458,11 +25458,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-293",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25474,11 +25474,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-294",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25490,11 +25490,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-295",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25506,11 +25506,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-296",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25522,11 +25522,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-297",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25538,11 +25538,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-298",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25554,11 +25554,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-299",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25570,11 +25570,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-300",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25586,11 +25586,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-301",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25602,11 +25602,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-302",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25618,11 +25618,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-303",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25634,11 +25634,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-304",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25650,11 +25650,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-305",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25666,11 +25666,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-306",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25682,11 +25682,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-307",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25698,11 +25698,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-308",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25714,11 +25714,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-309",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25730,11 +25730,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-310",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25746,11 +25746,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-311",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25762,11 +25762,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-312",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25778,11 +25778,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-313",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25794,11 +25794,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-314",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25810,11 +25810,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-315",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25826,11 +25826,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-316",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25842,11 +25842,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-317",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25858,11 +25858,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-318",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25874,11 +25874,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-319",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25890,11 +25890,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-320",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-route34-doublonville-johto",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25906,11 +25906,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-321",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25922,11 +25922,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-322",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25938,11 +25938,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-323",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25954,11 +25954,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-324",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25970,11 +25970,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-325",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25986,11 +25986,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-326",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26002,11 +26002,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-327",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26018,11 +26018,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-328",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26034,11 +26034,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-329",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26050,11 +26050,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-330",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26066,11 +26066,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-331",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26082,11 +26082,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-332",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26098,11 +26098,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-333",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26114,11 +26114,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-334",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26130,11 +26130,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-335",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26146,11 +26146,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-336",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -26162,11 +26162,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-337",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26178,11 +26178,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-338",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26194,11 +26194,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-339",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26210,11 +26210,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-340",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26226,11 +26226,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-341",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26242,11 +26242,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-342",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26258,11 +26258,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-343",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26274,11 +26274,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-344",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26290,11 +26290,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-345",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26306,11 +26306,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-346",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26322,11 +26322,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-347",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26338,11 +26338,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-348",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26354,11 +26354,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-349",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26370,11 +26370,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-350",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26386,11 +26386,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-351",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26402,11 +26402,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-352",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26418,11 +26418,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-353",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26434,11 +26434,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-354",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26450,11 +26450,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-355",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26466,11 +26466,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-356",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26482,11 +26482,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-357",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26498,11 +26498,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-358",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26514,11 +26514,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-359",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26530,11 +26530,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-360",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26546,11 +26546,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-361",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26562,11 +26562,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-362",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26578,11 +26578,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-363",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26594,11 +26594,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-34-arbre-364",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-route34-doublonville-foret-dense",
         "position": {
           "x": 41.0,
           "y": 1.0,
@@ -26610,7 +26610,7 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "border3d_feb8b74bb9811d83e354445506e4ac04",
@@ -31484,18 +31484,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:23cfc6bafe26d37de0a70ce97bef8b8af3e661ca48059c369fc164fad12ac31e",
+                  "blueprint": "sha256:ded18cfd49fdd515b7602ee77c3990f408f0dae885c61be6dd9e8a97fe0d8d95",
                   "geometryAndSeed": "sha256:b8a22acc5315f84393f027d3f24a422a0573b901ce21de8277d6eeb15833e91f",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
-                  "visualSnapshots": "sha256:cf10e80f1cb6e724965f4317a6b54be281416e2df12c372245023c960dda14ca"
+                  "visualSnapshots": "sha256:ebe1010c8136eac801f21a611d534ef6d413daac2198ed721b7c971c15b27f45"
                 },
-                "inputFingerprint": "sha256:1beb6552acbc50f3b56c6c2d8881291a37259e24b4370034fdd34020b2a22343",
-                "outputFingerprint": "sha256:9242e7c8549cac8e4709f2a316e98c26ff703891d66561b0ec862809bb3163ef"
+                "inputFingerprint": "sha256:7dbabcd98edd53c9c3c8bc2ee8e883663096d8040b0aa27e516dd336963f2f09",
+                "outputFingerprint": "sha256:cb556590b84f29e72e42a6bd4feef9a83546ff373e18b56e2721ca2a5983e743"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -32012,18 +32012,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:bde2382cf8a6f282e53be2e97653cf3e648282a1ddf4c3c713be408aaa72f9b5",
+                  "blueprint": "sha256:2534ee265c4951e8068fd3e3caafb8a7644b42767e765a8e55b454705f47875a",
                   "geometryAndSeed": "sha256:22b0e28ea22ed25faa91ac4a9f642fee121376d80d3f8edc791507acc36e810b",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
-                  "visualSnapshots": "sha256:a94ff4591f61731da033b5ca2119cfbfa52babb7761d03d04a427bdc4b65dd9f"
+                  "visualSnapshots": "sha256:638a8723240e1833698af978829a4ff049a145b9d1d312508536b0657b635087"
                 },
-                "inputFingerprint": "sha256:3074fe3d84cdd603484c21e89fbf516f628af85d9a2c2a3afd724c0234570c9a",
-                "outputFingerprint": "sha256:b6918a094636e03b8fa8dc75b1f4b121a10fde36bdd8ec64dba6fa92737f4076"
+                "inputFingerprint": "sha256:3f0cd799a21d7124ed867d53cc3b9bfd51ff658ac94085dc86bc1f7d42d344a1",
+                "outputFingerprint": "sha256:22a27633f3a6bfde2a748dc0adc94930a41cbf18c1d40ed6b5e10dbf199b065f"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -32434,7 +32434,7 @@
           {
             "id": "route-34-contour-4",
             "name": "Contour natif — route-34 — 5",
-            "blueprintId": "hgss-contour-6cc1871e9fea94e31f71",
+            "blueprintId": "hgss-contour-689793e890160fa906d3",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -32463,7 +32463,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:da3f570819def19a57923107d435cbab7ef3b987bb83539c8142dd9297203839",
+                  "blueprint": "sha256:9b309ff7d8a325b94b305662b8c7e686ec8b246895af500490f2104d80f3898c",
                   "geometryAndSeed": "sha256:9cb17a665287bf48139abdb718775167968071761d07c1be31ed1748c580b85e",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -32471,7 +32471,7 @@
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
                   "visualSnapshots": "sha256:9288709da656df4120b2ff4b317b038fe2ef075d61a6139c3266ed50e0cf93cf"
                 },
-                "inputFingerprint": "sha256:1509fc77c8c070c0979c82a65b49e42a7be72dd3afee4462bf8dab467ccc499f",
+                "inputFingerprint": "sha256:608c03c7c83ab26655ab2590b1a0bca5328a48ad820b3bbde38f134b6810d80b",
                 "outputFingerprint": "sha256:3887912df13c22577d0eeb27e22d4193f6e56c8bf508e0d049d2fd9eb9a6f676"
               },
               "targetsSpatialScene": true,
@@ -32550,7 +32550,7 @@
           {
             "id": "route-34-contour-6",
             "name": "Contour natif — route-34 — 7",
-            "blueprintId": "hgss-contour-6d84e3c74b2814247c41",
+            "blueprintId": "hgss-contour-d2b1c9aad251a4ea6e6d",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -32579,7 +32579,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 1,
                 "components": {
-                  "blueprint": "sha256:44870154d8c32b261b314b9253048a0aaae1048d7ce8a510df64164370c5b97f",
+                  "blueprint": "sha256:227fc2c5e25403c61dda9f5ee700a4730a24357bf0d751630d6257cea6efe63a",
                   "geometryAndSeed": "sha256:58513f5b9efdad4500279f4046d4a20a50443510fd6300410b360fee127a6be5",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -32587,7 +32587,7 @@
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
                   "visualSnapshots": "sha256:ef68a13f4380ce3d3fbb803aa9093b0735e2320341e44facd38e38a7a396440e"
                 },
-                "inputFingerprint": "sha256:fda1fd538a8891443c059aaf0fb5935de3d73c73e5fe5e249c934b38db490f75",
+                "inputFingerprint": "sha256:5e2b1de240d9ecb325c1acfb39e239fb85278a5e2b0c4d0e5db2e4439df82d1e",
                 "outputFingerprint": "sha256:4eac1fad4e1e0d78e188b063720c6685c15d78ea79dc59a01259d985bd4e811c"
               },
               "targetsSpatialScene": true,
@@ -32608,7 +32608,7 @@
           {
             "id": "route-34-contour-7",
             "name": "Contour natif — route-34 — 8",
-            "blueprintId": "hgss-contour-6cc1871e9fea94e31f71",
+            "blueprintId": "hgss-contour-824bd052d1284070ac85",
             "seed": "0",
             "geometry": {
               "kind": "stroke",
@@ -32637,7 +32637,7 @@
                 "resolverVersion": 4,
                 "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:da3f570819def19a57923107d435cbab7ef3b987bb83539c8142dd9297203839",
+                  "blueprint": "sha256:2e533a520d3fc2f27d2872b2e767de76c9fcc0750f9fb007402d95fc1d422e50",
                   "geometryAndSeed": "sha256:007c51f5fe6bdd7d83a588ea8386b13bbb97f90091086fb30e05f3abf2e4cf86",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
@@ -32645,7 +32645,7 @@
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
                   "visualSnapshots": "sha256:9288709da656df4120b2ff4b317b038fe2ef075d61a6139c3266ed50e0cf93cf"
                 },
-                "inputFingerprint": "sha256:1bef4363d42f29f9c7be2df6de23d6e8f5329d10a55c2c0b47be2bc42e8d74d9",
+                "inputFingerprint": "sha256:2107d6e940ae8100a968828b454e6298ade4a5df812bd11a3f8ebf46fd832638",
                 "outputFingerprint": "sha256:1119e48126655251a0c0117bab6ef9550b8bfbdd7a7953da5bc47de41a91bdea"
               },
               "targetsSpatialScene": true,
@@ -33058,9 +33058,9 @@
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
-                  "visualSnapshots": "sha256:238d81edd697288ed391a7f5aea31211613fd6a70099cc9df0cea7e8bb25a1a9"
+                  "visualSnapshots": "sha256:f6fa995411fc9317ba96fd83ebea70102fb67011fc36363c9f10e701c4b3d9d1"
                 },
-                "inputFingerprint": "sha256:e85dc42b83deb5d982183cc9d05b2de9b84bd13f6358cc4a3e95b21361824204",
+                "inputFingerprint": "sha256:a33090883e2b002d2b32c00eb65f7a7d7be3460a9c7627d7058515e9d24e648a",
                 "outputFingerprint": "sha256:a343603621d4e1454562e181c37835a9f3ef04df2646d03f12fbdbc2379d5f50"
               },
               "targetsSpatialScene": true,
@@ -33281,9 +33281,9 @@
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
-                  "visualSnapshots": "sha256:190f39101bc1c575dacb0bfc602a00c991eef0299eaec5d215fafcfb7feaf95e"
+                  "visualSnapshots": "sha256:764543d5bd6b5b9d6940128d8822230cfd4dc3faf52eca39cfe6727ae08c64cc"
                 },
-                "inputFingerprint": "sha256:1178256c772e17d7431de2185e5add15828a0d07246c06715e032a9959116170",
+                "inputFingerprint": "sha256:b7094fa8d6a3026822df9a636b2eb266daf14220126a38c1b496ef45e3405fa2",
                 "outputFingerprint": "sha256:c4749a9547d5aa3afb5266c1ba55da208b3877a0952e9f785bf53cd9b50eb61a"
               },
               "targetsSpatialScene": true,
@@ -33517,9 +33517,9 @@
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
-                  "visualSnapshots": "sha256:abcad966de1fd5e337c2e913192cbf0e450ca99b59f1370a64d0873318cf5e32"
+                  "visualSnapshots": "sha256:c9ae28494f81ad8f192da6dcb552a69b0d8607f2c5458b76dbfef104cdc35cc2"
                 },
-                "inputFingerprint": "sha256:39af2a918b4b21faadfc21fa10f29da7e5fdd28db4b812cb4cf8d8f114b181d1",
+                "inputFingerprint": "sha256:70eed882777c45d8d4ae3bc19489fbe1a5e72ca4a82938a187fde37290959ff9",
                 "outputFingerprint": "sha256:79ac93e61e078c086c24c81762372c043ae61e6b220ab2c7a309a313d1e8cbb7"
               },
               "targetsSpatialScene": true,
@@ -33752,18 +33752,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d749b3507606393dc53d94f0b8e757431424dab78cae0415fa81e35a63a130e9",
+                  "blueprint": "sha256:062dddca8b78ccd5d329fa08a5dd14d761a5334c68c5264c27e9809e5f86fc24",
                   "geometryAndSeed": "sha256:5bf5c6d284f3b8ea88f67fe3b6ab0bde7257aa1fd8dd8aad5dee1359e71af84c",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
-                  "visualSnapshots": "sha256:e76ffa9210510ab3f786d743267caaabb1730327f4e1b5f64a4ea7e8a1b65750"
+                  "visualSnapshots": "sha256:70b6b20a9b621387631fe883c448721d071df2bb929973840a067c0fc0dfe22c"
                 },
-                "inputFingerprint": "sha256:f29bf81ca5ea62dc39e7317fc32524593d6f5f8282c5747d86b47efa5269dcf7",
-                "outputFingerprint": "sha256:eb752e343b05275813799e6f6e15601998d3a0593552445776f4caeebee0167a"
+                "inputFingerprint": "sha256:bd7b8df621693a7dd681d870fbbc60e14193f01287c02e33e1170da4bfa5b403",
+                "outputFingerprint": "sha256:48c32072661d55004ee6f4ae375b7e0e34f39f8e91d059cde5cd3ccb83544447"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -33982,18 +33982,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:2cb88a07ccc43587b6374e46d66a29fe0c3ff4f45e19e7d8e20df3cc3528670f",
+                  "blueprint": "sha256:f258bc1cbd70e787f8612fdfb93d1b58e0e32f5d0ce426caaf1e55794acf1dbe",
                   "geometryAndSeed": "sha256:ecfd905e25317fd0112f1fa384ba93a7521f84a9e8a7fd7e72b81d68b394ee0a",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
-                  "visualSnapshots": "sha256:949f8847fb6dc3dc2ba4c2a1e4c7eb92c2af145cd61bcbf969fb92cf80d53406"
+                  "visualSnapshots": "sha256:3d8e1e5a035055d1a88f0a1eb60f7b966fdcabc50f89489ce36f301b1f9c075b"
                 },
-                "inputFingerprint": "sha256:1065db0a54a4a47f7eca173b5fe578c2eeeb2eed054c988bc569ccee3aee0987",
-                "outputFingerprint": "sha256:b8b9ab14fed1403245e093faa68b51a1badd255671487ac9e14271156e9fd1c5"
+                "inputFingerprint": "sha256:424a3781e7c974b33acd1be1d7e5bfa6c04f5ed432ee55e6e2df3486f5853107",
+                "outputFingerprint": "sha256:365888fcec85ecb19db1c589c672767de501cf29227667c4ba058cd80ffc01c9"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -34292,18 +34292,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:d97d79e6a2f28a561f0b1b473be85e6f707ae00f1652e9abffae1f2b50278c91",
+                  "blueprint": "sha256:00f6034e656155852a1d000c14675c96f80ff5b0125a4a3c05ce1113d64cd50a",
                   "geometryAndSeed": "sha256:a88850dd153058556f434768e4f539ee388f25043c0cf15651241ff7e0e9133e",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
-                  "visualSnapshots": "sha256:363e0a283d9ea7de8a5625c4f83254166a6e8d88299d64c59a5cef8e07c8a9cc"
+                  "visualSnapshots": "sha256:086275cb4fb9837d9dcae75fdbb84caab8d3dfc7d43569dcbd8978d124d25673"
                 },
-                "inputFingerprint": "sha256:6fdb5816357eb21c824f61a49991592872f15a936f4cd2620e7b23d426b51331",
-                "outputFingerprint": "sha256:a24369e12dce162e2786cbbd733772c0053fba05242697e2a13cffaafc683eab"
+                "inputFingerprint": "sha256:0c5d58a1f28eb8a296b205d1411e024b36c3760aaefa47d3c39fe402ca87f67c",
+                "outputFingerprint": "sha256:f2d045f86c0897831307c81f8784bca6a2f89d85fd624956273ffd25d386bc39"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -34534,18 +34534,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:7559e64b1122604c98587d1dc04052367f2263e455df290921a56a15e3e1433c",
+                  "blueprint": "sha256:c0d455fd790468a9c30eb822ef0b7b58fe0114050893b97bf49f6b2ccd88fa0c",
                   "geometryAndSeed": "sha256:fa7ebb2f08ebe3e4b560c3280384286037c9084568c8fedd4f473107d04d6d99",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:ae2799cf170e98a851c55f34f1c4bd931e4bf7821f95827f2dd51796a4fdb1b8",
-                  "visualSnapshots": "sha256:e185f2cc4888f85bf05b5a32478ab18fbdd9be09511291f091bbf5c6794bee46"
+                  "visualSnapshots": "sha256:8bf96975a9ca562591ef76797a4fd031b928d75c7be43c7ed090942c5cce48e9"
                 },
-                "inputFingerprint": "sha256:ff9ff8c0b1832e920182e37d107949b8610443bc4aa30e16c4e15d41648fbfa1",
-                "outputFingerprint": "sha256:940131c0a662d39c7560d39fb188094c9639ccc273062b1199788fabfa215c15"
+                "inputFingerprint": "sha256:56f60947c8b5ff9b9ce9428e5acd4df63f1c2625472ba2eb265683ea6de3c730",
+                "outputFingerprint": "sha256:2f3badb6d85ba6241920175d44208a27cd24f72d2f2cb3f77b7fc11b0a2726e3"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -36223,53 +36223,10 @@
           0,
           0,
           0,
-          1,
-          1,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
           0,
           1,
           1,
-          1,
+          0,
           0,
           0,
           0,
@@ -36313,6 +36270,49 @@
           0,
           1,
           1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
           1,
           0,
           0,
@@ -36355,6 +36355,22 @@
           0,
           0,
           0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           1,
           1,
           1,
@@ -36371,9 +36387,6 @@
           0,
           0,
           0,
-          1,
-          1,
-          1,
           0,
           0,
           0,
@@ -36387,19 +36400,6 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
           1,
           1,
           0,
@@ -80653,7 +80653,7 @@
           {
             "id": "arbres",
             "name": "Arbres entiers de Johto",
-            "presetId": "hgss-ecorcia-arbres-suite3",
+            "presetId": "hgss-route34-doublonville-arbres-source",
             "mask": {
               "width": 44,
               "height": 104,
@@ -85985,54 +85985,6 @@
   "connections": [],
   "warps": [
     {
-      "id": "hgss-ch8-route-34-0",
-      "pos": {
-        "x": 28,
-        "y": 69
-      },
-      "targetMapId": "passage-bois-chenes-route34",
-      "targetPos": {
-        "x": 9,
-        "y": 7
-      },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [],
-      "triggerPadding": {
-        "top": 0,
-        "right": 0,
-        "bottom": 0,
-        "left": 0
-      },
-      "transition": {
-        "type": "hgss",
-        "durationSeconds": 0.2
-      }
-    },
-    {
-      "id": "hgss-ch8-route-34-1",
-      "pos": {
-        "x": 29,
-        "y": 69
-      },
-      "targetMapId": "passage-bois-chenes-route34",
-      "targetPos": {
-        "x": 9,
-        "y": 7
-      },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [],
-      "triggerPadding": {
-        "top": 0,
-        "right": 0,
-        "bottom": 0,
-        "left": 0
-      },
-      "transition": {
-        "type": "hgss",
-        "durationSeconds": 0.2
-      }
-    },
-    {
       "id": "hgss-ch8-limite-route-34-5",
       "pos": {
         "x": 13,
@@ -86269,6 +86221,88 @@
       },
       "transition": {
         "type": "none",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-ch8-route-34-0",
+      "pos": {
+        "x": 28,
+        "y": 69
+      },
+      "targetMapId": "passage-bois-chenes-route34",
+      "targetPos": {
+        "x": 9,
+        "y": 7
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north",
+        "east",
+        "west"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-ch8-route-34-1",
+      "pos": {
+        "x": 29,
+        "y": 69
+      },
+      "targetMapId": "passage-bois-chenes-route34",
+      "targetPos": {
+        "x": 9,
+        "y": 7
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north",
+        "east",
+        "west"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-doublonville-38-2",
+      "pos": {
+        "x": 24,
+        "y": 30
+      },
+      "targetMapId": "route-34-pension",
+      "targetPos": {
+        "x": 7,
+        "y": 15
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
         "durationSeconds": 0.2
       }
     }

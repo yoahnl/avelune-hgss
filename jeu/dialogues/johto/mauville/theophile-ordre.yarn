@@ -1,10 +1,16 @@
 title: Start
 ---
+<<portrait hgss-habitant-corpulent serieux>>
 Théophile: Alors! Je vais tout t’apprendre! Dans un combat, c’est le Pokémon qui
+<<portrait hgss-habitant-corpulent serieux>>
 Théophile: est! en haut à gauche de la liste qui
+<<portrait hgss-habitant-corpulent serieux>>
 Théophile: est envoyé en premier. C’est-à-dire
+<<portrait hgss-habitant-corpulent serieux>>
 Théophile: celui qui t’accompagne!
+<<portrait hgss-habitant-corpulent neutre>>
 Théophile: Des fois, ça peut être utile de changer l’ordre! de ta liste.
+<<portrait hgss-habitant-corpulent perplexe>>
 Théophile: Tu veux savoir autre! chose?
 -> Oui
     <<outcome yes>>

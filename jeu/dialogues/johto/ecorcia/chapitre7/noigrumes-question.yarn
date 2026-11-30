@@ -1,6 +1,8 @@
 title: Start
 ---
+<<portrait hgss-parent-ami perplexe>>
 Admirateur de Fargas: Hellooo? Comment va la santé, aujourd’hui?
+<<portrait hgss-parent-ami perplexe>>
 Admirateur de Fargas: Tu cueilles des Noigrumes?
 -> Oui
     <<outcome yes>>

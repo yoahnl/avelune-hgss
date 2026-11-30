@@ -10032,7 +10032,36 @@
   "movingProps": [],
   "entities": [],
   "connections": [],
-  "warps": [],
+  "warps": [
+    {
+      "id": "hgss-restants-source-115-0",
+      "pos": {
+        "x": 12,
+        "y": 21
+      },
+      "targetMapId": "oliville",
+      "targetPos": {
+        "x": 49,
+        "y": 44
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "west",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    }
+  ],
   "triggers": [],
   "gameplayZones": [],
   "mapMetadata": {

@@ -13650,6 +13650,387 @@
       "unsupportedReasons": [
         "psdk_method:s_2turns"
       ]
+    },
+    {
+      "accuracy": {
+        "kind": "percent",
+        "value": 70
+      },
+      "basePower": 120,
+      "category": "special",
+      "critRatio": 1,
+      "effects": [
+        {
+          "chance": 10,
+          "kind": "modify_stats",
+          "stageChanges": [
+            {
+              "stages": -1,
+              "stat": "special_defense"
+            }
+          ],
+          "targetScope": "target"
+        }
+      ],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "protect",
+        "mirror"
+      ],
+      "id": "focus_blast",
+      "name": "Exploforce",
+      "names": {
+        "fr": "Exploforce"
+      },
+      "pp": 5,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "fighting",
+      "unsupportedReasons": [
+        "psdk_method:s_basic"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "percent",
+        "value": 100
+      },
+      "basePower": 60,
+      "category": "physical",
+      "critRatio": 1,
+      "effects": [],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "contact",
+        "protect",
+        "mirror",
+        "heal"
+      ],
+      "id": "drain_punch",
+      "name": "Vampipoing",
+      "names": {
+        "fr": "Vampipoing"
+      },
+      "pp": 5,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "fighting",
+      "unsupportedReasons": [
+        "psdk_method:s_absorb"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "always_hits"
+      },
+      "basePower": 0,
+      "category": "status",
+      "critRatio": 1,
+      "effects": [],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "protect",
+        "mirror"
+      ],
+      "id": "skill_swap",
+      "name": "Echange",
+      "names": {
+        "fr": "Echange"
+      },
+      "pp": 10,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "psychic",
+      "unsupportedReasons": [
+        "psdk_method:s_skill_swap"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "percent",
+        "value": 100
+      },
+      "basePower": 1,
+      "category": "special",
+      "critRatio": 1,
+      "effects": [],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "contact",
+        "protect",
+        "mirror"
+      ],
+      "id": "grass_knot",
+      "name": "Noeud Herbe",
+      "names": {
+        "fr": "Noeud Herbe"
+      },
+      "pp": 20,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "grass",
+      "unsupportedReasons": [
+        "psdk_method:s_low_kick"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "percent",
+        "value": 90
+      },
+      "basePower": 140,
+      "category": "special",
+      "critRatio": 1,
+      "effects": [
+        {
+          "chance": 100,
+          "kind": "modify_stats",
+          "stageChanges": [
+            {
+              "stages": -2,
+              "stat": "special_attack"
+            }
+          ],
+          "targetScope": "target"
+        }
+      ],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "protect",
+        "mirror"
+      ],
+      "id": "overheat",
+      "name": "Surchauffe",
+      "names": {
+        "fr": "Surchauffe"
+      },
+      "pp": 5,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "fire",
+      "unsupportedReasons": [
+        "psdk_method:s_self_stat"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "percent",
+        "value": 100
+      },
+      "basePower": 120,
+      "category": "physical",
+      "critRatio": 1,
+      "effects": [
+        {
+          "chance": 10,
+          "kind": "apply_status",
+          "statusId": "paralysis",
+          "targetScope": "target"
+        }
+      ],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "contact",
+        "protect",
+        "mirror"
+      ],
+      "id": "volt_tackle",
+      "name": "Electacle",
+      "names": {
+        "fr": "Electacle"
+      },
+      "pp": 15,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "electric",
+      "unsupportedReasons": [
+        "psdk_method:s_recoil"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "percent",
+        "value": 90
+      },
+      "basePower": 150,
+      "category": "special",
+      "critRatio": 1,
+      "effects": [],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "protect",
+        "mirror",
+        "recharge"
+      ],
+      "id": "frenzy_plant",
+      "name": "Végé-Attak",
+      "names": {
+        "fr": "Végé-Attak"
+      },
+      "pp": 5,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "grass",
+      "unsupportedReasons": [
+        "psdk_method:s_reload"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "percent",
+        "value": 90
+      },
+      "basePower": 150,
+      "category": "special",
+      "critRatio": 1,
+      "effects": [],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "protect",
+        "mirror",
+        "recharge"
+      ],
+      "id": "blast_burn",
+      "name": "Rafale Feu",
+      "names": {
+        "fr": "Rafale Feu"
+      },
+      "pp": 5,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "fire",
+      "unsupportedReasons": [
+        "psdk_method:s_reload"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "percent",
+        "value": 90
+      },
+      "basePower": 150,
+      "category": "special",
+      "critRatio": 1,
+      "effects": [],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "protect",
+        "mirror",
+        "recharge"
+      ],
+      "id": "hydro_cannon",
+      "name": "Hydroblast",
+      "names": {
+        "fr": "Hydroblast"
+      },
+      "pp": 5,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "water",
+      "unsupportedReasons": [
+        "psdk_method:s_reload"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "percent",
+        "value": 100
+      },
+      "basePower": 70,
+      "category": "physical",
+      "critRatio": 1,
+      "effects": [],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "protect",
+        "mirror"
+      ],
+      "id": "secret_power",
+      "name": "Force Cachée",
+      "names": {
+        "fr": "Force Cachée"
+      },
+      "pp": 20,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "normal",
+      "unsupportedReasons": [
+        "psdk_method:s_secret_power"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "percent",
+        "value": 90
+      },
+      "basePower": 140,
+      "category": "special",
+      "critRatio": 1,
+      "effects": [
+        {
+          "chance": 100,
+          "kind": "modify_stats",
+          "stageChanges": [
+            {
+              "stages": -2,
+              "stat": "special_attack"
+            }
+          ],
+          "targetScope": "target"
+        }
+      ],
+      "engineSupportLevel": "structured_supported",
+      "flags": [
+        "protect",
+        "mirror"
+      ],
+      "id": "draco_meteor",
+      "name": "Draco Météor",
+      "names": {
+        "fr": "Draco Météor"
+      },
+      "pp": 5,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "normal",
+      "type": "dragon",
+      "unsupportedReasons": [
+        "psdk_method:s_self_stat"
+      ]
+    },
+    {
+      "accuracy": {
+        "kind": "always_hits"
+      },
+      "basePower": 0,
+      "category": "status",
+      "critRatio": 1,
+      "effects": [],
+      "engineSupportLevel": "structured_supported",
+      "flags": [],
+      "id": "stealth_rock",
+      "name": "Piège de Roc",
+      "names": {
+        "fr": "Piège de Roc"
+      },
+      "pp": 20,
+      "priority": 0,
+      "source": "heartgold-fr-rom",
+      "target": "foeSide",
+      "type": "rock",
+      "unsupportedReasons": [
+        "psdk_method:s_stealth_rock"
+      ]
     }
   ],
   "kind": "pokemon_catalog",

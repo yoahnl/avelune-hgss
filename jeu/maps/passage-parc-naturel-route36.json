@@ -7859,7 +7859,64 @@
   "movingProps": [],
   "entities": [],
   "connections": [],
-  "warps": [],
+  "warps": [
+    {
+      "id": "hgss-lot1-104-0",
+      "pos": {
+        "x": 5,
+        "y": 11
+      },
+      "targetMapId": "parc-naturel",
+      "targetPos": {
+        "x": 78,
+        "y": 43
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north",
+        "east",
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-104-1",
+      "pos": {
+        "x": 14,
+        "y": 11
+      },
+      "targetMapId": "route-36",
+      "targetPos": {
+        "x": 27,
+        "y": 17
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north",
+        "south",
+        "west"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    }
+  ],
   "triggers": [],
   "gameplayZones": [],
   "mapMetadata": {

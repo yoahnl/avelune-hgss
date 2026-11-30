@@ -1,7 +1,10 @@
 title: Start
 ---
+<<portrait hgss-infirmiere-centre souriant>>
 Infirmière: Bonjour! Bienvenue au Centre Pokémon.
+<<portrait hgss-infirmiere-centre neutre>>
 Infirmière: Nous pouvons soigner vos Pokémon.
+<<portrait hgss-infirmiere-centre perplexe>>
 Infirmière: Voulez-vous les soigner?
 -> Oui
     <<outcome yes>>

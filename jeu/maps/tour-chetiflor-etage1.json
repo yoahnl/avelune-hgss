@@ -10719,6 +10719,246 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-23-32",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 11.5,
+          "y": 0.8125,
+          "z": 16.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-25-32",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 12.5,
+          "y": 0.8125,
+          "z": 16.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-37-32",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 18.5,
+          "y": 0.8125,
+          "z": 16.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-39-32",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 19.5,
+          "y": 0.8125,
+          "z": 16.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-27-28",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 13.5,
+          "y": 0.8125,
+          "z": 14.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-29-28",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 14.5,
+          "y": 0.8125,
+          "z": 14.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-31-28",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 15.5,
+          "y": 0.8125,
+          "z": 14.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-33-28",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 16.5,
+          "y": 0.8125,
+          "z": 14.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-35-28",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 17.5,
+          "y": 0.8125,
+          "z": 14.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-finition-fosse",
+        "modelId": "johto-doublure-fosse-carree",
+        "position": {
+          "x": 15.5,
+          "y": 0.809,
+          "z": 18.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-27-42",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 13.5,
+          "y": 0.8125,
+          "z": 21.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-29-42",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 14.5,
+          "y": 0.8125,
+          "z": 21.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-31-42",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 15.5,
+          "y": 0.8125,
+          "z": 21.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-33-42",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 16.5,
+          "y": 0.8125,
+          "z": 21.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "tour-chetiflor-etage1-nez-35-42",
+        "modelId": "johto-nez-plancher-bois",
+        "position": {
+          "x": 17.5,
+          "y": 0.8125,
+          "z": 21.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
       }
     ],
     "camera": {

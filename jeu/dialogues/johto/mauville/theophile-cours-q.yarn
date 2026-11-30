@@ -1,7 +1,10 @@
 title: Start
 ---
+<<portrait hgss-habitant-corpulent neutre>>
 Théophile: Je m’appelle Théophile! Les Pokémon! c’est tellement bien!
+<<portrait hgss-habitant-corpulent neutre>>
 Théophile: Je peux t’apprendre des choses! Pour devenir fort.
+<<portrait hgss-habitant-corpulent perplexe>>
 Théophile: Que veux-tu savoir? Comment s’améliorer?
 -> Oui
     <<outcome yes>>

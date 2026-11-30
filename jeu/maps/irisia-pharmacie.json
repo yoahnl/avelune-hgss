@@ -9068,7 +9068,36 @@
   "movingProps": [],
   "entities": [],
   "connections": [],
-  "warps": [],
+  "warps": [
+    {
+      "id": "hgss-restants-source-233-0",
+      "pos": {
+        "x": 9,
+        "y": 13
+      },
+      "targetMapId": "irisia",
+      "targetPos": {
+        "x": 23,
+        "y": 55
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "west",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    }
+  ],
   "triggers": [],
   "gameplayZones": [],
   "mapMetadata": {

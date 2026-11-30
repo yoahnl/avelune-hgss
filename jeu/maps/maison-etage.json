@@ -217,1941 +217,6 @@
     "generateCliffs": false,
     "instances": [
       {
-        "id": "terrain-64-0005",
-        "modelId": "rp_f03c46a71a13b552_69ab6c534c608efa1d1c1b6b",
-        "position": {
-          "x": 7.0,
-          "y": 4.499267578125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0006",
-        "modelId": "rp_f03c46a71a13b552_1ce579972865fb52105f3a95",
-        "position": {
-          "x": 7.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0007",
-        "modelId": "rp_f03c46a71a13b552_f966bb7e71e520a88e19cd67",
-        "position": {
-          "x": 7.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0008",
-        "modelId": "rp_f03c46a71a13b552_f1a34c9ada69613219032a79",
-        "position": {
-          "x": 7.0,
-          "y": 4.498573127229489,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0009",
-        "modelId": "rp_f03c46a71a13b552_090400cb7bdc7cc089a7dee5",
-        "position": {
-          "x": 7.0,
-          "y": 4.498825788836748,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0023",
-        "modelId": "rp_f03c46a71a13b552_5f6d926a39c6d2bbc3c64832",
-        "position": {
-          "x": 6.0,
-          "y": 4.499267578125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0024",
-        "modelId": "rp_f03c46a71a13b552_38a4d1960d597ef84d7fd53d",
-        "position": {
-          "x": 6.0,
-          "y": 1.0,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0025",
-        "modelId": "rp_f03c46a71a13b552_eee272a30b9a11eaa5e69032",
-        "position": {
-          "x": 6.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0026",
-        "modelId": "rp_f03c46a71a13b552_813e13d9e3d5e3227f721ccf",
-        "position": {
-          "x": 6.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0027",
-        "modelId": "rp_f03c46a71a13b552_f696a518831f5a51da2caf7b",
-        "position": {
-          "x": 6.0,
-          "y": 4.497802734375,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0028",
-        "modelId": "rp_f03c46a71a13b552_6f9ca699257a61dc550412a6",
-        "position": {
-          "x": 6.0,
-          "y": 4.497146254458977,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0041",
-        "modelId": "rp_f03c46a71a13b552_82deb7757f436a12fed31328",
-        "position": {
-          "x": 5.0,
-          "y": 4.0,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0042",
-        "modelId": "rp_f03c46a71a13b552_e5d204886648a31630f891a8",
-        "position": {
-          "x": 5.0,
-          "y": 1.0,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0043",
-        "modelId": "rp_f03c46a71a13b552_6a7615ba53599736f155e537",
-        "position": {
-          "x": 5.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0044",
-        "modelId": "rp_f03c46a71a13b552_6fb7c40a96c578e330230a2b",
-        "position": {
-          "x": 5.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0045",
-        "modelId": "rp_f03c46a71a13b552_5e7983ec7915e3c49a7c876c",
-        "position": {
-          "x": 5.0,
-          "y": 4.0029296875,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0046",
-        "modelId": "rp_f03c46a71a13b552_fd8a6bec85f2b89c126d520e",
-        "position": {
-          "x": 5.0,
-          "y": 4.0119403857047296,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0055",
-        "modelId": "rp_f03c46a71a13b552_50693920433c6d215932cd85",
-        "position": {
-          "x": 4.0,
-          "y": 3.5,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0056",
-        "modelId": "rp_f03c46a71a13b552_6f2388031a13fa71e93702ca",
-        "position": {
-          "x": 4.0,
-          "y": 1.0,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0057",
-        "modelId": "rp_f03c46a71a13b552_5791b0bf675e92d8f209d13a",
-        "position": {
-          "x": 4.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0058",
-        "modelId": "rp_f03c46a71a13b552_e9cf27eeb734e03e5d5a91db",
-        "position": {
-          "x": 4.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0059",
-        "modelId": "rp_f03c46a71a13b552_50a7ebfed6542fd8402808a9",
-        "position": {
-          "x": 4.0,
-          "y": 3.5029296875,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0060",
-        "modelId": "rp_f03c46a71a13b552_b01579be392cb24259bd77a0",
-        "position": {
-          "x": 4.0,
-          "y": 3.5087890625,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0069",
-        "modelId": "rp_f03c46a71a13b552_8ec1cd60d4fafaf823e8a1c6",
-        "position": {
-          "x": 3.0,
-          "y": -0.0625,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0072",
-        "modelId": "rp_f03c46a71a13b552_ff27fb86d1561f284993d335",
-        "position": {
-          "x": 3.0,
-          "y": 0.25,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0073",
-        "modelId": "rp_f03c46a71a13b552_a163015e7b50b74228828aa2",
-        "position": {
-          "x": 3.0,
-          "y": 0.5,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0074",
-        "modelId": "rp_f03c46a71a13b552_cbc162363a01b420f955be4d",
-        "position": {
-          "x": 3.0,
-          "y": -0.6203264508928572,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0075",
-        "modelId": "rp_f03c46a71a13b552_02ecac606c26631cfe570045",
-        "position": {
-          "x": 3.0,
-          "y": -0.6203264508928572,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0076",
-        "modelId": "rp_f03c46a71a13b552_56c1032950ffa7cae022019c",
-        "position": {
-          "x": 3.0,
-          "y": -0.0625,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0078",
-        "modelId": "rp_f03c46a71a13b552_53052d2415b4b031ca93b73c",
-        "position": {
-          "x": 3.0,
-          "y": -0.6203264508928572,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0079",
-        "modelId": "rp_f03c46a71a13b552_47fa63790ad4fc30e83f663b",
-        "position": {
-          "x": 3.0,
-          "y": -0.0625,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0081",
-        "modelId": "rp_f03c46a71a13b552_2945af7de807f55c7bb8c728",
-        "position": {
-          "x": 3.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0082",
-        "modelId": "rp_f03c46a71a13b552_305acde8784fc7609c1dda8f",
-        "position": {
-          "x": 3.0,
-          "y": 0.5,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0083",
-        "modelId": "rp_f03c46a71a13b552_5ae8ec0ec57609868ba5b887",
-        "position": {
-          "x": 3.0,
-          "y": 3.0,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0084",
-        "modelId": "rp_f03c46a71a13b552_83bab0df4d74896fb31f0901",
-        "position": {
-          "x": 3.0,
-          "y": -0.6203264508928572,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0085",
-        "modelId": "rp_f03c46a71a13b552_edd334b4085115066b5637c5",
-        "position": {
-          "x": 3.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0086",
-        "modelId": "rp_f03c46a71a13b552_3d690f13355bdca048577bd6",
-        "position": {
-          "x": 3.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0087",
-        "modelId": "rp_f03c46a71a13b552_3d75b3eabf3f29d558ff6777",
-        "position": {
-          "x": 3.0,
-          "y": -0.6203264508928572,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0088",
-        "modelId": "rp_f03c46a71a13b552_f30a1918918ad876c650df04",
-        "position": {
-          "x": 3.0,
-          "y": 3.0,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0089",
-        "modelId": "rp_f03c46a71a13b552_a7c7bd57601099ed261def4a",
-        "position": {
-          "x": 3.0,
-          "y": 3.0029688273132114,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0098",
-        "modelId": "rp_f03c46a71a13b552_c7b9e086fce38b2bcce6df4b",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 6.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0099",
-        "modelId": "rp_f03c46a71a13b552_d54476fce14ee5ed07e77dfd",
-        "position": {
-          "x": 2.0,
-          "y": -0.125,
-          "z": 6.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0102",
-        "modelId": "rp_f03c46a71a13b552_998a9ce6d1396c5387df3bd5",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0103",
-        "modelId": "rp_f03c46a71a13b552_7ea88c9c501bca37386f4ad5",
-        "position": {
-          "x": 2.0,
-          "y": 0.5,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0104",
-        "modelId": "rp_f03c46a71a13b552_14494462ad9826f634a884ec",
-        "position": {
-          "x": 2.0,
-          "y": -1.125,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0105",
-        "modelId": "rp_f03c46a71a13b552_64456b6696ac43e022abc647",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0106",
-        "modelId": "rp_f03c46a71a13b552_8f5ae74105773096194fe5f4",
-        "position": {
-          "x": 2.0,
-          "y": -0.125,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0107",
-        "modelId": "rp_f03c46a71a13b552_d60e3caec71e8348ab9e1b7a",
-        "position": {
-          "x": 2.0,
-          "y": -1.125,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0109",
-        "modelId": "rp_f03c46a71a13b552_eb4c56e6b4a8b73e9ff679fc",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0110",
-        "modelId": "rp_f03c46a71a13b552_27129833b3b9408ec322af44",
-        "position": {
-          "x": 2.0,
-          "y": 0.5,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0111",
-        "modelId": "rp_f03c46a71a13b552_c2121bc443085f268f75fe8d",
-        "position": {
-          "x": 2.0,
-          "y": -1.125,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0112",
-        "modelId": "rp_f03c46a71a13b552_780bb0d0dbce7cf235ccc2e9",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0113",
-        "modelId": "rp_f03c46a71a13b552_16dea1fe19ad79140cf7d884",
-        "position": {
-          "x": 2.0,
-          "y": -0.125,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0114",
-        "modelId": "rp_f03c46a71a13b552_1ea17009db2472a0585c1810",
-        "position": {
-          "x": 2.0,
-          "y": -1.125,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0116",
-        "modelId": "rp_f03c46a71a13b552_febc250bd048c8130d1daae6",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0117",
-        "modelId": "rp_f03c46a71a13b552_1950327f03dad6da6c48ef88",
-        "position": {
-          "x": 2.0,
-          "y": 0.5,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0118",
-        "modelId": "rp_f03c46a71a13b552_bf8d29733e96d2799f751c80",
-        "position": {
-          "x": 2.0,
-          "y": 2.5,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0119",
-        "modelId": "rp_f03c46a71a13b552_d530e1810397bc9faab9e75c",
-        "position": {
-          "x": 2.0,
-          "y": -1.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0120",
-        "modelId": "rp_f03c46a71a13b552_a3722b62f356237292c8da0d",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0121",
-        "modelId": "rp_f03c46a71a13b552_069bea5142ad489d4e6f946d",
-        "position": {
-          "x": 2.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0122",
-        "modelId": "rp_f03c46a71a13b552_541bae6c5a4b7c33b02a7fff",
-        "position": {
-          "x": 2.0,
-          "y": -1.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0123",
-        "modelId": "rp_f03c46a71a13b552_bddfc90a9dcbae5ca6ffbf3a",
-        "position": {
-          "x": 2.0,
-          "y": 2.5,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0124",
-        "modelId": "rp_f03c46a71a13b552_2b0daa31ff99d821af46e5de",
-        "position": {
-          "x": 2.0,
-          "y": 2.5,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0127",
-        "modelId": "rp_f03c46a71a13b552_a9ec46295ee08792e7a89a8e",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 10.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0128",
-        "modelId": "rp_f03c46a71a13b552_0380535e000aa02539889d33",
-        "position": {
-          "x": 2.0,
-          "y": -0.125,
-          "z": 10.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0131",
-        "modelId": "rp_f03c46a71a13b552_f46e128673c7ca00e0317344",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 9.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0132",
-        "modelId": "rp_f03c46a71a13b552_6777c405867fef11da4f2fbe",
-        "position": {
-          "x": 2.0,
-          "y": -0.125,
-          "z": 9.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0135",
-        "modelId": "rp_f03c46a71a13b552_07e85ad867b255d9bc4c0b83",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 8.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0136",
-        "modelId": "rp_f03c46a71a13b552_b47847645dd7a676a726b53b",
-        "position": {
-          "x": 2.0,
-          "y": -0.125,
-          "z": 8.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0138",
-        "modelId": "rp_f03c46a71a13b552_eba5245d42eddf3d8136e747",
-        "position": {
-          "x": 2.0,
-          "y": 0.25,
-          "z": 7.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0139",
-        "modelId": "rp_f03c46a71a13b552_a1463681a1cce41f84ffa524",
-        "position": {
-          "x": 2.0,
-          "y": -0.125,
-          "z": 7.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0140",
-        "modelId": "rp_f03c46a71a13b552_b3382fce26ed84832474671d",
-        "position": {
-          "x": 1.0,
-          "y": 2.5,
-          "z": 6.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0141",
-        "modelId": "rp_f03c46a71a13b552_f1fa1241d1b1ea02ad21957e",
-        "position": {
-          "x": 1.0,
-          "y": 2.5,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0142",
-        "modelId": "rp_f03c46a71a13b552_f2674f8e7953e082c35288c5",
-        "position": {
-          "x": 1.0,
-          "y": 2.5,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0143",
-        "modelId": "rp_f03c46a71a13b552_7fd96aa911ab374316c0f07c",
-        "position": {
-          "x": 1.0,
-          "y": 2.5,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0144",
-        "modelId": "rp_f03c46a71a13b552_887ef8b21143e512ef827b7b",
-        "position": {
-          "x": 1.0,
-          "y": 2.5,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0145",
-        "modelId": "rp_f03c46a71a13b552_4db3ca3f39f2dce4c3b6fc58",
-        "position": {
-          "x": 1.0,
-          "y": 2.5,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0146",
-        "modelId": "rp_f03c46a71a13b552_829a4ef90dfa04e834ae738b",
-        "position": {
-          "x": 1.0,
-          "y": -0.125,
-          "z": 11.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0147",
-        "modelId": "rp_f03c46a71a13b552_954d29a2beedfc41f1dd16e7",
-        "position": {
-          "x": 1.0,
-          "y": 2.5,
-          "z": 10.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0148",
-        "modelId": "rp_f03c46a71a13b552_a6beb4218466eae9a3abc530",
-        "position": {
-          "x": 1.0,
-          "y": 2.5,
-          "z": 9.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0149",
-        "modelId": "rp_f03c46a71a13b552_2a17162b23f7810ad974ddde",
-        "position": {
-          "x": 1.0,
-          "y": 2.5,
-          "z": 8.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0150",
-        "modelId": "rp_f03c46a71a13b552_59c35acd1573884679917fe0",
-        "position": {
-          "x": 1.0,
-          "y": 2.5,
-          "z": 7.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0151",
-        "modelId": "rp_f03c46a71a13b552_c56a703b4e8fc35b8b19a8f6",
-        "position": {
-          "x": 12.0,
-          "y": 2.5,
-          "z": 6.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0152",
-        "modelId": "rp_f03c46a71a13b552_ba45058bc5c4194619e94daa",
-        "position": {
-          "x": 12.0,
-          "y": 0.25,
-          "z": 6.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0153",
-        "modelId": "rp_f03c46a71a13b552_ecc9ffe6aac9649ae25ae9ce",
-        "position": {
-          "x": 12.0,
-          "y": -0.125,
-          "z": 6.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0154",
-        "modelId": "rp_f03c46a71a13b552_3496c878fd055b9796546430",
-        "position": {
-          "x": 12.0,
-          "y": 2.5,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0155",
-        "modelId": "rp_f03c46a71a13b552_35c827a9de3d32c4dd1ac511",
-        "position": {
-          "x": 12.0,
-          "y": 0.25,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0156",
-        "modelId": "rp_f03c46a71a13b552_60e736dfbe1288ee8e1f5fb4",
-        "position": {
-          "x": 12.0,
-          "y": -0.125,
-          "z": 5.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0157",
-        "modelId": "rp_f03c46a71a13b552_ffbc95796b92b0d54d280c39",
-        "position": {
-          "x": 12.0,
-          "y": 2.5,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0158",
-        "modelId": "rp_f03c46a71a13b552_9df8172134985c88910f2630",
-        "position": {
-          "x": 12.0,
-          "y": 0.25,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0159",
-        "modelId": "rp_f03c46a71a13b552_2ed7e90cfa28d41fb57645b2",
-        "position": {
-          "x": 12.0,
-          "y": -0.125,
-          "z": 4.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0160",
-        "modelId": "rp_f03c46a71a13b552_890cec9e052dc79b8e7f682b",
-        "position": {
-          "x": 12.0,
-          "y": 2.5,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0161",
-        "modelId": "rp_f03c46a71a13b552_4b92631a34f81c35f7cc795a",
-        "position": {
-          "x": 12.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0162",
-        "modelId": "rp_f03c46a71a13b552_dd935d2c87c8c61b47e6c751",
-        "position": {
-          "x": 12.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0163",
-        "modelId": "rp_f03c46a71a13b552_85e025ea5b8a8eb0915a0d0a",
-        "position": {
-          "x": 12.0,
-          "y": 2.5,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0164",
-        "modelId": "rp_f03c46a71a13b552_c5fb6732a38e9e784d971c93",
-        "position": {
-          "x": 12.0,
-          "y": 2.5,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0165",
-        "modelId": "rp_f03c46a71a13b552_fa404434971268a4c13e8e77",
-        "position": {
-          "x": 12.0,
-          "y": -0.125,
-          "z": 11.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0166",
-        "modelId": "rp_f03c46a71a13b552_78df3a22ae4089adf64a0125",
-        "position": {
-          "x": 12.0,
-          "y": 2.5,
-          "z": 10.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0167",
-        "modelId": "rp_f03c46a71a13b552_27754fff95acde2f705dd430",
-        "position": {
-          "x": 12.0,
-          "y": 0.25,
-          "z": 10.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0168",
-        "modelId": "rp_f03c46a71a13b552_12c0c9bbe188e0d5880f6246",
-        "position": {
-          "x": 12.0,
-          "y": -0.125,
-          "z": 10.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0169",
-        "modelId": "rp_f03c46a71a13b552_fac410ffb3950bae16a6dd69",
-        "position": {
-          "x": 12.0,
-          "y": 2.5,
-          "z": 9.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0170",
-        "modelId": "rp_f03c46a71a13b552_5df8c2de808ba17e53cde9ea",
-        "position": {
-          "x": 12.0,
-          "y": 0.25,
-          "z": 9.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0171",
-        "modelId": "rp_f03c46a71a13b552_dfdae485a22473839aae1517",
-        "position": {
-          "x": 12.0,
-          "y": -0.125,
-          "z": 9.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0172",
-        "modelId": "rp_f03c46a71a13b552_7e3d0d18240ab7b60079356f",
-        "position": {
-          "x": 12.0,
-          "y": 2.5,
-          "z": 8.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0173",
-        "modelId": "rp_f03c46a71a13b552_409c889679f10ec9d7efd6d3",
-        "position": {
-          "x": 12.0,
-          "y": 0.25,
-          "z": 8.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0174",
-        "modelId": "rp_f03c46a71a13b552_81440febbd0525ff1b93aa0e",
-        "position": {
-          "x": 12.0,
-          "y": -0.125,
-          "z": 8.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0175",
-        "modelId": "rp_f03c46a71a13b552_0a9d9b8b6464088c6816afdb",
-        "position": {
-          "x": 12.0,
-          "y": 2.5,
-          "z": 7.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0176",
-        "modelId": "rp_f03c46a71a13b552_ac1ee3ca58df2d6f832f26de",
-        "position": {
-          "x": 12.0,
-          "y": 0.25,
-          "z": 7.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0177",
-        "modelId": "rp_f03c46a71a13b552_19e1608d56dc93502a4b12f5",
-        "position": {
-          "x": 12.0,
-          "y": -0.125,
-          "z": 7.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0182",
-        "modelId": "rp_f03c46a71a13b552_efb65b281d06e18601428659",
-        "position": {
-          "x": 11.0,
-          "y": 2.5,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0183",
-        "modelId": "rp_f03c46a71a13b552_684e509ebbd6996ef5f2ff69",
-        "position": {
-          "x": 11.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0184",
-        "modelId": "rp_f03c46a71a13b552_308c5160a546162194a9bd48",
-        "position": {
-          "x": 11.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0185",
-        "modelId": "rp_f03c46a71a13b552_e7fc98a73c9e83efd146d7a4",
-        "position": {
-          "x": 11.0,
-          "y": 2.5,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0186",
-        "modelId": "rp_f03c46a71a13b552_286c008ec876aafc12683983",
-        "position": {
-          "x": 11.0,
-          "y": 2.5,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0195",
-        "modelId": "rp_f03c46a71a13b552_f4128c80c4b52837f6c5e7b7",
-        "position": {
-          "x": 10.0,
-          "y": 3.0,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0196",
-        "modelId": "rp_f03c46a71a13b552_f3799275b5552a425a3b2b1f",
-        "position": {
-          "x": 10.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0197",
-        "modelId": "rp_f03c46a71a13b552_5c11f1386656e388456f9eb3",
-        "position": {
-          "x": 10.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0198",
-        "modelId": "rp_f03c46a71a13b552_a35a04eaeb890a9065de738f",
-        "position": {
-          "x": 10.0,
-          "y": 3.00128173828125,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0199",
-        "modelId": "rp_f03c46a71a13b552_16e8a20916a3bcc177c09f63",
-        "position": {
-          "x": 10.0,
-          "y": 3.001284403669725,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0209",
-        "modelId": "rp_f03c46a71a13b552_3e8180f2e0573239f7ec9b85",
-        "position": {
-          "x": 9.0,
-          "y": 3.5,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0210",
-        "modelId": "rp_f03c46a71a13b552_50821429138dc14e4666c5bc",
-        "position": {
-          "x": 9.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0211",
-        "modelId": "rp_f03c46a71a13b552_7d56682bb9c332b841f0fbc8",
-        "position": {
-          "x": 9.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0212",
-        "modelId": "rp_f03c46a71a13b552_5b5f8e0e351ddbb143465b42",
-        "position": {
-          "x": 9.0,
-          "y": 3.50128173828125,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0213",
-        "modelId": "rp_f03c46a71a13b552_df63cea8212cfa849adf058c",
-        "position": {
-          "x": 9.0,
-          "y": 3.502568807339449,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0227",
-        "modelId": "rp_f03c46a71a13b552_2fc408a5d445222e7cad038d",
-        "position": {
-          "x": 8.0,
-          "y": 4.0,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0228",
-        "modelId": "rp_f03c46a71a13b552_04a2cefac51f7b1f8b9642f9",
-        "position": {
-          "x": 8.0,
-          "y": 0.25,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0229",
-        "modelId": "rp_f03c46a71a13b552_e96033c83de752aa7d4e4bf7",
-        "position": {
-          "x": 8.0,
-          "y": -0.125,
-          "z": 3.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0230",
-        "modelId": "rp_f03c46a71a13b552_ff33110754cb28069d34e32f",
-        "position": {
-          "x": 8.0,
-          "y": 4.00128173828125,
-          "z": 2.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
-        "id": "terrain-64-0231",
-        "modelId": "rp_f03c46a71a13b552_48002882567727edcc0b76f5",
-        "position": {
-          "x": 8.0,
-          "y": 4.00384521484375,
-          "z": 1.0
-        },
-        "rotationDegrees": 0.0,
-        "scale": 1.0,
-        "animationIndex": null,
-        "animationLoop": true,
-        "animationSpeed": 1.0,
-        "blocksMovement": false
-      },
-      {
         "id": "object-64-000",
         "modelId": "rp_f03c46a71a13b552_2c58135fac7a0e0551909b4d",
         "position": {
@@ -2285,6 +350,428 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": true
+      },
+      {
+        "id": "maison-etage-objet-entier-escaliers",
+        "modelId": "hgss-johto-finition-fe6f8a5d3199dbee7525c906",
+        "position": {
+          "x": 3.0625,
+          "y": -0.3125,
+          "z": 4.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "maison-etage-objet-entier-fenetre",
+        "modelId": "hgss-johto-finition-d7e15de7ad228c507c630ad8",
+        "position": {
+          "x": 5.375,
+          "y": 1.875,
+          "z": 3.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "border3d_8731892f37f10f6d31a84e2ac69b3eb2",
+        "modelId": "hgss-johto-finition-12c97d4df40cc2aa3db22be9",
+        "position": {
+          "x": 1.0,
+          "y": 0.0,
+          "z": 11.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_af9a986a1a16365b3a66b6ed5728dfe5",
+        "modelId": "hgss-johto-finition-346d62c46bcd31edaa5cef9b",
+        "position": {
+          "x": 2.0,
+          "y": 0.0,
+          "z": 11.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_b3972c45abdb1aa02cf4d71f19d4fec0",
+        "modelId": "hgss-johto-finition-941692ab5c0e728cf6b42e69",
+        "position": {
+          "x": 2.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_b1b0ddce7b08a97e5e077b8aa7e8f1e6",
+        "modelId": "hgss-johto-finition-119781156ea88ad3d71bfd14",
+        "position": {
+          "x": 2.0,
+          "y": 0.0,
+          "z": 9.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_b6ca71422d764c5bba93526e5804ef59",
+        "modelId": "hgss-johto-finition-acbe2c1f067444feb4dc9c67",
+        "position": {
+          "x": 2.0,
+          "y": 0.0,
+          "z": 8.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_c91444037f03ba732aefa1b8605911c2",
+        "modelId": "hgss-johto-finition-8e57c944a2e8566671719d32",
+        "position": {
+          "x": 2.0,
+          "y": 0.0,
+          "z": 7.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_56e79507aabc0cba0ad116e79f2326a6",
+        "modelId": "hgss-johto-finition-b1555555e0a4024e0e81acd0",
+        "position": {
+          "x": 2.0,
+          "y": 0.0,
+          "z": 6.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_bf7db94385ba6bcb03724656cffa4b8d",
+        "modelId": "hgss-johto-finition-6ab0ebf6b99bf8248d66aa39",
+        "position": {
+          "x": 2.0,
+          "y": 0.0,
+          "z": 5.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_9cf0572da0e55c205e80ce74c603c4dd",
+        "modelId": "hgss-johto-finition-d867fff026269c334db272b9",
+        "position": {
+          "x": 2.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_6b87d6fd33b8ec00d9cb4d098c2f6caf",
+        "modelId": "hgss-johto-finition-6cf83b54772e6f50ce1ee9c0",
+        "position": {
+          "x": 4.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_dcb96fac1ffac75d17eec5aa2377aa41",
+        "modelId": "hgss-johto-finition-c29104f04fc20d0a493e9662",
+        "position": {
+          "x": 5.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_7ecdc1839b2a3dbb671bd6dfdc917af9",
+        "modelId": "hgss-johto-finition-13db9d3ad61df2b98d29b9ff",
+        "position": {
+          "x": 6.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_4783b1fab755b6078c67a1ebdca14108",
+        "modelId": "hgss-johto-finition-15ad6b7269d8b45074787647",
+        "position": {
+          "x": 7.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_bfb5b1c969d6c1db6e5d2e16fe7acf7c",
+        "modelId": "hgss-johto-finition-7e23435762dfe76d061946de",
+        "position": {
+          "x": 8.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_d487ed1c08ddd2958b71553514ec79d0",
+        "modelId": "hgss-johto-finition-feb0d7d821611d0e3f40a728",
+        "position": {
+          "x": 9.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_a096d22a4e1c97da0c05e578791f5c59",
+        "modelId": "hgss-johto-finition-8b5f7b04d5ed597ceff9363e",
+        "position": {
+          "x": 10.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_62a785b189b46656c6c6885f2f90eff5",
+        "modelId": "hgss-johto-finition-8486053833b8752993bbab11",
+        "position": {
+          "x": 11.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_877f5456b1b72fe727c742d8ee796a7b",
+        "modelId": "hgss-johto-finition-031a5944b831ab0cec260d08",
+        "position": {
+          "x": 12.0,
+          "y": 0.0,
+          "z": 4.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_705d149976a02386444875234e4ae840",
+        "modelId": "hgss-johto-finition-0cef2d549e3910b4e69b5881",
+        "position": {
+          "x": 12.0,
+          "y": 0.0,
+          "z": 5.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_ebba5b3b9e2859f92a75c6889910252d",
+        "modelId": "hgss-johto-finition-3c3f746c5a112e1144145034",
+        "position": {
+          "x": 12.0,
+          "y": 0.0,
+          "z": 6.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_7b94d49a85bb2e2df2c593d2b600dca3",
+        "modelId": "hgss-johto-finition-0175cabdde48e1e0e13ceeb7",
+        "position": {
+          "x": 12.0,
+          "y": 0.0,
+          "z": 7.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_1e366ac11bd880af408a643254b009d8",
+        "modelId": "hgss-johto-finition-9e10efe9f6225031a8cff2b7",
+        "position": {
+          "x": 12.0,
+          "y": 0.0,
+          "z": 8.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_a62c2ddd880bdfd1e03781b1f29e4ffb",
+        "modelId": "hgss-johto-finition-c9e5e75542c9d231cd176d77",
+        "position": {
+          "x": 12.0,
+          "y": 0.0,
+          "z": 9.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_553ab5f544297b734e5fe7f057922ba2",
+        "modelId": "hgss-johto-finition-45ec6652fee47e0dcfcc6fca",
+        "position": {
+          "x": 12.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_5b4fb22c5c9b9c4882b218ebcd86032c",
+        "modelId": "hgss-johto-finition-2471b754a718a67d20b2bc48",
+        "position": {
+          "x": 12.0,
+          "y": 0.0,
+          "z": 11.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "border3d_046c2d4a4e8afa1af643ff927ccaeda5",
+        "modelId": "hgss-johto-finition-fe71531bf509eb95f36dc5d6",
+        "position": {
+          "x": 13.0,
+          "y": 0.0,
+          "z": 11.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
       }
     ],
     "camera": {
@@ -2363,6 +850,517 @@
   },
   "tilesetId": "",
   "layers": [
+    {
+      "id": "maison-etage-parois-natives",
+      "name": "Parois HGSS — Borders",
+      "isVisible": true,
+      "opacity": 1.0,
+      "content": {
+        "formatVersion": 4,
+        "features": [
+          {
+            "id": "maison-etage-paroi-0",
+            "name": "Contour natif — maison-etage — 1",
+            "blueprintId": "hgss-finition-bord-a6757bc74b8c2a138d81",
+            "seed": "0",
+            "geometry": {
+              "kind": "stroke",
+              "alignment": "gridEdges",
+              "strokes": [
+                {
+                  "id": "trace",
+                  "points": [
+                    {
+                      "x": 1,
+                      "y": 11
+                    },
+                    {
+                      "x": 2,
+                      "y": 11
+                    },
+                    {
+                      "x": 2,
+                      "y": 10
+                    },
+                    {
+                      "x": 2,
+                      "y": 9
+                    },
+                    {
+                      "x": 2,
+                      "y": 8
+                    },
+                    {
+                      "x": 2,
+                      "y": 7
+                    },
+                    {
+                      "x": 2,
+                      "y": 6
+                    },
+                    {
+                      "x": 2,
+                      "y": 5
+                    },
+                    {
+                      "x": 2,
+                      "y": 4
+                    }
+                  ],
+                  "closed": false
+                }
+              ]
+            },
+            "overrides": [
+              {
+                "slotKey": "border3d-slot:c978faab51d57e24d0a07b4412673ae95fb3398ae0d610dbd4ccbd7047aafbec",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-0-lineCap-axis"
+              },
+              {
+                "slotKey": "border3d-slot:eacd4b8365c312ec5db007f27f6f514fb6d08267b792cbc7f8a948dccfe7915d",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-1-lineCorner-left"
+              },
+              {
+                "slotKey": "border3d-slot:19112d32b4617cb4178f204b5f74b20a4cfafe36f29f908ebee8e223ea79c248",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-2-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:c06db9305441088ad76333ba90890fd9755557064ca0b36abdc159ec6e8f9bf2",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-3-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:693d96904239c4101da1bbb30c5378c36ece7a723e6102ca1e4ea2b627f89278",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-4-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:c2953ef1149ff68786cacc10fea86769ad5eeeaf8ef6178a0ff75eaf7c4156d1",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-5-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:3c30f53176b8ce70a426b985dd91451fe16d1bd32ac74428153cff2d9966e207",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-6-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:d67fc0f4ad2fce12a07ddc9e154342974ebee3638411eb4c335404394c532db9",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-7-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:321ad1546744821bea4cc9467e1af396728ef263a4262e05645007a05564669f",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p0-8-lineCap-axis"
+              }
+            ],
+            "keepOutRegions": [],
+            "materialization": {
+              "receipt": {
+                "resolverVersion": 4,
+                "blueprintRevision": 1,
+                "components": {
+                  "blueprint": "sha256:5c75060658de2c7f80d037eeb0fb547688e2a6d4ad6558e4adbec228a8e41557",
+                  "geometryAndSeed": "sha256:fac33c9e5d43e7ce1d5fc3b7b09c3e06b86087ecd3e705a396059eaf1007085f",
+                  "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
+                  "overrides": "sha256:6e3c1ea88f9aa6e5cc5a9136c690d3f51b62abc992f7372c57a8c484f22038ea",
+                  "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                  "mapContext": "sha256:ff6cbcb4c016d2aae8c1a87bd25d4d6f799b59a155a06ec2696c51c1926f16dd",
+                  "visualSnapshots": "sha256:63339c0255e008b332a1d413a0087ae924d2698cc9e33679afc62f2e29bff3e6"
+                },
+                "inputFingerprint": "sha256:0523f5fe773680e1fe6b1bc4229282a489cbd7c22cea6d324aa382fdd9541f6c",
+                "outputFingerprint": "sha256:28566f425dbbb284f543fcf52ebd41cb9f976c91998189788c8b40b409db2f77"
+              },
+              "targetsSpatialScene": true,
+              "spatialPlacements": [
+                {
+                  "slotKey": "border3d-slot:c978faab51d57e24d0a07b4412673ae95fb3398ae0d610dbd4ccbd7047aafbec",
+                  "primitiveId": "p0-0-lineCap-axis",
+                  "instanceId": "border3d_8731892f37f10f6d31a84e2ac69b3eb2"
+                },
+                {
+                  "slotKey": "border3d-slot:eacd4b8365c312ec5db007f27f6f514fb6d08267b792cbc7f8a948dccfe7915d",
+                  "primitiveId": "p0-1-lineCorner-left",
+                  "instanceId": "border3d_af9a986a1a16365b3a66b6ed5728dfe5"
+                },
+                {
+                  "slotKey": "border3d-slot:19112d32b4617cb4178f204b5f74b20a4cfafe36f29f908ebee8e223ea79c248",
+                  "primitiveId": "p0-2-lineStraight-axis",
+                  "instanceId": "border3d_b3972c45abdb1aa02cf4d71f19d4fec0"
+                },
+                {
+                  "slotKey": "border3d-slot:c06db9305441088ad76333ba90890fd9755557064ca0b36abdc159ec6e8f9bf2",
+                  "primitiveId": "p0-3-lineStraight-axis",
+                  "instanceId": "border3d_b1b0ddce7b08a97e5e077b8aa7e8f1e6"
+                },
+                {
+                  "slotKey": "border3d-slot:693d96904239c4101da1bbb30c5378c36ece7a723e6102ca1e4ea2b627f89278",
+                  "primitiveId": "p0-4-lineStraight-axis",
+                  "instanceId": "border3d_b6ca71422d764c5bba93526e5804ef59"
+                },
+                {
+                  "slotKey": "border3d-slot:c2953ef1149ff68786cacc10fea86769ad5eeeaf8ef6178a0ff75eaf7c4156d1",
+                  "primitiveId": "p0-5-lineStraight-axis",
+                  "instanceId": "border3d_c91444037f03ba732aefa1b8605911c2"
+                },
+                {
+                  "slotKey": "border3d-slot:3c30f53176b8ce70a426b985dd91451fe16d1bd32ac74428153cff2d9966e207",
+                  "primitiveId": "p0-6-lineStraight-axis",
+                  "instanceId": "border3d_56e79507aabc0cba0ad116e79f2326a6"
+                },
+                {
+                  "slotKey": "border3d-slot:d67fc0f4ad2fce12a07ddc9e154342974ebee3638411eb4c335404394c532db9",
+                  "primitiveId": "p0-7-lineStraight-axis",
+                  "instanceId": "border3d_bf7db94385ba6bcb03724656cffa4b8d"
+                },
+                {
+                  "slotKey": "border3d-slot:321ad1546744821bea4cc9467e1af396728ef263a4262e05645007a05564669f",
+                  "primitiveId": "p0-8-lineCap-axis",
+                  "instanceId": "border3d_9cf0572da0e55c205e80ce74c603c4dd"
+                }
+              ]
+            }
+          },
+          {
+            "id": "maison-etage-paroi-1",
+            "name": "Contour natif — maison-etage — 2",
+            "blueprintId": "hgss-finition-bord-a6757bc74b8c2a138d81",
+            "seed": "0",
+            "geometry": {
+              "kind": "stroke",
+              "alignment": "gridEdges",
+              "strokes": [
+                {
+                  "id": "trace",
+                  "points": [
+                    {
+                      "x": 4,
+                      "y": 4
+                    },
+                    {
+                      "x": 5,
+                      "y": 4
+                    },
+                    {
+                      "x": 6,
+                      "y": 4
+                    },
+                    {
+                      "x": 7,
+                      "y": 4
+                    },
+                    {
+                      "x": 8,
+                      "y": 4
+                    },
+                    {
+                      "x": 9,
+                      "y": 4
+                    },
+                    {
+                      "x": 10,
+                      "y": 4
+                    },
+                    {
+                      "x": 11,
+                      "y": 4
+                    },
+                    {
+                      "x": 12,
+                      "y": 4
+                    },
+                    {
+                      "x": 12,
+                      "y": 5
+                    },
+                    {
+                      "x": 12,
+                      "y": 6
+                    },
+                    {
+                      "x": 12,
+                      "y": 7
+                    },
+                    {
+                      "x": 12,
+                      "y": 8
+                    },
+                    {
+                      "x": 12,
+                      "y": 9
+                    },
+                    {
+                      "x": 12,
+                      "y": 10
+                    },
+                    {
+                      "x": 12,
+                      "y": 11
+                    },
+                    {
+                      "x": 13,
+                      "y": 11
+                    }
+                  ],
+                  "closed": false
+                }
+              ]
+            },
+            "overrides": [
+              {
+                "slotKey": "border3d-slot:b05e133a1c2acb6aecec7c41738edf5b5a2f273182df6c1fcba6719402fd39a9",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-0-lineCap-axis"
+              },
+              {
+                "slotKey": "border3d-slot:ae267217c643393e55d3cf0b15fe905c680b5dce9a48ac8dea26ded90c8ecf17",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-1-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:577cf12029f76869bd86ac3ce6d273d680ee2c9c2247b44bc82ad4ef36816ed4",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-2-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:e2a71c0329b19c343fd5b93f5bce8149d677efe2c20ed3562edb73835f7e5f55",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-3-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:30bb59ccad688a0421344b0403551e9233aa192f62e93c4ece4294de275bc575",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-4-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:144e4433ed303f8b7814612cd19592bb1db6082e37e5ea49dfcbf980394c5eb1",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-5-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:f2ec06cc0443a812e34532f8b0a80b2291f173c8e3fae84ada766eee96bd3809",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-6-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:eb9d305aef6c8711c915234124e67e49e2fbeceb40d99f4fffa56f45836f0b72",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-7-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:649248d443acfba9a658cf27f386b1adc42e1f18a7b213beaeb0700e43ea42ec",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-8-lineCorner-right"
+              },
+              {
+                "slotKey": "border3d-slot:4e8d3b35d226232897d2c429f16ecd4225d2095e33eea5ba9743d7f4871673c4",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-9-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:82edda882c7f8ec307e5899a936e987e8b0e2f240735c43d373eceb04a8a9f61",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-10-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:b7a930062dc0b0e0b5b6736c1445167c414be657161af5d0040e64af371ec501",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-11-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:d78fd23ef8b24c45281ef405f902a1ae0be45aebad5f1a5c489b48a6ae64c150",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-12-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:250162d6356792614a22d101d44a56987d5fc4bebcb52272d70ffb7163399d5f",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-13-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:bacc9db186c87010f1a8f45f37b35727d9851ae30fdaea2b4fb1b889917ee592",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-14-lineStraight-axis"
+              },
+              {
+                "slotKey": "border3d-slot:fbccaf663b21698ce8f636868e083a97caa69fe70451f2b15db170eeeeacb9c4",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-15-lineCorner-left"
+              },
+              {
+                "slotKey": "border3d-slot:03f2bb88ef9d3abea770ff458eee0bb5033f03efacdf8ce2c668ea2de3b19c3a",
+                "variationSalt": "0",
+                "suppressed": false,
+                "locked": false,
+                "replacementPrimitiveId": "p1-16-lineCap-axis"
+              }
+            ],
+            "keepOutRegions": [],
+            "materialization": {
+              "receipt": {
+                "resolverVersion": 4,
+                "blueprintRevision": 1,
+                "components": {
+                  "blueprint": "sha256:5c75060658de2c7f80d037eeb0fb547688e2a6d4ad6558e4adbec228a8e41557",
+                  "geometryAndSeed": "sha256:69639236baa2de4ffdb53b34406f67d0deb6d794b12fbc905ca63a340fbc5bf7",
+                  "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
+                  "overrides": "sha256:2ffd1702fbad8768ed710f93d3798fc4643ac1d9f5a2cd3d68d9c8b073fd30cc",
+                  "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                  "mapContext": "sha256:ff6cbcb4c016d2aae8c1a87bd25d4d6f799b59a155a06ec2696c51c1926f16dd",
+                  "visualSnapshots": "sha256:63339c0255e008b332a1d413a0087ae924d2698cc9e33679afc62f2e29bff3e6"
+                },
+                "inputFingerprint": "sha256:347c661378567149b1787f9c576981423e699e70fa2cf5037743a15f1e147a41",
+                "outputFingerprint": "sha256:e7e174f28ea3f4d7885dc8fd4be956be5fd2c677ac4fdb735719d54b74fc605e"
+              },
+              "targetsSpatialScene": true,
+              "spatialPlacements": [
+                {
+                  "slotKey": "border3d-slot:b05e133a1c2acb6aecec7c41738edf5b5a2f273182df6c1fcba6719402fd39a9",
+                  "primitiveId": "p1-0-lineCap-axis",
+                  "instanceId": "border3d_6b87d6fd33b8ec00d9cb4d098c2f6caf"
+                },
+                {
+                  "slotKey": "border3d-slot:ae267217c643393e55d3cf0b15fe905c680b5dce9a48ac8dea26ded90c8ecf17",
+                  "primitiveId": "p1-1-lineStraight-axis",
+                  "instanceId": "border3d_dcb96fac1ffac75d17eec5aa2377aa41"
+                },
+                {
+                  "slotKey": "border3d-slot:577cf12029f76869bd86ac3ce6d273d680ee2c9c2247b44bc82ad4ef36816ed4",
+                  "primitiveId": "p1-2-lineStraight-axis",
+                  "instanceId": "border3d_7ecdc1839b2a3dbb671bd6dfdc917af9"
+                },
+                {
+                  "slotKey": "border3d-slot:e2a71c0329b19c343fd5b93f5bce8149d677efe2c20ed3562edb73835f7e5f55",
+                  "primitiveId": "p1-3-lineStraight-axis",
+                  "instanceId": "border3d_4783b1fab755b6078c67a1ebdca14108"
+                },
+                {
+                  "slotKey": "border3d-slot:30bb59ccad688a0421344b0403551e9233aa192f62e93c4ece4294de275bc575",
+                  "primitiveId": "p1-4-lineStraight-axis",
+                  "instanceId": "border3d_bfb5b1c969d6c1db6e5d2e16fe7acf7c"
+                },
+                {
+                  "slotKey": "border3d-slot:144e4433ed303f8b7814612cd19592bb1db6082e37e5ea49dfcbf980394c5eb1",
+                  "primitiveId": "p1-5-lineStraight-axis",
+                  "instanceId": "border3d_d487ed1c08ddd2958b71553514ec79d0"
+                },
+                {
+                  "slotKey": "border3d-slot:f2ec06cc0443a812e34532f8b0a80b2291f173c8e3fae84ada766eee96bd3809",
+                  "primitiveId": "p1-6-lineStraight-axis",
+                  "instanceId": "border3d_a096d22a4e1c97da0c05e578791f5c59"
+                },
+                {
+                  "slotKey": "border3d-slot:eb9d305aef6c8711c915234124e67e49e2fbeceb40d99f4fffa56f45836f0b72",
+                  "primitiveId": "p1-7-lineStraight-axis",
+                  "instanceId": "border3d_62a785b189b46656c6c6885f2f90eff5"
+                },
+                {
+                  "slotKey": "border3d-slot:649248d443acfba9a658cf27f386b1adc42e1f18a7b213beaeb0700e43ea42ec",
+                  "primitiveId": "p1-8-lineCorner-right",
+                  "instanceId": "border3d_877f5456b1b72fe727c742d8ee796a7b"
+                },
+                {
+                  "slotKey": "border3d-slot:4e8d3b35d226232897d2c429f16ecd4225d2095e33eea5ba9743d7f4871673c4",
+                  "primitiveId": "p1-9-lineStraight-axis",
+                  "instanceId": "border3d_705d149976a02386444875234e4ae840"
+                },
+                {
+                  "slotKey": "border3d-slot:82edda882c7f8ec307e5899a936e987e8b0e2f240735c43d373eceb04a8a9f61",
+                  "primitiveId": "p1-10-lineStraight-axis",
+                  "instanceId": "border3d_ebba5b3b9e2859f92a75c6889910252d"
+                },
+                {
+                  "slotKey": "border3d-slot:b7a930062dc0b0e0b5b6736c1445167c414be657161af5d0040e64af371ec501",
+                  "primitiveId": "p1-11-lineStraight-axis",
+                  "instanceId": "border3d_7b94d49a85bb2e2df2c593d2b600dca3"
+                },
+                {
+                  "slotKey": "border3d-slot:d78fd23ef8b24c45281ef405f902a1ae0be45aebad5f1a5c489b48a6ae64c150",
+                  "primitiveId": "p1-12-lineStraight-axis",
+                  "instanceId": "border3d_1e366ac11bd880af408a643254b009d8"
+                },
+                {
+                  "slotKey": "border3d-slot:250162d6356792614a22d101d44a56987d5fc4bebcb52272d70ffb7163399d5f",
+                  "primitiveId": "p1-13-lineStraight-axis",
+                  "instanceId": "border3d_a62c2ddd880bdfd1e03781b1f29e4ffb"
+                },
+                {
+                  "slotKey": "border3d-slot:bacc9db186c87010f1a8f45f37b35727d9851ae30fdaea2b4fb1b889917ee592",
+                  "primitiveId": "p1-14-lineStraight-axis",
+                  "instanceId": "border3d_553ab5f544297b734e5fe7f057922ba2"
+                },
+                {
+                  "slotKey": "border3d-slot:fbccaf663b21698ce8f636868e083a97caa69fe70451f2b15db170eeeeacb9c4",
+                  "primitiveId": "p1-15-lineCorner-left",
+                  "instanceId": "border3d_5b4fb22c5c9b9c4882b218ebcd86032c"
+                },
+                {
+                  "slotKey": "border3d-slot:03f2bb88ef9d3abea770ff458eee0bb5033f03efacdf8ce2c668ea2de3b19c3a",
+                  "primitiveId": "p1-16-lineCap-axis",
+                  "instanceId": "border3d_046c2d4a4e8afa1af643ff927ccaeda5"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "properties": {},
+      "runtimeType": "border"
+    },
     {
       "id": "hgss-tapis-sous-lit",
       "name": "Tapis sous le lit",

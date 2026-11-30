@@ -1,6 +1,8 @@
 title: Start
 ---
+<<portrait hgss-habitant-corpulent neutre>>
 Théophile: Alors! Tu veux savoir comment! faire se battre
+<<portrait hgss-habitant-corpulent perplexe>>
 Théophile: tes Pokémon! efficacement?
 -> Oui
     <<outcome yes>>

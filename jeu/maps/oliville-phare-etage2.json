@@ -13262,7 +13262,146 @@
   "movingProps": [],
   "entities": [],
   "connections": [],
-  "warps": [],
+  "warps": [
+    {
+      "id": "hgss-restants-source-222-5",
+      "pos": {
+        "x": 12,
+        "y": 22
+      },
+      "targetMapId": "oliville-phare-exterieur",
+      "targetPos": {
+        "x": 12,
+        "y": 17
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-interieur-222-1",
+      "pos": {
+        "x": 14,
+        "y": 11
+      },
+      "targetMapId": "oliville-phare-etage3",
+      "targetPos": {
+        "x": 15,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "south",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-interieur-222-2",
+      "pos": {
+        "x": 14,
+        "y": 10
+      },
+      "targetMapId": "oliville-phare-etage3",
+      "targetPos": {
+        "x": 15,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "south",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-interieur-222-3",
+      "pos": {
+        "x": 10,
+        "y": 11
+      },
+      "targetMapId": "oliville-phare-etage3",
+      "targetPos": {
+        "x": 9,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "west",
+        "south",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-interieur-222-4",
+      "pos": {
+        "x": 10,
+        "y": 10
+      },
+      "targetMapId": "oliville-phare-etage3",
+      "targetPos": {
+        "x": 9,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "west",
+        "south",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    }
+  ],
   "triggers": [],
   "gameplayZones": [],
   "mapMetadata": {

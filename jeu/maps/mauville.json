@@ -16483,7 +16483,8 @@
         "animationIndex": null,
         "animationLoop": true,
         "animationSpeed": 1.0,
-        "blocksMovement": false
+        "blocksMovement": false,
+        "castsShadows": true
       },
       {
         "id": "mauville-objet-008",
@@ -16498,7 +16499,8 @@
         "animationIndex": null,
         "animationLoop": true,
         "animationSpeed": 1.0,
-        "blocksMovement": false
+        "blocksMovement": false,
+        "castsShadows": true
       },
       {
         "id": "mauville-objet-009",
@@ -45307,7 +45309,7 @@
       "name": "fieldkk01",
       "isVisible": true,
       "opacity": 1.0,
-      "presetId": "hgss-sol-747a38115dad3bcea2ea-terrain-0p003",
+      "presetId": "mauville-chemin-acces-pont-sud",
       "usage": "terrain",
       "materialPalette": [
         "",
@@ -113077,6 +113079,62 @@
       },
       "transition": {
         "type": "fade",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-interieur-73-3",
+      "pos": {
+        "x": 7,
+        "y": 23
+      },
+      "targetMapId": "passage-mauville-route36",
+      "targetPos": {
+        "x": 13,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "south",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-interieur-73-4",
+      "pos": {
+        "x": 7,
+        "y": 24
+      },
+      "targetMapId": "passage-mauville-route36",
+      "targetPos": {
+        "x": 13,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "south",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
         "durationSeconds": 0.2
       }
     }

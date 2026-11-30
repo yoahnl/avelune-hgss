@@ -1,11 +1,18 @@
 title: Start
 ---
+<<portrait hgss-habitant-corpulent serieux>>
 Théophile: Alors! Je vais tout t’apprendre! Dans un combat, il suffit qu’un
+<<portrait hgss-habitant-corpulent serieux>>
 Théophile: Pokémon apparaisse une fois!
+<<portrait hgss-habitant-corpulent serieux>>
 Théophile: dans un combat! pour gagner de l’expérience.
+<<portrait hgss-habitant-corpulent neutre>>
 Théophile: Tu peux te promener avec un Pokémon faible! et changer dès le début du
+<<portrait hgss-habitant-corpulent serieux>>
 Théophile: combat!
+<<portrait hgss-habitant-corpulent neutre>>
 Théophile: Du coup, le Pokémon faible deviendra beaucoup! plus fort.
+<<portrait hgss-habitant-corpulent perplexe>>
 Théophile: Tu veux savoir autre! chose?
 -> Oui
     <<outcome yes>>

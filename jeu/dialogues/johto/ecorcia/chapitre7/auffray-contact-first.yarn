@@ -1,7 +1,10 @@
 title: Start
 ---
+<<portrait hgss-ch7-personnage-347 perplexe>>
 Auffray: Les jeunes ne pêchent plus, ou bien?
+<<portrait hgss-ch7-personnage-347 neutre>>
 Auffray: Je vais t’apprendre à aimer la pêche! Alors, ça te dirait qu’on
+<<portrait hgss-ch7-personnage-347 perplexe>>
 Auffray: échange nos numéros?
 -> Oui
     <<outcome yes>>

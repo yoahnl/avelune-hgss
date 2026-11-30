@@ -11157,7 +11157,64 @@
   "movingProps": [],
   "entities": [],
   "connections": [],
-  "warps": [],
+  "warps": [
+    {
+      "id": "hgss-restants-source-172-0",
+      "pos": {
+        "x": 14,
+        "y": 11
+      },
+      "targetMapId": "rosalia",
+      "targetPos": {
+        "x": 11,
+        "y": 42
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "west",
+        "south",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-restants-source-172-1",
+      "pos": {
+        "x": 5,
+        "y": 11
+      },
+      "targetMapId": "route-38",
+      "targetPos": {
+        "x": 66,
+        "y": 10
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "south",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    }
+  ],
   "triggers": [],
   "gameplayZones": [],
   "mapMetadata": {

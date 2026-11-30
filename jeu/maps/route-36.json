@@ -17444,7 +17444,7 @@
       },
       {
         "id": "route-36-arbre-0",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -17456,11 +17456,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-1",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -17472,11 +17472,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-2",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -17488,11 +17488,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-3",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -17504,11 +17504,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-4",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -17520,11 +17520,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-5",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -17536,11 +17536,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-6",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -17552,11 +17552,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-7",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -17568,11 +17568,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-8",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -17584,11 +17584,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-9",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -17600,11 +17600,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-10",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -17616,11 +17616,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-11",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -17632,11 +17632,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-12",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -17648,11 +17648,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-13",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -17664,11 +17664,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-14",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -17680,11 +17680,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-15",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -17696,11 +17696,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-16",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -17712,11 +17712,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-17",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -17728,11 +17728,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-18",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -17744,11 +17744,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-19",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -17760,11 +17760,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-20",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -17776,11 +17776,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-21",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -17792,11 +17792,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-22",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 25.0,
           "y": 3.0,
@@ -17808,11 +17808,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-23",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -17824,11 +17824,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-24",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -17840,11 +17840,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-25",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -17856,11 +17856,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-26",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -17872,11 +17872,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-27",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -17888,11 +17888,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-28",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -17904,11 +17904,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-29",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -17920,11 +17920,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-30",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -17936,11 +17936,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-31",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -17952,11 +17952,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-32",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -17968,11 +17968,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-33",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 27.0,
           "y": 3.0,
@@ -17984,11 +17984,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-34",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18000,11 +18000,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-35",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18016,11 +18016,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-36",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18032,11 +18032,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-37",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18048,11 +18048,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-38",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18064,11 +18064,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-39",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18080,11 +18080,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-40",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18096,11 +18096,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-41",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18112,11 +18112,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-42",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18128,11 +18128,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-43",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18144,11 +18144,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-44",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18160,11 +18160,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-45",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -18176,11 +18176,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-46",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 29.0,
           "y": 3.0,
@@ -18192,11 +18192,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-47",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -18208,11 +18208,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-48",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -18224,11 +18224,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-49",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -18240,11 +18240,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-50",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -18256,11 +18256,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-51",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -18272,11 +18272,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-52",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -18288,11 +18288,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-53",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -18304,11 +18304,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-54",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -18320,11 +18320,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-55",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -18336,11 +18336,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-56",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -18352,11 +18352,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-57",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 31.0,
           "y": 3.0,
@@ -18368,11 +18368,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-58",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -18384,11 +18384,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-59",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 33.0,
           "y": 1.0,
@@ -18400,11 +18400,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-60",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 33.0,
           "y": 3.0,
@@ -18416,11 +18416,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-61",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 34.0,
           "y": 2.0,
@@ -18432,11 +18432,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-62",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -18448,11 +18448,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-63",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -18464,11 +18464,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-64",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 35.0,
           "y": 3.0,
@@ -18480,11 +18480,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-65",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -18496,11 +18496,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-66",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -18512,11 +18512,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-67",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -18528,11 +18528,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-68",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -18544,11 +18544,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-69",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -18560,11 +18560,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-70",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -18576,11 +18576,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-71",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -18592,11 +18592,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-72",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -18608,11 +18608,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-73",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -18624,11 +18624,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-74",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 1.0,
@@ -18640,11 +18640,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-75",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 37.0,
           "y": 3.0,
@@ -18656,11 +18656,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-76",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 39.0,
           "y": 3.0,
@@ -18672,11 +18672,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-77",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 40.0,
           "y": 2.0,
@@ -18688,11 +18688,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-78",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 40.0,
           "y": 2.0,
@@ -18704,11 +18704,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-79",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 41.0,
           "y": 3.0,
@@ -18720,11 +18720,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-80",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 41.0,
           "y": 3.0,
@@ -18736,11 +18736,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-81",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 41.0,
           "y": 3.0,
@@ -18752,11 +18752,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-82",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 41.0,
           "y": 3.0,
@@ -18768,11 +18768,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-83",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 41.0,
           "y": 3.0,
@@ -18784,11 +18784,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-84",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 41.0,
           "y": 3.0,
@@ -18800,11 +18800,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-85",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 42.0,
           "y": 2.0,
@@ -18816,11 +18816,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-86",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 42.0,
           "y": 2.0,
@@ -18832,11 +18832,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-87",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 43.0,
           "y": 3.0,
@@ -18848,11 +18848,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-88",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 43.0,
           "y": 3.0,
@@ -18864,11 +18864,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-89",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 44.0,
           "y": 2.0,
@@ -18880,11 +18880,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-90",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 44.0,
           "y": 2.0,
@@ -18896,11 +18896,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-91",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 45.0,
           "y": 3.0,
@@ -18912,11 +18912,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-92",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 45.0,
           "y": 3.0,
@@ -18928,11 +18928,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-93",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 45.0,
           "y": 3.0,
@@ -18944,11 +18944,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-94",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 45.0,
           "y": 3.0,
@@ -18960,11 +18960,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-95",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 46.0,
           "y": 2.0,
@@ -18976,11 +18976,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-96",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 46.0,
           "y": 2.0,
@@ -18992,11 +18992,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-97",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 47.0,
           "y": 3.0,
@@ -19008,11 +19008,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-98",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 47.0,
           "y": 3.0,
@@ -19024,11 +19024,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-99",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 47.0,
           "y": 3.0,
@@ -19040,11 +19040,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-100",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 47.0,
           "y": 3.0,
@@ -19056,11 +19056,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-101",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 48.0,
           "y": 2.0,
@@ -19072,11 +19072,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-102",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 48.0,
           "y": 2.0,
@@ -19088,11 +19088,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-103",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 48.0,
           "y": 3.0,
@@ -19104,11 +19104,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-104",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 49.0,
           "y": 3.0,
@@ -19120,11 +19120,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-105",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 49.0,
           "y": 3.0,
@@ -19136,11 +19136,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-106",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 49.0,
           "y": 3.0,
@@ -19152,11 +19152,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-107",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 49.0,
           "y": 3.0,
@@ -19168,11 +19168,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-108",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 49.0,
           "y": 3.0,
@@ -19184,11 +19184,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-109",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 49.0,
           "y": 3.0,
@@ -19200,11 +19200,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-110",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 49.0,
           "y": 3.0,
@@ -19216,11 +19216,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-111",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 50.0,
           "y": 2.0,
@@ -19232,11 +19232,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-112",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 50.0,
           "y": 2.0,
@@ -19248,11 +19248,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-113",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 51.0,
           "y": 2.0,
@@ -19264,11 +19264,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-114",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 51.0,
           "y": 2.0,
@@ -19280,11 +19280,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-115",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 51.0,
           "y": 3.0,
@@ -19296,11 +19296,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-116",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 51.0,
           "y": 3.0,
@@ -19312,11 +19312,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-117",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 51.0,
           "y": 3.0,
@@ -19328,11 +19328,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-118",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 51.0,
           "y": 3.0,
@@ -19344,11 +19344,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-119",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 52.0,
           "y": 2.0,
@@ -19360,11 +19360,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-120",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 52.0,
           "y": 2.0,
@@ -19376,11 +19376,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-121",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 53.0,
           "y": 2.0,
@@ -19392,11 +19392,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-122",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 53.0,
           "y": 2.0,
@@ -19408,11 +19408,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-123",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 53.0,
           "y": 3.0,
@@ -19424,11 +19424,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-124",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 53.0,
           "y": 3.0,
@@ -19440,11 +19440,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-125",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 53.0,
           "y": 3.0,
@@ -19456,11 +19456,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-126",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 53.0,
           "y": 3.0,
@@ -19472,11 +19472,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-127",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 54.0,
           "y": 2.0,
@@ -19488,11 +19488,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-128",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 54.0,
           "y": 2.0,
@@ -19504,11 +19504,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-129",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 54.0,
           "y": 3.0,
@@ -19520,11 +19520,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-130",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 55.0,
           "y": 2.0,
@@ -19536,11 +19536,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-131",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 55.0,
           "y": 2.0,
@@ -19552,11 +19552,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-132",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 55.0,
           "y": 2.0,
@@ -19568,11 +19568,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-133",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 55.0,
           "y": 2.0,
@@ -19584,11 +19584,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-134",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 55.0,
           "y": 3.0,
@@ -19600,11 +19600,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-135",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 55.0,
           "y": 3.0,
@@ -19616,11 +19616,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-136",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 55.0,
           "y": 3.0,
@@ -19632,11 +19632,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-137",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 56.0,
           "y": 3.0,
@@ -19648,11 +19648,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-138",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 57.0,
           "y": 3.0,
@@ -19664,11 +19664,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-139",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 57.0,
           "y": 3.0,
@@ -19680,11 +19680,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-140",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 57.0,
           "y": 3.0,
@@ -19696,11 +19696,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-141",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 57.0,
           "y": 3.0,
@@ -19712,11 +19712,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-142",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 57.0,
           "y": 3.0,
@@ -19728,11 +19728,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-143",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 57.0,
           "y": 3.0,
@@ -19744,11 +19744,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-144",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 58.0,
           "y": 3.0,
@@ -19760,11 +19760,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-145",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 58.0,
           "y": 3.0,
@@ -19776,11 +19776,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-146",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 58.0,
           "y": 3.0,
@@ -19792,11 +19792,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-147",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 59.0,
           "y": 3.0,
@@ -19808,11 +19808,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-148",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 59.0,
           "y": 3.0,
@@ -19824,11 +19824,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-149",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 59.0,
           "y": 3.0,
@@ -19840,11 +19840,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-150",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 59.0,
           "y": 3.0,
@@ -19856,11 +19856,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-151",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 59.0,
           "y": 3.0,
@@ -19872,11 +19872,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-152",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 59.0,
           "y": 3.0,
@@ -19888,11 +19888,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-153",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 59.0,
           "y": 3.0,
@@ -19904,11 +19904,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-154",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 60.0,
           "y": 3.0,
@@ -19920,11 +19920,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-155",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 60.0,
           "y": 3.0,
@@ -19936,11 +19936,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-156",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -19952,11 +19952,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-157",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -19968,11 +19968,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-158",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -19984,11 +19984,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-159",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -20000,11 +20000,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-160",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -20016,11 +20016,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-161",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -20032,11 +20032,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-162",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -20048,11 +20048,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-163",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -20064,11 +20064,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-164",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -20080,11 +20080,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-165",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -20096,11 +20096,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-166",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 61.0,
           "y": 3.0,
@@ -20112,11 +20112,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-167",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 62.0,
           "y": 3.0,
@@ -20128,11 +20128,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-168",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 62.0,
           "y": 3.0,
@@ -20144,11 +20144,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-169",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20160,11 +20160,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-170",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20176,11 +20176,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-171",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20192,11 +20192,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-172",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20208,11 +20208,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-173",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20224,11 +20224,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-174",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20240,11 +20240,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-175",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20256,11 +20256,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-176",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20272,11 +20272,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-177",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20288,11 +20288,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-178",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20304,11 +20304,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-179",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 63.0,
           "y": 3.0,
@@ -20320,11 +20320,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-180",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 64.0,
           "y": 3.0,
@@ -20336,11 +20336,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-181",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 64.0,
           "y": 3.0,
@@ -20352,11 +20352,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-182",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20368,11 +20368,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-183",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20384,11 +20384,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-184",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20400,11 +20400,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-185",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20416,11 +20416,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-186",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20432,11 +20432,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-187",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20448,11 +20448,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-188",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20464,11 +20464,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-189",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20480,11 +20480,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-190",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20496,11 +20496,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-191",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20512,11 +20512,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-192",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 65.0,
           "y": 3.0,
@@ -20528,11 +20528,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-193",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 66.0,
           "y": 3.0,
@@ -20544,11 +20544,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-194",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 66.0,
           "y": 3.0,
@@ -20560,11 +20560,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-195",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 66.0,
           "y": 3.0,
@@ -20576,11 +20576,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-196",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 66.0,
           "y": 3.0,
@@ -20592,11 +20592,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-197",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20608,11 +20608,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-198",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20624,11 +20624,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-199",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20640,11 +20640,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-200",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20656,11 +20656,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-201",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20672,11 +20672,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-202",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20688,11 +20688,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-203",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20704,11 +20704,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-204",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20720,11 +20720,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-205",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20736,11 +20736,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-206",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20752,11 +20752,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-207",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 67.0,
           "y": 3.0,
@@ -20768,11 +20768,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-208",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20784,11 +20784,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-209",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20800,11 +20800,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-210",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20816,11 +20816,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-211",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20832,11 +20832,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-212",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20848,11 +20848,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-213",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20864,11 +20864,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-214",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20880,11 +20880,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-215",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20896,11 +20896,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-216",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20912,11 +20912,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-217",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20928,11 +20928,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-218",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20944,11 +20944,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-219",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20960,11 +20960,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-220",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20976,11 +20976,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-221",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -20992,11 +20992,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-222",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 69.0,
           "y": 3.0,
@@ -21008,11 +21008,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-223",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21024,11 +21024,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-224",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21040,11 +21040,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-225",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21056,11 +21056,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-226",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21072,11 +21072,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-227",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21088,11 +21088,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-228",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21104,11 +21104,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-229",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21120,11 +21120,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-230",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21136,11 +21136,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-231",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21152,11 +21152,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-232",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21168,11 +21168,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-233",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21184,11 +21184,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-234",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21200,11 +21200,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-235",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21216,11 +21216,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-236",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21232,11 +21232,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-237",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 71.0,
           "y": 3.0,
@@ -21248,11 +21248,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-238",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21264,11 +21264,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-239",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21280,11 +21280,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-240",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21296,11 +21296,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-241",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21312,11 +21312,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-242",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21328,11 +21328,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-243",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21344,11 +21344,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-244",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21360,11 +21360,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-245",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21376,11 +21376,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-246",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21392,11 +21392,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-247",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21408,11 +21408,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-248",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21424,11 +21424,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-249",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21440,11 +21440,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-250",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21456,11 +21456,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-251",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21472,11 +21472,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-252",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21488,11 +21488,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-253",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21504,11 +21504,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-254",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21520,11 +21520,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-255",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 73.0,
           "y": 3.0,
@@ -21536,11 +21536,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-256",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21552,11 +21552,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-257",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21568,11 +21568,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-258",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21584,11 +21584,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-259",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21600,11 +21600,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-260",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21616,11 +21616,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-261",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21632,11 +21632,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-262",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21648,11 +21648,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-263",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21664,11 +21664,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-264",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21680,11 +21680,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-265",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21696,11 +21696,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-266",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21712,11 +21712,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-267",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 75.0,
           "y": 3.0,
@@ -21728,11 +21728,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-268",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21744,11 +21744,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-269",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21760,11 +21760,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-270",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21776,11 +21776,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-271",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21792,11 +21792,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-272",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21808,11 +21808,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-273",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21824,11 +21824,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-274",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21840,11 +21840,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-275",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21856,11 +21856,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-276",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21872,11 +21872,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-277",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21888,11 +21888,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-278",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21904,11 +21904,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-279",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21920,11 +21920,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-280",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 77.0,
           "y": 3.0,
@@ -21936,11 +21936,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-281",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -21952,11 +21952,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-282",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -21968,11 +21968,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-283",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -21984,11 +21984,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-284",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -22000,11 +22000,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-285",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -22016,11 +22016,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-286",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -22032,11 +22032,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-287",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -22048,11 +22048,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-288",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -22064,11 +22064,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-289",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -22080,11 +22080,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-290",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -22096,11 +22096,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-291",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -22112,11 +22112,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-292",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -22128,11 +22128,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-293",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 79.0,
           "y": 3.0,
@@ -22144,11 +22144,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-294",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 81.0,
           "y": 3.0,
@@ -22160,11 +22160,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-295",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 81.0,
           "y": 3.0,
@@ -22176,11 +22176,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-296",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 81.0,
           "y": 3.0,
@@ -22192,11 +22192,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-297",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 81.0,
           "y": 3.0,
@@ -22208,11 +22208,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-298",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 81.0,
           "y": 3.0,
@@ -22224,11 +22224,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-299",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 81.0,
           "y": 3.0,
@@ -22240,11 +22240,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-300",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 81.0,
           "y": 3.0,
@@ -22256,11 +22256,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-301",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 81.0,
           "y": 3.0,
@@ -22272,11 +22272,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-302",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 81.0,
           "y": 3.0,
@@ -22288,11 +22288,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-303",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 83.0,
           "y": 3.0,
@@ -22304,11 +22304,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-304",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 83.0,
           "y": 3.0,
@@ -22320,11 +22320,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-305",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 83.0,
           "y": 3.0,
@@ -22336,11 +22336,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-306",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 83.0,
           "y": 3.0,
@@ -22352,11 +22352,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-307",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 83.0,
           "y": 3.0,
@@ -22368,11 +22368,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-308",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 83.0,
           "y": 3.0,
@@ -22384,11 +22384,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-309",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 83.0,
           "y": 3.0,
@@ -22400,11 +22400,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-310",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 83.0,
           "y": 3.0,
@@ -22416,11 +22416,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-311",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 83.0,
           "y": 3.0,
@@ -22432,11 +22432,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-312",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 85.0,
           "y": 3.0,
@@ -22448,11 +22448,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-313",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 85.0,
           "y": 3.0,
@@ -22464,11 +22464,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-314",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 85.0,
           "y": 3.0,
@@ -22480,11 +22480,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-315",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 85.0,
           "y": 3.0,
@@ -22496,11 +22496,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-316",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 85.0,
           "y": 3.0,
@@ -22512,11 +22512,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-317",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 85.0,
           "y": 3.0,
@@ -22528,11 +22528,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-318",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 85.0,
           "y": 3.0,
@@ -22544,11 +22544,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-319",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 85.0,
           "y": 3.0,
@@ -22560,11 +22560,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-320",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 85.0,
           "y": 3.0,
@@ -22576,11 +22576,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-321",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22592,11 +22592,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-322",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22608,11 +22608,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-323",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22624,11 +22624,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-324",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22640,11 +22640,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-325",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22656,11 +22656,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-326",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22672,11 +22672,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-327",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22688,11 +22688,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-328",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22704,11 +22704,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-329",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22720,11 +22720,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-330",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22736,11 +22736,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-331",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 87.0,
           "y": 3.0,
@@ -22752,11 +22752,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-332",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22768,11 +22768,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-333",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22784,11 +22784,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-334",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22800,11 +22800,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-335",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22816,11 +22816,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-336",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22832,11 +22832,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-337",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22848,11 +22848,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-338",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22864,11 +22864,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-339",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22880,11 +22880,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-340",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22896,11 +22896,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-341",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22912,11 +22912,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-342",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22928,11 +22928,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-343",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 89.0,
           "y": 3.0,
@@ -22944,11 +22944,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-344",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -22960,11 +22960,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-345",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -22976,11 +22976,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-346",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -22992,11 +22992,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-347",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -23008,11 +23008,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-348",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -23024,11 +23024,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-349",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -23040,11 +23040,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-350",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -23056,11 +23056,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-351",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -23072,11 +23072,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-352",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -23088,11 +23088,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-353",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -23104,11 +23104,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-354",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -23120,11 +23120,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-355",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 91.0,
           "y": 3.0,
@@ -23136,11 +23136,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-356",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23152,11 +23152,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-357",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23168,11 +23168,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-358",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23184,11 +23184,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-359",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23200,11 +23200,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-360",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23216,11 +23216,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-361",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23232,11 +23232,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-362",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23248,11 +23248,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-363",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23264,11 +23264,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-364",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23280,11 +23280,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-365",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23296,11 +23296,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-366",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23312,11 +23312,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-367",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 93.0,
           "y": 3.0,
@@ -23328,11 +23328,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-368",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23344,11 +23344,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-369",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23360,11 +23360,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-370",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23376,11 +23376,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-371",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23392,11 +23392,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-372",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23408,11 +23408,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-373",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23424,11 +23424,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-374",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23440,11 +23440,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-375",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23456,11 +23456,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-376",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23472,11 +23472,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-377",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23488,11 +23488,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-378",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23504,11 +23504,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-379",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 95.0,
           "y": 3.0,
@@ -23520,11 +23520,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-380",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23536,11 +23536,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-381",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23552,11 +23552,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-382",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23568,11 +23568,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-383",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23584,11 +23584,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-384",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23600,11 +23600,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-385",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23616,11 +23616,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-386",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23632,11 +23632,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-387",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23648,11 +23648,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-388",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23664,11 +23664,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-389",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23680,11 +23680,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-390",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23696,11 +23696,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-391",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 97.0,
           "y": 3.0,
@@ -23712,11 +23712,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-392",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23728,11 +23728,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-393",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23744,11 +23744,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-394",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23760,11 +23760,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-395",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23776,11 +23776,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-396",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23792,11 +23792,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-397",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23808,11 +23808,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-398",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23824,11 +23824,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-399",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23840,11 +23840,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-400",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23856,11 +23856,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-401",
-        "modelId": "hgss-arbre-entier-johto",
+        "modelId": "hgss-lot1-arbre-entier-johto-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23872,11 +23872,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-402",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23888,11 +23888,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-403",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23904,11 +23904,11 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "route-36-arbre-404",
-        "modelId": "hgss-arbre-entier-foret-dense",
+        "modelId": "hgss-lot1-arbre-entier-foret-dense-d9c2dbaeb0be",
         "position": {
           "x": 99.0,
           "y": 3.0,
@@ -23920,7 +23920,7 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
-        "castsShadows": true
+        "castsShadows": false
       },
       {
         "id": "border3d_f0406aec89e0f18e3f80509cd29f042b",
@@ -31474,18 +31474,18 @@
             "materialization": {
               "receipt": {
                 "resolverVersion": 4,
-                "blueprintRevision": 1,
+                "blueprintRevision": 2,
                 "components": {
-                  "blueprint": "sha256:0513a1e5c93ff87e7167c1b007b791e6d2da52542375f0c7d5f11524f73356b8",
+                  "blueprint": "sha256:b9c3b9ece57af38ed560624b41723c7045a6e39cf4f26faf07c27970a184052a",
                   "geometryAndSeed": "sha256:f3136f532bfaf7c723314771dc5500cf56956c6d7dbe57dd2f1462735c7a7a6f",
                   "parameters": "sha256:af5308a1bc370d84cc01510eca8e115b9458d43afed7034a59e067d8f6e8dccf",
                   "overrides": "sha256:529f80aacb3b9a874cc6493b8db739c9a93a7f6a381f04dd07dab60e244aef8e",
                   "keepOutRegions": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
                   "mapContext": "sha256:606e338bf110cd100b2b813d84161e27f199f61bbd068a0d05942b41371fe1fe",
-                  "visualSnapshots": "sha256:a0141556b105e675d988848afb9ed8dcd4a85e7c5fb333f9511711738f4298eb"
+                  "visualSnapshots": "sha256:810f9033aa0a3de3eaf67ea8611bb096e1500169501a2b44faaee2f77f9d223a"
                 },
-                "inputFingerprint": "sha256:cfbd015d93b25d3345248c29a732517b186ced07f90864168b8d008d2bdd64e2",
-                "outputFingerprint": "sha256:124e3ebd2f14a45b973ea7fe0d1a8d131f4b8edc0a55cbc4276259eda6bf6448"
+                "inputFingerprint": "sha256:8a882e4dbc0daaf2017341ae19fcc176773eaa55cf87890520ebf189c24ce566",
+                "outputFingerprint": "sha256:c956d2d9d0b9ee8d87e03523cc63becdfe49670ff0e59249e6f7522976804470"
               },
               "targetsSpatialScene": true,
               "spatialPlacements": [
@@ -91364,7 +91364,7 @@
           {
             "id": "arbres",
             "name": "Arbres entiers de Johto",
-            "presetId": "hgss-ecorcia-arbres-suite3",
+            "presetId": "hgss-lot1-arbres-source-d9c2dbaeb0be537e",
             "mask": {
               "width": 104,
               "height": 40,
@@ -96358,7 +96358,644 @@
   "movingProps": [],
   "entities": [],
   "connections": [],
-  "warps": [],
+  "warps": [
+    {
+      "id": "hgss-lot1-40-0",
+      "pos": {
+        "x": 26,
+        "y": 18
+      },
+      "targetMapId": "passage-parc-naturel-route36",
+      "targetPos": {
+        "x": 13,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north",
+        "east",
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-40-1",
+      "pos": {
+        "x": 26,
+        "y": 17
+      },
+      "targetMapId": "passage-parc-naturel-route36",
+      "targetPos": {
+        "x": 13,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north",
+        "east",
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-39-360",
+      "pos": {
+        "x": 12,
+        "y": 35
+      },
+      "targetMapId": "route-35",
+      "targetPos": {
+        "x": 12,
+        "y": 5
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-39-362",
+      "pos": {
+        "x": 14,
+        "y": 35
+      },
+      "targetMapId": "route-35",
+      "targetPos": {
+        "x": 14,
+        "y": 5
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-39-363",
+      "pos": {
+        "x": 15,
+        "y": 35
+      },
+      "targetMapId": "route-35",
+      "targetPos": {
+        "x": 15,
+        "y": 5
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-39-364",
+      "pos": {
+        "x": 16,
+        "y": 35
+      },
+      "targetMapId": "route-35",
+      "targetPos": {
+        "x": 16,
+        "y": 5
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-39-365",
+      "pos": {
+        "x": 17,
+        "y": 35
+      },
+      "targetMapId": "route-35",
+      "targetPos": {
+        "x": 17,
+        "y": 5
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-39-378",
+      "pos": {
+        "x": 30,
+        "y": 35
+      },
+      "targetMapId": "route-35",
+      "targetPos": {
+        "x": 30,
+        "y": 5
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-39-379",
+      "pos": {
+        "x": 31,
+        "y": 35
+      },
+      "targetMapId": "route-35",
+      "targetPos": {
+        "x": 31,
+        "y": 5
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-388",
+      "pos": {
+        "x": 40,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 8,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-389",
+      "pos": {
+        "x": 41,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 9,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-390",
+      "pos": {
+        "x": 42,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 10,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-391",
+      "pos": {
+        "x": 43,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 11,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-392",
+      "pos": {
+        "x": 44,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 12,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-393",
+      "pos": {
+        "x": 45,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 13,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-395",
+      "pos": {
+        "x": 47,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 15,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-396",
+      "pos": {
+        "x": 48,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 16,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-397",
+      "pos": {
+        "x": 49,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 17,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-398",
+      "pos": {
+        "x": 50,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 18,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-lot1-frontiere-40-41-399",
+      "pos": {
+        "x": 51,
+        "y": 4
+      },
+      "targetMapId": "route-37",
+      "targetPos": {
+        "x": 19,
+        "y": 34
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-interieur-40-2",
+      "pos": {
+        "x": 82,
+        "y": 32
+      },
+      "targetMapId": "passage-route36-ruines-alpha",
+      "targetPos": {
+        "x": 9,
+        "y": 8
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "west",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-interieur-40-3",
+      "pos": {
+        "x": 83,
+        "y": 32
+      },
+      "targetMapId": "passage-route36-ruines-alpha",
+      "targetPos": {
+        "x": 9,
+        "y": 8
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "west",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-interieur-40-4",
+      "pos": {
+        "x": 99,
+        "y": 26
+      },
+      "targetMapId": "passage-mauville-route36",
+      "targetPos": {
+        "x": 6,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "west",
+        "south",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-interieur-40-5",
+      "pos": {
+        "x": 99,
+        "y": 27
+      },
+      "targetMapId": "passage-mauville-route36",
+      "targetPos": {
+        "x": 6,
+        "y": 11
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "west",
+        "south",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    }
+  ],
   "triggers": [],
   "gameplayZones": [],
   "mapMetadata": {
@@ -96370,7 +97007,7 @@
     "weather": "none",
     "isIndoor": false,
     "allowBicycle": true,
-    "allowEscapeRope": true,
+    "allowEscapeRope": false,
     "escapeRopeDungeonId": null,
     "defaultSpawnId": null,
     "tags": []
