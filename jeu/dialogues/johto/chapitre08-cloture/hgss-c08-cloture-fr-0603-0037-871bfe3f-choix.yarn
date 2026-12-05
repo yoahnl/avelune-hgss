@@ -1,0 +1,9 @@
+title: Start
+---
+<<speaker hgss-c08-cloture-m-jeu>>
+<<line_v1 {"text": "Je me disais bien. Tu veux goûter au jeu, toi aussi?", "speaker": "M. Jeu"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

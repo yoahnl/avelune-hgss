@@ -26306,6 +26306,22 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false
+      },
+      {
+        "id": "hgss-c09-objet-7066-modele",
+        "modelId": "hgss-pokeball-objet-complete",
+        "entityId": "hgss-c09-objet-7066",
+        "position": {
+          "x": 45.5,
+          "y": 3.0,
+          "z": 17.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
       }
     ],
     "camera": {
@@ -96356,7 +96372,433 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "entities": [],
+  "rotatingGates": [],
+  "entities": [
+    {
+      "id": "hgss-c09-40-4",
+      "name": "Simularbre",
+      "kind": "npc",
+      "pos": {
+        "x": 67,
+        "y": 26
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Simularbre",
+        "dialogue": null,
+        "facing": "north",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c09-personnage-381",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-40-5",
+      "name": "Fleuriste de la Route 36",
+      "kind": "npc",
+      "pos": {
+        "x": 67,
+        "y": 29
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Fleuriste de la Route 36",
+        "dialogue": null,
+        "facing": "north",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-habitant-maison-griotte",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-40-2",
+      "name": "Freddy",
+      "kind": "npc",
+      "pos": {
+        "x": 32,
+        "y": 24
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Freddy",
+        "dialogue": {
+          "dialogueId": "hgss-c09-fr-0728-0749",
+          "scriptPathRelative": "",
+          "startNode": null
+        },
+        "facing": "east",
+        "visualElementId": "",
+        "trainerId": "hgss-rom-trainer-395",
+        "lineOfSightRange": 3,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": {
+          "dialogueId": "hgss-c09-fr-0728-0751",
+          "scriptPathRelative": "",
+          "startNode": null
+        },
+        "characterId": "hgss-c09-personnage-351",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-40-3",
+      "name": "Aimé",
+      "kind": "npc",
+      "pos": {
+        "x": 53,
+        "y": 28
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Aimé",
+        "dialogue": {
+          "dialogueId": "hgss-c09-fr-0728-0752",
+          "scriptPathRelative": "",
+          "startNode": null
+        },
+        "facing": "west",
+        "visualElementId": "",
+        "trainerId": "hgss-rom-trainer-24",
+        "lineOfSightRange": 6,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": {
+          "dialogueId": "hgss-c09-fr-0728-0754",
+          "scriptPathRelative": "",
+          "startNode": null
+        },
+        "characterId": "hgss-garcon-passage-route-46",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-40-0",
+      "name": "Donneur de la CS06",
+      "kind": "npc",
+      "pos": {
+        "x": 78,
+        "y": 26
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Donneur de la CS06",
+        "dialogue": null,
+        "facing": "west",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-habitant-corpulent",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-lecture-40-0",
+      "name": "Lecture — Route 36",
+      "kind": "custom",
+      "pos": {
+        "x": 29,
+        "y": 15
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-lecture-40-1",
+      "name": "Lecture — Route 36",
+      "kind": "custom",
+      "pos": {
+        "x": 79,
+        "y": 28
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-lecture-40-2",
+      "name": "Lecture — Route 36",
+      "kind": "custom",
+      "pos": {
+        "x": 93,
+        "y": 24
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-lecture-40-3",
+      "name": "Lecture — Route 36",
+      "kind": "custom",
+      "pos": {
+        "x": 46,
+        "y": 3
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-40-1",
+      "name": "Personnage 40:1",
+      "kind": "npc",
+      "pos": {
+        "x": 87,
+        "y": 25
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "",
+        "dialogue": null,
+        "facing": "west",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-habitant-maison-griotte",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-objet-7066",
+      "name": "hyper-potion",
+      "kind": "item",
+      "pos": {
+        "x": 45,
+        "y": 17
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": {
+        "gameItemId": "hyper-potion",
+        "quantity": 1,
+        "pickupMode": "once",
+        "respawnPolicy": "none",
+        "visibility": "visible"
+      },
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c09-objet-8011",
+      "name": "awakening",
+      "kind": "item",
+      "pos": {
+        "x": 43,
+        "y": 23
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": {
+        "gameItemId": "awakening",
+        "quantity": 1,
+        "pickupMode": "once",
+        "respawnPolicy": "none",
+        "visibility": "hidden"
+      },
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    }
+  ],
   "connections": [],
   "warps": [
     {
@@ -96997,12 +97439,1191 @@
     }
   ],
   "triggers": [],
-  "gameplayZones": [],
+  "gameplayZones": [
+    {
+      "id": "hgss-c09-route-36-walk-zone",
+      "name": "Route 36 — walk",
+      "kind": "encounter",
+      "area": {
+        "pos": {
+          "x": 4,
+          "y": 4
+        },
+        "size": {
+          "width": 46,
+          "height": 32
+        }
+      },
+      "cellMask": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 5,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 4,
+          "y": 1
+        },
+        {
+          "x": 5,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 5,
+          "y": 2
+        },
+        {
+          "x": 6,
+          "y": 2
+        },
+        {
+          "x": 7,
+          "y": 2
+        },
+        {
+          "x": 8,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 5,
+          "y": 3
+        },
+        {
+          "x": 6,
+          "y": 3
+        },
+        {
+          "x": 7,
+          "y": 3
+        },
+        {
+          "x": 8,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 4
+        },
+        {
+          "x": 1,
+          "y": 4
+        },
+        {
+          "x": 2,
+          "y": 4
+        },
+        {
+          "x": 3,
+          "y": 4
+        },
+        {
+          "x": 4,
+          "y": 4
+        },
+        {
+          "x": 5,
+          "y": 4
+        },
+        {
+          "x": 6,
+          "y": 4
+        },
+        {
+          "x": 7,
+          "y": 4
+        },
+        {
+          "x": 8,
+          "y": 4
+        },
+        {
+          "x": 0,
+          "y": 5
+        },
+        {
+          "x": 1,
+          "y": 5
+        },
+        {
+          "x": 2,
+          "y": 5
+        },
+        {
+          "x": 3,
+          "y": 5
+        },
+        {
+          "x": 4,
+          "y": 5
+        },
+        {
+          "x": 5,
+          "y": 5
+        },
+        {
+          "x": 6,
+          "y": 5
+        },
+        {
+          "x": 7,
+          "y": 5
+        },
+        {
+          "x": 8,
+          "y": 5
+        },
+        {
+          "x": 9,
+          "y": 5
+        },
+        {
+          "x": 10,
+          "y": 5
+        },
+        {
+          "x": 11,
+          "y": 5
+        },
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 1,
+          "y": 6
+        },
+        {
+          "x": 2,
+          "y": 6
+        },
+        {
+          "x": 3,
+          "y": 6
+        },
+        {
+          "x": 4,
+          "y": 6
+        },
+        {
+          "x": 5,
+          "y": 6
+        },
+        {
+          "x": 6,
+          "y": 6
+        },
+        {
+          "x": 7,
+          "y": 6
+        },
+        {
+          "x": 8,
+          "y": 6
+        },
+        {
+          "x": 9,
+          "y": 6
+        },
+        {
+          "x": 10,
+          "y": 6
+        },
+        {
+          "x": 11,
+          "y": 6
+        },
+        {
+          "x": 0,
+          "y": 7
+        },
+        {
+          "x": 1,
+          "y": 7
+        },
+        {
+          "x": 2,
+          "y": 7
+        },
+        {
+          "x": 3,
+          "y": 7
+        },
+        {
+          "x": 4,
+          "y": 7
+        },
+        {
+          "x": 5,
+          "y": 7
+        },
+        {
+          "x": 6,
+          "y": 7
+        },
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 7
+        },
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 10,
+          "y": 7
+        },
+        {
+          "x": 11,
+          "y": 7
+        },
+        {
+          "x": 0,
+          "y": 8
+        },
+        {
+          "x": 1,
+          "y": 8
+        },
+        {
+          "x": 2,
+          "y": 8
+        },
+        {
+          "x": 3,
+          "y": 8
+        },
+        {
+          "x": 4,
+          "y": 8
+        },
+        {
+          "x": 5,
+          "y": 8
+        },
+        {
+          "x": 6,
+          "y": 8
+        },
+        {
+          "x": 7,
+          "y": 8
+        },
+        {
+          "x": 8,
+          "y": 8
+        },
+        {
+          "x": 9,
+          "y": 8
+        },
+        {
+          "x": 10,
+          "y": 8
+        },
+        {
+          "x": 11,
+          "y": 8
+        },
+        {
+          "x": 3,
+          "y": 9
+        },
+        {
+          "x": 4,
+          "y": 9
+        },
+        {
+          "x": 5,
+          "y": 9
+        },
+        {
+          "x": 6,
+          "y": 9
+        },
+        {
+          "x": 7,
+          "y": 9
+        },
+        {
+          "x": 8,
+          "y": 9
+        },
+        {
+          "x": 9,
+          "y": 9
+        },
+        {
+          "x": 10,
+          "y": 9
+        },
+        {
+          "x": 11,
+          "y": 9
+        },
+        {
+          "x": 3,
+          "y": 10
+        },
+        {
+          "x": 4,
+          "y": 10
+        },
+        {
+          "x": 5,
+          "y": 10
+        },
+        {
+          "x": 6,
+          "y": 10
+        },
+        {
+          "x": 7,
+          "y": 10
+        },
+        {
+          "x": 8,
+          "y": 10
+        },
+        {
+          "x": 9,
+          "y": 10
+        },
+        {
+          "x": 10,
+          "y": 10
+        },
+        {
+          "x": 11,
+          "y": 10
+        },
+        {
+          "x": 3,
+          "y": 11
+        },
+        {
+          "x": 4,
+          "y": 11
+        },
+        {
+          "x": 5,
+          "y": 11
+        },
+        {
+          "x": 6,
+          "y": 11
+        },
+        {
+          "x": 7,
+          "y": 11
+        },
+        {
+          "x": 8,
+          "y": 11
+        },
+        {
+          "x": 9,
+          "y": 11
+        },
+        {
+          "x": 10,
+          "y": 11
+        },
+        {
+          "x": 11,
+          "y": 11
+        },
+        {
+          "x": 3,
+          "y": 16
+        },
+        {
+          "x": 4,
+          "y": 16
+        },
+        {
+          "x": 5,
+          "y": 16
+        },
+        {
+          "x": 6,
+          "y": 16
+        },
+        {
+          "x": 7,
+          "y": 16
+        },
+        {
+          "x": 8,
+          "y": 16
+        },
+        {
+          "x": 9,
+          "y": 16
+        },
+        {
+          "x": 10,
+          "y": 16
+        },
+        {
+          "x": 11,
+          "y": 16
+        },
+        {
+          "x": 3,
+          "y": 17
+        },
+        {
+          "x": 4,
+          "y": 17
+        },
+        {
+          "x": 5,
+          "y": 17
+        },
+        {
+          "x": 6,
+          "y": 17
+        },
+        {
+          "x": 7,
+          "y": 17
+        },
+        {
+          "x": 8,
+          "y": 17
+        },
+        {
+          "x": 9,
+          "y": 17
+        },
+        {
+          "x": 10,
+          "y": 17
+        },
+        {
+          "x": 11,
+          "y": 17
+        },
+        {
+          "x": 3,
+          "y": 18
+        },
+        {
+          "x": 4,
+          "y": 18
+        },
+        {
+          "x": 5,
+          "y": 18
+        },
+        {
+          "x": 6,
+          "y": 18
+        },
+        {
+          "x": 7,
+          "y": 18
+        },
+        {
+          "x": 8,
+          "y": 18
+        },
+        {
+          "x": 9,
+          "y": 18
+        },
+        {
+          "x": 10,
+          "y": 18
+        },
+        {
+          "x": 11,
+          "y": 18
+        },
+        {
+          "x": 0,
+          "y": 19
+        },
+        {
+          "x": 1,
+          "y": 19
+        },
+        {
+          "x": 2,
+          "y": 19
+        },
+        {
+          "x": 3,
+          "y": 19
+        },
+        {
+          "x": 4,
+          "y": 19
+        },
+        {
+          "x": 5,
+          "y": 19
+        },
+        {
+          "x": 6,
+          "y": 19
+        },
+        {
+          "x": 7,
+          "y": 19
+        },
+        {
+          "x": 8,
+          "y": 19
+        },
+        {
+          "x": 9,
+          "y": 19
+        },
+        {
+          "x": 10,
+          "y": 19
+        },
+        {
+          "x": 11,
+          "y": 19
+        },
+        {
+          "x": 0,
+          "y": 20
+        },
+        {
+          "x": 1,
+          "y": 20
+        },
+        {
+          "x": 2,
+          "y": 20
+        },
+        {
+          "x": 3,
+          "y": 20
+        },
+        {
+          "x": 4,
+          "y": 20
+        },
+        {
+          "x": 5,
+          "y": 20
+        },
+        {
+          "x": 6,
+          "y": 20
+        },
+        {
+          "x": 7,
+          "y": 20
+        },
+        {
+          "x": 8,
+          "y": 20
+        },
+        {
+          "x": 9,
+          "y": 20
+        },
+        {
+          "x": 10,
+          "y": 20
+        },
+        {
+          "x": 11,
+          "y": 20
+        },
+        {
+          "x": 0,
+          "y": 21
+        },
+        {
+          "x": 1,
+          "y": 21
+        },
+        {
+          "x": 2,
+          "y": 21
+        },
+        {
+          "x": 3,
+          "y": 21
+        },
+        {
+          "x": 4,
+          "y": 21
+        },
+        {
+          "x": 5,
+          "y": 21
+        },
+        {
+          "x": 6,
+          "y": 21
+        },
+        {
+          "x": 7,
+          "y": 21
+        },
+        {
+          "x": 8,
+          "y": 21
+        },
+        {
+          "x": 9,
+          "y": 21
+        },
+        {
+          "x": 10,
+          "y": 21
+        },
+        {
+          "x": 11,
+          "y": 21
+        },
+        {
+          "x": 0,
+          "y": 22
+        },
+        {
+          "x": 1,
+          "y": 22
+        },
+        {
+          "x": 2,
+          "y": 22
+        },
+        {
+          "x": 3,
+          "y": 22
+        },
+        {
+          "x": 4,
+          "y": 22
+        },
+        {
+          "x": 5,
+          "y": 22
+        },
+        {
+          "x": 6,
+          "y": 22
+        },
+        {
+          "x": 7,
+          "y": 22
+        },
+        {
+          "x": 8,
+          "y": 22
+        },
+        {
+          "x": 9,
+          "y": 22
+        },
+        {
+          "x": 10,
+          "y": 22
+        },
+        {
+          "x": 11,
+          "y": 22
+        },
+        {
+          "x": 0,
+          "y": 23
+        },
+        {
+          "x": 1,
+          "y": 23
+        },
+        {
+          "x": 2,
+          "y": 23
+        },
+        {
+          "x": 3,
+          "y": 23
+        },
+        {
+          "x": 4,
+          "y": 23
+        },
+        {
+          "x": 5,
+          "y": 23
+        },
+        {
+          "x": 6,
+          "y": 23
+        },
+        {
+          "x": 7,
+          "y": 23
+        },
+        {
+          "x": 8,
+          "y": 23
+        },
+        {
+          "x": 0,
+          "y": 24
+        },
+        {
+          "x": 1,
+          "y": 24
+        },
+        {
+          "x": 2,
+          "y": 24
+        },
+        {
+          "x": 3,
+          "y": 24
+        },
+        {
+          "x": 4,
+          "y": 24
+        },
+        {
+          "x": 5,
+          "y": 24
+        },
+        {
+          "x": 6,
+          "y": 24
+        },
+        {
+          "x": 7,
+          "y": 24
+        },
+        {
+          "x": 8,
+          "y": 24
+        },
+        {
+          "x": 0,
+          "y": 25
+        },
+        {
+          "x": 1,
+          "y": 25
+        },
+        {
+          "x": 2,
+          "y": 25
+        },
+        {
+          "x": 3,
+          "y": 25
+        },
+        {
+          "x": 4,
+          "y": 25
+        },
+        {
+          "x": 5,
+          "y": 25
+        },
+        {
+          "x": 6,
+          "y": 25
+        },
+        {
+          "x": 7,
+          "y": 25
+        },
+        {
+          "x": 8,
+          "y": 25
+        },
+        {
+          "x": 0,
+          "y": 26
+        },
+        {
+          "x": 1,
+          "y": 26
+        },
+        {
+          "x": 2,
+          "y": 26
+        },
+        {
+          "x": 3,
+          "y": 26
+        },
+        {
+          "x": 4,
+          "y": 26
+        },
+        {
+          "x": 5,
+          "y": 26
+        },
+        {
+          "x": 0,
+          "y": 27
+        },
+        {
+          "x": 1,
+          "y": 27
+        },
+        {
+          "x": 2,
+          "y": 27
+        },
+        {
+          "x": 3,
+          "y": 27
+        },
+        {
+          "x": 4,
+          "y": 27
+        },
+        {
+          "x": 5,
+          "y": 27
+        },
+        {
+          "x": 0,
+          "y": 28
+        },
+        {
+          "x": 1,
+          "y": 28
+        },
+        {
+          "x": 2,
+          "y": 28
+        },
+        {
+          "x": 3,
+          "y": 28
+        },
+        {
+          "x": 4,
+          "y": 28
+        },
+        {
+          "x": 5,
+          "y": 28
+        },
+        {
+          "x": 0,
+          "y": 29
+        },
+        {
+          "x": 1,
+          "y": 29
+        },
+        {
+          "x": 2,
+          "y": 29
+        },
+        {
+          "x": 0,
+          "y": 30
+        },
+        {
+          "x": 1,
+          "y": 30
+        },
+        {
+          "x": 2,
+          "y": 30
+        },
+        {
+          "x": 0,
+          "y": 31
+        },
+        {
+          "x": 1,
+          "y": 31
+        },
+        {
+          "x": 2,
+          "y": 31
+        },
+        {
+          "x": 35,
+          "y": 20
+        },
+        {
+          "x": 36,
+          "y": 20
+        },
+        {
+          "x": 37,
+          "y": 20
+        },
+        {
+          "x": 38,
+          "y": 20
+        },
+        {
+          "x": 39,
+          "y": 20
+        },
+        {
+          "x": 40,
+          "y": 20
+        },
+        {
+          "x": 41,
+          "y": 20
+        },
+        {
+          "x": 42,
+          "y": 20
+        },
+        {
+          "x": 43,
+          "y": 20
+        },
+        {
+          "x": 44,
+          "y": 20
+        },
+        {
+          "x": 45,
+          "y": 20
+        },
+        {
+          "x": 35,
+          "y": 21
+        },
+        {
+          "x": 36,
+          "y": 21
+        },
+        {
+          "x": 37,
+          "y": 21
+        },
+        {
+          "x": 38,
+          "y": 21
+        },
+        {
+          "x": 39,
+          "y": 21
+        },
+        {
+          "x": 40,
+          "y": 21
+        },
+        {
+          "x": 41,
+          "y": 21
+        },
+        {
+          "x": 42,
+          "y": 21
+        },
+        {
+          "x": 43,
+          "y": 21
+        },
+        {
+          "x": 44,
+          "y": 21
+        },
+        {
+          "x": 45,
+          "y": 21
+        },
+        {
+          "x": 35,
+          "y": 22
+        },
+        {
+          "x": 36,
+          "y": 22
+        },
+        {
+          "x": 37,
+          "y": 22
+        },
+        {
+          "x": 38,
+          "y": 22
+        },
+        {
+          "x": 39,
+          "y": 22
+        },
+        {
+          "x": 40,
+          "y": 22
+        },
+        {
+          "x": 41,
+          "y": 22
+        },
+        {
+          "x": 42,
+          "y": 22
+        },
+        {
+          "x": 43,
+          "y": 22
+        },
+        {
+          "x": 44,
+          "y": 22
+        },
+        {
+          "x": 45,
+          "y": 22
+        },
+        {
+          "x": 35,
+          "y": 23
+        },
+        {
+          "x": 36,
+          "y": 23
+        },
+        {
+          "x": 37,
+          "y": 23
+        },
+        {
+          "x": 38,
+          "y": 23
+        },
+        {
+          "x": 39,
+          "y": 23
+        },
+        {
+          "x": 40,
+          "y": 23
+        },
+        {
+          "x": 41,
+          "y": 23
+        },
+        {
+          "x": 42,
+          "y": 23
+        },
+        {
+          "x": 43,
+          "y": 23
+        },
+        {
+          "x": 44,
+          "y": 23
+        },
+        {
+          "x": 45,
+          "y": 23
+        }
+      ],
+      "priority": 0,
+      "encounter": {
+        "encounterTableId": "hgss-c09-route-36-walk",
+        "encounterKind": "walk",
+        "battleBackgroundRelativePath": null,
+        "battleMusicPath": null,
+        "encounterMusicPath": null,
+        "battleTransitionIds": []
+      },
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    }
+  ],
   "mapMetadata": {
     "displayName": "",
     "mapType": "route",
-    "musicPath": null,
-    "musicVolume": null,
+    "musicPath": "assets/audio/johto/routes-nord/routes-nord-bidoofremix-orchestrale.wav",
+    "musicVolume": 0.8,
     "battleMusicPath": null,
     "weather": "none",
     "isIndoor": false,

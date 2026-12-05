@@ -2,6 +2,34 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "asset-c08-audio-seq_me_pokegear_regist",
+      "logicalPath": "assets/audio/johto/chapitre08/c08-audio-seq_me_pokegear_regist.wav",
+      "artifact": {
+        "digest": "sha256:cee7149496dbc604f46cc4c245b1387ed131397f00be869662464e6306f22d1c",
+        "handle": "artifact://sha256/cee7149496dbc604f46cc4c245b1387ed131397f00be869662464e6306f22d1c",
+        "mediaType": "audio/wav",
+        "byteLength": 422028
+      },
+      "usages": [
+        "dialogueAudio"
+      ],
+      "tags": []
+    },
+    {
+      "id": "asset-c08-audio-seq_se_dp_kaidan2",
+      "logicalPath": "assets/audio/johto/chapitre08/c08-audio-seq_se_dp_kaidan2.wav",
+      "artifact": {
+        "digest": "sha256:049b6fca72fa73617cace640c2b81855bd6b661f4f4445306a308194466f6392",
+        "handle": "artifact://sha256/049b6fca72fa73617cace640c2b81855bd6b661f4f4445306a308194466f6392",
+        "mediaType": "audio/wav",
+        "byteLength": 236300
+      },
+      "usages": [
+        "dialogueAudio"
+      ],
+      "tags": []
+    },
+    {
       "id": "asset-hgss-albert",
       "logicalPath": "assets/personnages/johto/communs/hgss-albert/atlas.png",
       "artifact": {
@@ -439,6 +467,392 @@
       "usages": [],
       "tags": [
         "presentation"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-cloture-cri-butterfree",
+      "logicalPath": "assets/audio/johto/chapitre8/effets/cri-butterfree.wav",
+      "artifact": {
+        "digest": "sha256:b71672d1daab4ba810db414474bcc37331bc9814d8b8517ed1fb17c2437ebb7d",
+        "handle": "artifact://sha256/b71672d1daab4ba810db414474bcc37331bc9814d8b8517ed1fb17c2437ebb7d",
+        "mediaType": "audio/wav",
+        "byteLength": 43004
+      },
+      "usages": [
+        "dialogueAudio"
+      ],
+      "tags": []
+    },
+    {
+      "id": "asset-hgss-c08-cloture-cri-jigglypuff",
+      "logicalPath": "assets/audio/johto/chapitre8/effets/cri-jigglypuff.wav",
+      "artifact": {
+        "digest": "sha256:309e37020b58eebc430a50b76de9617aaef6059cb1713bb45e4b8f73fcd63804",
+        "handle": "artifact://sha256/309e37020b58eebc430a50b76de9617aaef6059cb1713bb45e4b8f73fcd63804",
+        "mediaType": "audio/wav",
+        "byteLength": 23672
+      },
+      "usages": [
+        "dialogueAudio"
+      ],
+      "tags": []
+    },
+    {
+      "id": "asset-hgss-c08-cloture-cri-machoke",
+      "logicalPath": "assets/audio/johto/chapitre8/effets/cri-machoke.wav",
+      "artifact": {
+        "digest": "sha256:4c4c29d89719589b532ea25c8583259a1a662aea38a2f38306f6bc8d30e21ec2",
+        "handle": "artifact://sha256/4c4c29d89719589b532ea25c8583259a1a662aea38a2f38306f6bc8d30e21ec2",
+        "mediaType": "audio/wav",
+        "byteLength": 58040
+      },
+      "usages": [
+        "dialogueAudio"
+      ],
+      "tags": []
+    },
+    {
+      "id": "asset-hgss-c08-cloture-m-jeu",
+      "logicalPath": "assets/personnages/johto/chapitre08-cloture/m-jeu/atlas.png",
+      "artifact": {
+        "digest": "sha256:d4ad40631fceaf490726ada06d68cb37c218ff1e06fdf300e069b5db31bea36a",
+        "handle": "artifact://sha256/d4ad40631fceaf490726ada06d68cb37c218ff1e06fdf300e069b5db31bea36a",
+        "mediaType": "image/png",
+        "byteLength": 4504
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "HGSS",
+        "M. Jeu",
+        "ROM"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-cloture-rondoudou",
+      "logicalPath": "assets/personnages/johto/chapitre08-cloture/rondoudou/atlas.png",
+      "artifact": {
+        "digest": "sha256:d871301f721905190dd713725be93637d1d98c917bd77213d1c1ca1086e37946",
+        "handle": "artifact://sha256/d871301f721905190dd713725be93637d1d98c917bd77213d1c1ca1086e37946",
+        "mediaType": "image/png",
+        "byteLength": 2319
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "HGSS",
+        "ROM",
+        "Rondoudou"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-cry-butterfree",
+      "logicalPath": "assets/audio/johto/chapitre08/hgss-c08-cry-butterfree.wav",
+      "artifact": {
+        "digest": "sha256:b71672d1daab4ba810db414474bcc37331bc9814d8b8517ed1fb17c2437ebb7d",
+        "handle": "artifact://sha256/b71672d1daab4ba810db414474bcc37331bc9814d8b8517ed1fb17c2437ebb7d",
+        "mediaType": "audio/wav",
+        "byteLength": 43004
+      },
+      "usages": [
+        "dialogueAudio"
+      ],
+      "tags": []
+    },
+    {
+      "id": "asset-hgss-c08-cry-farfetchd",
+      "logicalPath": "assets/audio/johto/chapitre08/hgss-c08-cry-farfetchd.wav",
+      "artifact": {
+        "digest": "sha256:965280537d576a2114b9cd31a4bf9a0f7a3b87810f0614039d2f6b1faa9172b7",
+        "handle": "artifact://sha256/965280537d576a2114b9cd31a4bf9a0f7a3b87810f0614039d2f6b1faa9172b7",
+        "mediaType": "audio/wav",
+        "byteLength": 14780
+      },
+      "usages": [
+        "dialogueAudio"
+      ],
+      "tags": []
+    },
+    {
+      "id": "asset-hgss-c08-personnage-1014",
+      "logicalPath": "assets/personnages/johto/chapitre08/hgss-c08-personnage-1014/atlas.png",
+      "artifact": {
+        "digest": "sha256:a925eafa6b4bd5e0cd121563ce63aeb35030a04fc51e38099b247da52bb83330",
+        "handle": "artifact://sha256/a925eafa6b4bd5e0cd121563ce63aeb35030a04fc51e38099b247da52bb83330",
+        "mediaType": "image/png",
+        "byteLength": 3376
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre8",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-personnage-1046",
+      "logicalPath": "assets/personnages/johto/chapitre08/hgss-c08-personnage-1046/atlas.png",
+      "artifact": {
+        "digest": "sha256:99b33ae45bf618031f587e5d25ab0acd8fe3fbac852bfb9ee265711db4dbbc7f",
+        "handle": "artifact://sha256/99b33ae45bf618031f587e5d25ab0acd8fe3fbac852bfb9ee265711db4dbbc7f",
+        "mediaType": "image/png",
+        "byteLength": 2546
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre8",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-personnage-235",
+      "logicalPath": "assets/personnages/johto/chapitre08/hgss-c08-personnage-235/atlas.png",
+      "artifact": {
+        "digest": "sha256:887d6001fa2819030469e4112c64e68de0aa0feaf0a2a5180dc053a0599234b8",
+        "handle": "artifact://sha256/887d6001fa2819030469e4112c64e68de0aa0feaf0a2a5180dc053a0599234b8",
+        "mediaType": "image/png",
+        "byteLength": 4702
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre8",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-personnage-320",
+      "logicalPath": "assets/personnages/johto/chapitre08/hgss-c08-personnage-320/atlas.png",
+      "artifact": {
+        "digest": "sha256:19f8376a2d167f6eda1cd4a8608a233263f39b61ebe0be90118689d7d1838304",
+        "handle": "artifact://sha256/19f8376a2d167f6eda1cd4a8608a233263f39b61ebe0be90118689d7d1838304",
+        "mediaType": "image/png",
+        "byteLength": 5454
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre8",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-personnage-326",
+      "logicalPath": "assets/personnages/johto/chapitre08/hgss-c08-personnage-326/atlas.png",
+      "artifact": {
+        "digest": "sha256:ab4a9e6afd1f8ddfd5d39d1043635e8ef10189c92a88d65ec475a2822b854361",
+        "handle": "artifact://sha256/ab4a9e6afd1f8ddfd5d39d1043635e8ef10189c92a88d65ec475a2822b854361",
+        "mediaType": "image/png",
+        "byteLength": 5120
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre8",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-personnage-338",
+      "logicalPath": "assets/personnages/johto/chapitre08/hgss-c08-personnage-338/atlas.png",
+      "artifact": {
+        "digest": "sha256:981dda9093deb6eff3b9de873d8c807bd6de8610cb2d1281803a44687c22e0ad",
+        "handle": "artifact://sha256/981dda9093deb6eff3b9de873d8c807bd6de8610cb2d1281803a44687c22e0ad",
+        "mediaType": "image/png",
+        "byteLength": 4823
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre8",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-personnage-354",
+      "logicalPath": "assets/personnages/johto/chapitre08/hgss-c08-personnage-354/atlas.png",
+      "artifact": {
+        "digest": "sha256:2a917031a73e58939bda4d5f6b42007947f9e35928debbbbac0ddae791ce6084",
+        "handle": "artifact://sha256/2a917031a73e58939bda4d5f6b42007947f9e35928debbbbac0ddae791ce6084",
+        "mediaType": "image/png",
+        "byteLength": 4934
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre8",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-personnage-427",
+      "logicalPath": "assets/personnages/johto/chapitre08/hgss-c08-personnage-427/atlas.png",
+      "artifact": {
+        "digest": "sha256:fc10631a990e0a1d5b47ba2a293ebdd279d5cf57314b82aa607e986d0cfa3b2f",
+        "handle": "artifact://sha256/fc10631a990e0a1d5b47ba2a293ebdd279d5cf57314b82aa607e986d0cfa3b2f",
+        "mediaType": "image/png",
+        "byteLength": 4485
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre8",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-personnage-994",
+      "logicalPath": "assets/personnages/johto/chapitre08/hgss-c08-personnage-994/atlas.png",
+      "artifact": {
+        "digest": "sha256:221aa1e28f1ad8e680df83f219ca858c26c213946dd58caabf4f9aa9b59032d4",
+        "handle": "artifact://sha256/221aa1e28f1ad8e680df83f219ca858c26c213946dd58caabf4f9aa9b59032d4",
+        "mediaType": "image/png",
+        "byteLength": 4032
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre8",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c08-sfx-select",
+      "logicalPath": "assets/audio/johto/chapitre08/hgss-c08-sfx-select.wav",
+      "artifact": {
+        "digest": "sha256:427a61c30b5b6134b8a1e8d5fc8eebe0e05a4dd585d28bc7a3b50ea97bcb60d6",
+        "handle": "artifact://sha256/427a61c30b5b6134b8a1e8d5fc8eebe0e05a4dd585d28bc7a3b50ea97bcb60d6",
+        "mediaType": "audio/wav",
+        "byteLength": 103148
+      },
+      "usages": [
+        "dialogueAudio"
+      ],
+      "tags": []
+    },
+    {
+      "id": "asset-hgss-c09-cri-persian",
+      "logicalPath": "assets/audio/johto/chapitre09/effets/cri-persian.wav",
+      "artifact": {
+        "digest": "sha256:cfdc5de47001e93dc8e6f25de8b99758d0bfde4cdc66e0b22fb8759f01aebe7b",
+        "handle": "artifact://sha256/cfdc5de47001e93dc8e6f25de8b99758d0bfde4cdc66e0b22fb8759f01aebe7b",
+        "mediaType": "audio/wav",
+        "byteLength": 79518
+      },
+      "usages": [
+        "dialogueAudio"
+      ],
+      "tags": []
+    },
+    {
+      "id": "asset-hgss-c09-personnage-1009",
+      "logicalPath": "assets/personnages/johto/chapitre09/hgss-c09-personnage-1009/atlas.png",
+      "artifact": {
+        "digest": "sha256:0fd3eaca76a08be93fdaa43fa9324fb9d89548d1f9c32f46c0005510c2c1290d",
+        "handle": "artifact://sha256/0fd3eaca76a08be93fdaa43fa9324fb9d89548d1f9c32f46c0005510c2c1290d",
+        "mediaType": "image/png",
+        "byteLength": 3467
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre9",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c09-personnage-351",
+      "logicalPath": "assets/personnages/johto/chapitre09/hgss-c09-personnage-351/atlas.png",
+      "artifact": {
+        "digest": "sha256:8149daf07afb7b7795abd299a8e4ae3f10fd7930ff83b84b02f7abf0e258286b",
+        "handle": "artifact://sha256/8149daf07afb7b7795abd299a8e4ae3f10fd7930ff83b84b02f7abf0e258286b",
+        "mediaType": "image/png",
+        "byteLength": 4335
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre9",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c09-personnage-378",
+      "logicalPath": "assets/personnages/johto/chapitre09/hgss-c09-personnage-378/atlas.png",
+      "artifact": {
+        "digest": "sha256:92133b28f02db35179e3b064f964363bccc7c1ed9e9685304a4b8c6bae494413",
+        "handle": "artifact://sha256/92133b28f02db35179e3b064f964363bccc7c1ed9e9685304a4b8c6bae494413",
+        "mediaType": "image/png",
+        "byteLength": 5273
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre9",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c09-personnage-381",
+      "logicalPath": "assets/personnages/johto/chapitre09/hgss-c09-personnage-381/atlas.png",
+      "artifact": {
+        "digest": "sha256:55681127afcc9532cbac60caebdc8254e06d9ef39f90a8645e79592753e76aeb",
+        "handle": "artifact://sha256/55681127afcc9532cbac60caebdc8254e06d9ef39f90a8645e79592753e76aeb",
+        "mediaType": "image/png",
+        "byteLength": 3235
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre9",
+        "hgss",
+        "rom-exact"
+      ]
+    },
+    {
+      "id": "asset-hgss-c09-personnage-40",
+      "logicalPath": "assets/personnages/johto/chapitre09/hgss-c09-personnage-40/atlas.png",
+      "artifact": {
+        "digest": "sha256:95a226ad5c2d10caaee5e9ce452897193d48d6455a7c14646add5c4c86bf7eaf",
+        "handle": "artifact://sha256/95a226ad5c2d10caaee5e9ce452897193d48d6455a7c14646add5c4c86bf7eaf",
+        "mediaType": "image/png",
+        "byteLength": 4409
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "chapitre9",
+        "hgss",
+        "rom-exact"
       ]
     },
     {
@@ -63678,6 +64092,108 @@
       ]
     },
     {
+      "id": "hgss-c08-music-arene",
+      "logicalPath": "assets/audio/johto/chapitre8/arene-orchestrale.wav",
+      "artifact": {
+        "digest": "sha256:5ae1285d9ddeec9870793190a985b8270c34733c509fd1c4451aedac3e412d79",
+        "handle": "artifact://sha256/5ae1285d9ddeec9870793190a985b8270c34733c509fd1c4451aedac3e412d79",
+        "mediaType": "audio/wav",
+        "byteLength": 11168018
+      },
+      "usages": [
+        "mapMusic"
+      ],
+      "tags": [
+        "Braxton Burks",
+        "Chapitre 8",
+        "HGSS",
+        "Orchestral",
+        "https://braxtonburks.bandcamp.com/track/johto-pok-mon-gym"
+      ]
+    },
+    {
+      "id": "hgss-c08-music-bois-aux-chenes",
+      "logicalPath": "assets/audio/johto/chapitre8/bois-aux-chenes-orchestrale.wav",
+      "artifact": {
+        "digest": "sha256:e0f1974035a9276144e47bb99dea3b44ab0d8179addbaac18f017cde63dd1ce8",
+        "handle": "artifact://sha256/e0f1974035a9276144e47bb99dea3b44ab0d8179addbaac18f017cde63dd1ce8",
+        "mediaType": "audio/wav",
+        "byteLength": 32296974
+      },
+      "usages": [
+        "mapMusic"
+      ],
+      "tags": [
+        "Chapitre 8",
+        "HGSS",
+        "Orchestral",
+        "Wurtzel",
+        "https://www.youtube.com/watch?v=GBJPIir2xRw"
+      ]
+    },
+    {
+      "id": "hgss-c08-music-doublonville",
+      "logicalPath": "assets/audio/johto/chapitre8/doublonville-orchestrale.wav",
+      "artifact": {
+        "digest": "sha256:73f853b8905348dbc91424973d059f24b5c713edb250d66dc01b046a86873581",
+        "handle": "artifact://sha256/73f853b8905348dbc91424973d059f24b5c713edb250d66dc01b046a86873581",
+        "mediaType": "audio/wav",
+        "byteLength": 21822766
+      },
+      "usages": [
+        "mapMusic"
+      ],
+      "tags": [
+        "Braxton Burks",
+        "Chapitre 8",
+        "HGSS",
+        "Orchestral",
+        "https://braxtonburks.bandcamp.com/track/goldenrod-city"
+      ]
+    },
+    {
+      "id": "hgss-c08-music-doublonville-noble-demon",
+      "logicalPath": "assets/audio/johto/chapitre8/doublonville-noble-demon-orchestrale.wav",
+      "artifact": {
+        "digest": "sha256:b64575efe85f7db4f3a3b9ed02599a36d03dc09126c6fff65993034aee472ac1",
+        "handle": "artifact://sha256/b64575efe85f7db4f3a3b9ed02599a36d03dc09126c6fff65993034aee472ac1",
+        "mediaType": "audio/wav",
+        "byteLength": 16361770
+      },
+      "usages": [
+        "mapMusic"
+      ],
+      "tags": [
+        "Chapitre 8",
+        "Evelyn Lark",
+        "HGSS",
+        "Loop accepted by Yoahn",
+        "Orchestral",
+        "The Noble Demon",
+        "https://www.youtube.com/watch?v=cSB_6fYvhhQ"
+      ]
+    },
+    {
+      "id": "hgss-c08-music-route-34",
+      "logicalPath": "assets/audio/johto/chapitre8/route-34-orchestrale.wav",
+      "artifact": {
+        "digest": "sha256:3b600bfe30b07fc94e07b5e2b8b58ad9250575045d01dcdedb2072e911d3d7c5",
+        "handle": "artifact://sha256/3b600bfe30b07fc94e07b5e2b8b58ad9250575045d01dcdedb2072e911d3d7c5",
+        "mediaType": "audio/wav",
+        "byteLength": 28141686
+      },
+      "usages": [
+        "mapMusic"
+      ],
+      "tags": [
+        "Chapitre 8",
+        "HGSS",
+        "Orchestral",
+        "Pokestir",
+        "https://pokestir.bandcamp.com/track/route-34-from-pok-mon-heartgold-soulsilver-arr-for-orchestra-by-pokestir"
+      ]
+    },
+    {
       "id": "hgss-combat-combat-dresseur-audio",
       "logicalPath": "assets/audio/johto/combats/combat-dresseur.wav",
       "artifact": {
@@ -63746,6 +64262,93 @@
         "cinematicMusic"
       ],
       "tags": []
+    },
+    {
+      "id": "hgss-credits-0-1-31",
+      "logicalPath": "assets/credits/hgss-0.1.31.txt",
+      "artifact": {
+        "digest": "sha256:492c6964f010abca0bc3862a7ee0700fdeffd874a59eda0190cdb8d2130afb4a",
+        "handle": "artifact://sha256/492c6964f010abca0bc3862a7ee0700fdeffd874a59eda0190cdb8d2130afb4a",
+        "mediaType": "text/plain",
+        "byteLength": 4127
+      },
+      "usages": [
+        "credits"
+      ],
+      "tags": [
+        "Crédits",
+        "HGSS",
+        "Musiques"
+      ]
+    },
+    {
+      "id": "hgss-map-johto-kanto",
+      "logicalPath": "assets/cartographie/hgss-johto-kanto.png",
+      "artifact": {
+        "digest": "sha256:7783946ff2b04c9851f53612d271c51f5486f04d8dfdf174b5d3ef984b7cfeda",
+        "handle": "artifact://sha256/7783946ff2b04c9851f53612d271c51f5486f04d8dfdf174b5d3ef984b7cfeda",
+        "mediaType": "image/png",
+        "byteLength": 13465
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "hgss-music-parc-naturel-noble-demon",
+      "logicalPath": "assets/audio/johto/parc-naturel/parc-naturel-noble-demon-orchestrale.wav",
+      "artifact": {
+        "digest": "sha256:39ffd2d825b851c20d6149da56769ad184c84590ce9ce5745aa02759b3150803",
+        "handle": "artifact://sha256/39ffd2d825b851c20d6149da56769ad184c84590ce9ce5745aa02759b3150803",
+        "mediaType": "audio/wav",
+        "byteLength": 20889746
+      },
+      "usages": [
+        "mapMusic"
+      ],
+      "tags": [
+        "HGSS",
+        "Orchestral",
+        "The Noble Demon",
+        "https://www.youtube.com/watch?v=319ypBT9rgI"
+      ]
+    },
+    {
+      "id": "hgss-music-routes-nord-bidoofremix",
+      "logicalPath": "assets/audio/johto/routes-nord/routes-nord-bidoofremix-orchestrale.wav",
+      "artifact": {
+        "digest": "sha256:af7bc6712f2f37cdcb1a9739403f552153d254410a9f12eb611bd5a6a085fa05",
+        "handle": "artifact://sha256/af7bc6712f2f37cdcb1a9739403f552153d254410a9f12eb611bd5a6a085fa05",
+        "mediaType": "audio/wav",
+        "byteLength": 19474426
+      },
+      "usages": [
+        "mapMusic"
+      ],
+      "tags": [
+        "Bidoofremix",
+        "HGSS",
+        "Orchestral",
+        "https://www.youtube.com/watch?v=Gxtx0_itAN4"
+      ]
+    },
+    {
+      "id": "hgss-musique-casino-zame-remaster",
+      "logicalPath": "assets/audio/johto/chapitre8/casino-zame-remaster.wav",
+      "artifact": {
+        "digest": "sha256:4b9382685098ac78d1c96091071fe7452fcf449c0fd0c7dea564cc120ca8a82e",
+        "handle": "artifact://sha256/4b9382685098ac78d1c96091071fe7452fcf449c0fd0c7dea564cc120ca8a82e",
+        "mediaType": "audio/wav",
+        "byteLength": 32669686
+      },
+      "usages": [
+        "mapMusic"
+      ],
+      "tags": [
+        "HGSS",
+        "Remaster",
+        "Zame",
+        "https://www.youtube.com/watch?v=31rIZlAmazg"
+      ]
     },
     {
       "id": "hgss-musique-ruines-alpha-exploration",
@@ -90391,6 +90994,78 @@
         "handle": "artifact://sha256/539bfec39de65a921d489f35db2f6e91d615b3525d30abc2b10c6d961f2d9a17",
         "mediaType": "model/gltf-binary",
         "byteLength": 13200
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_hgss-c08-anime-fanion-doublonville",
+      "logicalPath": "assets/models3d/hgss-c08-anime-fanion-doublonville.glb",
+      "artifact": {
+        "digest": "sha256:b2512943841f605cf3480959eb5bf1181ab0065021e850155527c245ac064d96",
+        "handle": "artifact://sha256/b2512943841f605cf3480959eb5bf1181ab0065021e850155527c245ac064d96",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 16480
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_hgss-c08-anime-fontaine-doublonville",
+      "logicalPath": "assets/models3d/hgss-c08-anime-fontaine-doublonville.glb",
+      "artifact": {
+        "digest": "sha256:22f27ccccdfc1961fcea9c21a3f92df02ef46ba68743922a49bf4cceb5c01736",
+        "handle": "artifact://sha256/22f27ccccdfc1961fcea9c21a3f92df02ef46ba68743922a49bf4cceb5c01736",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 67448
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_hgss-c08-anime-fontaine-parc",
+      "logicalPath": "assets/models3d/hgss-c08-anime-fontaine-parc.glb",
+      "artifact": {
+        "digest": "sha256:b56d797b40a3a6a6fac7e242c6ee50ead7b94fbd54fc07d191c71b0ca4279feb",
+        "handle": "artifact://sha256/b56d797b40a3a6a6fac7e242c6ee50ead7b94fbd54fc07d191c71b0ca4279feb",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 166568
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_hgss-c08-anime-jet-parc",
+      "logicalPath": "assets/models3d/hgss-c08-anime-jet-parc.glb",
+      "artifact": {
+        "digest": "sha256:22c52c2746e6a2f4172ad88cc2a1f6264a36f94d88b0ce79f93c6fa49cd70808",
+        "handle": "artifact://sha256/22c52c2746e6a2f4172ad88cc2a1f6264a36f94d88b0ce79f93c6fa49cd70808",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 16540
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_hgss-c08-cut-tree",
+      "logicalPath": "assets/models3d/hgss-c08-cut-tree.glb",
+      "artifact": {
+        "digest": "sha256:113ba3625b258a57f3b7bb23606131a564dbc67949994ba2b76b279a9907328a",
+        "handle": "artifact://sha256/113ba3625b258a57f3b7bb23606131a564dbc67949994ba2b76b279a9907328a",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 1732
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_hgss-c08-portes-ascenseur-animees",
+      "logicalPath": "assets/models3d/hgss-c08-portes-ascenseur-animees.glb",
+      "artifact": {
+        "digest": "sha256:da242e55a8f5e690810371be0c7be42973c484678478098d49a93ed78862a85c",
+        "handle": "artifact://sha256/da242e55a8f5e690810371be0c7be42973c484678478098d49a93ed78862a85c",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 5104
       },
       "usages": [],
       "tags": []
@@ -652680,6 +653355,18 @@
       "tags": []
     },
     {
+      "id": "model3d_hgss-johto-33f3a55216eeeeaff633-portes",
+      "logicalPath": "assets/models3d/hgss-johto-33f3a55216eeeeaff633-portes.glb",
+      "artifact": {
+        "digest": "sha256:61219d48eb82fccce1b372b37ea26f68e4cb4a441b8f759c7ab2e3fb4e89178b",
+        "handle": "artifact://sha256/61219d48eb82fccce1b372b37ea26f68e4cb4a441b8f759c7ab2e3fb4e89178b",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 58316
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
       "id": "model3d_hgss-johto-3400e76a397873f39d64",
       "logicalPath": "assets/models3d/hgss-johto-3400e76a397873f39d64.glb",
       "artifact": {
@@ -653467,6 +654154,18 @@
         "handle": "artifact://sha256/b894be783829baa474bd2691f34ecff9e8af12d7c7672a2a130956704558cc80",
         "mediaType": "model/gltf-binary",
         "byteLength": 1872
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_hgss-johto-375fe8c53bf93c690375-portes",
+      "logicalPath": "assets/models3d/hgss-johto-375fe8c53bf93c690375-portes.glb",
+      "artifact": {
+        "digest": "sha256:29426fc0bb9da50263b3a92db235c33850919d54513d11d9d28e0f040d3f8a19",
+        "handle": "artifact://sha256/29426fc0bb9da50263b3a92db235c33850919d54513d11d9d28e0f040d3f8a19",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 4528
       },
       "usages": [],
       "tags": []
@@ -670836,6 +671535,18 @@
       "tags": []
     },
     {
+      "id": "model3d_hgss-johto-81c7ff91f6c42af06c45-portes",
+      "logicalPath": "assets/models3d/hgss-johto-81c7ff91f6c42af06c45-portes.glb",
+      "artifact": {
+        "digest": "sha256:edf10df9616f7cb28a63fb1502e17d3f3efe16af90ccc6b423e48b3fe7f3291a",
+        "handle": "artifact://sha256/edf10df9616f7cb28a63fb1502e17d3f3efe16af90ccc6b423e48b3fe7f3291a",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 63364
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
       "id": "model3d_hgss-johto-81e370232b2526b6eb2a",
       "logicalPath": "assets/models3d/hgss-johto-81e370232b2526b6eb2a.glb",
       "artifact": {
@@ -677035,6 +677746,18 @@
         "handle": "artifact://sha256/7e615cf496ff6f617cf6d2fa6af33995e96e6ab2e3335e7ae094e7e38c488f37",
         "mediaType": "model/gltf-binary",
         "byteLength": 22676
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_hgss-johto-9c2234358fb8dbc73ae1-portes",
+      "logicalPath": "assets/models3d/hgss-johto-9c2234358fb8dbc73ae1-portes.glb",
+      "artifact": {
+        "digest": "sha256:edb45dc19ffc093fee1ce693341c9fd53acb07cf5fd6f7727410da00e7ac1cb6",
+        "handle": "artifact://sha256/edb45dc19ffc093fee1ce693341c9fd53acb07cf5fd6f7727410da00e7ac1cb6",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 24128
       },
       "usages": [],
       "tags": []
@@ -698772,6 +699495,18 @@
       "tags": []
     },
     {
+      "id": "model3d_hgss-johto-fbf6711617c773302043-portes",
+      "logicalPath": "assets/models3d/hgss-johto-fbf6711617c773302043-portes.glb",
+      "artifact": {
+        "digest": "sha256:aab6cf1828938bd4fff3f7bbddb775e8e6ffc257f0e914e85773adc342e1bd5c",
+        "handle": "artifact://sha256/aab6cf1828938bd4fff3f7bbddb775e8e6ffc257f0e914e85773adc342e1bd5c",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 50752
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
       "id": "model3d_hgss-johto-fbff21b04e3189a48f4d",
       "logicalPath": "assets/models3d/hgss-johto-fbff21b04e3189a48f4d.glb",
       "artifact": {
@@ -704239,6 +704974,18 @@
         "handle": "artifact://sha256/868d2cc028f473f672c055ebf9321545483fc070db4d37e2fffe82d84d0ef214",
         "mediaType": "model/gltf-binary",
         "byteLength": 38868
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_hgss-lampadaire-doublonville-sans-halo-ds",
+      "logicalPath": "assets/models3d/hgss-lampadaire-doublonville-sans-halo-ds.glb",
+      "artifact": {
+        "digest": "sha256:19dc39d23942db52943e75e178ff633e7aae0312a199bde2829a5df2bd5b7a75",
+        "handle": "artifact://sha256/19dc39d23942db52943e75e178ff633e7aae0312a199bde2829a5df2bd5b7a75",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 19308
       },
       "usages": [],
       "tags": []
@@ -923148,6 +923895,18 @@
       "tags": []
     },
     {
+      "id": "model3d_hgss-sous-sol-conteneur",
+      "logicalPath": "assets/models3d/hgss-sous-sol-conteneur.glb",
+      "artifact": {
+        "digest": "sha256:c9deb2677c15a0ab4e3778fe891cfa766335f5318a2eaac878c9d1761ae2459c",
+        "handle": "artifact://sha256/c9deb2677c15a0ab4e3778fe891cfa766335f5318a2eaac878c9d1761ae2459c",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 7084
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
       "id": "model3d_hgss-talus-complet-angle-nord-est",
       "logicalPath": "assets/models3d/hgss-talus-complet-angle-nord-est.glb",
       "artifact": {
@@ -939618,6 +940377,86 @@
       ]
     },
     {
+      "id": "portrait-hgss-c08-320-neutre-v1",
+      "logicalPath": "assets/portraits/johto/chapitre08/fille-neutre-v1.png",
+      "artifact": {
+        "digest": "sha256:b885ec661e93eae8a1e19bfcbbc8ad7d649dac4dca1602d25c39eff1b623c797",
+        "handle": "artifact://sha256/b885ec661e93eae8a1e19bfcbbc8ad7d649dac4dca1602d25c39eff1b623c797",
+        "mediaType": "image/png",
+        "byteLength": 1258303
+      },
+      "usages": [],
+      "tags": [
+        "chapitre08",
+        "neutre",
+        "portrait"
+      ]
+    },
+    {
+      "id": "portrait-hgss-c08-326-neutre-v1",
+      "logicalPath": "assets/portraits/johto/chapitre08/femme-neutre-v1.png",
+      "artifact": {
+        "digest": "sha256:1a1a05efab1a17294d0db340318204140cdfa7e6f0bb7808d7e8c09c0f659585",
+        "handle": "artifact://sha256/1a1a05efab1a17294d0db340318204140cdfa7e6f0bb7808d7e8c09c0f659585",
+        "mediaType": "image/png",
+        "byteLength": 1211945
+      },
+      "usages": [],
+      "tags": [
+        "chapitre08",
+        "neutre",
+        "portrait"
+      ]
+    },
+    {
+      "id": "portrait-hgss-c08-338-neutre-v1",
+      "logicalPath": "assets/portraits/johto/chapitre08/assistant-neutre-v1.png",
+      "artifact": {
+        "digest": "sha256:fbffc3015db9e3191a47d27116de1e26acc25a6e8dca18d1652d7ccc46d82321",
+        "handle": "artifact://sha256/fbffc3015db9e3191a47d27116de1e26acc25a6e8dca18d1652d7ccc46d82321",
+        "mediaType": "image/png",
+        "byteLength": 1183777
+      },
+      "usages": [],
+      "tags": [
+        "chapitre08",
+        "neutre",
+        "portrait"
+      ]
+    },
+    {
+      "id": "portrait-hgss-c08-354-neutre-v1",
+      "logicalPath": "assets/portraits/johto/chapitre08/blanche-neutre-v1.png",
+      "artifact": {
+        "digest": "sha256:2f78a5c12bdcc21af1c4965fefe93f722211821b80dc62c61808a11ca19019bf",
+        "handle": "artifact://sha256/2f78a5c12bdcc21af1c4965fefe93f722211821b80dc62c61808a11ca19019bf",
+        "mediaType": "image/png",
+        "byteLength": 1166527
+      },
+      "usages": [],
+      "tags": [
+        "chapitre08",
+        "neutre",
+        "portrait"
+      ]
+    },
+    {
+      "id": "portrait-hgss-c08-427-neutre-v1",
+      "logicalPath": "assets/portraits/johto/chapitre08/receptionniste-neutre-v1.png",
+      "artifact": {
+        "digest": "sha256:3166b1865373069f3d385c34bd2651441c55af9213d38514d62813fce0fb4a5b",
+        "handle": "artifact://sha256/3166b1865373069f3d385c34bd2651441c55af9213d38514d62813fce0fb4a5b",
+        "mediaType": "image/png",
+        "byteLength": 1161544
+      },
+      "usages": [],
+      "tags": [
+        "chapitre08",
+        "neutre",
+        "portrait"
+      ]
+    },
+    {
       "id": "portrait-hgss-design-0-enerve-v1",
       "logicalPath": "assets/characters/hgss-joueur/portrait-enerve-v1.png",
       "artifact": {
@@ -954568,6 +955407,63 @@
         "hgss",
         "orme",
         "picsart-flux-2-klein"
+      ]
+    },
+    {
+      "id": "portrait-hgss-source-butterfree-neutre",
+      "logicalPath": "assets/portraits/hgss/source-pokemon/butterfree-neutre.png",
+      "artifact": {
+        "digest": "sha256:fa74176c84fa8201896730b741c221e35a381c41e53ce6afe1479bfc66effb44",
+        "handle": "artifact://sha256/fa74176c84fa8201896730b741c221e35a381c41e53ce6afe1479bfc66effb44",
+        "mediaType": "image/png",
+        "byteLength": 925
+      },
+      "usages": [
+        "dialoguePortrait"
+      ],
+      "tags": [
+        "HGSS",
+        "Pokemon",
+        "neutral",
+        "portrait"
+      ]
+    },
+    {
+      "id": "portrait-hgss-source-jigglypuff-neutre",
+      "logicalPath": "assets/portraits/hgss/source-pokemon/jigglypuff-neutre.png",
+      "artifact": {
+        "digest": "sha256:d6e53b20016d06b55bb4d02823920eab76b0b88a26962f0e0f392798ee0f0f48",
+        "handle": "artifact://sha256/d6e53b20016d06b55bb4d02823920eab76b0b88a26962f0e0f392798ee0f0f48",
+        "mediaType": "image/png",
+        "byteLength": 492
+      },
+      "usages": [
+        "dialoguePortrait"
+      ],
+      "tags": [
+        "HGSS",
+        "Pokemon",
+        "neutral",
+        "portrait"
+      ]
+    },
+    {
+      "id": "portrait-hgss-source-machoke-neutre",
+      "logicalPath": "assets/portraits/hgss/source-pokemon/machoke-neutre.png",
+      "artifact": {
+        "digest": "sha256:9da4527df2aa9ddec3174ffd218f070b003889731d0cb4f35dd11036ffcd4025",
+        "handle": "artifact://sha256/9da4527df2aa9ddec3174ffd218f070b003889731d0cb4f35dd11036ffcd4025",
+        "mediaType": "image/png",
+        "byteLength": 1019
+      },
+      "usages": [
+        "dialoguePortrait"
+      ],
+      "tags": [
+        "HGSS",
+        "Pokemon",
+        "neutral",
+        "portrait"
       ]
     },
     {

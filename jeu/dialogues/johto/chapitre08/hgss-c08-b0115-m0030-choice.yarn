@@ -1,0 +1,15 @@
+title: Start
+---
+<<speaker hgss-danseuse-kimono>>
+<<line_v1 {"text": "Comment donc? Ce ne serait pas notre première rencontre?", "speaker": "Kimono"}>>
+<<speaker hgss-danseuse-kimono>>
+<<line_v1 {"text": "En la cité de Mauville?", "speaker": "Kimono"}>>
+<<speaker hgss-danseuse-kimono>>
+<<line_v1 {"text": "C’est une simple méprise...", "speaker": "Kimono"}>>
+<<speaker hgss-danseuse-kimono>>
+<<line_v1 {"text": "Dis-moi plutôt, saurais-tu où se trouve la sortie de cette forêt?", "speaker": "Kimono"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

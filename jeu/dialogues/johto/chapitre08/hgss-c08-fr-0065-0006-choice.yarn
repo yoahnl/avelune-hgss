@@ -1,0 +1,9 @@
+title: Start
+---
+Bonne réponse! Troisième question!
+Fargas, le fabricant de Poké Balls, utilise-t-il des Noigrom?
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

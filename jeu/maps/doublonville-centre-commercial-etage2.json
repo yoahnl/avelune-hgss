@@ -8042,7 +8042,7 @@
       },
       {
         "id": "doublonville-centre-commercial-etage2-objet-28",
-        "modelId": "hgss-johto-8313e65ea07383f9ecfa",
+        "modelId": "hgss-c08-portes-ascenseur-animees",
         "position": {
           "x": 23.5,
           "y": 0.9375,
@@ -8051,9 +8051,9 @@
         "rotationDegrees": 0.0,
         "scale": 1.0,
         "animationIndex": null,
-        "animationLoop": true,
+        "animationLoop": false,
         "animationSpeed": 1.0,
-        "blocksMovement": false,
+        "blocksMovement": true,
         "castsShadows": false
       },
       {
@@ -8818,8 +8818,20 @@
         {
           "x": 0.0,
           "z": 4.0,
-          "width": 29.0,
+          "width": 23.0,
           "depth": 3.0
+        },
+        {
+          "x": 24.0,
+          "z": 4.0,
+          "width": 5.0,
+          "depth": 3.0
+        },
+        {
+          "x": 23.0,
+          "z": 4.0,
+          "width": 1.0,
+          "depth": 2.0
         },
         {
           "x": 36.0,
@@ -19316,7 +19328,175 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "entities": [],
+  "rotatingGates": [],
+  "entities": [
+    {
+      "id": "hgss-c08-193-1",
+      "name": "Client du centre commercial",
+      "kind": "npc",
+      "pos": {
+        "x": 14,
+        "y": 9
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Client du centre commercial",
+        "dialogue": null,
+        "facing": "west",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-ch7-personnage-377",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-193-2",
+      "name": "Client du centre commercial",
+      "kind": "npc",
+      "pos": {
+        "x": 9,
+        "y": 14
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Client du centre commercial",
+        "dialogue": null,
+        "facing": "east",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-ornithologue",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-193-0",
+      "name": "Employé du centre commercial",
+      "kind": "npc",
+      "pos": {
+        "x": 27,
+        "y": 11
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Employé du centre commercial",
+        "dialogue": null,
+        "facing": "west",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [
+          "west"
+        ],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-vendeur-boutique",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [
+        "west"
+      ],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-complement-193-panneau-0",
+      "name": "Panneau HGSS",
+      "kind": "sign",
+      "pos": {
+        "x": 21,
+        "y": 6
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": {
+        "title": "",
+        "dialogue": {
+          "dialogueId": "hgss-c08-complement-fr-0594-0004",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
+        "plainText": ""
+      },
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    }
+  ],
   "connections": [],
   "warps": [
     {
@@ -19370,6 +19550,65 @@
         "type": "hgss",
         "durationSeconds": 0.2
       }
+    },
+    {
+      "id": "hgss-c08-cloture-ascenseur-entree-3",
+      "pos": {
+        "x": 23,
+        "y": 6
+      },
+      "targetMapId": "doublonville-centre-commercial-ascenseur",
+      "targetPos": {
+        "x": 7,
+        "y": 9
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "door": {
+        "instanceId": "doublonville-centre-commercial-etage2-objet-28",
+        "openAnimationIndex": 0,
+        "closeAnimationIndex": 1,
+        "exitPos": {
+          "x": 23,
+          "y": 7
+        }
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-c08-cloture-ascenseur-arrivee-3",
+      "pos": {
+        "x": 23,
+        "y": 7
+      },
+      "targetMapId": "doublonville-centre-commercial-etage2",
+      "targetPos": {
+        "x": 23,
+        "y": 7
+      },
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "fade",
+        "durationSeconds": 0.2
+      }
     }
   ],
   "triggers": [],
@@ -19377,8 +19616,8 @@
   "mapMetadata": {
     "displayName": "",
     "mapType": "route",
-    "musicPath": null,
-    "musicVolume": null,
+    "musicPath": "assets/audio/johto/services/boutique-pokemon-orchestrale.wav",
+    "musicVolume": 0.8,
     "battleMusicPath": null,
     "weather": "none",
     "isIndoor": true,

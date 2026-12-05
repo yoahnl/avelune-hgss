@@ -1,0 +1,8 @@
+title: Start
+---
+Quel arbre étrange! Voulez-vous utiliser le CARAPUCE à O?
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

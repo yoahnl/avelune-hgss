@@ -22637,7 +22637,291 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "entities": [],
+  "rotatingGates": [],
+  "entities": [
+    {
+      "id": "hgss-c08-536-0",
+      "name": "M. Jeu",
+      "kind": "npc",
+      "pos": {
+        "x": 15,
+        "y": 12
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "M. Jeu",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-cloture-m-jeu",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-536-1",
+      "name": "Échangeur de lots",
+      "kind": "npc",
+      "pos": {
+        "x": 21,
+        "y": 12
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Échangeur de lots",
+        "dialogue": null,
+        "facing": "west",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-cloture-casino-employe-1",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-536-2",
+      "name": "Échangeur de Pokémon",
+      "kind": "npc",
+      "pos": {
+        "x": 19,
+        "y": 12
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Échangeur de Pokémon",
+        "dialogue": null,
+        "facing": "east",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-cloture-casino-employe-2",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-cloture-casino-table-0",
+      "name": "Table de Voltorbataille",
+      "kind": "sign",
+      "pos": {
+        "x": 15,
+        "y": 14
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": {
+        "title": "",
+        "dialogue": {
+          "dialogueId": "hgss-c08-cloture-fr-0603-0038-871bfe3f",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
+        "plainText": ""
+      },
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-cloture-casino-table-1",
+      "name": "Table de Voltorbataille",
+      "kind": "sign",
+      "pos": {
+        "x": 14,
+        "y": 13
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": {
+        "title": "",
+        "dialogue": {
+          "dialogueId": "hgss-c08-cloture-fr-0603-0039-871bfe3f",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
+        "plainText": ""
+      },
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-cloture-casino-table-2",
+      "name": "Table de Voltorbataille",
+      "kind": "sign",
+      "pos": {
+        "x": 14,
+        "y": 14
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": {
+        "title": "",
+        "dialogue": {
+          "dialogueId": "hgss-c08-cloture-fr-0603-0039-871bfe3f",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
+        "plainText": ""
+      },
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-cloture-casino-table-3",
+      "name": "Table de Voltorbataille",
+      "kind": "sign",
+      "pos": {
+        "x": 16,
+        "y": 14
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": {
+        "title": "",
+        "dialogue": {
+          "dialogueId": "hgss-c08-cloture-fr-0603-0039-871bfe3f",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
+        "plainText": ""
+      },
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-cloture-casino-table-4",
+      "name": "Table de Voltorbataille",
+      "kind": "sign",
+      "pos": {
+        "x": 16,
+        "y": 13
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": {
+        "title": "",
+        "dialogue": {
+          "dialogueId": "hgss-c08-cloture-fr-0603-0039-871bfe3f",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
+        "plainText": ""
+      },
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    }
+  ],
   "connections": [],
   "warps": [
     {
@@ -22649,7 +22933,7 @@
       "targetMapId": "doublonville",
       "targetPos": {
         "x": 67,
-        "y": 45
+        "y": 44
       },
       "triggerMode": "on_enter",
       "allowedApproachFacings": [
@@ -22674,8 +22958,8 @@
   "mapMetadata": {
     "displayName": "",
     "mapType": "route",
-    "musicPath": null,
-    "musicVolume": null,
+    "musicPath": "assets/audio/johto/chapitre8/casino-zame-remaster.wav",
+    "musicVolume": 0.8,
     "battleMusicPath": null,
     "weather": "none",
     "isIndoor": true,

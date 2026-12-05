@@ -1,0 +1,11 @@
+title: Start
+---
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "Bon... Bon... Je suis le Spécialiste des Noms.", "speaker": "Spécialiste des Noms"}>>
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "Veux-tu que j’examine les surnoms que tu as donnés à tes Pokémon?", "speaker": "Spécialiste des Noms"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

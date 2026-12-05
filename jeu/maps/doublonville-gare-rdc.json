@@ -7865,7 +7865,83 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "entities": [],
+  "rotatingGates": [],
+  "entities": [
+    {
+      "id": "hgss-c08-cloture-gare-cheminot",
+      "name": "Cheminot",
+      "kind": "npc",
+      "pos": {
+        "x": 10,
+        "y": 12
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Cheminot",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-cloture-cheminot",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-cloture-gare-horaires",
+      "name": "Panneau de la gare",
+      "kind": "sign",
+      "pos": {
+        "x": 18,
+        "y": 12
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": {
+        "title": "",
+        "dialogue": {
+          "dialogueId": "hgss-c08-cloture-fr-0587-0009",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
+        "plainText": ""
+      },
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    }
+  ],
   "connections": [],
   "warps": [
     {
@@ -7877,7 +7953,7 @@
       "targetMapId": "doublonville",
       "targetPos": {
         "x": 64,
-        "y": 34
+        "y": 33
       },
       "triggerMode": "on_enter",
       "allowedApproachFacings": [
@@ -7957,8 +8033,8 @@
   "mapMetadata": {
     "displayName": "",
     "mapType": "route",
-    "musicPath": null,
-    "musicVolume": null,
+    "musicPath": "assets/audio/johto/chapitre8/doublonville-noble-demon-orchestrale.wav",
+    "musicVolume": 0.8,
     "battleMusicPath": null,
     "weather": "none",
     "isIndoor": true,

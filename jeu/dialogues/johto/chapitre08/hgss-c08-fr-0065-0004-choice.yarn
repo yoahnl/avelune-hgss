@@ -1,0 +1,9 @@
+title: Start
+---
+Première question!
+Peut-on consulter la carte depuis son Pokématos?
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

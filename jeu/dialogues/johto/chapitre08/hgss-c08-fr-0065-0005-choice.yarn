@@ -1,0 +1,9 @@
+title: Start
+---
+Bonne réponse! Deuxième question!
+Les Pokémon NIDORINA sont-ils tous femelles?
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

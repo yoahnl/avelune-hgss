@@ -1,0 +1,13 @@
+title: Start
+---
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "V... Vraiment?", "speaker": "Gérant de Cycles à Gogo"}>>
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "Alors donne-moi ton nom et ton numéro de téléphone!", "speaker": "Gérant de Cycles à Gogo"}>>
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "Je vais te prêter une Bicyclette!", "speaker": "Gérant de Cycles à Gogo"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

@@ -6594,7 +6594,7 @@
       },
       {
         "id": "doublonville-centre-commercial-rdc-objet-24",
-        "modelId": "hgss-johto-8313e65ea07383f9ecfa",
+        "modelId": "hgss-c08-portes-ascenseur-animees",
         "position": {
           "x": 23.5,
           "y": 0.9375,
@@ -6603,9 +6603,9 @@
         "rotationDegrees": 0.0,
         "scale": 1.0,
         "animationIndex": null,
-        "animationLoop": true,
+        "animationLoop": false,
         "animationSpeed": 1.0,
-        "blocksMovement": false,
+        "blocksMovement": true,
         "castsShadows": false
       },
       {
@@ -7370,8 +7370,20 @@
         {
           "x": 0.0,
           "z": 4.0,
-          "width": 29.0,
+          "width": 23.0,
           "depth": 3.0
+        },
+        {
+          "x": 24.0,
+          "z": 4.0,
+          "width": 5.0,
+          "depth": 3.0
+        },
+        {
+          "x": 23.0,
+          "z": 4.0,
+          "width": 1.0,
+          "depth": 2.0
         },
         {
           "x": 36.0,
@@ -19474,7 +19486,217 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "entities": [],
+  "rotatingGates": [],
+  "entities": [
+    {
+      "id": "hgss-c08-191-0",
+      "name": "Personnage 191:0",
+      "kind": "npc",
+      "pos": {
+        "x": 11,
+        "y": 11
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "",
+        "dialogue": null,
+        "facing": "east",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [
+          "east"
+        ],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-personnage-427",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-191-1",
+      "name": "Gentleman — M. Pokémon",
+      "kind": "npc",
+      "pos": {
+        "x": 15,
+        "y": 8
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Gentleman — M. Pokémon",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-gentleman-m-pokemon",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-191-2",
+      "name": "Femme adulte · variante 1_2",
+      "kind": "npc",
+      "pos": {
+        "x": 26,
+        "y": 10
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Femme adulte · variante 1_2",
+        "dialogue": null,
+        "facing": "west",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-ch7-personnage-329",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-191-3",
+      "name": "Garçon — passage Route 29 / Route 46",
+      "kind": "npc",
+      "pos": {
+        "x": 24,
+        "y": 13
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Garçon — passage Route 29 / Route 46",
+        "dialogue": null,
+        "facing": "west",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-garcon-passage-route-46",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-complement-191-panneau-0",
+      "name": "Panneau HGSS",
+      "kind": "sign",
+      "pos": {
+        "x": 21,
+        "y": 6
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": {
+        "title": "",
+        "dialogue": {
+          "dialogueId": "hgss-c08-complement-fr-0592-0007",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
+        "plainText": ""
+      },
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    }
+  ],
   "connections": [],
   "warps": [
     {
@@ -19486,7 +19708,7 @@
       "targetMapId": "doublonville",
       "targetPos": {
         "x": 81,
-        "y": 53
+        "y": 52
       },
       "triggerMode": "on_enter",
       "allowedApproachFacings": [
@@ -19530,6 +19752,65 @@
         "type": "hgss",
         "durationSeconds": 0.2
       }
+    },
+    {
+      "id": "hgss-c08-cloture-ascenseur-entree-1",
+      "pos": {
+        "x": 23,
+        "y": 6
+      },
+      "targetMapId": "doublonville-centre-commercial-ascenseur",
+      "targetPos": {
+        "x": 7,
+        "y": 9
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "door": {
+        "instanceId": "doublonville-centre-commercial-rdc-objet-24",
+        "openAnimationIndex": 0,
+        "closeAnimationIndex": 1,
+        "exitPos": {
+          "x": 23,
+          "y": 7
+        }
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-c08-cloture-ascenseur-arrivee-1",
+      "pos": {
+        "x": 23,
+        "y": 7
+      },
+      "targetMapId": "doublonville-centre-commercial-rdc",
+      "targetPos": {
+        "x": 23,
+        "y": 7
+      },
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "fade",
+        "durationSeconds": 0.2
+      }
     }
   ],
   "triggers": [],
@@ -19537,8 +19818,8 @@
   "mapMetadata": {
     "displayName": "",
     "mapType": "route",
-    "musicPath": null,
-    "musicVolume": null,
+    "musicPath": "assets/audio/johto/services/boutique-pokemon-orchestrale.wav",
+    "musicVolume": 0.8,
     "battleMusicPath": null,
     "weather": "none",
     "isIndoor": true,

@@ -6308,16 +6308,79 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "entities": [],
+  "rotatingGates": [],
+  "entities": [
+    {
+      "id": "hgss-c08-cloture-ascenseur-hotesse",
+      "name": "Hôtesse de l’ascenseur",
+      "kind": "npc",
+      "pos": {
+        "x": 5,
+        "y": 10
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Hôtesse de l’ascenseur",
+        "dialogue": null,
+        "facing": "east",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-cloture-hotesse-ascenseur",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    }
+  ],
   "connections": [],
   "warps": [],
-  "triggers": [],
+  "triggers": [
+    {
+      "id": "hgss-c08-cloture-ascenseur-sortie",
+      "name": "Porte de sortie de l’ascenseur",
+      "type": "event",
+      "area": {
+        "pos": {
+          "x": 7,
+          "y": 10
+        },
+        "size": {
+          "width": 1,
+          "height": 1
+        }
+      },
+      "properties": {}
+    }
+  ],
   "gameplayZones": [],
   "mapMetadata": {
     "displayName": "",
     "mapType": "route",
-    "musicPath": null,
-    "musicVolume": null,
+    "musicPath": "assets/audio/johto/services/boutique-pokemon-orchestrale.wav",
+    "musicVolume": 0.8,
     "battleMusicPath": null,
     "weather": "none",
     "isIndoor": true,

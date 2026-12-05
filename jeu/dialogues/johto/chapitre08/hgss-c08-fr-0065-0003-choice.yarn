@@ -1,0 +1,11 @@
+title: Start
+---
+Voulez-vous vous mesurer au jeu du moment?
+Donnez 5 bonnes réponses à notre quiz pour remporter un Coupon Radio!
+Glissez-le dans votre Pokématos pour nous écouter où et quand vous voulez!
+Voulez-vous tenter votre chance?
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

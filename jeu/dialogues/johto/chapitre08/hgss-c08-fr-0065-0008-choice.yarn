@@ -1,0 +1,10 @@
+title: Start
+---
+Excellent! Et voici la dernière question!
+L’intervenante de la fameuse émission du Professeur Chen “La Chronique
+Pokémon” s’appelle-t-elle Lola?
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

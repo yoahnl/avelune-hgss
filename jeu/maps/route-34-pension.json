@@ -15907,7 +15907,208 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "entities": [],
+  "rotatingGates": [],
+  "entities": [
+    {
+      "id": "hgss-c08-331-0",
+      "name": "Hôtesse de la Pension",
+      "kind": "npc",
+      "pos": {
+        "x": 7,
+        "y": 9
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Hôtesse de la Pension",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-habitant-mauville",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-331-1",
+      "name": "Personnage 331:1",
+      "kind": "npc",
+      "pos": {
+        "x": 7,
+        "y": 11
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-joueuse",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "presentation": {
+        "schemaVersion": 2,
+        "variants": [
+          {
+            "id": "celesta",
+            "condition": {
+              "kind": "leaf",
+              "condition": {
+                "kind": "fact",
+                "factId": "fact_joueur_fille",
+                "expectedValue": false
+              }
+            },
+            "characterId": "hgss-joueuse",
+            "facing": "south",
+            "blocksMovement": true,
+            "size": {
+              "width": 1,
+              "height": 1
+            },
+            "interactionMode": "front",
+            "movement": {
+              "mode": "scriptedOnly",
+              "waypoints": [],
+              "routeSteps": [],
+              "suspendWhenInstanceBoolean": null,
+              "loop": true,
+              "pauseDurationMs": 0,
+              "pauseDurationsMs": [],
+              "stepDurationMs": 200
+            },
+            "startsOnNpcContact": false,
+            "counterInteractionSides": []
+          },
+          {
+            "id": "luth",
+            "condition": {
+              "kind": "leaf",
+              "condition": {
+                "kind": "fact",
+                "factId": "fact_joueur_fille",
+                "expectedValue": true
+              }
+            },
+            "characterId": "hgss-joueur",
+            "facing": "south",
+            "blocksMovement": true,
+            "size": {
+              "width": 1,
+              "height": 1
+            },
+            "interactionMode": "front",
+            "movement": {
+              "mode": "scriptedOnly",
+              "waypoints": [],
+              "routeSteps": [],
+              "suspendWhenInstanceBoolean": null,
+              "loop": true,
+              "pauseDurationMs": 0,
+              "pauseDurationsMs": [],
+              "stepDurationMs": 200
+            },
+            "startsOnNpcContact": false,
+            "counterInteractionSides": []
+          }
+        ]
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-331-2",
+      "name": "Personnage 331:2",
+      "kind": "npc",
+      "pos": {
+        "x": 8,
+        "y": 11
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-marill",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    }
+  ],
   "connections": [],
   "warps": [
     {
@@ -15919,7 +16120,7 @@
       "targetMapId": "route-34",
       "targetPos": {
         "x": 24,
-        "y": 31
+        "y": 30
       },
       "triggerMode": "on_enter",
       "allowedApproachFacings": [
@@ -15937,6 +16138,30 @@
         "type": "hgss",
         "durationSeconds": 0.2
       }
+    },
+    {
+      "id": "hgss-c08-daycare-intro",
+      "pos": {
+        "x": 7,
+        "y": 16
+      },
+      "targetMapId": "route-34-pension",
+      "targetPos": {
+        "x": 7,
+        "y": 16
+      },
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "fade",
+        "durationSeconds": 0.2
+      }
     }
   ],
   "triggers": [],
@@ -15944,8 +16169,8 @@
   "mapMetadata": {
     "displayName": "",
     "mapType": "route",
-    "musicPath": null,
-    "musicVolume": null,
+    "musicPath": "assets/audio/johto/chapitre8/route-34-orchestrale.wav",
+    "musicVolume": 0.8,
     "battleMusicPath": null,
     "weather": "none",
     "isIndoor": true,

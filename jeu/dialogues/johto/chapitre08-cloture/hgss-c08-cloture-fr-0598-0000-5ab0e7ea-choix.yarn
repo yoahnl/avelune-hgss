@@ -1,0 +1,23 @@
+title: Start
+---
+<<speaker hgss-c08-cloture-hotesse-ascenseur>>
+<<line_v1 {"text": "Bonjour, merci de faire vos courses dans notre établissement.", "speaker": "Hôtesse de l’ascenseur"}>>
+<<speaker hgss-c08-cloture-hotesse-ascenseur>>
+<<line_v1 {"text": "A quel étage voulez-vous accéder?", "speaker": "Hôtesse de l’ascenseur"}>>
+-> 5ᵉ étage
+    <<outcome floor6>>
+-> 4ᵉ étage
+    <<outcome floor5>>
+-> 3ᵉ étage
+    <<outcome floor4>>
+-> 2ᵉ étage
+    <<outcome floor3>>
+-> 1ᵉ étage
+    <<outcome floor2>>
+-> Rez-de-chaussée
+    <<outcome floor1>>
+-> Sous-sol
+    <<outcome floor0>>
+-> Annuler
+    <<outcome cancelled>>
+===

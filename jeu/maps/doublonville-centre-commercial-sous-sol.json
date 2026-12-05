@@ -5814,7 +5814,7 @@
       },
       {
         "id": "doublonville-centre-commercial-sous-sol-objet-11",
-        "modelId": "hgss-johto-8313e65ea07383f9ecfa",
+        "modelId": "hgss-c08-portes-ascenseur-animees",
         "position": {
           "x": 22.5,
           "y": 1.0,
@@ -5823,9 +5823,9 @@
         "rotationDegrees": 0.0,
         "scale": 1.0,
         "animationIndex": null,
-        "animationLoop": true,
+        "animationLoop": false,
         "animationSpeed": 1.0,
-        "blocksMovement": false,
+        "blocksMovement": true,
         "castsShadows": false
       },
       {
@@ -8573,7 +8573,13 @@
         {
           "x": 9.0,
           "z": 11.0,
-          "width": 21.0,
+          "width": 13.0,
+          "depth": 1.0
+        },
+        {
+          "x": 23.0,
+          "z": 11.0,
+          "width": 7.0,
           "depth": 1.0
         },
         {
@@ -15723,7 +15729,379 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "entities": [],
+  "entities": [
+    {
+      "id": "hgss-c08-sous-sol-ouvrier-1",
+      "name": "Ouvrier",
+      "kind": "npc",
+      "pos": {
+        "x": 21,
+        "y": 19
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Ouvrier",
+        "dialogue": null,
+        "facing": "east",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-ch7-personnage-344",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-sous-sol-ouvrier-2",
+      "name": "Ouvrier",
+      "kind": "npc",
+      "pos": {
+        "x": 9,
+        "y": 21
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Ouvrier",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-ch7-personnage-344",
+        "movement": {
+          "mode": "fixedRoute",
+          "waypoints": [],
+          "routeSteps": [
+            {
+              "kind": "randomMove"
+            }
+          ],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [
+            800,
+            1400,
+            2000,
+            2800
+          ],
+          "movementArea": {
+            "pos": {
+              "x": 9,
+              "y": 20
+            },
+            "size": {
+              "width": 1,
+              "height": 2
+            }
+          },
+          "stepDurationMs": 267
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-sous-sol-machopeur-1",
+      "name": "Machopeur",
+      "kind": "npc",
+      "pos": {
+        "x": 23,
+        "y": 19
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Machopeur",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-cloture-machoke",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-sous-sol-machopeur-2",
+      "name": "Machopeur",
+      "kind": "npc",
+      "pos": {
+        "x": 9,
+        "y": 19
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Machopeur",
+        "dialogue": null,
+        "facing": "west",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-cloture-machoke",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-sous-sol-machopeur-3",
+      "name": "Machopeur",
+      "kind": "npc",
+      "pos": {
+        "x": 9,
+        "y": 22
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Machopeur",
+        "dialogue": null,
+        "facing": "east",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-cloture-machoke",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-sous-sol-conteneur-1",
+      "name": "Conteneur",
+      "kind": "npc",
+      "pos": {
+        "x": 23,
+        "y": 20
+      },
+      "size": {
+        "width": 2,
+        "height": 2
+      },
+      "npc": {
+        "displayName": "Conteneur",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-sous-sol-conteneur",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "none",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-sous-sol-conteneur-2",
+      "name": "Conteneur",
+      "kind": "npc",
+      "pos": {
+        "x": 7,
+        "y": 18
+      },
+      "size": {
+        "width": 2,
+        "height": 2
+      },
+      "npc": {
+        "displayName": "Conteneur",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-sous-sol-conteneur",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "none",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-sous-sol-conteneur-3",
+      "name": "Conteneur",
+      "kind": "npc",
+      "pos": {
+        "x": 10,
+        "y": 22
+      },
+      "size": {
+        "width": 2,
+        "height": 2
+      },
+      "npc": {
+        "displayName": "Conteneur",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-sous-sol-conteneur",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "none",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    }
+  ],
   "connections": [],
   "warps": [
     {
@@ -15752,6 +16130,65 @@
         "type": "hgss",
         "durationSeconds": 0.2
       }
+    },
+    {
+      "id": "hgss-c08-cloture-ascenseur-entree-0",
+      "pos": {
+        "x": 22,
+        "y": 11
+      },
+      "targetMapId": "doublonville-centre-commercial-ascenseur",
+      "targetPos": {
+        "x": 7,
+        "y": 9
+      },
+      "triggerMode": "on_bump",
+      "allowedApproachFacings": [
+        "south"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "door": {
+        "instanceId": "doublonville-centre-commercial-sous-sol-objet-11",
+        "openAnimationIndex": 0,
+        "closeAnimationIndex": 1,
+        "exitPos": {
+          "x": 22,
+          "y": 12
+        }
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    },
+    {
+      "id": "hgss-c08-cloture-ascenseur-arrivee-0",
+      "pos": {
+        "x": 22,
+        "y": 12
+      },
+      "targetMapId": "doublonville-centre-commercial-sous-sol",
+      "targetPos": {
+        "x": 22,
+        "y": 12
+      },
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "fade",
+        "durationSeconds": 0.2
+      }
     }
   ],
   "triggers": [],
@@ -15759,8 +16196,8 @@
   "mapMetadata": {
     "displayName": "",
     "mapType": "route",
-    "musicPath": null,
-    "musicVolume": null,
+    "musicPath": "assets/audio/johto/chapitre8/doublonville-noble-demon-orchestrale.wav",
+    "musicVolume": 0.8,
     "battleMusicPath": null,
     "weather": "none",
     "isIndoor": true,

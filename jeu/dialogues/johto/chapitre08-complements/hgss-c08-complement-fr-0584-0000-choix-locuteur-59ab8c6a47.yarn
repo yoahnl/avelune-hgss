@@ -1,0 +1,15 @@
+title: Start
+---
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "... (soupir)... J’ai ouvert ce magasin ici, mais", "speaker": "Gérant de Cycles à Gogo"}>>
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "les Bicyclettes ne se vendent pas...", "speaker": "Gérant de Cycles à Gogo"}>>
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "Dis-moi, toi! Tu pourrais faire de la Bicyclette", "speaker": "Gérant de Cycles à Gogo"}>>
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "pour me faire de la pub?", "speaker": "Gérant de Cycles à Gogo"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

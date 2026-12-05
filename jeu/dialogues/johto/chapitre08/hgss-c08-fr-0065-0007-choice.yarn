@@ -1,0 +1,9 @@
+title: Start
+---
+Encore une bonne réponse! Alors... Quatrième question!
+Est-il impossible d’utiliser une CT sur le Pokémon MAGICARPE?
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===
