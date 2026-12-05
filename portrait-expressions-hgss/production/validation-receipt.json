@@ -1,0 +1,404 @@
+{
+  "schema": "avelune.hgss.portrait_validation.v1",
+  "importReceipts": [
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.portraitState.create",
+      "operationId": "3d918e35-8b7f-4f65-87a7-823de5f3567f",
+      "receiptId": "receipt_document_53ea4cae0050aeb477ae12280afbad2e"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "neutre",
+      "assetId": "portrait-hgss-design-352-neutre-v1",
+      "operationId": "ae475ec5-797a-4b56-9c61-1c19e756c1e7",
+      "receiptId": "receipt_document_330934b418e2a1fc9cb222e0bd436c12"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "souriant",
+      "assetId": "portrait-hgss-design-352-souriant-v1",
+      "operationId": "e6c1c55b-187e-4197-ac9b-ff3d1cc4cb8e",
+      "receiptId": "receipt_document_9034372b698443e3a5633793a824a589"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "surpris",
+      "assetId": "portrait-hgss-design-352-surpris-v1",
+      "operationId": "0a52f223-e5ed-4370-ac52-04594e607d8f",
+      "receiptId": "receipt_document_813e532c8368f7abdc4a83df4b9a1883"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "inquiet",
+      "assetId": "portrait-hgss-design-352-inquiet-v1",
+      "operationId": "55c92bd0-c6bf-495b-907a-5e4b80b4edc6",
+      "receiptId": "receipt_document_d3be7674331a3033dc48951a69b834ab"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "serieux",
+      "assetId": "portrait-hgss-design-352-serieux-v1",
+      "operationId": "fc24c2a0-5659-4c30-a1a7-3b29deb59069",
+      "receiptId": "receipt_document_c0aaa619a197f11c146981816f2c13bf"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "perplexe",
+      "assetId": "portrait-hgss-design-352-perplexe-v1",
+      "operationId": "025aef12-5196-4ca1-8bc7-1c5291c56b0a",
+      "receiptId": "receipt_document_5967925cc0302e8b01d8ea1b230ad7b5"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "enerve",
+      "assetId": "portrait-hgss-design-352-enerve-v1",
+      "operationId": "b240b19c-cdaf-486c-83f2-a095772bf024",
+      "receiptId": "receipt_document_c10af06aef1060d31fed6eba7d824ba7"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-habitante-maison-ouest",
+      "state": "neutre",
+      "assetId": "portrait-hgss-design-327-neutre-v1",
+      "operationId": "addd8857-8a47-46d8-ad7f-ed7eb42a6373",
+      "receiptId": "receipt_document_d18d621989d01acac32835e4ffb56162"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.character.portrait.assign",
+      "characterId": "hgss-promeneuse-mauville",
+      "state": "neutre",
+      "assetId": "portrait-hgss-design-327-neutre-v1",
+      "operationId": "fa3c1ca2-34db-4b42-a87f-0b797fb30d56",
+      "receiptId": "receipt_document_d6bc829043eee3ef2f1bd3c2262401b0"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-habitante-maison-ouest",
+      "state": "souriant",
+      "assetId": "portrait-hgss-design-327-souriant-v1",
+      "operationId": "26458fca-c643-47d9-b4c7-38dcc9581db8",
+      "receiptId": "receipt_document_d210388307bff203a72be81f7b98ea94"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.character.portrait.assign",
+      "characterId": "hgss-promeneuse-mauville",
+      "state": "souriant",
+      "assetId": "portrait-hgss-design-327-souriant-v1",
+      "operationId": "4242ea4e-3176-4c9b-ada4-d330f3b5e182",
+      "receiptId": "receipt_document_e1622b7dde62b8d611751bed3edc98b1"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-habitante-maison-ouest",
+      "state": "surpris",
+      "assetId": "portrait-hgss-design-327-surpris-v1",
+      "operationId": "6521a6ec-4917-4737-9936-d890299a3698",
+      "receiptId": "receipt_document_33a0c9d5dc1efb4a83adff033d06e3c6"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.character.portrait.assign",
+      "characterId": "hgss-promeneuse-mauville",
+      "state": "surpris",
+      "assetId": "portrait-hgss-design-327-surpris-v1",
+      "operationId": "afa11cd7-eaa0-49aa-ab34-0bf451f7d4c4",
+      "receiptId": "receipt_document_30c497450231ceb454a2aef1fda789da"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-habitante-maison-ouest",
+      "state": "inquiet",
+      "assetId": "portrait-hgss-design-327-inquiet-v1",
+      "operationId": "de129f40-431a-4f28-aa7c-a0eea0a2bebf",
+      "receiptId": "receipt_document_f6ab41619dc5379977fe15a1ab2c9e2a"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.character.portrait.assign",
+      "characterId": "hgss-promeneuse-mauville",
+      "state": "inquiet",
+      "assetId": "portrait-hgss-design-327-inquiet-v1",
+      "operationId": "5c86f905-d8fd-4db7-a4b1-0eef8941d17e",
+      "receiptId": "receipt_document_90ed04a468408a51b92f9b5920bbb334"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-habitante-maison-ouest",
+      "state": "serieux",
+      "assetId": "portrait-hgss-design-327-serieux-v1",
+      "operationId": "1283b71f-3de3-422a-a661-29b356330008",
+      "receiptId": "receipt_document_21b8654ad622810e0a82d785e098a674"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.character.portrait.assign",
+      "characterId": "hgss-promeneuse-mauville",
+      "state": "serieux",
+      "assetId": "portrait-hgss-design-327-serieux-v1",
+      "operationId": "713bf2e0-bf2a-4e6f-bf6a-7c6f9bd753be",
+      "receiptId": "receipt_document_e3a3ad1362e976e3925edab647246c26"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-habitante-maison-ouest",
+      "state": "perplexe",
+      "assetId": "portrait-hgss-design-327-perplexe-v1",
+      "operationId": "aa6f8f27-6d2e-413e-a12d-3a20b853c8ac",
+      "receiptId": "receipt_document_5ad53b25f91582e97005ecddd2299a07"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.character.portrait.assign",
+      "characterId": "hgss-promeneuse-mauville",
+      "state": "perplexe",
+      "assetId": "portrait-hgss-design-327-perplexe-v1",
+      "operationId": "ac736b99-e512-4936-aa0c-4e575a77d729",
+      "receiptId": "receipt_document_cafcb7da7612ab3741785e1e4ddaa24d"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-habitante-maison-ouest",
+      "state": "enerve",
+      "assetId": "portrait-hgss-design-327-enerve-v1",
+      "operationId": "697f0015-477d-4345-b7d6-376b98400ae4",
+      "receiptId": "receipt_document_6dfecda372d2099b360f9dd80aebcd5e"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.character.portrait.assign",
+      "characterId": "hgss-promeneuse-mauville",
+      "state": "enerve",
+      "assetId": "portrait-hgss-design-327-enerve-v1",
+      "operationId": "e990e5c9-96ae-4691-bc19-c0a83a6557ca",
+      "receiptId": "receipt_document_7b42c0ec56d629194990b4a62c737d5b"
+    },
+    {
+      "stage": "complete",
+      "mutations": 22
+    }
+  ],
+  "cleanedFalknerImportReceipts": [
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "neutre",
+      "assetId": "portrait-hgss-design-352-neutre-v2",
+      "operationId": "3bce18fe-43a6-4390-8e2c-9dffa78578b1",
+      "receiptId": "receipt_document_c4627dd974f6a76ac0fe6916202dabc4"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "souriant",
+      "assetId": "portrait-hgss-design-352-souriant-v2",
+      "operationId": "1d666d8b-0f23-4ce1-bb76-4f3ab058ca03",
+      "receiptId": "receipt_document_94ea8ce604344ebeebc94fa4d256f673"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "surpris",
+      "assetId": "portrait-hgss-design-352-surpris-v2",
+      "operationId": "2b81b541-2697-42eb-9b52-1e18a8bc5254",
+      "receiptId": "receipt_document_0766fed6a854685ba215b0e661ec96ce"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "inquiet",
+      "assetId": "portrait-hgss-design-352-inquiet-v2",
+      "operationId": "b06bea33-5d9a-4a59-8861-9499b1fbb635",
+      "receiptId": "receipt_document_719db2fb94cfadb3e9d38bd691c24703"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "serieux",
+      "assetId": "portrait-hgss-design-352-serieux-v2",
+      "operationId": "aa8dbf6b-69ee-498f-85d3-b71a9abd7a79",
+      "receiptId": "receipt_document_c6feef0b36cd01cfca22f35fcf847057"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "perplexe",
+      "assetId": "portrait-hgss-design-352-perplexe-v2",
+      "operationId": "b139f700-9d67-4db9-83fd-902cdcbc1228",
+      "receiptId": "receipt_document_e997c591500b9a218adcb4d99ee66e5b"
+    },
+    {
+      "stage": "applied",
+      "actionId": "characterStudio.asset.import",
+      "characterId": "hgss-albert",
+      "state": "enerve",
+      "assetId": "portrait-hgss-design-352-enerve-v2",
+      "operationId": "10f56aac-6bc3-43c4-b0b1-4d2501ea83aa",
+      "receiptId": "receipt_document_a2b872d54a9648fe19c401497575ddbb"
+    },
+    {
+      "stage": "complete",
+      "mutations": 7
+    }
+  ],
+  "dialogueReceipts": [
+    {
+      "stage": "applied",
+      "dialogueId": "bgc-mauville-73-11",
+      "lineCount": 4,
+      "sourceTextPreserved": true,
+      "operationId": "ef5f636b-f334-49b0-be7c-44411c2eee04",
+      "receiptId": "receipt_document_f5701fdbd4efb24e3c98ff301c71c4c1"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch6-defi-20",
+      "lineCount": 5,
+      "sourceTextPreserved": true,
+      "operationId": "12a37ac5-b03e-4405-8a7c-7af4030528a0",
+      "receiptId": "receipt_document_a3e7d312dae5a5a15fc1d07d31eb5d05"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch6-apres-20",
+      "lineCount": 5,
+      "sourceTextPreserved": true,
+      "operationId": "9bb32c8a-3265-4a6d-bf6f-4af553895269",
+      "receiptId": "receipt_document_b8374ab35eb6872e02885b7308d25aec"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch6-victoire-20",
+      "lineCount": 6,
+      "sourceTextPreserved": true,
+      "operationId": "fc26a5c4-0276-42a6-9868-905c3d936d95",
+      "receiptId": "receipt_document_575ea19acb0627a3c4f6d196190af745"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch6-badge-effets",
+      "lineCount": 4,
+      "sourceTextPreserved": true,
+      "operationId": "5c8cba87-a87b-45ba-841f-536e19c10768",
+      "receiptId": "receipt_document_6ab13fa2d26e8c3659f758ff9a9c14a1"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch6-ct-explication-20",
+      "lineCount": 8,
+      "sourceTextPreserved": true,
+      "operationId": "ab3353b3-ff73-42ee-8979-b7cf3d6b2b24",
+      "receiptId": "receipt_document_00e561341ca02ae3ab6f0e2f31604cad"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch7-parole-169-5-6",
+      "lineCount": 2,
+      "sourceTextPreserved": true,
+      "operationId": "3ac3bac9-2061-4580-a041-f11908c2c382",
+      "receiptId": "receipt_document_7202e0424c26453e1da5b35719a9a5f4"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch7-revisite-dresseur-206-0",
+      "lineCount": 1,
+      "sourceTextPreserved": true,
+      "operationId": "1eb2620c-9c1a-4370-8617-2865e45f9795",
+      "receiptId": "receipt_document_c499b93385f0ec47b97c7a952d46366c"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch7-revisite-dresseur-206-1",
+      "lineCount": 1,
+      "sourceTextPreserved": true,
+      "operationId": "da43bd9b-5e4d-4541-9899-b341b5b8f7ce",
+      "receiptId": "receipt_document_29073e1b1559a8afaaa872daa289cf31"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch7-revisite-dresseur-206-2",
+      "lineCount": 1,
+      "sourceTextPreserved": true,
+      "operationId": "52589b37-b927-4f55-828e-2ba1289a7dce",
+      "receiptId": "receipt_document_37c6ffdeb395d505e57cf88c0e08c6f8"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch7-revisite-dresseur-363-0",
+      "lineCount": 2,
+      "sourceTextPreserved": true,
+      "operationId": "a4ffae9b-4128-4e40-8aaa-65e964ea14a4",
+      "receiptId": "receipt_document_d2ca894904855c246be9c17a935b226f"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch7-revisite-dresseur-363-1",
+      "lineCount": 1,
+      "sourceTextPreserved": true,
+      "operationId": "bc033ae6-30bd-4010-96db-65e44dc09287",
+      "receiptId": "receipt_document_187d29464b407341d6bd46a31e0d88fe"
+    },
+    {
+      "stage": "applied",
+      "dialogueId": "hgss-ch7-revisite-dresseur-363-2",
+      "lineCount": 2,
+      "sourceTextPreserved": true,
+      "operationId": "d62b6ec8-4763-49f4-82f2-52617a17f4d7",
+      "receiptId": "receipt_document_e1bce5f3b6cb80110e1df28fad29f7cb"
+    },
+    {
+      "stage": "complete",
+      "dialoguesApplied": 13
+    }
+  ],
+  "runtimeRegressionOutput": "00:00 +0: loading /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart\n00:00 +0: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart: 2D interactions publish the two portraits and the neutral fallback\n[runtime_game] tileset image load start map=garden\n[runtime_game] tileset cache resolve requested=3\n[runtime_game] tileset cache resolve ok result=3\n[runtime_game] onLoad start map=garden projectFilePath=/private/var/folders/b5/7gsfwzyd449_54n8l40h40gc0000gn/T/spatial-portraits-YoVWcB/project.json tilesets=2\n[runtime_game] world build start map=garden\n[runtime] Map loaded: garden, spawn at (4, 4)\n[runtime_game] tileset image load ok count=3 map=garden\n[runtime_game] mount root map start map=garden\n[step_studio_trace] npc_mount_added map=garden entity=speaker\n[step_studio_trace] npc_presence_applied map=garden entity=speaker present=true\n[runtime_game] mount root map ok map=garden\n[npc_patrol] read movement entity=speaker pos=(4,3) size=1x1 mode=idle waypoints= loop=true pauseMs=0 stepMs=200\n00:00 +1: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart: 2D interactions publish the two portraits and the neutral fallback\n[runtime_game] onLoad completed activeMapId=garden\n[step_studio_trace] npc_presence_applied map=garden entity=speaker present=true\n[npc_patrol] read movement entity=speaker pos=(4,3) size=1x1 mode=idle waypoints= loop=true pauseMs=0 stepMs=200\n[step_studio_trace] npc_presence_applied map=garden entity=speaker present=true\n[npc_patrol] read movement entity=speaker pos=(4,3) size=1x1 mode=idle waypoints= loop=true pauseMs=0 stepMs=200\n[step_studio_trace] npc_presence_applied map=garden entity=speaker present=true\n[npc_patrol] read movement entity=speaker pos=(4,3) size=1x1 mode=idle waypoints= loop=true pauseMs=0 stepMs=200\n[event_v2] mapEnter activation=mapact_1795818052512717_1 map=garden reason=initialBoot result=MapEnterProductionDispatchLegacyFallback\n[step_studio_trace] npc_presence_applied map=garden entity=speaker present=true\n[npc_patrol] read movement entity=speaker pos=(4,3) size=1x1 mode=idle waypoints= loop=true pauseMs=0 stepMs=200\n[interact] NPC: speaker\n[dialogue] interaction entity=speaker\n[dialogue] resolved dialogueId=hello\n[dialogue] resolved file=hello.yarn\n[dialogue] no startNode, runtime engine will decide entry point\n[scenario_lock] accepted source=speaker phase=dialogueLoading serial=1\n[dialogue] parsed 1 node(s) from /private/var/folders/b5/7gsfwzyd449_54n8l40h40gc0000gn/T/spatial-portraits-YoVWcB/hello.yarn\n[dialogue] no startNode specified — using first node \"Start\"\n[dialogue] content loaded source=speaker elapsedMs=9\n[dialogue] opening dialogue for entity=speaker\n[scenario_lock] cleared source=speaker reason=dialogueOpened serial=1\n[dialogue] opened node=Start text=\"Bonjour.\"\n00:00 +2: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart: 2D interactions publish the two portraits and the neutral fallback\n[dialogue_portrait] code=portraitStateUnknown character=elia state=missing asset=null\n[dialogue_portrait] code=portraitStateUnknown character=elia state=neutre asset=null\n[dialogue] line text=\"Oh !\"\n[dialogue] line text=\"Je réfléchis.\"\n[dialogue] line text=\"À bientôt.\"\n00:00 +3: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart: 2D interactions publish the two portraits and the neutral fallback\n00:00 +4: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/dialogue_portrait_resolver_test.dart: resolves one authored portrait through the portable asset store\n00:00 +5: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart: spatial dialogue shows authored expressions and falls back per line\n00:00 +6: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart: spatial dialogue shows authored expressions and falls back per line\n00:00 +7: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart: spatial dialogue shows authored expressions and falls back per line\n00:00 +8: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart: spatial dialogue shows authored expressions and falls back per line\n00:00 +9: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart: spatial dialogue shows authored expressions and falls back per line\n[dialogue] interaction entity=scene\n[dialogue] resolved dialogueId=hello\n[dialogue] resolved file=hello.yarn\n[dialogue] no startNode, runtime engine will decide entry point\n[dialogue] parsed 1 node(s) from /private/var/folders/b5/7gsfwzyd449_54n8l40h40gc0000gn/T/spatial-portraits-PmE5LU/hello.yarn\n[dialogue] no startNode specified — using first node \"Start\"\n00:00 +10: /Users/karim/Project/avelune/avelune-studio/sdk/packages/map_runtime/test/spatial_dialogue_portraits_test.dart: closing during icon preload keeps the next dialogue and releases its image\n[dialogue] interaction entity=scene\n[dialogue] resolved dialogueId=with-icon\n[dialogue] resolved file=with-icon.yarn\n[dialogue] no startNode, runtime engine will decide entry point\n[dialogue] parsed 1 node(s) from /private/var/folders/b5/7gsfwzyd449_54n8l40h40gc0000gn/T/spatial-portraits-KfDkrU/with-icon.yarn\n[dialogue] no startNode specified — using first node \"Start\"\n[dialogue] interaction entity=scene\n[dialogue] resolved dialogueId=plain\n[dialogue] resolved file=plain.yarn\n[dialogue] no startNode, runtime engine will decide entry point\n[dialogue] parsed 1 node(s) from /private/var/folders/b5/7gsfwzyd449_54n8l40h40gc0000gn/T/spatial-portraits-KfDkrU/plain.yarn\n[dialogue] no startNode specified — using first node \"Start\"\n00:00 +11: All tests passed!\n",
+  "actualProjectTestOutput": "00:00 +0: loading /Users/karim/Library/Caches/AveluneQA/hgss-portraits-production/actual_portraits_test.dart\n00:00 +0: actual imported portraits resolve and decode for every character state\n00:08 +1: actual dialogue sources preserve text and compile all 42 annotated lines\n00:08 +2: All tests passed!\n",
+  "summary": {
+    "runtimeRegressionTestsPassed": 11,
+    "actualProjectIntegrationTestsPassed": 2,
+    "allImportedPortraitsDecoded": true,
+    "portraitDimensions": [
+      340,
+      384
+    ],
+    "uniqueImportedFiles": 14,
+    "sharedCharacterAssignments": 7,
+    "dialogueTextPreserved": true,
+    "allSevenStatesCompile": true,
+    "nativeStudioObserved": false,
+    "newPlayerExportCreated": false,
+    "firstActualProjectRead": "A catalog revision conflict was resolved by reopening the project in a fresh test run.",
+    "latestFalknerAssetVersion": "v2",
+    "cleanCropsReimported": true,
+    "latestActualProjectTestsPassed": 2
+  }
+}

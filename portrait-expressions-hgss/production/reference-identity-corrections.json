@@ -1,0 +1,23 @@
+{
+  "policier": {
+    "designId": "hgss-design-34",
+    "previousReference": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-34-reference.png",
+    "previousReferenceIncorrect": true,
+    "sourcePage": "https://www.wikidex.net/wiki/Polic%C3%ADa",
+    "correctOriginalSprite": "https://images.wikidexcdn.net/mwuploads/wikidex/9/95/latest/20090914001417/Polic%C3%ADa_HGSS.png",
+    "nativeDimensions": [
+      80,
+      80
+    ],
+    "workingReference": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png",
+    "gameVersion": "HGSS"
+  },
+  "chen": {
+    "designId": "hgss-design-366",
+    "faceSource": "https://www.pokepedia.fr/images/b/bc/Professeur_Chen-RFVF.png",
+    "faceSourceEdition": "FireRed/LeafGreen official artwork; used only for recognizable face and hair identity",
+    "gameOutfitReference": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-366-reference.png",
+    "additionalIntroSource": "https://www.pokepedia.fr/images/1/1b/Sprite_Professeur_Chen_HGSS.png",
+    "doNotUsePriorGenericElderlyFace": true
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "files": [
+    {
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen",
+      "state": "neutre",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-neutral-user-review-v10.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-366/neutre.png",
+      "sourceBounds": [
+        8,
+        68,
+        768,
+        940
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "f0cde843a69cd4f66eec03acf04728b35fee55bf451d4ec78c165014fdd14c82",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen",
+      "state": "souriant",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-souriant-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-366/souriant.png",
+      "sourceBounds": [
+        8,
+        67,
+        768,
+        939
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "34a3a3f770bf7082b6beea24b4dae3ad6390099533ec0ca8116e44233f5d34fa",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen",
+      "state": "surpris",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-surpris-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-366/surpris.png",
+      "sourceBounds": [
+        8,
+        67,
+        768,
+        940
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "96b44c7e140e1df83061a0747e387db3386fba275748c0ea022b0d4d3a98655f",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen",
+      "state": "inquiet",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-inquiet-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-366/inquiet.png",
+      "sourceBounds": [
+        8,
+        67,
+        768,
+        940
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "f084880f7502a4045c26bfac96d51dc4c66827e6750667c7f2b1252d479cdd4c",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen",
+      "state": "serieux",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-serieux-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-366/serieux.png",
+      "sourceBounds": [
+        8,
+        68,
+        768,
+        940
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "37321f189a070de720deedcb44902270d3cb2748d8227cbade0510e52ffe3885",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen",
+      "state": "perplexe",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-perplexe-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-366/perplexe.png",
+      "sourceBounds": [
+        8,
+        67,
+        768,
+        940
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "f63dfe20f50890a1b9d594664e65942a4f0f72012e27793d9f56a8d05462b696",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen",
+      "state": "enerve",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-enerve-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-366/enerve.png",
+      "sourceBounds": [
+        8,
+        67,
+        768,
+        940
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "cf57c45096b1c5bee131f59c3fbd8670d2617bb98b7446b30400fbf55ad5d86c",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS",
+      "state": "neutre",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-star-neutral-user-review-v11.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-34/neutre.png",
+      "sourceBounds": [
+        81,
+        76,
+        745,
+        944
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "8f58093a541efcdbcbb5da658cea6ad9fc61713b26866dbd6eb4383fa80ea7f2",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS",
+      "state": "souriant",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-souriant-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-34/souriant.png",
+      "sourceBounds": [
+        80,
+        75,
+        746,
+        945
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "ab2e7bac1b374e254a71eb20ee99e19c9ffd7c9a8b2a5725c982c2c13addf721",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS",
+      "state": "surpris",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-surpris-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-34/surpris.png",
+      "sourceBounds": [
+        81,
+        76,
+        745,
+        945
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "ff868a977398bbeccef6fab12ed2397953d4d6c57b559ee014b8b3bc1504888b",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS",
+      "state": "inquiet",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-inquiet-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-34/inquiet.png",
+      "sourceBounds": [
+        80,
+        76,
+        746,
+        945
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "2496a3b3220fe20903e8e51fc427832689938653969f4b5589ba1fc21e32a647",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS",
+      "state": "serieux",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-serieux-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-34/serieux.png",
+      "sourceBounds": [
+        80,
+        76,
+        746,
+        945
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "d9d408b96144d2777d27775d7ee6f1c10db68e564573a1e7ee4fcb5144dca9aa",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS",
+      "state": "perplexe",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-perplexe-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-34/perplexe.png",
+      "sourceBounds": [
+        81,
+        76,
+        746,
+        945
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "ac9d6d906b58893b69a221b8f6f7d1158093931ef0c42c8e75f8fd4071739cf5",
+      "status": "accepted_for_game_integration"
+    },
+    {
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS",
+      "state": "enerve",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-enerve-user-review-v12.jpg",
+      "model": "picsart-flux-2-klein",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/hgss-design-34/enerve.png",
+      "sourceBounds": [
+        81,
+        76,
+        746,
+        945
+      ],
+      "dimensions": [
+        340,
+        384
+      ],
+      "sha256": "c135dc87a0ecb37b5a4d28f79c34c73e7e0e195eca31c29c3ad777a60ffeabba",
+      "status": "accepted_for_game_integration"
+    }
+  ],
+  "comparison": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/comparaison.jpg",
+  "expressions": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/reviews/chen-police-v12/sept-expressions.jpg"
+}

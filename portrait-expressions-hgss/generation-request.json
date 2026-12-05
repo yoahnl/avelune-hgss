@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "subject": "Professeur Orme — Professor Elm",
+  "mode": "built_in_image_gen",
+  "reference": {
+    "localPath": "references/orme-hgss.png",
+    "sourcePage": "https://www.pokemon-france.com/en/guides/heart-gold-soul-silver/gallery/",
+    "sourceImage": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-coeur-or-ame-argent-orme-509x1024.png",
+    "description": "Art officiel HGSS distribue par la galerie de Pokemon France; image de reference, pas un portrait genere."
+  },
+  "transparentBackground": true,
+  "expressions": ["neutre", "heureux", "surpris", "inquiet", "serieux", "gene"],
+  "identityConstraints": [
+    "Respecter la coiffure, les lunettes, la chemise turquoise et la blouse blanche HGSS.",
+    "Conserver les proportions, les traits et les couleurs du personnage.",
+    "Portraits de dialogue illustres, avec cadrage et echelle constants.",
+    "Variantes faciales clairement lisibles a petite taille."
+  ],
+  "prompt": "Create a dialogue portrait expression sheet for Professor Elm from Pokémon HeartGold and SoulSilver using the attached character artwork as the visual reference. Six bust portraits arranged in three columns and two rows, transparent background, even spacing. Keep his recognizable hair, glasses, teal shirt and lab coat and the illustrated look of the reference. Expressions from left to right: neutral, happy, surprised, worried, serious, sheepish. Consistent head size and body pose. Clean expressive facial features readable at small size. No writing, no borders, no props.",
+  "generationResult": "moderation_blocked",
+  "generatedImageCount": 0,
+  "integrationStatus": "initial_attempt_superseded_by_successful_picsart_generation",
+  "successfulGenerationReceipt": "integration-receipt.json"
+}

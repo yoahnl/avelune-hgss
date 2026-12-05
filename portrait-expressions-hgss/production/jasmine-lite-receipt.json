@@ -1,0 +1,50 @@
+{
+  "item": {
+    "id": "hgss-design-357",
+    "label": "Jasmine",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours, simple cel shading.\n\nSTYLE — Official Pokémon HeartGold SoulSilver 2D illustrated character artwork, thin dark outlines, flat restrained colours and simple cel shading.\n\nIMAGE 1 is the exact original HGSS character Jasmine (Leader Jasmine). Draw this SAME female character in ONE facial expression sheet. Preserve the original face, age, hairstyle, headwear and costume shown in the supplied picture. A single person in each portrait. Keep precisely the accessories visible in the reference.\n\nIMAGE 1 — Required original HGSS identity and costume reference. If pixelated, its pixels give the original design, which must be redrawn as clean illustrated Pokémon game artwork.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nExactly NINE front-facing head-and-shoulders portraits in a THREE-COLUMN by THREE-ROW grid on a square canvas. Fill all nine cells. Same pose, face size and costume in every cell. Entire hair and shoulders inside each cell with generous white space between portraits.\n\nRead left to right: top row calm neutral expression with straight closed mouth; warm cheerful smile; startled wide eyes and open round mouth. Middle row worried upward inner eyebrows; serious determined look; confused asymmetrical eyebrows and sideways glance. Bottom row very angry with furrowed brows and gritted teeth; sad downcast eyes; confident proud smile.\n\nOnly eyebrows, eyes and mouth change. Pure-white background. No writing, labels, frames, extra accessories, body turnarounds, side views, back views or extra people.\nEach cell contains exactly one human head and shoulders against a completely blank pure-white background. Omit hands, held objects, vehicles, Pokemon creatures, scenery, other people and visual effects.\nKeep the original natural age, depicted facial features and costume. Use the natural human bust proportions of official HGSS artwork. The sprite supplies identity and costume, not tiny overworld body proportions. The neutral expression has relaxed eyebrows and a calm closed mouth. The happy expression has a visibly cheerful smile.\nLeave at least 8 percent of each cell height completely white above the highest hair or hat point. The complete hairstyle fits well inside the canvas. Keep generous white gaps between all portraits.",
+    "promptToken": "pfc1_19096dc7633e603230337879",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/55a343ea-0f11-4c44-bfb9-634edfd19511.png"
+    ],
+    "aspectRatio": "1:1",
+    "reference": {
+      "kind": "artwork",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jasmine-HGSS.png"
+    }
+  },
+  "quote": {
+    "model": "gemini-3.1-flash-lite-image",
+    "valid": true,
+    "images": [
+      {
+        "index": 1,
+        "role": "imageUrls",
+        "url": "https://gcdn.picsart.com/picsart-mcp/55a343ea-0f11-4c44-bfb9-634edfd19511.png",
+        "probed": true,
+        "contentType": "image/png",
+        "bytes": 335909,
+        "width": 459,
+        "height": 1280
+      }
+    ],
+    "credits": 2
+  },
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "gemini/v2/images",
+      "id": "70457c50-9717-46ac-98e3-2daad4f04f29",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "status": "ACCEPTED",
+    "model": "gemini-3.1-flash-lite-image",
+    "modelName": "Nano Banana 2 Lite",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours, simple cel shading.\n\nSTYLE — Official Pokémon HeartGold SoulSilver 2D illustrated character artwork, thin dark outlines, flat restrained colours and simple cel shading.\n\nIMAGE 1 is the exact original HGSS character Jasmine (Leader Jasmine). Draw this SAME female character in ONE facial expression sheet. Preserve the original face, age, hairstyle, headwear and costume shown in the supplied picture. A single person in each portrait. Keep precisely the accessories visible in the reference.\n\nIMAGE 1 — Required original HGSS identity and costume reference. If pixelated, its pixels give the original design, which must be redrawn as clean illustrated Pokémon game artwork.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nExactly NINE front-facing head-and-shoulders portraits in a THREE-COLUMN by THREE-ROW grid on a square canvas. Fill all nine cells. Same pose, face size and costume in every cell. Entire hair and shoulders inside each cell with generous white space between portraits.\n\nRead left to right: top row calm neutral expression with straight closed mouth; warm cheerful smile; startled wide eyes and open round mouth. Middle row worried upward inner eyebrows; serious determined look; confused asymmetrical eyebrows and sideways glance. Bottom row very angry with furrowed brows and gritted teeth; sad downcast eyes; confident proud smile.\n\nOnly eyebrows, eyes and mouth change. Pure-white background. No writing, labels, frames, extra accessories, body turnarounds, side views, back views or extra people.\nEach cell contains exactly one human head and shoulders against a completely blank pure-white background. Omit hands, held objects, vehicles, Pokemon creatures, scenery, other people and visual effects.\nKeep the original natural age, depicted facial features and costume. Use the natural human bust proportions of official HGSS artwork. The sprite supplies identity and costume, not tiny overworld body proportions. The neutral expression has relaxed eyebrows and a calm closed mouth. The happy expression has a visibly cheerful smile.\nLeave at least 8 percent of each cell height completely white above the highest hair or hat point. The complete hairstyle fits well inside the canvas. Keep generous white gaps between all portraits.",
+    "title": "HGSS — Jasmine, comparaison du cadrage",
+    "label": "Jasmine",
+    "summary": "Generation submitted to Nano Banana 2 Lite. This call's card follows it and reports back when it finishes; without a card, poll picsart_job_status with this job handle."
+  }
+}

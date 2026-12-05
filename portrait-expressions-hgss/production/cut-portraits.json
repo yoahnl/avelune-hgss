@@ -1,0 +1,2834 @@
+{
+  "designs": [
+    {
+      "id": "hgss-design-327",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-327/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-327-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4736
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-327/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-327-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4882
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-327/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-327-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4814
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-327/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-327-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.471
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-327/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-327-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4894
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-327/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-327-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.506
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-327/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-327-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.0385
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-324",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-324/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-324-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4265
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-324/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-324-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4096
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-324/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-324-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4246
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-324/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-324-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.445
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-324/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-324-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4062
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-324/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-324-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4208
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-324/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-324-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.3965
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-315",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-315/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-315-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4374
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-315/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-315-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3429
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-315/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-315-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.2747
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-315/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-315-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4908
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-315/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-315-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4865
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-315/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-315-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3599
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-315/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-315-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.285
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-326",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-326/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-326-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4216
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-326/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-326-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4328
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-326/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-326-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4248
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-326/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-326-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4161
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-326/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-326-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4057
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-326/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-326-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4213
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-326/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-326-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4021
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-229",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-229/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-229-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5044
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-229/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-229-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5033
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-229/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-229-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4959
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-229/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-229-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5078
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-229/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-229-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4932
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-229/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-229-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4983
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-229/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-229-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4609
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-235",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-235/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-235-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5812
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-235/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-235-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3882
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-235/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-235-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.2733
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-235/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-235-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5845
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-235/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-235-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5304
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-235/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-235-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3584
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-235/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-235-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.2471
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-344",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-344/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-344-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4982
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-344/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-344-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.514
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-344/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-344-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.5231
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-344/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-344-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.505
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-344/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-344-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5175
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-344/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-344-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5279
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-344/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-344-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5297
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-225",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-225/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-225-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4497
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-225/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-225-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4575
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-225/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-225-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4461
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-225/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-225-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4324
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-225/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-225-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4612
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-225/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-225-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4673
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-225/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-225-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4608
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-318",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-318/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-318-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4633
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-318/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-318-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4684
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-318/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-318-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.467
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-318/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-318-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4611
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-318/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-318-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.468
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-318/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-318-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.465
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-318/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-318-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4567
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-218",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-218/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-218-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5723
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-218/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-218-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5637
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-218/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-218-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.546
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-218/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-218-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.531
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-218/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-218-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5834
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-218/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-218-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5662
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-218/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-218-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5614
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-345",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-345/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-345-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4675
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-345/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-345-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4764
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-345/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-345-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4783
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-345/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-345-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4766
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-345/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-345-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4719
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-345/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-345-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.472
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-345/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-345-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4715
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-422",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-422/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-422-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4579
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-422/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-422-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.2611
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-422/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-422-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.2741
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-422/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-422-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.477
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-422/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-422-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4564
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-422/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-422-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.2892
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-422/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-422-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.2915
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-364",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-364/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-364-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5321
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-364/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-364-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5354
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-364/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-364-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.5334
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-364/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-364-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5352
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-364/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-364-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5333
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-364/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-364-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5379
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-364/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-364-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5483
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-421",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-421/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-421-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5253
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-421/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-421-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3315
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-421/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-421-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.2562
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-421/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-421-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5271
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-421/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-421-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.537
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-421/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-421-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3281
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-421/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-421-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.2675
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-392",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-392/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-392-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5986
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-392/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-392-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4594
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-392/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-392-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4792
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-392/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-392-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5811
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-392/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-392-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.6046
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-392/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-392-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.496
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-392/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-392-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.1538
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-193",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-193/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-193-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4981
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-193/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-193-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4995
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-193/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-193-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.5004
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-193/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-193-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4921
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-193/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-193-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4846
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-193/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-193-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4725
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-193/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-193-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4695
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-299",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-299/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-299-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4975
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-299/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-299-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.2428
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-299/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-299-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.2562
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-299/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-299-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4706
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-299/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-299-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5103
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-299/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-299-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.2619
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-299/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-299-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.2736
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-394",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-394/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-394-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4922
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-394/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-394-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5008
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-394/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-394-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4964
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-394/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-394-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4858
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-394/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-394-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5076
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-394/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-394-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5206
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-394/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-394-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-427",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-427/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-427-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.501
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-427/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-427-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.2908
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-427/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-427-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.2991
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-427/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-427-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4956
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-427/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-427-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5252
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-427/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-427-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3049
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-427/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-427-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.2872
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-389",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-389/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-389-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4932
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-389/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-389-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4901
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-389/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-389-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.49
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-389/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-389-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4942
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-389/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-389-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5153
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-389/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-389-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5172
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-389/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-389-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.509
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-387",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-387/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-387-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5151
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-387/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-387-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5179
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-387/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-387-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.5178
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-387/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-387-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5111
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-387/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-387-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5287
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-387/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-387-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5277
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-387/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-387-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5298
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-362",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-362/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-362-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.377
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-362/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-362-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3819
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-362/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-362-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4121
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-362/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-362-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4083
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-362/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-362-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4244
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-362/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-362-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3833
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-362/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-362-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.1656
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-363",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-363/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-363-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.515
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-363/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-363-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5378
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-363/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-363-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.5423
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-363/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-363-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5326
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-363/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-363-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5294
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-363/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-363-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5374
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-363/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-363-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5287
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-361",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-361/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-361-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.6121
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-361/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-361-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.373
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-361/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-361-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.3623
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-361/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-361-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.6382
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-361/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-361-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.6423
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-361/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-361-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3956
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-361/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-361-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.3351
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-360",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-360/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-360-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4841
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-360/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-360-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4759
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-360/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-360-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4996
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-360/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-360-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.495
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-360/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-360-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4656
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-360/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-360-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.461
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-360/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-360-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4365
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-0",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-0/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-0-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5709
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-0/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-0-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5676
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-0/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-0-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.5479
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-0/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-0-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5382
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-0/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-0-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5905
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-0/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-0-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5862
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-0/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-0-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5373
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-382",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-382/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-382-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.3649
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-382/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-382-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3907
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-382/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-382-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4086
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-382/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-382-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.3969
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-382/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-382-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.3832
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-382/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-382-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3903
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-382/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-382-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.3994
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-227",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-227/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-227-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4979
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-227/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-227-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5339
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-227/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-227-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.5042
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-227/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-227-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5098
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-227/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-227-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5019
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-227/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-227-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5345
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-227/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-227-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4654
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-347",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-347/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-347-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4595
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-347/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-347-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4644
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-347/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-347-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4653
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-347/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-347-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4359
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-347/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-347-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4805
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-347/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-347-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5041
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-347/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-347-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.0207
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-341",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-341/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-341-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5178
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-341/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-341-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3991
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-341/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-341-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.3286
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-341/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-341-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5421
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-341/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-341-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5442
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-341/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-341-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4097
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-341/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-341-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.3146
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-321",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-321/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-321-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.6234
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-321/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-321-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3894
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-321/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-321-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.3793
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-321/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-321-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.6312
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-321/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-321-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.6534
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-321/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-321-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4219
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-321/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-321-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.3704
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-320",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-320/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-320-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5106
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-320/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-320-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4733
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-320/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-320-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4095
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-320/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-320-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5884
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-320/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-320-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5159
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-320/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-320-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4838
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-320/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-320-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.3688
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-323",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-323/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-323-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4546
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-323/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-323-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4729
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-323/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-323-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4673
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-323/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-323-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.463
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-323/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-323-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4902
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-323/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-323-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4865
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-323/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-323-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4955
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-168",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-168/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-168-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5902
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-168/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-168-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3436
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-168/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-168-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.324
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-168/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-168-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5882
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-168/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-168-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.6037
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-168/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-168-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3518
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-168/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-168-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.3235
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-367",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-367/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-367-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4927
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-367/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-367-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4925
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-367/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-367-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4859
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-367/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-367-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4906
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-367/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-367-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4877
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-367/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-367-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4887
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-367/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-367-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4792
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-333",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-333/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-333-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4714
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-333/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-333-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3915
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-333/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-333-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.3955
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-333/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-333-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5301
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-333/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-333-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4813
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-333/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-333-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3842
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-333/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-333-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.3313
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-378",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-378/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-378-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4785
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-378/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-378-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5024
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-378/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-378-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4993
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-378/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-378-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4761
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-378/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-378-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4596
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-378/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-378-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4691
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-378/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-378-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4767
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-232",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-232/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-232-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4617
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-232/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-232-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4605
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-232/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-232-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4688
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-232/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-232-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4838
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-232/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-232-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5043
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-232/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-232-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5006
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-232/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-232-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4412
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-233",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-233/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-233-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4535
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-233/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-233-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3684
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-233/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-233-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.3673
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-233/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-233-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5123
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-233/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-233-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4919
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-233/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-233-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3961
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-233/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-233-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.322
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-332",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-332/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-332-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4995
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-332/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-332-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4838
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-332/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-332-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4833
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-332/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-332-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4846
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-332/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-332-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4905
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-332/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-332-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4847
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-332/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-332-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4725
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-319",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-319/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-319-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5672
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-319/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-319-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5642
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-319/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-319-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.5687
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-319/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-319-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5768
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-319/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-319-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5882
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-319/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-319-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5676
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-319/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-319-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5734
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-374",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-374/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-374-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.3077
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-374/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-374-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3107
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-374/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-374-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.3049
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-374/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-374-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.3056
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-374/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-374-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.3169
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-374/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-374-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.3067
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-374/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-374-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.2951
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-375",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-375/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-375-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5503
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-375/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-375-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5533
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-375/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-375-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.5451
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-375/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-375-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5553
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-375/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-375-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5725
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-375/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-375-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.57
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-375/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-375-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5557
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-359",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-359/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-359-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4624
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-359/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-359-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4552
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-359/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-359-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4511
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-359/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-359-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4563
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-359/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-359-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4504
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-359/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-359-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4788
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-359/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-359-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-128",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-128/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-128-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5544
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-128/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-128-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5496
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-128/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-128-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.541
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-128/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-128-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5447
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-128/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-128-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5646
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-128/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-128-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5604
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-128/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-128-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5621
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-371",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-371/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-371-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5771
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-371/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-371-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5807
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-371/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-371-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.575
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-371/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-371-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5901
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-371/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-371-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.596
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-371/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-371-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.6645
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-371/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-371-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.3315
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-372",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-372/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-372-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.468
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-372/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-372-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.48
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-372/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-372-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.465
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-372/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-372-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4742
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-372/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-372-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5076
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-372/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-372-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5981
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-372/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-372-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.2015
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-357",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-357/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-357-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.5325
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-357/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-357-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.5114
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-357/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-357-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4846
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-357/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-357-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4894
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-357/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-357-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5522
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-357/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-357-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5289
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-357/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-357-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5043
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-129",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-129/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-129-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4591
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-129/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-129-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4604
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-129/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-129-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.4588
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-129/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-129-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.4646
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-129/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-129-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.4456
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-129/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-129-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4523
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-129/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-129-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.4539
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-383",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-383/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-383-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.3511
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-383/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-383-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.3815
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-383/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-383-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.3964
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-383/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-383-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.3558
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-383/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-383-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.3893
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-383/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-383-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4213
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-383/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-383-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.3895
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-322",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-322/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-322-v1.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.52
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-322/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-322-v1.jpg",
+          "sourceCell": 1,
+          "inkRatio": 0.4335
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-322/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-322-v1.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.3594
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-322/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-322-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5968
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-322/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-322-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5357
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-322/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-322-v1.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.4407
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-322/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-322-v1.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.349
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-352",
+      "portraits": [
+        {
+          "state": "neutre",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-352/neutre.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-352-v1.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.5617
+        },
+        {
+          "state": "souriant",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-352/souriant.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-352-v2.jpg",
+          "sourceCell": 0,
+          "inkRatio": 0.4871
+        },
+        {
+          "state": "surpris",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-352/surpris.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-352-v2.jpg",
+          "sourceCell": 2,
+          "inkRatio": 0.5041
+        },
+        {
+          "state": "inquiet",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-352/inquiet.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-352-v1.jpg",
+          "sourceCell": 3,
+          "inkRatio": 0.5805
+        },
+        {
+          "state": "serieux",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-352/serieux.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-352-v2.jpg",
+          "sourceCell": 4,
+          "inkRatio": 0.515
+        },
+        {
+          "state": "perplexe",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-352/perplexe.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-352-v2.jpg",
+          "sourceCell": 5,
+          "inkRatio": 0.5018
+        },
+        {
+          "state": "enerve",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/portraits/hgss-design-352/enerve.png",
+          "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/sheets/hgss-design-352-v2.jpg",
+          "sourceCell": 6,
+          "inkRatio": 0.5066
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "designId": "hgss-design-394",
+      "state": "enerve",
+      "issue": "blank_or_too_sparse",
+      "inkRatio": 0
+    },
+    {
+      "designId": "hgss-design-347",
+      "state": "enerve",
+      "issue": "blank_or_too_sparse",
+      "inkRatio": 0.020666787790697673
+    },
+    {
+      "designId": "hgss-design-359",
+      "state": "enerve",
+      "issue": "blank_or_too_sparse",
+      "inkRatio": 0
+    }
+  ],
+  "designCount": 52,
+  "portraitCount": 364
+}

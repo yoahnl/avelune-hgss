@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-27",
+  "status": "integrated_local_source",
+  "characterId": "hgss-orme",
+  "portraits": [
+    {
+      "assetId": "portrait-hgss-orme-neutre-v2",
+      "fitMode": "contain",
+      "portraitStateId": "neutre"
+    },
+    {
+      "assetId": "portrait-hgss-orme-souriant-v1",
+      "fitMode": "contain",
+      "portraitStateId": "souriant"
+    },
+    {
+      "assetId": "portrait-hgss-orme-surpris-v1",
+      "fitMode": "contain",
+      "portraitStateId": "surpris"
+    },
+    {
+      "assetId": "portrait-hgss-orme-inquiet-v1",
+      "fitMode": "contain",
+      "portraitStateId": "inquiet"
+    },
+    {
+      "assetId": "portrait-hgss-orme-serieux-v1",
+      "fitMode": "contain",
+      "portraitStateId": "serieux"
+    },
+    {
+      "assetId": "portrait-hgss-orme-perplexe-v1",
+      "fitMode": "contain",
+      "portraitStateId": "perplexe"
+    }
+  ],
+  "dialogueCount": 30,
+  "portraitLineCount": 136,
+  "sourceTextPreserved": true,
+  "canonicalAuthoring": true,
+  "creditQuote": 0,
+  "balanceBefore": 500,
+  "balanceAfter": 500,
+  "generation": {
+    "provider": "Picsart",
+    "model": "picsart-flux-2-klein",
+    "jobId": "491817c4-1353-4451-a840-7cf197f80ee4",
+    "prompt": "STYLE — Pokémon HeartGold/SoulSilver two-dimensional illustrated game artwork: thin slightly irregular dark outlines, restrained flat colours and simple cel shading, matching the original reference. framed for 4:3 academy.\n\nA single game dialogue expression atlas of Professor Elm (Professeur Orme), the character shown in original artwork image 1. Exactly SIX front-facing chest-up portraits of this same character, arranged in a 3-column by 2-row grid. Expressions read left to right then top to bottom: neutral attentive; cheerful smile; startled wide-eyed open mouth; worried upward inner eyebrows; serious determined eyebrows; sheepish embarrassed smile.\n\nIMAGE 1 — Original HGSS Professor Elm artwork; required identity, outfit, colours and illustration style reference for ALL SIX portraits.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nSpace: Foreground: Six chest-up illustrations of the same character. Midground: Generous blank gutters separating every portrait. Background: One seamless pure-white background.\n\nEvery portrait must match image 1's face shape, high forehead, spiky light-brown hair, small oval wire glasses, teal collared shirt and white laboratory coat.\n\nSame body pose, scale, clothing and drawing style in all six cells; only eyebrows, eyes and mouth change to convey the six specified expressions.\n\nPure-white background. No text, labels, grid lines, frames, props or watermark. No full-body views, side views or back views.\n\n0-1s\nHead-and-shoulders bust portraits; complete hair and shoulders visible. Front-facing. Flat 2D drawing. Preserve the requested shot size and framing: focal length alone must not override the shot description. Adjust camera distance to achieve the requested framing, and make perspective consistent with that distance. Rectilinear projection, no fisheye curvature. All six faces clearly readable. Three columns by two rows, evenly spaced, identical framing and scale. The camera is on Exactly six facial expression portraits of the Professor Elm from IMAGE 1.",
+    "originalReference": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-coeur-or-ame-argent-orme-509x1024.png",
+    "savedSheet": "https://gcdn.picsart.com/cloud-storage/96f16d61-7d8f-4d3d-8a3b-ab712be49089.jpg",
+    "driveUid": "b4601af0-0a28-4baa-880e-733e02a13453"
+  },
+  "extraction": {
+    "method": "Local CoreGraphics/ImageIO",
+    "width": 340,
+    "height": 384,
+    "states": [
+      "souriant",
+      "surpris",
+      "inquiet",
+      "neutre",
+      "serieux",
+      "perplexe"
+    ]
+  },
+  "validation": {
+    "testsPassed": 5,
+    "actualProjectPortraitLoading": true,
+    "actualProjectDialogueCompilation": true,
+    "urgentCallExpressions": [
+      "inquiet",
+      "surpris",
+      "surpris",
+      "perplexe",
+      "serieux"
+    ],
+    "nativeStudioObserved": false,
+    "deviceObserved": false,
+    "playerExportCreated": false
+  },
+  "notes": [
+    "La première extraction neutre a été remplacée par portrait-hgss-orme-neutre-v2; la ressource v1 non assignée reste disponible dans le catalogue et l’historique canonique."
+  ]
+}

@@ -1,0 +1,4670 @@
+{
+  "catalogRoot": {
+    "definitionCount": 167157,
+    "index": {
+      "count": 167157,
+      "first": {
+        "id": "avelune-cave-paroi-stratifiee-1u",
+        "kind": "borderRecord"
+      },
+      "height": 8,
+      "last": {
+        "id": "workspace",
+        "kind": "workspaceState"
+      },
+      "reference": {
+        "byteLength": 24102,
+        "sha256": "1cdb190a1f499d3a1eba405ef4270fa1521f3e08ec00379824944789126a533c"
+      }
+    },
+    "type": "root",
+    "version": 2
+  },
+  "characters": [
+    {
+      "id": "hgss-albert",
+      "name": "Albert — Champion de Mauville",
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ],
+      "tilesetId": "hgss-albert",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-albert",
+        "isWorldTileset": false,
+        "name": "Albert — Champion de Mauville",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-albert/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-albert",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-albert",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "mauville-arene",
+          "entityId": "ch6-135-0",
+          "name": "Albert — Champion",
+          "displayName": "Albert — Champion",
+          "trainerId": "hgss-ch6-trainer-20",
+          "dialogue": {
+            "dialogueId": "hgss-ch6-defi-20",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/48dca9a265f4d2758bf23571c1786e6d254c8dd4de67ad44b498f3ac95f9bcb8.blob",
+        "exists": true,
+        "digest": "sha256:48dca9a265f4d2758bf23571c1786e6d254c8dd4de67ad44b498f3ac95f9bcb8"
+      }
+    },
+    {
+      "id": "hgss-ancien-chetiflor",
+      "name": "Ancien de la Tour Chétiflor",
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ],
+      "tilesetId": "hgss-ancien-chetiflor",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ancien-chetiflor",
+        "isWorldTileset": false,
+        "name": "Ancien de la Tour Chétiflor",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-ancien-chetiflor/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ancien-chetiflor",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ancien-chetiflor",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "tour-chetiflor-etage2",
+          "entityId": "ch6-156-3",
+          "name": "Jehan — Ancien",
+          "displayName": "Jehan — Ancien",
+          "trainerId": "hgss-ch6-trainer-290",
+          "dialogue": {
+            "dialogueId": "hgss-ch6-defi-290",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/c8fabbb59655771ae01d94cb8796c07ce0b50e5a54d4e3b5452f84caebc4bba6.blob",
+        "exists": true,
+        "digest": "sha256:c8fabbb59655771ae01d94cb8796c07ce0b50e5a54d4e3b5452f84caebc4bba6"
+      }
+    },
+    {
+      "id": "hgss-assistant-orme",
+      "name": "Assistant du Professeur Orme",
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ],
+      "tilesetId": "hgss-assistant-orme",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-assistant-orme",
+        "isWorldTileset": false,
+        "name": "Assistant du Professeur Orme",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/bourg-geon/hgss-assistant-orme/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-assistant-orme",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-assistant-orme",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "mauville-boutique",
+          "entityId": "ch6-assistant-oeuf",
+          "name": "Assistant du Professeur Orme",
+          "displayName": "Assistant du Professeur Orme",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "labo-orme-rdc",
+          "entityId": "bg-assistant-orme",
+          "name": "Assistant du Professeur Orme",
+          "displayName": "Assistant du Professeur Orme",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/04ef2430a867128fa8a8cb9eec9407ff3a16ad6b612fe1050b2290a6775d6962.blob",
+        "exists": true,
+        "digest": "sha256:04ef2430a867128fa8a8cb9eec9407ff3a16ad6b612fe1050b2290a6775d6962"
+      }
+    },
+    {
+      "id": "hgss-centre-b1-hotesse-286",
+      "name": "Hôtesse du Centre Pokémon",
+      "tags": [
+        "hgss",
+        "solo",
+        "source-sprite-286"
+      ],
+      "tilesetId": "hgss-centre-b1-hotesse-286",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-centre-b1-hotesse-286",
+        "isWorldTileset": false,
+        "name": "Hôtesse du Centre Pokémon — atlas",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/solo-centres/hgss-centre-b1-hotesse-286-idle.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-centre-b1-hotesse-286",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 128,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-centre-b1-hotesse-286",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route32-centre-pokemon-sous-sol",
+          "entityId": "centre-b1-pnj-0",
+          "name": "Hôtesse",
+          "displayName": "Hôtesse",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-centre-b1-salutation-0",
+            "scriptPathRelative": "",
+            "startNode": "Start"
+          }
+        },
+        {
+          "mapId": "ecorcia-centre-pokemon-sous-sol",
+          "entityId": "centre-b1-pnj-0",
+          "name": "Hôtesse",
+          "displayName": "Hôtesse",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-centre-b1-salutation-0",
+            "scriptPathRelative": "",
+            "startNode": "Start"
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/fdd2ff6cdfd64e27c646def49d2544f24f0e9a09a6d2e42fe1e6d7b2ee4ef11e.blob",
+        "exists": true,
+        "digest": "sha256:fdd2ff6cdfd64e27c646def49d2544f24f0e9a09a6d2e42fe1e6d7b2ee4ef11e"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-221",
+      "name": "Sbire Rocket",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-221",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-221",
+        "isWorldTileset": false,
+        "name": "Sbire Rocket — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-221/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-221",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-221",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "puits-ramoloss-sous-sol1",
+          "entityId": "ch7-177-3",
+          "name": "Sbire",
+          "displayName": "Sbire",
+          "trainerId": "hgss-ch7-trainer-13",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-13-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/366937407d63046fc59249f94ee48e97cbf44e8bad160352afddbf7cc6dff5f5.blob",
+        "exists": true,
+        "digest": "sha256:366937407d63046fc59249f94ee48e97cbf44e8bad160352afddbf7cc6dff5f5"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-222",
+      "name": "Sbire Rocket",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-222",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-222",
+        "isWorldTileset": false,
+        "name": "Sbire Rocket — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-222/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-222",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-222",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "ecorcia",
+          "entityId": "ch7-74-0",
+          "name": "Sbire Rocket — Puits",
+          "displayName": "Sbire Rocket — Puits",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia",
+          "entityId": "ch7-74-1",
+          "name": "Sbire Rocket — Arène",
+          "displayName": "Sbire Rocket — Arène",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia",
+          "entityId": "ch7-74-12",
+          "name": "Sbire Rocket",
+          "displayName": "Sbire Rocket",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "puits-ramoloss-sous-sol1",
+          "entityId": "ch7-177-1",
+          "name": "Sbire",
+          "displayName": "Sbire",
+          "trainerId": "hgss-ch7-trainer-101",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-101-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "puits-ramoloss-sous-sol1",
+          "entityId": "ch7-177-2",
+          "name": "Sbire",
+          "displayName": "Sbire",
+          "trainerId": "hgss-ch7-trainer-12",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-12-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/ffe36aa4103ebb85675e3aa3e68442c1b07ba2cef145c227a3e40eba77d539a5.blob",
+        "exists": true,
+        "digest": "sha256:ffe36aa4103ebb85675e3aa3e68442c1b07ba2cef145c227a3e40eba77d539a5"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-227",
+      "name": "Crache-feu",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-227",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-227",
+        "isWorldTileset": false,
+        "name": "Crache-feu — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-227/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-227",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-227",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "caves-jumelles-rdc",
+          "entityId": "ch7-99-2",
+          "name": "Andréa",
+          "displayName": "Andréa",
+          "trainerId": "hgss-ch7-trainer-319",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-319-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "caves-jumelles-rdc",
+          "entityId": "ch7-99-3",
+          "name": "Luigi",
+          "displayName": "Luigi",
+          "trainerId": "hgss-ch7-trainer-390",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-390-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/f58605e6511fd0ed2f227c31bfe2f0929c556edfa7b48b0e52b32e9f20bcccb6.blob",
+        "exists": true,
+        "digest": "sha256:f58605e6511fd0ed2f227c31bfe2f0929c556edfa7b48b0e52b32e9f20bcccb6"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-233",
+      "name": "Fargas",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-233",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-233",
+        "isWorldTileset": false,
+        "name": "Fargas — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-233/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-233",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-233",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "ecorcia-maison-fargas",
+          "entityId": "ch7-164-0",
+          "name": "Fargas",
+          "displayName": "Fargas",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "puits-ramoloss-entree",
+          "entityId": "ch7-114-0",
+          "name": "Fargas",
+          "displayName": "Fargas",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "puits-ramoloss-sous-sol1",
+          "entityId": "ch7-177-7",
+          "name": "Fargas",
+          "displayName": "Fargas",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/17eb4f868b2fe9bb7ca41ab520469479667f505f7ce3e86ac70568288d431e8d.blob",
+        "exists": true,
+        "digest": "sha256:17eb4f868b2fe9bb7ca41ab520469479667f505f7ce3e86ac70568288d431e8d"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-294",
+      "name": "Lance — Commandant Rocket",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-294",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-294",
+        "isWorldTileset": false,
+        "name": "Lance — Commandant Rocket — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-294/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-294",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-294",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "puits-ramoloss-sous-sol1",
+          "entityId": "ch7-177-4",
+          "name": "Lance — Commandant Rocket",
+          "displayName": "Lance — Commandant Rocket",
+          "trainerId": "hgss-ch7-trainer-486",
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/1944a7b03e6c7c8bbd3eb20e3803b314d11cb7798d84efdf2f1c6b924e2787d3.blob",
+        "exists": true,
+        "digest": "sha256:1944a7b03e6c7c8bbd3eb20e3803b314d11cb7798d84efdf2f1c6b924e2787d3"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-316",
+      "name": "Petite fille · variante 1",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-316",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-316",
+        "isWorldTileset": false,
+        "name": "Petite fille · variante 1 — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-316/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-316",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-316",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "ecorcia-maison-fargas",
+          "entityId": "ch7-164-1",
+          "name": "Petite-fille de Fargas",
+          "displayName": "Petite-fille de Fargas",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia-arene",
+          "entityId": "ch7-180-2",
+          "name": "Lia & Liz",
+          "displayName": "Lia & Liz",
+          "trainerId": "hgss-ch7-trainer-10",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-10-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "ecorcia-arene",
+          "entityId": "ch7-180-3",
+          "name": "Lia & Liz",
+          "displayName": "Lia & Liz",
+          "trainerId": "hgss-ch7-trainer-10",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-10-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/e2428004a8699cae14276a527024f0761df4e5a70fee8d3e3864f49be6cf0f7b.blob",
+        "exists": true,
+        "digest": "sha256:e2428004a8699cae14276a527024f0761df4e5a70fee8d3e3864f49be6cf0f7b"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-329",
+      "name": "Femme adulte · variante 1_2",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-329",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-329",
+        "isWorldTileset": false,
+        "name": "Femme adulte · variante 1_2 — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-329/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-329",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-329",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "ecorcia-centre-pokemon",
+          "entityId": "ch7-166-0",
+          "name": "Habitant",
+          "displayName": "Habitant",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/367f257db8a6f3f099f66605c41b3c71b9359c85aba662ba64690f92f30c9533.blob",
+        "exists": true,
+        "digest": "sha256:367f257db8a6f3f099f66605c41b3c71b9359c85aba662ba64690f92f30c9533"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-333",
+      "name": "Mount 2",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-333",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-333",
+        "isWorldTileset": false,
+        "name": "Mount 2 — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-333/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-333",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-333",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route-33",
+          "entityId": "ch7-37-0",
+          "name": "Olwen",
+          "displayName": "Olwen",
+          "trainerId": "hgss-ch7-trainer-61",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-61-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "caves-jumelles-rdc",
+          "entityId": "ch7-99-0",
+          "name": "Sammy",
+          "displayName": "Sammy",
+          "trainerId": "hgss-ch7-trainer-384",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-384-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "caves-jumelles-rdc",
+          "entityId": "ch7-99-1",
+          "name": "Abélard",
+          "displayName": "Abélard",
+          "trainerId": "hgss-ch7-trainer-25",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-25-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "caves-jumelles-sous-sol1",
+          "entityId": "ch7-153-0",
+          "name": "Gérard",
+          "displayName": "Gérard",
+          "trainerId": "hgss-ch7-trainer-203",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-revisite-dresseur-203-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "caves-jumelles-sous-sol1",
+          "entityId": "ch7-153-1",
+          "name": "Michel",
+          "displayName": "Michel",
+          "trainerId": "hgss-ch7-trainer-204",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-revisite-dresseur-204-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/d28f3322e718c3a3e03da3476244473357c80ab6692c6589a1ca3ebdb02b466c.blob",
+        "exists": true,
+        "digest": "sha256:d28f3322e718c3a3e03da3476244473357c80ab6692c6589a1ca3ebdb02b466c"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-344",
+      "name": "Gsfighter",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-344",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-344",
+        "isWorldTileset": false,
+        "name": "Gsfighter — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-344/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-344",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-344",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "ecorcia-four-charbon",
+          "entityId": "ch7-163-0",
+          "name": "Maître charbonnier",
+          "displayName": "Maître charbonnier",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/9ca1ac2225316802757928fafa0913d63cd321f53eb387b571fca4bccf909a73.blob",
+        "exists": true,
+        "digest": "sha256:9ca1ac2225316802757928fafa0913d63cd321f53eb387b571fca4bccf909a73"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-345",
+      "name": "Campboy 2",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-345",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-345",
+        "isWorldTileset": false,
+        "name": "Campboy 2 — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-345/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-345",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-345",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-8",
+          "name": "Raymond",
+          "displayName": "Raymond",
+          "trainerId": "hgss-ch7-trainer-26",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-26-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/df2fbeea7c55e6918fbae7ec5dbfa525f34890eaf7d9c2444df284e28656468c.blob",
+        "exists": true,
+        "digest": "sha256:df2fbeea7c55e6918fbae7ec5dbfa525f34890eaf7d9c2444df284e28656468c"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-346",
+      "name": "Picnicgirl 2",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-346",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-346",
+        "isWorldTileset": false,
+        "name": "Picnicgirl 2 — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-346/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-346",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-346",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-4",
+          "name": "Elisabeth",
+          "displayName": "Elisabeth",
+          "trainerId": "hgss-ch7-trainer-27",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-27-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/a44c721f8a684aa285ade358456a2b8c804ec9c7225798cbd0fa01c371715675.blob",
+        "exists": true,
+        "digest": "sha256:a44c721f8a684aa285ade358456a2b8c804ec9c7225798cbd0fa01c371715675"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-347",
+      "name": "Fishing 2",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-347",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-347",
+        "isWorldTileset": false,
+        "name": "Fishing 2 — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-347/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-347",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-347",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "ecorcia-centre-pokemon",
+          "entityId": "ch7-166-1",
+          "name": "Pêcheur",
+          "displayName": "Pêcheur",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route32-centre-pokemon",
+          "entityId": "ch7-169-4",
+          "name": "Pêcheur à la Canne",
+          "displayName": "Pêcheur à la Canne",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-5",
+          "name": "Loïc",
+          "displayName": "Loïc",
+          "trainerId": "hgss-ch7-trainer-60",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-60-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-6",
+          "name": "César",
+          "displayName": "César",
+          "trainerId": "hgss-ch7-trainer-18",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-18-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-7",
+          "name": "Auffray",
+          "displayName": "Auffray",
+          "trainerId": "hgss-ch7-trainer-57",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-57-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/a20226e664e3ff6cee4bc24deec9b4883213d25183b0895de714d607d11799a9.blob",
+        "exists": true,
+        "digest": "sha256:a20226e664e3ff6cee4bc24deec9b4883213d25183b0895de714d607d11799a9"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-353",
+      "name": "Hector — Champion d’Écorcia",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-353",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-353",
+        "isWorldTileset": false,
+        "name": "Hector — Champion d’Écorcia — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-353/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-353",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-353",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "ecorcia-arene",
+          "entityId": "ch7-180-5",
+          "name": "Hector",
+          "displayName": "Hector",
+          "trainerId": "hgss-ch7-trainer-21",
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/79f1ee1246e055fc7076f5260d710a59b1832f8508ce735345ece9607e17154a.blob",
+        "exists": true,
+        "digest": "sha256:79f1ee1246e055fc7076f5260d710a59b1832f8508ce735345ece9607e17154a"
+      }
+    },
+    {
+      "id": "hgss-ch7-personnage-377",
+      "name": "Mania",
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ],
+      "tilesetId": "hgss-ch7-personnage-377",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ch7-personnage-377",
+        "isWorldTileset": false,
+        "name": "Mania — atlas natif",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/ecorcia-chapitre7/hgss-ch7-personnage-377/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ch7-personnage-377",
+          "kind": "regular_atlas",
+          "pixelHeight": 256,
+          "pixelWidth": 256,
+          "tileHeight": 64,
+          "tileProperties": [],
+          "tileWidth": 64
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 64,
+              "width": 64,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ch7-personnage-377",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "caves-jumelles-rdc",
+          "entityId": "ch7-99-4",
+          "name": "Raynal",
+          "displayName": "Raynal",
+          "trainerId": "hgss-ch7-trainer-23",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-23-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "caves-jumelles-sous-sol1",
+          "entityId": "ch7-153-2",
+          "name": "Evan",
+          "displayName": "Evan",
+          "trainerId": "hgss-ch7-trainer-201",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-revisite-dresseur-201-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "caves-jumelles-sous-sol1",
+          "entityId": "ch7-153-3",
+          "name": "Denis",
+          "displayName": "Denis",
+          "trainerId": "hgss-ch7-trainer-202",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-revisite-dresseur-202-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/4f8574ae29b01318996691ea2479bcd313261e3bc1d442656b9567f980ba82b8.blob",
+        "exists": true,
+        "digest": "sha256:4f8574ae29b01318996691ea2479bcd313261e3bc1d442656b9567f980ba82b8"
+      }
+    },
+    {
+      "id": "hgss-cliente-boutique",
+      "name": "Cliente de la Boutique Pokémon",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-cliente-boutique",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-cliente-boutique",
+        "isWorldTileset": false,
+        "name": "Cliente de la Boutique Pokémon",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-cliente-boutique/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-cliente-boutique",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-cliente-boutique",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "griotte-boutique",
+          "entityId": "egg-boutique-cliente-balls",
+          "name": "Cliente de la Boutique",
+          "displayName": "Cliente de la Boutique",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-boutique",
+          "entityId": "mauville-157-1",
+          "name": "Cliente",
+          "displayName": "Cliente",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia-boutique",
+          "entityId": "ch7-165-1",
+          "name": "Cliente",
+          "displayName": "Cliente",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "caves-jumelles-sous-sol2",
+          "entityId": "ch7-154-0",
+          "name": "Gurvan",
+          "displayName": "Gurvan",
+          "trainerId": "hgss-ch7-trainer-205",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-revisite-dresseur-205-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/c4966ce7dc309cea3d069e381bf4632aa09673ea4c3cd3da02cecc608af86719.blob",
+        "exists": true,
+        "digest": "sha256:c4966ce7dc309cea3d069e381bf4632aa09673ea4c3cd3da02cecc608af86719"
+      }
+    },
+    {
+      "id": "hgss-danseuse-kimono",
+      "name": "Danseuse en Kimono",
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ],
+      "tilesetId": "hgss-danseuse-kimono",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-danseuse-kimono",
+        "isWorldTileset": false,
+        "name": "Danseuse en Kimono",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-danseuse-kimono/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-danseuse-kimono",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-danseuse-kimono",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "mauville",
+          "entityId": "ch6-kimono",
+          "name": "Danseuse en kimono",
+          "displayName": "Danseuse en kimono",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/033a27c1a3c61852ce1215d9a44c88ff1945e3e92a706e0a2a519c2204a48363.blob",
+        "exists": true,
+        "digest": "sha256:033a27c1a3c61852ce1215d9a44c88ff1945e3e92a706e0a2a519c2204a48363"
+      }
+    },
+    {
+      "id": "hgss-ecoliere-mauville",
+      "name": "Élève de Mauville",
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ],
+      "tilesetId": "hgss-ecoliere-mauville",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ecoliere-mauville",
+        "isWorldTileset": false,
+        "name": "Élève de Mauville",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-ecoliere-mauville/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ecoliere-mauville",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ecoliere-mauville",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "mauville-ecole",
+          "entityId": "mauville-159-3",
+          "name": "Écolière — Pokémon reçu",
+          "displayName": "Écolière — Pokémon reçu",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-ecole",
+          "entityId": "mauville-159-4",
+          "name": "Écolière — Pokémon envoyé",
+          "displayName": "Écolière — Pokémon envoyé",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/e88b41e2d9cfeac90a43150ad574a98a542b273434dd02225e8ccf621d19dcc3.blob",
+        "exists": true,
+        "digest": "sha256:e88b41e2d9cfeac90a43150ad574a98a542b273434dd02225e8ccf621d19dcc3"
+      }
+    },
+    {
+      "id": "hgss-fils-orme",
+      "name": "Fils du Professeur Orme",
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ],
+      "tilesetId": "hgss-fils-orme",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-fils-orme",
+        "isWorldTileset": false,
+        "name": "Fils du Professeur Orme",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/bourg-geon/hgss-fils-orme/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-fils-orme",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-fils-orme",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route-30",
+          "entityId": "egg-r30-entrainement",
+          "name": "Garçon en plein entraînement",
+          "displayName": "Garçon en plein entraînement",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-30",
+          "entityId": "r30-dresseur-farouk",
+          "name": "Farouk — Gamin",
+          "displayName": "Farouk",
+          "trainerId": "hgss-r30-farouk",
+          "dialogue": {
+            "dialogueId": "hgss-r30-farouk-defi",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "route-30",
+          "entityId": "r30-dresseur-mande",
+          "name": "Mandé — Gamin",
+          "displayName": "Mandé",
+          "trainerId": "hgss-r30-mande",
+          "dialogue": {
+            "dialogueId": "hgss-r30-mande-defi",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "mauville",
+          "entityId": "mauville-73-4",
+          "name": "Garçon — Pokémon compagnon",
+          "displayName": "Garçon — Pokémon compagnon",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-3",
+          "name": "Roméo",
+          "displayName": "Roméo",
+          "trainerId": "hgss-ch7-trainer-49",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-49-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-9",
+          "name": "Momo",
+          "displayName": "Momo",
+          "trainerId": "hgss-ch7-trainer-56",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-56-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "maison-orme-etage",
+          "entityId": "bg-fils-orme",
+          "name": "Fils du Professeur Orme",
+          "displayName": "Fils du Professeur Orme",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-29",
+          "entityId": "r29-conseil-sante",
+          "name": "Garçon — santé des Pokémon",
+          "displayName": "Garçon — santé des Pokémon",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-r29-r29-conseil-sante",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/072f8a1f8e9e75852868fb9b7ea2136bf816c256d47b3fd75c09fe771958314d.blob",
+        "exists": true,
+        "digest": "sha256:072f8a1f8e9e75852868fb9b7ea2136bf816c256d47b3fd75c09fe771958314d"
+      }
+    },
+    {
+      "id": "hgss-garcon-maison-griotte",
+      "name": "Garçon de Ville Griotte",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-garcon-maison-griotte",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-garcon-maison-griotte",
+        "isWorldTileset": false,
+        "name": "Garçon de Ville Griotte",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-garcon-maison-griotte/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-garcon-maison-griotte",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-garcon-maison-griotte",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "griotte-maison-sud-ouest",
+          "entityId": "egg-maison-so-garcon",
+          "name": "Garçon — futur Champion",
+          "displayName": "Garçon — futur Champion",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville",
+          "entityId": "mauville-73-12",
+          "name": "Garçon — Pokématos",
+          "displayName": "Garçon — Pokématos",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia-boutique",
+          "entityId": "ch7-165-2",
+          "name": "Garçon",
+          "displayName": "Garçon",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/9235a3f14b01298ee4bfd7de6220cf70896b4897410877dc368360245deb08a1.blob",
+        "exists": true,
+        "digest": "sha256:9235a3f14b01298ee4bfd7de6220cf70896b4897410877dc368360245deb08a1"
+      }
+    },
+    {
+      "id": "hgss-garcon-passage-route-46",
+      "name": "Garçon — passage Route 29 / Route 46",
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29"
+      ],
+      "tilesetId": "hgss-garcon-passage-route-46",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-garcon-passage-route-46",
+        "isWorldTileset": false,
+        "name": "Garçon — passage Route 29 / Route 46",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/route-29/hgss-garcon-passage-route-46/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-garcon-passage-route-46",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-garcon-passage-route-46",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route-30",
+          "entityId": "egg-r30-chaussures",
+          "name": "Garçon — course",
+          "displayName": "Garçon — course",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-31",
+          "entityId": "r31-garcon-antre-noir",
+          "name": "Garçon près de Mauville",
+          "displayName": "Garçon près de Mauville",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia-four-charbon",
+          "entityId": "ch7-163-1",
+          "name": "Apprenti charbonnier",
+          "displayName": "Apprenti charbonnier",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "passage-route-46",
+          "entityId": "r29-passage-garcon",
+          "name": "Garçon du passage — Pokémon différents",
+          "displayName": "Garçon du passage — Pokémon différents",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-r29-r29-passage-garcon",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/36fca4bf84d26ad78656c217f24085a19b750c9860c43d97854af9b82d4be9d9.blob",
+        "exists": true,
+        "digest": "sha256:36fca4bf84d26ad78656c217f24085a19b750c9860c43d97854af9b82d4be9d9"
+      }
+    },
+    {
+      "id": "hgss-gardien-passage-route-46",
+      "name": "Gardien — passage Route 29 / Route 46",
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29"
+      ],
+      "tilesetId": "hgss-gardien-passage-route-46",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-gardien-passage-route-46",
+        "isWorldTileset": false,
+        "name": "Gardien — passage Route 29 / Route 46",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/route-29/hgss-gardien-passage-route-46/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-gardien-passage-route-46",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-gardien-passage-route-46",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "passage-route31-mauville",
+          "entityId": "r31-gardien",
+          "name": "Gardien du passage",
+          "displayName": "Gardien du passage",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "passage-ecorcia-bois-chenes",
+          "entityId": "ch7-100-0",
+          "name": "Gardien",
+          "displayName": "Gardien",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "passage-route-46",
+          "entityId": "r29-passage-gardien",
+          "name": "Gardien du passage — les talus",
+          "displayName": "Gardien du passage — les talus",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-r29-r29-passage-gardien",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/99d0e58c850a3bd1a0fc1cb84b297ecbb0b6b8a40ad67ff3e1be6a83c19ececd.blob",
+        "exists": true,
+        "digest": "sha256:99d0e58c850a3bd1a0fc1cb84b297ecbb0b6b8a40ad67ff3e1be6a83c19ececd"
+      }
+    },
+    {
+      "id": "hgss-gentleman-m-pokemon",
+      "name": "Gentleman — M. Pokémon",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-gentleman-m-pokemon",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-gentleman-m-pokemon",
+        "isWorldTileset": false,
+        "name": "Gentleman — M. Pokémon",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-gentleman-m-pokemon/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-gentleman-m-pokemon",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-gentleman-m-pokemon",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "griotte-centre-pokemon",
+          "entityId": "egg-centre-gentleman",
+          "name": "Gentleman du Centre Pokémon",
+          "displayName": "Gentleman du Centre Pokémon",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "maison-m-pokemon",
+          "entityId": "egg-m-pokemon",
+          "name": "M. Pokémon",
+          "displayName": "M. Pokémon",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-centre-pokemon",
+          "entityId": "mauville-158-1",
+          "name": "Gentleman",
+          "displayName": "Gentleman",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia-centre-pokemon",
+          "entityId": "ch7-166-2",
+          "name": "Gentleman",
+          "displayName": "Gentleman",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/a7d9a919363f783118bc7fe6f4a6c69d1528b696c43bbb3c04ff4cc621705f74.blob",
+        "exists": true,
+        "digest": "sha256:a7d9a919363f783118bc7fe6f4a6c69d1528b696c43bbb3c04ff4cc621705f74"
+      }
+    },
+    {
+      "id": "hgss-guide-arene",
+      "name": "Guide des Arènes",
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ],
+      "tilesetId": "hgss-guide-arene",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-guide-arene",
+        "isWorldTileset": false,
+        "name": "Guide des Arènes",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-guide-arene/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-guide-arene",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-guide-arene",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "mauville-arene",
+          "entityId": "ch6-guide-0",
+          "name": "Guide de l’Arène",
+          "displayName": "Guide de l’Arène",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-arene",
+          "entityId": "ch6-guide-1",
+          "name": "Guide de l’Arène",
+          "displayName": "Guide de l’Arène",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia-arene-entree",
+          "entityId": "ch7-136-0",
+          "name": "Guide de l’Arène",
+          "displayName": "Guide de l’Arène",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/0696ec22a6a3142593083ad69e25c6af4b198a4fb48cdfbe5129d064409e9cf9.blob",
+        "exists": true,
+        "digest": "sha256:0696ec22a6a3142593083ad69e25c6af4b198a4fb48cdfbe5129d064409e9cf9"
+      }
+    },
+    {
+      "id": "hgss-guide-griotte",
+      "name": "Guide de Ville Griotte",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-guide-griotte",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-guide-griotte",
+        "isWorldTileset": false,
+        "name": "Guide de Ville Griotte",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-guide-griotte/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-guide-griotte",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-guide-griotte",
+        "state": "idle"
+      },
+      "portraits": [
+        {
+          "assetId": "guide-griotte-neutre",
+          "fitMode": "contain",
+          "portraitStateId": "neutre"
+        },
+        {
+          "assetId": "guide-griotte-souriant",
+          "fitMode": "contain",
+          "portraitStateId": "souriant"
+        }
+      ],
+      "uses": [
+        {
+          "mapId": "ville-griotte",
+          "entityId": "egg-guide",
+          "name": "Guide de Ville Griotte",
+          "displayName": "Guide de Ville Griotte",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "griotte-maison-guide",
+          "entityId": "egg-guide-chez-lui",
+          "name": "Guide — conseils",
+          "displayName": "Guide — conseils",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia",
+          "entityId": "ch7-74-2",
+          "name": "Habitant",
+          "displayName": "Habitant",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/256e105b18f7608f4df4b2e11cfb9d4432ac886967c9dd4521467cbdef68b9ca.blob",
+        "exists": true,
+        "digest": "sha256:256e105b18f7608f4df4b2e11cfb9d4432ac886967c9dd4521467cbdef68b9ca"
+      }
+    },
+    {
+      "id": "hgss-habitant-corpulent",
+      "name": "Habitant corpulent de Bourg Geon",
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ],
+      "tilesetId": "hgss-habitant-corpulent",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-habitant-corpulent",
+        "isWorldTileset": false,
+        "name": "Habitant corpulent de Bourg Geon",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/bourg-geon/hgss-habitant-corpulent/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-habitant-corpulent",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-habitant-corpulent",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "first-map",
+          "entityId": "bg-habitant",
+          "name": "Habitant de Bourg Geon",
+          "displayName": "Habitant de Bourg Geon",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ville-griotte",
+          "entityId": "egg-griotte-bord-mer",
+          "name": "Habitant du bord de mer",
+          "displayName": "Habitant du bord de mer",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "griotte-centre-pokemon",
+          "entityId": "egg-centre-habitant",
+          "name": "Habitant du Centre Pokémon",
+          "displayName": "Habitant du Centre Pokémon",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-ecole",
+          "entityId": "mauville-159-0",
+          "name": "Théophile",
+          "displayName": "Théophile",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-31",
+          "entityId": "r31-dormeur",
+          "name": "Promeneur assoupi",
+          "displayName": "Promeneur assoupi",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville",
+          "entityId": "mauville-73-2",
+          "name": "Théophile",
+          "displayName": "Théophile",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-10",
+          "name": "Vendeur de Queues de Ramoloss",
+          "displayName": "Vendeur de Queues de Ramoloss",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-29",
+          "entityId": "r29-conseil-sauvegarde",
+          "name": "Habitant — sauvegarder sa partie",
+          "displayName": "Habitant — sauvegarder sa partie",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-r29-r29-conseil-sauvegarde",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/f4c08c5e3e55cca38359be065ed1ce3f15138abe08dc7a7ef9218470284ac8b5.blob",
+        "exists": true,
+        "digest": "sha256:f4c08c5e3e55cca38359be065ed1ce3f15138abe08dc7a7ef9218470284ac8b5"
+      }
+    },
+    {
+      "id": "hgss-habitant-maison-griotte",
+      "name": "Habitant de Ville Griotte",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-habitant-maison-griotte",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-habitant-maison-griotte",
+        "isWorldTileset": false,
+        "name": "Habitant de Ville Griotte",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-habitant-maison-griotte/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-habitant-maison-griotte",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-habitant-maison-griotte",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "griotte-maison-sud-est",
+          "entityId": "egg-maison-se-habitant",
+          "name": "Habitant — personnalité",
+          "displayName": "Habitant — personnalité",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-maison-nord-ouest",
+          "entityId": "mauville-160-1",
+          "name": "Habitant — Melba",
+          "displayName": "Habitant — Melba",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-14",
+          "name": "Vanessa",
+          "displayName": "Vanessa",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-33",
+          "entityId": "ch7-37-3",
+          "name": "Randonneur",
+          "displayName": "Randonneur",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/1f808680e66ccdd0c70ec8226fc69872e1e0d640a77c610362fac856700ddcc8.blob",
+        "exists": true,
+        "digest": "sha256:1f808680e66ccdd0c70ec8226fc69872e1e0d640a77c610362fac856700ddcc8"
+      }
+    },
+    {
+      "id": "hgss-habitant-mauville",
+      "name": "Habitant de Mauville",
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ],
+      "tilesetId": "hgss-habitant-mauville",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-habitant-mauville",
+        "isWorldTileset": false,
+        "name": "Habitant de Mauville",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-habitant-mauville/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-habitant-mauville",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-habitant-mauville",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "mauville-boutique",
+          "entityId": "mauville-157-0",
+          "name": "Client",
+          "displayName": "Client",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "tour-chetiflor-rdc",
+          "entityId": "ch6-110-0",
+          "name": "Habitant — pilier",
+          "displayName": "Habitant — pilier",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville",
+          "entityId": "mauville-73-3",
+          "name": "Habitant — Albert",
+          "displayName": "Habitant — Albert",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "passage-ecorcia-bois-chenes",
+          "entityId": "ch7-100-1",
+          "name": "Voyageur",
+          "displayName": "Voyageur",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/eed3d5e9dcb89b90850c35cc0308ca59117e65a8f25f15f550e4ff8a84afa5be.blob",
+        "exists": true,
+        "digest": "sha256:eed3d5e9dcb89b90850c35cc0308ca59117e65a8f25f15f550e4ff8a84afa5be"
+      }
+    },
+    {
+      "id": "hgss-habitante",
+      "name": "Habitante de Bourg Geon",
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ],
+      "tilesetId": "hgss-habitante",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-habitante",
+        "isWorldTileset": false,
+        "name": "Habitante de Bourg Geon",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/bourg-geon/hgss-habitante/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-habitante",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-habitante",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "first-map",
+          "entityId": "bg-habitante",
+          "name": "Habitante de Bourg Geon",
+          "displayName": "Habitante de Bourg Geon",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ville-griotte",
+          "entityId": "egg-griotte-habitante",
+          "name": "Habitante de Ville Griotte",
+          "displayName": "Habitante de Ville Griotte",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "griotte-centre-pokemon",
+          "entityId": "egg-centre-club",
+          "name": "Habitante du Centre Pokémon",
+          "displayName": "Habitante du Centre Pokémon",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-maison-nord-ouest",
+          "entityId": "mauville-160-0",
+          "name": "Habitante — dessert",
+          "displayName": "Habitante — dessert",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "tour-chetiflor-rdc",
+          "entityId": "ch6-110-1",
+          "name": "Habitante — entraînement",
+          "displayName": "Habitante — entraînement",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "maison-orme-etage",
+          "entityId": "bg-epouse-orme",
+          "name": "Épouse du Professeur Orme",
+          "displayName": "Épouse du Professeur Orme",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia",
+          "entityId": "ch7-74-3",
+          "name": "Habitante",
+          "displayName": "Habitante",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/fca556ed40e69f73002978963c7183fd816fa7a30d758193c648814fcdad9b2a.blob",
+        "exists": true,
+        "digest": "sha256:fca556ed40e69f73002978963c7183fd816fa7a30d758193c648814fcdad9b2a"
+      }
+    },
+    {
+      "id": "hgss-habitante-maison-ouest",
+      "name": "Habitante de la maison au sud-ouest",
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ],
+      "tilesetId": "hgss-habitante-maison-ouest",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-habitante-maison-ouest",
+        "isWorldTileset": false,
+        "name": "Habitante de la maison au sud-ouest",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/bourg-geon/hgss-habitante-maison-ouest/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-habitante-maison-ouest",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-habitante-maison-ouest",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route32-centre-pokemon",
+          "entityId": "ch7-169-5",
+          "name": "Voyageur",
+          "displayName": "Voyageur",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "maison-sud-ouest",
+          "entityId": "bg-habitante-maison-ouest",
+          "name": "Habitante — pré-évolutions",
+          "displayName": "Habitante — pré-évolutions",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "caves-jumelles-sous-sol2",
+          "entityId": "ch7-154-1",
+          "name": "Gerry",
+          "displayName": "Gerry",
+          "trainerId": "hgss-ch7-trainer-206",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-revisite-dresseur-206-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "caves-jumelles-sous-sol2",
+          "entityId": "ch7-154-2",
+          "name": "Emma",
+          "displayName": "Emma",
+          "trainerId": "hgss-ch7-trainer-363",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-revisite-dresseur-363-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/340abc9a326735f6383d89cff2c4ab9216db06d15369a5122555639d1dd78e5e.blob",
+        "exists": true,
+        "digest": "sha256:340abc9a326735f6383d89cff2c4ab9216db06d15369a5122555639d1dd78e5e"
+      }
+    },
+    {
+      "id": "hgss-habitante-mauville",
+      "name": "Habitante de Mauville",
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ],
+      "tilesetId": "hgss-habitante-mauville",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-habitante-mauville",
+        "isWorldTileset": false,
+        "name": "Habitante de Mauville",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-habitante-mauville/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-habitante-mauville",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-habitante-mauville",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "mauville",
+          "entityId": "mauville-73-0",
+          "name": "Habitante — Tour Chétiflor",
+          "displayName": "Habitante — Tour Chétiflor",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/5af55a4c64d86302b637c29ab68bdb05e9a61f310ffa5573829531cfd0ef256c.blob",
+        "exists": true,
+        "digest": "sha256:5af55a4c64d86302b637c29ab68bdb05e9a61f310ffa5573829531cfd0ef256c"
+      }
+    },
+    {
+      "id": "hgss-habitante-r30",
+      "name": "Habitante — Route 30",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-habitante-r30",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-habitante-r30",
+        "isWorldTileset": false,
+        "name": "Habitante — Route 30",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-habitante-r30/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-habitante-r30",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-habitante-r30",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route-30",
+          "entityId": "egg-r30-regard",
+          "name": "Habitante — regard des Dresseurs",
+          "displayName": "Habitante — regard des Dresseurs",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-ecole",
+          "entityId": "mauville-159-6",
+          "name": "Élève — capacités spéciales",
+          "displayName": "Élève — capacités spéciales",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/03060d43b1e550a5874b3bdcad7dee1bf9979469ec3269174ae6dc863b05d6c4.blob",
+        "exists": true,
+        "digest": "sha256:03060d43b1e550a5874b3bdcad7dee1bf9979469ec3269174ae6dc863b05d6c4"
+      }
+    },
+    {
+      "id": "hgss-infirmiere-centre",
+      "name": "Infirmière du Centre Pokémon",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-infirmiere-centre",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-infirmiere-centre",
+        "isWorldTileset": false,
+        "name": "Infirmière du Centre Pokémon",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-infirmiere-centre/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-infirmiere-centre",
+          "kind": "regular_atlas",
+          "pixelHeight": 160,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-infirmiere-centre",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "griotte-centre-pokemon",
+          "entityId": "egg-infirmiere-griotte",
+          "name": "Infirmière",
+          "displayName": "Infirmière",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-centre-pokemon",
+          "entityId": "mauville-158-3",
+          "name": "Infirmière",
+          "displayName": "Infirmière",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia-centre-pokemon",
+          "entityId": "ch7-166-6",
+          "name": "Infirmière",
+          "displayName": "Infirmière",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route32-centre-pokemon",
+          "entityId": "ch7-169-3",
+          "name": "Infirmière",
+          "displayName": "Infirmière",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/3bd30c302bd0ee7c82e220c15541b823272992198dd74460bd1a192264d6a1dd.blob",
+        "exists": true,
+        "digest": "sha256:3bd30c302bd0ee7c82e220c15541b823272992198dd74460bd1a192264d6a1dd"
+      }
+    },
+    {
+      "id": "hgss-joueur",
+      "name": "Joueur",
+      "tags": [
+        "HGSS",
+        "ROM"
+      ],
+      "tilesetId": "hgss-joueur",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-joueur",
+        "isWorldTileset": false,
+        "name": "Joueur — ROM HGSS",
+        "paletteEntries": [],
+        "relativePath": "presentation/hgss/boy-atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-joueur",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 256,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 128,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-joueur",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "first-map",
+          "entityId": "bg-ami-luth",
+          "name": "Luth",
+          "displayName": "Luth",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "passage-route31-mauville",
+          "entityId": "r31-luth",
+          "name": "Luth",
+          "displayName": "Luth",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "labo-orme-rdc",
+          "entityId": "retour-luth",
+          "name": "Luth",
+          "displayName": "Luth",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "maison-ami-etage",
+          "entityId": "bg-ami-maison-luth",
+          "name": "Luth",
+          "displayName": "Luth",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-29",
+          "entityId": "r29-luth",
+          "name": "Luth",
+          "displayName": "Luth",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/b896f57c1049312c61f3b053cd8964a8bb1f716e1edba043fa39adaa604f5cc9.blob",
+        "exists": true,
+        "digest": "sha256:b896f57c1049312c61f3b053cd8964a8bb1f716e1edba043fa39adaa604f5cc9"
+      }
+    },
+    {
+      "id": "hgss-joueuse",
+      "name": "Joueuse",
+      "tags": [
+        "HGSS",
+        "ROM"
+      ],
+      "tilesetId": "hgss-joueuse",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-joueuse",
+        "isWorldTileset": false,
+        "name": "Joueuse — ROM HGSS",
+        "paletteEntries": [],
+        "relativePath": "presentation/hgss/girl-atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-joueuse",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 256,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 128,
+              "y": 0
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-joueuse",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "first-map",
+          "entityId": "bg-amie-celesta",
+          "name": "Célesta",
+          "displayName": "Célesta",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "passage-route31-mauville",
+          "entityId": "r31-celesta",
+          "name": "Célesta",
+          "displayName": "Célesta",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "labo-orme-rdc",
+          "entityId": "retour-celesta",
+          "name": "Célesta",
+          "displayName": "Célesta",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "maison-ami-etage",
+          "entityId": "bg-amie-maison-celesta",
+          "name": "Célesta",
+          "displayName": "Célesta",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-29",
+          "entityId": "r29-celesta",
+          "name": "Célesta",
+          "displayName": "Célesta",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/e200d6015c558b3a32c6391f0207f29d111874eb4a47e25bccf73eece67525cd.blob",
+        "exists": true,
+        "digest": "sha256:e200d6015c558b3a32c6391f0207f29d111874eb4a47e25bccf73eece67525cd"
+      }
+    },
+    {
+      "id": "hgss-mere",
+      "name": "Mère du joueur",
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ],
+      "tilesetId": "hgss-mere",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-mere",
+        "isWorldTileset": false,
+        "name": "Mère du joueur",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/bourg-geon/hgss-mere/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-mere",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-mere",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "maison-rdc",
+          "entityId": "bg-mere",
+          "name": "Maman",
+          "displayName": "Maman",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/04ec3546d894a70e82c7a650952edb5df5cc6b979b623a2cd60fad459a0fdeb6.blob",
+        "exists": true,
+        "digest": "sha256:04ec3546d894a70e82c7a650952edb5df5cc6b979b623a2cd60fad459a0fdeb6"
+      }
+    },
+    {
+      "id": "hgss-moine",
+      "name": "Moine de la Tour Chétiflor",
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ],
+      "tilesetId": "hgss-moine",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-moine",
+        "isWorldTileset": false,
+        "name": "Moine de la Tour Chétiflor",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-moine/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-moine",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-moine",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "tour-chetiflor-rdc",
+          "entityId": "ch6-110-2",
+          "name": "Moine — histoire",
+          "displayName": "Moine — histoire",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "tour-chetiflor-rdc",
+          "entityId": "ch6-110-3",
+          "name": "Moine — épreuve",
+          "displayName": "Moine — épreuve",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "tour-chetiflor-rdc",
+          "entityId": "ch6-110-4",
+          "name": "Quentin — Sage",
+          "displayName": "Quentin — Sage",
+          "trainerId": "hgss-ch6-trainer-43",
+          "dialogue": {
+            "dialogueId": "hgss-ch6-defi-43",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "tour-chetiflor-etage1",
+          "entityId": "ch6-155-0",
+          "name": "Horst — Sage",
+          "displayName": "Horst — Sage",
+          "trainerId": "hgss-ch6-trainer-51",
+          "dialogue": {
+            "dialogueId": "hgss-ch6-defi-51",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "tour-chetiflor-etage1",
+          "entityId": "ch6-155-1",
+          "name": "Briand — Sage",
+          "displayName": "Briand — Sage",
+          "trainerId": "hgss-ch6-trainer-52",
+          "dialogue": {
+            "dialogueId": "hgss-ch6-defi-52",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "tour-chetiflor-etage2",
+          "entityId": "ch6-156-0",
+          "name": "Alfonse — Sage",
+          "displayName": "Alfonse — Sage",
+          "trainerId": "hgss-ch6-trainer-53",
+          "dialogue": {
+            "dialogueId": "hgss-ch6-defi-53",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "tour-chetiflor-etage2",
+          "entityId": "ch6-156-1",
+          "name": "Achille — Sage",
+          "displayName": "Achille — Sage",
+          "trainerId": "hgss-ch6-trainer-55",
+          "dialogue": {
+            "dialogueId": "hgss-ch6-defi-55",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "tour-chetiflor-etage2",
+          "entityId": "ch6-156-2",
+          "name": "Batiste — Sage",
+          "displayName": "Batiste — Sage",
+          "trainerId": "hgss-ch6-trainer-54",
+          "dialogue": {
+            "dialogueId": "hgss-ch6-defi-54",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/e86c7d39305d8fad23b9ec31ae9cca31c5655d0d16efcf3a0b0ac52b57a474a9.blob",
+        "exists": true,
+        "digest": "sha256:e86c7d39305d8fad23b9ec31ae9cca31c5655d0d16efcf3a0b0ac52b57a474a9"
+      }
+    },
+    {
+      "id": "hgss-orme",
+      "name": "Professeur Orme",
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ],
+      "tilesetId": "hgss-orme",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-orme",
+        "isWorldTileset": false,
+        "name": "Professeur Orme",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/bourg-geon/hgss-orme/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-orme",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-orme",
+        "state": "idle"
+      },
+      "portraits": [
+        {
+          "assetId": "portrait-hgss-orme-neutre-v2",
+          "fitMode": "contain",
+          "portraitStateId": "neutre"
+        },
+        {
+          "assetId": "portrait-hgss-orme-souriant-v1",
+          "fitMode": "contain",
+          "portraitStateId": "souriant"
+        },
+        {
+          "assetId": "portrait-hgss-orme-surpris-v1",
+          "fitMode": "contain",
+          "portraitStateId": "surpris"
+        },
+        {
+          "assetId": "portrait-hgss-orme-inquiet-v1",
+          "fitMode": "contain",
+          "portraitStateId": "inquiet"
+        },
+        {
+          "assetId": "portrait-hgss-orme-serieux-v1",
+          "fitMode": "contain",
+          "portraitStateId": "serieux"
+        },
+        {
+          "assetId": "portrait-hgss-orme-perplexe-v1",
+          "fitMode": "contain",
+          "portraitStateId": "perplexe"
+        }
+      ],
+      "uses": [
+        {
+          "mapId": "first-map",
+          "entityId": "bg-orme",
+          "name": "Professeur Orme — sortie du laboratoire",
+          "displayName": "Professeur Orme — sortie du laboratoire",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "labo-orme-rdc",
+          "entityId": "bg-orme",
+          "name": "Professeur Orme",
+          "displayName": "Professeur Orme",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/0d6920f2b90b8a884f7cfbe47ce8c7de869a365ea0d4269edb849ad5a02a7a1b.blob",
+        "exists": true,
+        "digest": "sha256:0d6920f2b90b8a884f7cfbe47ce8c7de869a365ea0d4269edb849ad5a02a7a1b"
+      }
+    },
+    {
+      "id": "hgss-ornithologue",
+      "name": "Ornithologue",
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ],
+      "tilesetId": "hgss-ornithologue",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-ornithologue",
+        "isWorldTileset": false,
+        "name": "Ornithologue",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-ornithologue/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-ornithologue",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-ornithologue",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "mauville-arene",
+          "entityId": "ch6-135-1",
+          "name": "Ben — Ornithologue",
+          "displayName": "Ben — Ornithologue",
+          "trainerId": "hgss-ch6-trainer-50",
+          "dialogue": {
+            "dialogueId": "hgss-ch6-defi-50",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "mauville-arene",
+          "entityId": "ch6-135-2",
+          "name": "Elie — Ornithologue",
+          "displayName": "Elie — Ornithologue",
+          "trainerId": "hgss-ch6-trainer-29",
+          "dialogue": {
+            "dialogueId": "hgss-ch6-defi-29",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-11",
+          "name": "Joe",
+          "displayName": "Joe",
+          "trainerId": "hgss-ch7-trainer-383",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-383-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/dea9924c923b01b08b5fb10a7e7a475fc5dea762dbdac9ad0d31bc426f08c55e.blob",
+        "exists": true,
+        "digest": "sha256:dea9924c923b01b08b5fb10a7e7a475fc5dea762dbdac9ad0d31bc426f08c55e"
+      }
+    },
+    {
+      "id": "hgss-parent-ami",
+      "name": "Parent de Célesta ou Luth",
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ],
+      "tilesetId": "hgss-parent-ami",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-parent-ami",
+        "isWorldTileset": false,
+        "name": "Parent de Célesta ou Luth",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/bourg-geon/hgss-parent-ami/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-parent-ami",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-parent-ami",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "griotte-maison-sud-ouest",
+          "entityId": "egg-maison-so-adulte",
+          "name": "Habitant — Arènes",
+          "displayName": "Habitant — Arènes",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-30",
+          "entityId": "egg-noigrumes-exterieur",
+          "name": "Homme aux Noigrumes",
+          "displayName": "Homme aux Noigrumes",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "maison-noigrumes",
+          "entityId": "egg-noigrumes-interieur",
+          "name": "Homme aux Noigrumes",
+          "displayName": "Homme aux Noigrumes",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-maison-echange",
+          "entityId": "mauville-162-0",
+          "name": "Habitant — échanges",
+          "displayName": "Habitant — échanges",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route32-centre-pokemon",
+          "entityId": "ch7-169-6",
+          "name": "Admirateur de Fargas",
+          "displayName": "Admirateur de Fargas",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-32",
+          "entityId": "ch7-36-1",
+          "name": "Guide de la Route 32",
+          "displayName": "Guide de la Route 32",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia",
+          "entityId": "ch7-74-13",
+          "name": "Habitant bousculé",
+          "displayName": "Habitant bousculé",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia",
+          "entityId": "ch7-74-11",
+          "name": "Habitant",
+          "displayName": "Habitant",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "maison-ami-rdc",
+          "entityId": "bg-parent-ami",
+          "name": "Parent de Célesta/Luth",
+          "displayName": "Parent de Célesta/Luth",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/df2ae6afe603b80149c146c4b2cbd23027390415645fb826c7e44a617b319d07.blob",
+        "exists": true,
+        "digest": "sha256:df2ae6afe603b80149c146c4b2cbd23027390415645fb826c7e44a617b319d07"
+      }
+    },
+    {
+      "id": "hgss-policier",
+      "name": "Policier de Bourg Geon",
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ],
+      "tilesetId": "hgss-policier",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-policier",
+        "isWorldTileset": false,
+        "name": "Policier de Bourg Geon",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/bourg-geon/hgss-policier/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-policier",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-policier",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "labo-orme-rdc",
+          "entityId": "bg-policier",
+          "name": "Policier",
+          "displayName": "Policier",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/ac3e89ed6ecef059af06613c4497e43c9c20b72ec20b4e804e2c038e7ca607ac.blob",
+        "exists": true,
+        "digest": "sha256:ac3e89ed6ecef059af06613c4497e43c9c20b72ec20b4e804e2c038e7ca607ac"
+      }
+    },
+    {
+      "id": "hgss-professeur-chen",
+      "name": "Professeur Chen",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-professeur-chen",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-professeur-chen",
+        "isWorldTileset": false,
+        "name": "Professeur Chen",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-professeur-chen/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-professeur-chen",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-professeur-chen",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "maison-m-pokemon",
+          "entityId": "egg-professeur-chen",
+          "name": "Professeur Chen",
+          "displayName": "Professeur Chen",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/ba2313e716378d02d3668409e5768900a8dbf04a0834ac9672846af964ea2bc1.blob",
+        "exists": true,
+        "digest": "sha256:ba2313e716378d02d3668409e5768900a8dbf04a0834ac9672846af964ea2bc1"
+      }
+    },
+    {
+      "id": "hgss-promeneur-adulte-r30",
+      "name": "Promeneur adulte — Route 30",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-promeneur-adulte-r30",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-promeneur-adulte-r30",
+        "isWorldTileset": false,
+        "name": "Promeneur adulte — Route 30",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-promeneur-adulte-r30/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-promeneur-adulte-r30",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-promeneur-adulte-r30",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route-30",
+          "entityId": "egg-r30-pp",
+          "name": "Habitant — PP",
+          "displayName": "Habitant — PP",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-centre-pokemon",
+          "entityId": "mauville-158-0",
+          "name": "Habitant — PC",
+          "displayName": "Habitant — PC",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-31",
+          "entityId": "r31-dresseur-antre-noir",
+          "name": "Dresseur près de l’Antre Noir",
+          "displayName": "Dresseur près de l’Antre Noir",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville",
+          "entityId": "mauville-73-1",
+          "name": "Habitant — Arène",
+          "displayName": "Habitant — Arène",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/cde552d71e8b2519498b228a64fea2f3b19d380f06f6fc6c21db989b209e1614.blob",
+        "exists": true,
+        "digest": "sha256:cde552d71e8b2519498b228a64fea2f3b19d380f06f6fc6c21db989b209e1614"
+      }
+    },
+    {
+      "id": "hgss-promeneur-route-29",
+      "name": "Promeneur — Route 29",
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29"
+      ],
+      "tilesetId": "hgss-promeneur-route-29",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-promeneur-route-29",
+        "isWorldTileset": false,
+        "name": "Promeneur — Route 29",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/route-29/hgss-promeneur-route-29/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-promeneur-route-29",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-promeneur-route-29",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "ville-griotte",
+          "entityId": "egg-griotte-promeneur",
+          "name": "Habitant de Ville Griotte",
+          "displayName": "Habitant de Ville Griotte",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "griotte-boutique",
+          "entityId": "egg-boutique-client-poison",
+          "name": "Client de la Boutique",
+          "displayName": "Client de la Boutique",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "griotte-maison-sud-est",
+          "entityId": "egg-maison-se-habitante",
+          "name": "Habitante — expérience",
+          "displayName": "Habitante — expérience",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-ecole",
+          "entityId": "mauville-159-1",
+          "name": "Élève — cahier",
+          "displayName": "Élève — cahier",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-ecole",
+          "entityId": "mauville-159-2",
+          "name": "Élève — Baies",
+          "displayName": "Élève — Baies",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-maison-echange",
+          "entityId": "mauville-162-1",
+          "name": "Collectionneur de Pokémon",
+          "displayName": "Collectionneur de Pokémon",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-centre-pokemon",
+          "entityId": "mauville-158-2",
+          "name": "Garçon — échanges",
+          "displayName": "Garçon — échanges",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia",
+          "entityId": "ch7-74-4",
+          "name": "Promeneur",
+          "displayName": "Promeneur",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "route-29",
+          "entityId": "r29-attente-periode",
+          "name": "Promeneur — Pokémon selon l’heure",
+          "displayName": "Promeneur — Pokémon selon l’heure",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/cde552d71e8b2519498b228a64fea2f3b19d380f06f6fc6c21db989b209e1614.blob",
+        "exists": true,
+        "digest": "sha256:cde552d71e8b2519498b228a64fea2f3b19d380f06f6fc6c21db989b209e1614"
+      }
+    },
+    {
+      "id": "hgss-promeneuse-mauville",
+      "name": "Promeneuse de Mauville",
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ],
+      "tilesetId": "hgss-promeneuse-mauville",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-promeneuse-mauville",
+        "isWorldTileset": false,
+        "name": "Promeneuse de Mauville",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-promeneuse-mauville/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-promeneuse-mauville",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-promeneuse-mauville",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "mauville",
+          "entityId": "mauville-73-11",
+          "name": "Promeneuse — toitures",
+          "displayName": "Promeneuse — toitures",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/340abc9a326735f6383d89cff2c4ab9216db06d15369a5122555639d1dd78e5e.blob",
+        "exists": true,
+        "digest": "sha256:340abc9a326735f6383d89cff2c4ab9216db06d15369a5122555639d1dd78e5e"
+      }
+    },
+    {
+      "id": "hgss-promeneuse-route-29",
+      "name": "Promeneuse — Route 29",
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29"
+      ],
+      "tilesetId": "hgss-promeneuse-route-29",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-promeneuse-route-29",
+        "isWorldTileset": false,
+        "name": "Promeneuse — Route 29",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/route-29/hgss-promeneuse-route-29/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-promeneuse-route-29",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-promeneuse-route-29",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route-29",
+          "entityId": "r29-conseil-talus",
+          "name": "Promeneuse — descendre les talus",
+          "displayName": "Promeneuse — descendre les talus",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-r29-r29-conseil-talus",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/51054dcf9d7988b4439fe0a2513beb6bdd9dbe5634ef06466b2c47ac50a11e6d.blob",
+        "exists": true,
+        "digest": "sha256:51054dcf9d7988b4439fe0a2513beb6bdd9dbe5634ef06466b2c47ac50a11e6d"
+      }
+    },
+    {
+      "id": "hgss-receptionniste-centre",
+      "name": "Réceptionniste du Centre Pokémon",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-receptionniste-centre",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-receptionniste-centre",
+        "isWorldTileset": false,
+        "name": "Réceptionniste du Centre Pokémon",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-receptionniste-centre/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-receptionniste-centre",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-receptionniste-centre",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route32-centre-pokemon-sous-sol",
+          "entityId": "centre-b1-pnj-1",
+          "name": "Réceptionniste",
+          "displayName": "Réceptionniste",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-centre-b1-salutation-1",
+            "scriptPathRelative": "",
+            "startNode": "Start"
+          }
+        },
+        {
+          "mapId": "route32-centre-pokemon-sous-sol",
+          "entityId": "centre-b1-pnj-2",
+          "name": "Réceptionniste",
+          "displayName": "Réceptionniste",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-centre-b1-salutation-2",
+            "scriptPathRelative": "",
+            "startNode": "Start"
+          }
+        },
+        {
+          "mapId": "ecorcia-centre-pokemon-sous-sol",
+          "entityId": "centre-b1-pnj-1",
+          "name": "Réceptionniste",
+          "displayName": "Réceptionniste",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-centre-b1-salutation-1",
+            "scriptPathRelative": "",
+            "startNode": "Start"
+          }
+        },
+        {
+          "mapId": "ecorcia-centre-pokemon-sous-sol",
+          "entityId": "centre-b1-pnj-2",
+          "name": "Réceptionniste",
+          "displayName": "Réceptionniste",
+          "trainerId": null,
+          "dialogue": {
+            "dialogueId": "hgss-centre-b1-salutation-2",
+            "scriptPathRelative": "",
+            "startNode": "Start"
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/801b625197001a02a447677f350d24fbfc637ceec52bf2e059cf59eb08241ae2.blob",
+        "exists": true,
+        "digest": "sha256:801b625197001a02a447677f350d24fbfc637ceec52bf2e059cf59eb08241ae2"
+      }
+    },
+    {
+      "id": "hgss-revisite-assistant-338",
+      "name": "Habitant du Puits Ramoloss",
+      "tags": [
+        "hgss",
+        "revisites",
+        "source-sprite-338"
+      ],
+      "tilesetId": "hgss-revisite-assistant-338",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-revisite-assistant-338",
+        "isWorldTileset": false,
+        "name": "Habitant du Puits Ramoloss — atlas",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/revisites/hgss-revisite-assistant-338.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-revisite-assistant-338",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-revisite-assistant-338",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "puits-ramoloss-sous-sol2",
+          "entityId": "ch7-181-0",
+          "name": "Habitant du Puits Ramoloss",
+          "displayName": "Habitant du Puits Ramoloss",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/a6d6ab10853f518c5338b108307c9cbc16a48ab7da122136b37fe43d774cd9b2.blob",
+        "exists": true,
+        "digest": "sha256:a6d6ab10853f518c5338b108307c9cbc16a48ab7da122136b37fe43d774cd9b2"
+      }
+    },
+    {
+      "id": "hgss-scout",
+      "name": "Scout — tenue HGSS GSBOY3",
+      "tags": [
+        "hgss",
+        "johto",
+        "route-30"
+      ],
+      "tilesetId": "hgss-scout",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-scout",
+        "isWorldTileset": false,
+        "name": "Scout — tenue HGSS GSBOY3",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/communs/hgss-scout/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-scout",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-scout",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "route-30",
+          "entityId": "r30-dresseur-jean-raoul",
+          "name": "Jean-Raoul — Scout",
+          "displayName": "Jean-Raoul",
+          "trainerId": "hgss-r30-jean-raoul",
+          "dialogue": {
+            "dialogueId": "hgss-r30-jean-raoul-defi",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "route-31",
+          "entityId": "r31-dresseur-francis",
+          "name": "Francis — Scout",
+          "displayName": "Francis — Scout",
+          "trainerId": "hgss-r31-francis",
+          "dialogue": {
+            "dialogueId": "hgss-r31-francis-defi",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "ecorcia-arene",
+          "entityId": "ch7-180-0",
+          "name": "Jean-Loïc",
+          "displayName": "Jean-Loïc",
+          "trainerId": "hgss-ch7-trainer-68",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-68-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "ecorcia-arene",
+          "entityId": "ch7-180-1",
+          "name": "Foulque",
+          "displayName": "Foulque",
+          "trainerId": "hgss-ch7-trainer-67",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-67-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        },
+        {
+          "mapId": "ecorcia-arene",
+          "entityId": "ch7-180-4",
+          "name": "Arnaud",
+          "displayName": "Arnaud",
+          "trainerId": "hgss-ch7-trainer-69",
+          "dialogue": {
+            "dialogueId": "hgss-ch7-dresseur-69-0",
+            "scriptPathRelative": "",
+            "startNode": null
+          }
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/40282b36dba972dfa3fa9489042e176cfc06338b7712f5620424a150279385c1.blob",
+        "exists": true,
+        "digest": "sha256:40282b36dba972dfa3fa9489042e176cfc06338b7712f5620424a150279385c1"
+      }
+    },
+    {
+      "id": "hgss-silver",
+      "name": "Silver — rival",
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ],
+      "tilesetId": "hgss-silver",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-silver",
+        "isWorldTileset": false,
+        "name": "Silver — rival",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/bourg-geon/hgss-silver/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-silver",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-silver",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "first-map",
+          "entityId": "bg-silver",
+          "name": "Jeune homme aux cheveux rouges",
+          "displayName": "Jeune homme aux cheveux rouges",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ville-griotte",
+          "entityId": "retour-silver",
+          "name": "Garçon aux cheveux rouges",
+          "displayName": "Garçon aux cheveux rouges",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "tour-chetiflor-etage2",
+          "entityId": "ch6-156-6",
+          "name": "Silver",
+          "displayName": "Silver",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia",
+          "entityId": "ch7-74-9",
+          "name": "Silver",
+          "displayName": "Silver",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/c8038130bba4aeff101cd39d0e0dec32ece3da1655e2fc4089e3251c86a3d9a7.blob",
+        "exists": true,
+        "digest": "sha256:c8038130bba4aeff101cd39d0e0dec32ece3da1655e2fc4089e3251c86a3d9a7"
+      }
+    },
+    {
+      "id": "hgss-vendeur-boutique",
+      "name": "Vendeur de la Boutique Pokémon",
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ],
+      "tilesetId": "hgss-vendeur-boutique",
+      "tileset": {
+        "elementGroups": [],
+        "folderId": null,
+        "groupId": null,
+        "id": "hgss-vendeur-boutique",
+        "isWorldTileset": false,
+        "name": "Vendeur de la Boutique Pokémon",
+        "paletteEntries": [],
+        "relativePath": "assets/personnages/johto/griotte-route-30/hgss-vendeur-boutique/atlas.png",
+        "scope": "global",
+        "sortOrder": 0,
+        "source": {
+          "assetId": "asset-hgss-vendeur-boutique",
+          "kind": "regular_atlas",
+          "pixelHeight": 128,
+          "pixelWidth": 128,
+          "tileHeight": 32,
+          "tileProperties": [],
+          "tileWidth": 32
+        }
+      },
+      "southIdle": {
+        "direction": "south",
+        "frames": [
+          {
+            "durationMs": 300,
+            "source": {
+              "height": 32,
+              "width": 32,
+              "x": 0,
+              "y": 32
+            }
+          }
+        ],
+        "sourceAssetId": "asset-hgss-vendeur-boutique",
+        "state": "idle"
+      },
+      "portraits": [],
+      "uses": [
+        {
+          "mapId": "griotte-boutique",
+          "entityId": "egg-vendeur-griotte",
+          "name": "Vendeur",
+          "displayName": "Vendeur",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-boutique",
+          "entityId": "mauville-157-2",
+          "name": "Vendeur — comptoir principal",
+          "displayName": "Vendeur — comptoir principal",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "mauville-boutique",
+          "entityId": "mauville-157-3",
+          "name": "Vendeur — comptoir spécialisé",
+          "displayName": "Vendeur — comptoir spécialisé",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia-boutique",
+          "entityId": "ch7-165-0",
+          "name": "Vendeur de la Boutique Pokémon",
+          "displayName": "Vendeur de la Boutique Pokémon",
+          "trainerId": null,
+          "dialogue": null
+        },
+        {
+          "mapId": "ecorcia-boutique",
+          "entityId": "ch7-165-3",
+          "name": "Vendeur de la Boutique Pokémon",
+          "displayName": "Vendeur de la Boutique Pokémon",
+          "trainerId": null,
+          "dialogue": null
+        }
+      ],
+      "resolvedSprite": {
+        "path": "assets/.pokemap-store/ab1095c61f69e6ff1c55e32ee59a2e4f1db4a6add1c9f3d685a1649203cc1aac.blob",
+        "exists": true,
+        "digest": "sha256:ab1095c61f69e6ff1c55e32ee59a2e4f1db4a6add1c9f3d685a1649203cc1aac"
+      }
+    }
+  ],
+  "catalogCount": 102,
+  "mapCount": 130,
+  "allNpcPlacements": 194
+}

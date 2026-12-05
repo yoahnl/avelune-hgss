@@ -1,0 +1,400 @@
+{
+  "index": "cards-1",
+  "model": "muse-image-1.0",
+  "batch": [
+    {
+      "id": "hgss-design-382",
+      "label": "Eusine",
+      "prompt": "Official Pokémon HeartGold SoulSilver clean illustrated character artwork with thin outlines and simple cel shading.\n\nMake an expression contact sheet of the SAME original HGSS character Eusine, adult man with swept-up light-brown hair and one tall curved forelock, blue eyes, a large red bow tie, purple suit and white cape collar. Image 1 is the original character design. Image 2 is a working illustrated close-up showing the complete hairstyle. Preserve the exact identity, original costume and hair colour. Use a PORTRAIT canvas divided into THREE COLUMNS and THREE ROWS of nine white cards. Draw thin pale-grey dividers between cards. At the top of each card print one small expression label, leaving a white header about 15 percent of the card height. Draw a complete head-and-shoulders bust BELOW that header with ample white space above the hair; the head must never touch a divider or label. Every card shows the same single person, facing forward. Labels and corresponding expressions, reading left to right: NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Relaxed eyebrows and closed mouth for neutral; a warm cheerful smile for happy; wide eyes and round open mouth for surprise; raised inner eyebrows for worry; focused eyes for serious; one eyebrow raised for confused; deeply furrowed eyebrows and gritted teeth for anger; downcast eyes for sad; proud smile for confident. No hands, props, extra characters or scenery.",
+      "promptToken": "pfc1_f47f3e27b03616125e89c122",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/c943f206-d174-45e9-b092-179639456876.png",
+        "https://gcdn.picsart.com/picsart-mcp/2ae325f5-b4aa-4d0a-acdd-4dd3be3c20fa.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Eusine-HGSS.png"
+      }
+    },
+    {
+      "id": "hgss-design-233",
+      "label": "Fargas",
+      "prompt": "Official Pokémon HeartGold SoulSilver clean illustrated character artwork with thin outlines and simple cel shading.\n\nMake an expression contact sheet of the SAME original HGSS character Fargas, older man with straight silver-grey hair, thick grey eyebrows, a teal traditional robe and a brown shoulder strap; clean-shaven face. Image 1 is the original character design. Image 2 is a working illustrated close-up showing the complete hairstyle. Preserve the exact identity, original costume and hair colour. Use a PORTRAIT canvas divided into THREE COLUMNS and THREE ROWS of nine white cards. Draw thin pale-grey dividers between cards. At the top of each card print one small expression label, leaving a white header about 15 percent of the card height. Draw a complete head-and-shoulders bust BELOW that header with ample white space above the hair; the head must never touch a divider or label. Every card shows the same single person, facing forward. Labels and corresponding expressions, reading left to right: NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Relaxed eyebrows and closed mouth for neutral; a warm cheerful smile for happy; wide eyes and round open mouth for surprise; raised inner eyebrows for worry; focused eyes for serious; one eyebrow raised for confused; deeply furrowed eyebrows and gritted teeth for anger; downcast eyes for sad; proud smile for confident. No hands, props, extra characters or scenery.",
+      "promptToken": "pfc1_3d6ebf91e4d7edd8622f05c1",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/3599aace-2200-4455-92e0-9a1c09392ac6.png",
+        "https://gcdn.picsart.com/picsart-mcp/980ba43f-c295-48d4-8ec4-e1bb565d97f5.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Fargas-HGSS.png"
+      }
+    },
+    {
+      "id": "hgss-design-375",
+      "label": "Blue",
+      "prompt": "Official Pokémon HeartGold SoulSilver clean illustrated character artwork with thin outlines and simple cel shading.\n\nMake an expression contact sheet of the SAME original HGSS character Blue, young man with large ORANGE spiky hair, brown eyes and a dark shirt with a broad pale-grey collar; no blue hair. Image 1 is the original character design. Image 2 is a working illustrated close-up showing the complete hairstyle. Preserve the exact identity, original costume and hair colour. Use a PORTRAIT canvas divided into THREE COLUMNS and THREE ROWS of nine white cards. Draw thin pale-grey dividers between cards. At the top of each card print one small expression label, leaving a white header about 15 percent of the card height. Draw a complete head-and-shoulders bust BELOW that header with ample white space above the hair; the head must never touch a divider or label. Every card shows the same single person, facing forward. Labels and corresponding expressions, reading left to right: NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Relaxed eyebrows and closed mouth for neutral; a warm cheerful smile for happy; wide eyes and round open mouth for surprise; raised inner eyebrows for worry; focused eyes for serious; one eyebrow raised for confused; deeply furrowed eyebrows and gritted teeth for anger; downcast eyes for sad; proud smile for confident. No hands, props, extra characters or scenery.",
+      "promptToken": "pfc1_c3281b3c94170efcc5883d37",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/5b4e1ac0-c8b1-4115-89c2-928eee50b4e4.png",
+        "https://gcdn.picsart.com/picsart-mcp/1f7505ed-bd2f-4efd-b6c7-e7a1ae51e82a.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Blue-HGSS.png"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/c943f206-d174-45e9-b092-179639456876.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 1941935,
+          "width": 1505,
+          "height": 3056
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/2ae325f5-b4aa-4d0a-acdd-4dd3be3c20fa.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 207860,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/3599aace-2200-4455-92e0-9a1c09392ac6.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 1868824,
+          "width": 1379,
+          "height": 2745
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/980ba43f-c295-48d4-8ec4-e1bb565d97f5.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 195783,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/5b4e1ac0-c8b1-4115-89c2-928eee50b4e4.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 330865,
+          "width": 439,
+          "height": 1080
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/1f7505ed-bd2f-4efd-b6c7-e7a1ae51e82a.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 199535,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    }
+  ],
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "meta/v1/images/generations",
+      "id": "9388cda2-93b6-4d5d-83b8-2d373592da40",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "jobs": [
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "9388cda2-93b6-4d5d-83b8-2d373592da40",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "69916813-4b85-4c89-b13b-0f3b708e43fe",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "db92080b-a245-46b3-a22b-336bdb52731b",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      }
+    ],
+    "items": [
+      {
+        "index": 0,
+        "prompt": "Official Pokémon HeartGold SoulSilver clean illustrated character artwork with thin outlines and simple cel shading.\n\nMake an expression contact sheet of the SAME original HGSS character Eusine, adult man with swept-up light-brown hair and one tall curved forelock, blue eyes, a large red bow tie, purple suit and white cape collar. Image 1 is the original character design. Image 2 is a working illustrated close-up showing the complete hairstyle. Preserve the exact identity, original costume and hair colour. Use a PORTRAIT canvas divided into THREE COLUMNS and THREE ROWS of nine white cards. Draw thin pale-grey dividers between cards. At the top of each card print one small expression label, leaving a white header about 15 percent of the card height. Draw a complete head-and-shoulders bust BELOW that header with ample white space above the hair; the head must never touch a divider or label. Every card shows the same single person, facing forward. Labels and corresponding expressions, reading left to right: NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Relaxed eyebrows and closed mouth for neutral; a warm cheerful smile for happy; wide eyes and round open mouth for surprise; raised inner eyebrows for worry; focused eyes for serious; one eyebrow raised for confused; deeply furrowed eyebrows and gritted teeth for anger; downcast eyes for sad; proud smile for confident. No hands, props, extra characters or scenery.",
+        "label": "Eusine",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "9388cda2-93b6-4d5d-83b8-2d373592da40",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "prompt": "Official Pokémon HeartGold SoulSilver clean illustrated character artwork with thin outlines and simple cel shading.\n\nMake an expression contact sheet of the SAME original HGSS character Fargas, older man with straight silver-grey hair, thick grey eyebrows, a teal traditional robe and a brown shoulder strap; clean-shaven face. Image 1 is the original character design. Image 2 is a working illustrated close-up showing the complete hairstyle. Preserve the exact identity, original costume and hair colour. Use a PORTRAIT canvas divided into THREE COLUMNS and THREE ROWS of nine white cards. Draw thin pale-grey dividers between cards. At the top of each card print one small expression label, leaving a white header about 15 percent of the card height. Draw a complete head-and-shoulders bust BELOW that header with ample white space above the hair; the head must never touch a divider or label. Every card shows the same single person, facing forward. Labels and corresponding expressions, reading left to right: NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Relaxed eyebrows and closed mouth for neutral; a warm cheerful smile for happy; wide eyes and round open mouth for surprise; raised inner eyebrows for worry; focused eyes for serious; one eyebrow raised for confused; deeply furrowed eyebrows and gritted teeth for anger; downcast eyes for sad; proud smile for confident. No hands, props, extra characters or scenery.",
+        "label": "Fargas",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "69916813-4b85-4c89-b13b-0f3b708e43fe",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "prompt": "Official Pokémon HeartGold SoulSilver clean illustrated character artwork with thin outlines and simple cel shading.\n\nMake an expression contact sheet of the SAME original HGSS character Blue, young man with large ORANGE spiky hair, brown eyes and a dark shirt with a broad pale-grey collar; no blue hair. Image 1 is the original character design. Image 2 is a working illustrated close-up showing the complete hairstyle. Preserve the exact identity, original costume and hair colour. Use a PORTRAIT canvas divided into THREE COLUMNS and THREE ROWS of nine white cards. Draw thin pale-grey dividers between cards. At the top of each card print one small expression label, leaving a white header about 15 percent of the card height. Draw a complete head-and-shoulders bust BELOW that header with ample white space above the hair; the head must never touch a divider or label. Every card shows the same single person, facing forward. Labels and corresponding expressions, reading left to right: NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Relaxed eyebrows and closed mouth for neutral; a warm cheerful smile for happy; wide eyes and round open mouth for surprise; raised inner eyebrows for worry; focused eyes for serious; one eyebrow raised for confused; deeply furrowed eyebrows and gritted teeth for anger; downcast eyes for sad; proud smile for confident. No hands, props, extra characters or scenery.",
+        "label": "Blue",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "db92080b-a245-46b3-a22b-336bdb52731b",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      }
+    ],
+    "status": "ACCEPTED",
+    "model": "muse-image-1.0",
+    "modelName": "Muse Image 1.0",
+    "title": "HGSS — trois cadrages avec repères",
+    "count": 3,
+    "summary": "3 generations submitted to Muse Image 1.0 for 3 prompts in one call. This call's card follows them and reports back when all finish; without a card, poll each with picsart_job_status."
+  },
+  "outputSuffix": "-cards-v3.webp",
+  "results": [
+    {
+      "designId": "hgss-design-382",
+      "result": {
+        "id": "9388cda2-93b6-4d5d-83b8-2d373592da40",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/abcdd63e-be75-4a14-a175-1613711cbb05.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/abcdd63e-be75-4a14-a175-1613711cbb05.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/abcdd63e-be75-4a14-a175-1613711cbb05.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/abcdd63e-be75-4a14-a175-1613711cbb05.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/abcdd63e-be75-4a14-a175-1613711cbb05.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-233",
+      "result": {
+        "id": "69916813-4b85-4c89-b13b-0f3b708e43fe",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/ec5963b5-c320-4eb9-8cb0-ab815dea3921.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/ec5963b5-c320-4eb9-8cb0-ab815dea3921.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/ec5963b5-c320-4eb9-8cb0-ab815dea3921.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/ec5963b5-c320-4eb9-8cb0-ab815dea3921.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/ec5963b5-c320-4eb9-8cb0-ab815dea3921.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-375",
+      "result": {
+        "id": "db92080b-a245-46b3-a22b-336bdb52731b",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/13e28e3a-20d6-4223-851e-ca620d668f5d.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/13e28e3a-20d6-4223-851e-ca620d668f5d.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/13e28e3a-20d6-4223-851e-ca620d668f5d.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/13e28e3a-20d6-4223-851e-ca620d668f5d.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/13e28e3a-20d6-4223-851e-ca620d668f5d.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    }
+  ],
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "hgss-design-382-expressions-cards-v3.webp",
+          "createdUid": "0d99dfef-2c9e-4168-a343-2e5d4caa9e09",
+          "url": "https://gcdn.picsart.com/editing-temp/abcdd63e-be75-4a14-a175-1613711cbb05.webp",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-233-expressions-cards-v3.webp",
+          "createdUid": "cb187a73-82aa-4724-825e-ec384b7fa6a7",
+          "url": "https://gcdn.picsart.com/editing-temp/ec5963b5-c320-4eb9-8cb0-ab815dea3921.webp",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-375-expressions-cards-v3.webp",
+          "createdUid": "18906259-c72e-4ec3-adfd-2d02cc2ada5e",
+          "url": "https://gcdn.picsart.com/editing-temp/13e28e3a-20d6-4223-851e-ca620d668f5d.webp",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "0d99dfef-2c9e-4168-a343-2e5d4caa9e09",
+      "url": "https://gcdn.picsart.com/editing-temp/abcdd63e-be75-4a14-a175-1613711cbb05.webp",
+      "durability": "durable",
+      "message": "Saved 3 of 3 files to Drive."
+    }
+  },
+  "reviewManifest": [
+    {
+      "id": "hgss-design-382",
+      "label": "Eusine",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-382-cards-v3.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Eusine-HGSS.png"
+      ],
+      "headerFraction": 0.17
+    },
+    {
+      "id": "hgss-design-233",
+      "label": "Fargas",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-233-cards-v3.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Fargas-HGSS.png"
+      ],
+      "headerFraction": 0.11
+    },
+    {
+      "id": "hgss-design-375",
+      "label": "Blue",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-375-cards-v3.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Blue-HGSS.png"
+      ],
+      "headerFraction": 0.11
+    }
+  ],
+  "visualReview": {
+    "selected": [
+      "hgss-design-382",
+      "hgss-design-233",
+      "hgss-design-375"
+    ],
+    "excluded": [],
+    "cutFailures": []
+  }
+}

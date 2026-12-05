@@ -1,0 +1,103 @@
+{
+  "reason": "Incorrect original battle sheet reference; corrected reference is in corrected-reference-urls.json.",
+  "files": [
+    {
+      "designId": "hgss-design-218",
+      "state": "neutre",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/neutre.png",
+      "sourceCell": 0,
+      "sourceBounds": [
+        44,
+        34,
+        494,
+        513
+      ],
+      "model": "muse-image-1.0",
+      "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-muse-v1.webp"
+    },
+    {
+      "designId": "hgss-design-218",
+      "state": "souriant",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/souriant.png",
+      "sourceCell": 1,
+      "sourceBounds": [
+        41,
+        34,
+        491,
+        513
+      ],
+      "model": "muse-image-1.0",
+      "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-muse-v1.webp"
+    },
+    {
+      "designId": "hgss-design-218",
+      "state": "surpris",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/surpris.png",
+      "sourceCell": 2,
+      "sourceBounds": [
+        42,
+        34,
+        485,
+        513
+      ],
+      "model": "muse-image-1.0",
+      "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-muse-v1.webp"
+    },
+    {
+      "designId": "hgss-design-218",
+      "state": "inquiet",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/inquiet.png",
+      "sourceCell": 3,
+      "sourceBounds": [
+        44,
+        26,
+        493,
+        507
+      ],
+      "model": "muse-image-1.0",
+      "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-muse-v1.webp"
+    },
+    {
+      "designId": "hgss-design-218",
+      "state": "serieux",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/serieux.png",
+      "sourceCell": 4,
+      "sourceBounds": [
+        42,
+        26,
+        493,
+        507
+      ],
+      "model": "muse-image-1.0",
+      "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-muse-v1.webp"
+    },
+    {
+      "designId": "hgss-design-218",
+      "state": "perplexe",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/perplexe.png",
+      "sourceCell": 5,
+      "sourceBounds": [
+        41,
+        31,
+        491,
+        507
+      ],
+      "model": "muse-image-1.0",
+      "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-muse-v1.webp"
+    },
+    {
+      "designId": "hgss-design-218",
+      "state": "enerve",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/enerve.png",
+      "sourceCell": 6,
+      "sourceBounds": [
+        24,
+        30,
+        517,
+        506
+      ],
+      "model": "muse-image-1.0",
+      "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-muse-v1.webp"
+    }
+  ]
+}

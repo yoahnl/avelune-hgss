@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hgss-design-330",
+    "label": "Homme âgé / Guide de Griotte",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-330-cards-v4.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-330-reference.png"
+    ],
+    "headerFraction": 0.11
+  },
+  {
+    "id": "hgss-design-328",
+    "label": "Pokéfan (homme)",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-328-cards-v4.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-328-reference.png"
+    ],
+    "headerFraction": 0.11
+  },
+  {
+    "id": "hgss-design-351",
+    "label": "Kinésiste — design HGSS",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-351-cards-v4.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-351-reference.png"
+    ],
+    "headerFraction": 0.11
+  }
+]

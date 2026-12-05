@@ -1,0 +1,499 @@
+{
+  "index": "repair-1",
+  "model": "picsart-flux-2-klein",
+  "batch": [
+    {
+      "id": "hgss-design-382",
+      "label": "Eusine",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours and simple cel shading.\n\nCreate a facial-expression sheet of Eusine. Image 1 is a clean working close-up of this same character. Image 2 is the original game design. Preserve that exact face, hairstyle and costume. Exactly nine separate front-facing head-and-shoulders portraits in a three-column by three-row grid. Keep each full hairstyle and shoulders safely inside its cell with large white margins. Top row: neutral relaxed eyebrows and closed mouth; happy smile; surprised wide eyes and open round mouth. Middle row: worried raised inner eyebrows; serious determined eyes; puzzled one raised eyebrow. Bottom row: very angry furrowed brows and gritted teeth; sad downcast eyes; confident smile. Vary only facial expression. Plain white background. Same head size and identity throughout. No labels, borders, hands, props, creatures or extra people.\n\nIMAGE 1 — Working face and illustration reference, with complete hair.\nIMAGE 2 — Original HGSS identity and costume reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_f47f3e27b03616125e89c122",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/2ae325f5-b4aa-4d0a-acdd-4dd3be3c20fa.png",
+        "https://gcdn.picsart.com/picsart-mcp/c943f206-d174-45e9-b092-179639456876.png"
+      ],
+      "aspectRatio": "1:1",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Eusine-HGSS.png"
+      }
+    },
+    {
+      "id": "hgss-design-233",
+      "label": "Fargas",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours and simple cel shading.\n\nCreate a facial-expression sheet of Fargas. Image 1 is a clean working close-up of this same character. Image 2 is the original game design. Preserve that exact face, hairstyle and costume. Exactly nine separate front-facing head-and-shoulders portraits in a three-column by three-row grid. Keep each full hairstyle and shoulders safely inside its cell with large white margins. Top row: neutral relaxed eyebrows and closed mouth; happy smile; surprised wide eyes and open round mouth. Middle row: worried raised inner eyebrows; serious determined eyes; puzzled one raised eyebrow. Bottom row: very angry furrowed brows and gritted teeth; sad downcast eyes; confident smile. Vary only facial expression. Plain white background. Same head size and identity throughout. No labels, borders, hands, props, creatures or extra people.\n\nIMAGE 1 — Working face and illustration reference, with complete hair.\nIMAGE 2 — Original HGSS identity and costume reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_3d6ebf91e4d7edd8622f05c1",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/980ba43f-c295-48d4-8ec4-e1bb565d97f5.png",
+        "https://gcdn.picsart.com/picsart-mcp/3599aace-2200-4455-92e0-9a1c09392ac6.png"
+      ],
+      "aspectRatio": "1:1",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Fargas-HGSS.png"
+      }
+    },
+    {
+      "id": "hgss-design-375",
+      "label": "Blue",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours and simple cel shading.\n\nCreate a facial-expression sheet of Blue. Image 1 is a clean working close-up of this same character. Image 2 is the original game design. Preserve that exact face, hairstyle and costume. Exactly nine separate front-facing head-and-shoulders portraits in a three-column by three-row grid. Keep each full hairstyle and shoulders safely inside its cell with large white margins. Top row: neutral relaxed eyebrows and closed mouth; happy smile; surprised wide eyes and open round mouth. Middle row: worried raised inner eyebrows; serious determined eyes; puzzled one raised eyebrow. Bottom row: very angry furrowed brows and gritted teeth; sad downcast eyes; confident smile. Vary only facial expression. Plain white background. Same head size and identity throughout. No labels, borders, hands, props, creatures or extra people.\n\nIMAGE 1 — Working face and illustration reference, with complete hair.\nIMAGE 2 — Original HGSS identity and costume reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_c3281b3c94170efcc5883d37",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/1f7505ed-bd2f-4efd-b6c7-e7a1ae51e82a.png",
+        "https://gcdn.picsart.com/picsart-mcp/5b4e1ac0-c8b1-4115-89c2-928eee50b4e4.png"
+      ],
+      "aspectRatio": "1:1",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Blue-HGSS.png"
+      }
+    },
+    {
+      "id": "hgss-design-371",
+      "label": "Erika",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours and simple cel shading.\n\nCreate a facial-expression sheet of Erika. Image 1 is a clean working close-up of this same character. Image 2 is the original game design. Preserve that exact face, hairstyle and costume. Exactly nine separate front-facing head-and-shoulders portraits in a three-column by three-row grid. Keep each full hairstyle and shoulders safely inside its cell with large white margins. Top row: neutral relaxed eyebrows and closed mouth; happy smile; surprised wide eyes and open round mouth. Middle row: worried raised inner eyebrows; serious determined eyes; puzzled one raised eyebrow. Bottom row: very angry furrowed brows and gritted teeth; sad downcast eyes; confident smile. Vary only facial expression. Plain white background. Same head size and identity throughout. No labels, borders, hands, props, creatures or extra people.\n\nIMAGE 1 — Working face and illustration reference, with complete hair.\nIMAGE 2 — Original HGSS identity and costume reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_38976f786a62b9093bdff2d1",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/fceab812-41c8-4361-a6b2-8d592599ba49.png",
+        "https://gcdn.picsart.com/picsart-mcp/8e24dc9d-8225-428f-a11f-201f1c3bc7e8.png"
+      ],
+      "aspectRatio": "1:1",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Erika-HGSS.png"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/2ae325f5-b4aa-4d0a-acdd-4dd3be3c20fa.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 207860,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/c943f206-d174-45e9-b092-179639456876.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 1941935,
+          "width": 1505,
+          "height": 3056
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/980ba43f-c295-48d4-8ec4-e1bb565d97f5.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 195783,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/3599aace-2200-4455-92e0-9a1c09392ac6.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 1868824,
+          "width": 1379,
+          "height": 2745
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/1f7505ed-bd2f-4efd-b6c7-e7a1ae51e82a.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 199535,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/5b4e1ac0-c8b1-4115-89c2-928eee50b4e4.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 330865,
+          "width": 439,
+          "height": 1080
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/fceab812-41c8-4361-a6b2-8d592599ba49.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 201831,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/8e24dc9d-8225-428f-a11f-201f1c3bc7e8.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 374687,
+          "width": 371,
+          "height": 1280
+        }
+      ],
+      "credits": 0
+    }
+  ],
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "edd8c41c-a37b-49bc-b7bb-1cd2da4f6319",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "jobs": [
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "edd8c41c-a37b-49bc-b7bb-1cd2da4f6319",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "4b531b76-eb9c-479b-8954-52ea80741008",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "2b017d7b-d1b7-4e18-9627-2e3f481db005",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "f78425ef-d889-4e54-8ae8-931953ce4415",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      }
+    ],
+    "items": [
+      {
+        "index": 0,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours and simple cel shading.\n\nCreate a facial-expression sheet of Eusine. Image 1 is a clean working close-up of this same character. Image 2 is the original game design. Preserve that exact face, hairstyle and costume. Exactly nine separate front-facing head-and-shoulders portraits in a three-column by three-row grid. Keep each full hairstyle and shoulders safely inside its cell with large white margins. Top row: neutral relaxed eyebrows and closed mouth; happy smile; surprised wide eyes and open round mouth. Middle row: worried raised inner eyebrows; serious determined eyes; puzzled one raised eyebrow. Bottom row: very angry furrowed brows and gritted teeth; sad downcast eyes; confident smile. Vary only facial expression. Plain white background. Same head size and identity throughout. No labels, borders, hands, props, creatures or extra people.\n\nIMAGE 1 — Working face and illustration reference, with complete hair.\nIMAGE 2 — Original HGSS identity and costume reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Eusine",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "edd8c41c-a37b-49bc-b7bb-1cd2da4f6319",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours and simple cel shading.\n\nCreate a facial-expression sheet of Fargas. Image 1 is a clean working close-up of this same character. Image 2 is the original game design. Preserve that exact face, hairstyle and costume. Exactly nine separate front-facing head-and-shoulders portraits in a three-column by three-row grid. Keep each full hairstyle and shoulders safely inside its cell with large white margins. Top row: neutral relaxed eyebrows and closed mouth; happy smile; surprised wide eyes and open round mouth. Middle row: worried raised inner eyebrows; serious determined eyes; puzzled one raised eyebrow. Bottom row: very angry furrowed brows and gritted teeth; sad downcast eyes; confident smile. Vary only facial expression. Plain white background. Same head size and identity throughout. No labels, borders, hands, props, creatures or extra people.\n\nIMAGE 1 — Working face and illustration reference, with complete hair.\nIMAGE 2 — Original HGSS identity and costume reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Fargas",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "4b531b76-eb9c-479b-8954-52ea80741008",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours and simple cel shading.\n\nCreate a facial-expression sheet of Blue. Image 1 is a clean working close-up of this same character. Image 2 is the original game design. Preserve that exact face, hairstyle and costume. Exactly nine separate front-facing head-and-shoulders portraits in a three-column by three-row grid. Keep each full hairstyle and shoulders safely inside its cell with large white margins. Top row: neutral relaxed eyebrows and closed mouth; happy smile; surprised wide eyes and open round mouth. Middle row: worried raised inner eyebrows; serious determined eyes; puzzled one raised eyebrow. Bottom row: very angry furrowed brows and gritted teeth; sad downcast eyes; confident smile. Vary only facial expression. Plain white background. Same head size and identity throughout. No labels, borders, hands, props, creatures or extra people.\n\nIMAGE 1 — Working face and illustration reference, with complete hair.\nIMAGE 2 — Original HGSS identity and costume reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Blue",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "2b017d7b-d1b7-4e18-9627-2e3f481db005",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours and simple cel shading.\n\nCreate a facial-expression sheet of Erika. Image 1 is a clean working close-up of this same character. Image 2 is the original game design. Preserve that exact face, hairstyle and costume. Exactly nine separate front-facing head-and-shoulders portraits in a three-column by three-row grid. Keep each full hairstyle and shoulders safely inside its cell with large white margins. Top row: neutral relaxed eyebrows and closed mouth; happy smile; surprised wide eyes and open round mouth. Middle row: worried raised inner eyebrows; serious determined eyes; puzzled one raised eyebrow. Bottom row: very angry furrowed brows and gritted teeth; sad downcast eyes; confident smile. Vary only facial expression. Plain white background. Same head size and identity throughout. No labels, borders, hands, props, creatures or extra people.\n\nIMAGE 1 — Working face and illustration reference, with complete hair.\nIMAGE 2 — Original HGSS identity and costume reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Erika",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "f78425ef-d889-4e54-8ae8-931953ce4415",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      }
+    ],
+    "status": "ACCEPTED",
+    "model": "picsart-flux-2-klein",
+    "modelName": "Flux 2 Klein 4B",
+    "title": "HGSS — correction des cadrages",
+    "count": 4,
+    "summary": "4 generations submitted to Flux 2 Klein 4B for 4 prompts in one call. This call's card follows them and reports back when all finish; without a card, poll each with picsart_job_status."
+  },
+  "outputSuffix": "-repair-v2.jpg",
+  "results": [
+    {
+      "designId": "hgss-design-382",
+      "result": {
+        "id": "edd8c41c-a37b-49bc-b7bb-1cd2da4f6319",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/53776c11-0bd9-4d64-87f0-b63930bb6dbb.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/53776c11-0bd9-4d64-87f0-b63930bb6dbb.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/53776c11-0bd9-4d64-87f0-b63930bb6dbb.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/53776c11-0bd9-4d64-87f0-b63930bb6dbb.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/53776c11-0bd9-4d64-87f0-b63930bb6dbb.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-233",
+      "result": {
+        "id": "4b531b76-eb9c-479b-8954-52ea80741008",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/216495e4-47be-414d-9f49-1042b8198cb0.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/216495e4-47be-414d-9f49-1042b8198cb0.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/216495e4-47be-414d-9f49-1042b8198cb0.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/216495e4-47be-414d-9f49-1042b8198cb0.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/216495e4-47be-414d-9f49-1042b8198cb0.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-375",
+      "result": {
+        "id": "2b017d7b-d1b7-4e18-9627-2e3f481db005",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a182d13f-b6df-47fa-8878-3ff3800e54b4.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a182d13f-b6df-47fa-8878-3ff3800e54b4.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/a182d13f-b6df-47fa-8878-3ff3800e54b4.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a182d13f-b6df-47fa-8878-3ff3800e54b4.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a182d13f-b6df-47fa-8878-3ff3800e54b4.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-371",
+      "result": {
+        "id": "f78425ef-d889-4e54-8ae8-931953ce4415",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/aab6727e-1b93-46c6-86bd-124465828444.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/aab6727e-1b93-46c6-86bd-124465828444.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/aab6727e-1b93-46c6-86bd-124465828444.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/aab6727e-1b93-46c6-86bd-124465828444.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/aab6727e-1b93-46c6-86bd-124465828444.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    }
+  ],
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "hgss-design-382-expressions-repair-v2.jpg",
+          "createdUid": "1ec20ef2-41c2-43fb-9808-1bc92408ba67",
+          "url": "https://gcdn.picsart.com/cloud-storage/5a19eab4-0081-4f82-a711-53bfe2295a49.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-233-expressions-repair-v2.jpg",
+          "createdUid": "75c795fe-94d0-4667-8474-0e6db2922249",
+          "url": "https://gcdn.picsart.com/cloud-storage/6b10360a-851b-42a9-ab4f-decda6268e8b.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-375-expressions-repair-v2.jpg",
+          "createdUid": "4a753f7a-a42c-4493-8555-5e34c815a845",
+          "url": "https://gcdn.picsart.com/cloud-storage/b6591be1-aae7-4459-890d-9ec9160fc117.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-371-expressions-repair-v2.jpg",
+          "createdUid": "555dce3b-2b94-4136-acde-cc32dc169cc7",
+          "url": "https://gcdn.picsart.com/cloud-storage/bd385376-599c-4380-864b-85ae0a01c36b.jpg",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "1ec20ef2-41c2-43fb-9808-1bc92408ba67",
+      "url": "https://gcdn.picsart.com/cloud-storage/5a19eab4-0081-4f82-a711-53bfe2295a49.jpg",
+      "durability": "durable",
+      "message": "Saved 4 of 4 files to Drive."
+    }
+  },
+  "reviewManifest": [
+    {
+      "id": "hgss-design-382",
+      "label": "Eusine",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-382-repair-v2.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Eusine-HGSS.png"
+      ]
+    },
+    {
+      "id": "hgss-design-233",
+      "label": "Fargas",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-233-repair-v2.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Fargas-HGSS.png"
+      ]
+    },
+    {
+      "id": "hgss-design-375",
+      "label": "Blue",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-375-repair-v2.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Blue-HGSS.png"
+      ]
+    },
+    {
+      "id": "hgss-design-371",
+      "label": "Erika",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-371-repair-v2.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Erika-HGSS.png"
+      ]
+    }
+  ]
+}

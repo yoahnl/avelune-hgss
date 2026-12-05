@@ -1,0 +1,22 @@
+[
+  {
+    "id": "hgss-design-366",
+    "label": "Professeur Chen",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-366-free-v7.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-366-reference.png"
+    ],
+    "headerFraction": 0.11,
+    "cells": [
+      0,
+      1,
+      2,
+      7,
+      4,
+      5,
+      6
+    ],
+    "isolateSilhouette": "convexHull"
+  }
+]

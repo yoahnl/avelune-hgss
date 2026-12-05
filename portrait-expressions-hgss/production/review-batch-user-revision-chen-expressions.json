@@ -1,0 +1,56 @@
+[
+  {
+    "id": "chen-revision-souriant",
+    "label": "Professeur Chen — souriant",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-souriant-user-review-v12.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+    ]
+  },
+  {
+    "id": "chen-revision-surpris",
+    "label": "Professeur Chen — surpris",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-surpris-user-review-v12.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+    ]
+  },
+  {
+    "id": "chen-revision-inquiet",
+    "label": "Professeur Chen — inquiet",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-inquiet-user-review-v12.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+    ]
+  },
+  {
+    "id": "chen-revision-serieux",
+    "label": "Professeur Chen — serieux",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-serieux-user-review-v12.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+    ]
+  },
+  {
+    "id": "chen-revision-perplexe",
+    "label": "Professeur Chen — perplexe",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-perplexe-user-review-v12.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+    ]
+  },
+  {
+    "id": "chen-revision-enerve",
+    "label": "Professeur Chen — enerve",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-enerve-user-review-v12.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+    ]
+  }
+]

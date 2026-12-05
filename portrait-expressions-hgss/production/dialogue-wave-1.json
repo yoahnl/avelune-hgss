@@ -1,0 +1,4063 @@
+[
+  {
+    "dialogueId": "hgss-r29-r29-conseil-talus",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/r29-conseil-talus.yarn",
+    "beforeSha256": "c31c942e0fc293c5581b4eb28e10a952423116c61c278908b797d371aeebc147",
+    "beforeSource": "title: Start\n---\nTu vois ce mur?\nC’est un peu effrayant de sauter de là, mais ça permet d’aller au Bourg Geon\nsans marcher dans l’herbe!\n===\n",
+    "source": "title: Start\n<<portrait hgss-promeneuse-route-29 neutre>>\n---\n<<portrait hgss-promeneuse-route-29 perplexe>>\nTu vois ce mur?\n<<portrait hgss-promeneuse-route-29 neutre>>\nC’est un peu effrayant de sauter de là, mais ça permet d’aller au Bourg Geon\n<<portrait hgss-promeneuse-route-29 neutre>>\nsans marcher dans l’herbe!\n===\n",
+    "states": [
+      "neutre",
+      "perplexe",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-promeneuse-route-29",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-promeneuse-route-29",
+        "state": "perplexe",
+        "text": "Tu vois ce mur?"
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-promeneuse-route-29",
+        "state": "neutre",
+        "text": "C’est un peu effrayant de sauter de là, mais ça permet d’aller au Bourg Geon"
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-promeneuse-route-29",
+        "state": "neutre",
+        "text": "sans marcher dans l’herbe!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r29-r29-passage-gardien",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/r29-passage-gardien.yarn",
+    "beforeSha256": "da12220a83c2427a9a28b5a6b1ee13a82a423f10b9f54acd7459a34184a2041d",
+    "beforeSource": "title: Start\n---\nOn ne peut pas escalader les bords.\nMais on peut sauter par-dessus quand on descend pour aller plus vite!\n===\n",
+    "source": "title: Start\n<<portrait hgss-gardien-passage-route-46 neutre>>\n---\n<<portrait hgss-gardien-passage-route-46 neutre>>\nOn ne peut pas escalader les bords.\n<<portrait hgss-gardien-passage-route-46 neutre>>\nMais on peut sauter par-dessus quand on descend pour aller plus vite!\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-gardien-passage-route-46",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-gardien-passage-route-46",
+        "state": "neutre",
+        "text": "On ne peut pas escalader les bords."
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-gardien-passage-route-46",
+        "state": "neutre",
+        "text": "Mais on peut sauter par-dessus quand on descend pour aller plus vite!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r29-salutation-garcon",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/salutation-garcon.yarn",
+    "beforeSha256": "a1c2fa6e4170aee820a4f3b99d777183fc0a59596ee8b4af87a6b88081819eb8",
+    "beforeSource": "title: Start\n---\nCélesta: Ah, enfin!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueuse neutre>>\nCélesta: Ah, enfin!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Célesta",
+        "characterId": "hgss-joueuse",
+        "state": "neutre",
+        "text": "Ah, enfin!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r29-suis-moi-garcon",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/suis-moi-garcon.yarn",
+    "beforeSha256": "160fc6903c15eaa0e5079e24b89b89fbf88b1a35824035a4858e2ca1fe8a8c43",
+    "beforeSource": "title: Start\n---\nCélesta: {{ player_name }}!\nTu sais, avec une Poké Ball, tu peux attraper des Pokémon sauvages!\nSuis-moi!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueuse neutre>>\nCélesta: {{ player_name }}!\nTu sais, avec une Poké Ball, tu peux attraper des Pokémon sauvages!\nSuis-moi!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Célesta",
+        "characterId": "hgss-joueuse",
+        "state": "neutre",
+        "text": "{{ player_name }}!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r29-bonne-chance-garcon",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/bonne-chance-garcon.yarn",
+    "beforeSha256": "8d7baa6b0c1ad7fc8a34f6a39cdb9f0e860907624b67ba84a6d9f5aaa50af4fa",
+    "beforeSource": "title: Start\n---\nCélesta: Allez, bonne chance!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueuse neutre>>\nCélesta: Allez, bonne chance!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Célesta",
+        "characterId": "hgss-joueuse",
+        "state": "neutre",
+        "text": "Allez, bonne chance!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r29-salutation-fille",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/salutation-fille.yarn",
+    "beforeSha256": "b8b528cfed6eb8a90fa841b9b4d6b9c65d156a4aec8607bacb2112307a51f90a",
+    "beforeSource": "title: Start\n---\nLuth: Ah, enfin!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueur neutre>>\nLuth: Ah, enfin!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luth",
+        "characterId": "hgss-joueur",
+        "state": "neutre",
+        "text": "Ah, enfin!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r29-suis-moi-fille",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/suis-moi-fille.yarn",
+    "beforeSha256": "cd1fcd9c7dfc146a7e3ee1990ad77bcddd07969c35d43ad3d6813697e81bcf68",
+    "beforeSource": "title: Start\n---\nLuth: {{ player_name }}!\nTu sais, avec une Poké Ball, tu peux attraper des Pokémon sauvages!\nSuis-moi!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueur neutre>>\nLuth: {{ player_name }}!\nTu sais, avec une Poké Ball, tu peux attraper des Pokémon sauvages!\nSuis-moi!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luth",
+        "characterId": "hgss-joueur",
+        "state": "neutre",
+        "text": "{{ player_name }}!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r29-bonne-chance-fille",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/bonne-chance-fille.yarn",
+    "beforeSha256": "b9308fa11a9f74a4d8f0ee1c3e5207cd3f535a349c10e734e57efc3aa5006a2c",
+    "beforeSource": "title: Start\n---\nLuth: Allez, bonne chance!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueur neutre>>\nLuth: Allez, bonne chance!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luth",
+        "characterId": "hgss-joueur",
+        "state": "neutre",
+        "text": "Allez, bonne chance!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-retour-ami-defense-garcon",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/retour-orme/ami-defense-garcon.yarn",
+    "beforeSha256": "9aabdae60caec1e45573a2e7812f1b4b181d19545a4578e87c3a060d169c3d36",
+    "beforeSource": "title: Start\n---\nCélesta: Un instant! Il n’a rien à voir avec ça!\nMoi, je sais! Il y avait un garçon avec des cheveux\ntout rouges qui espionnait dehors!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueuse neutre>>\nCélesta: Un instant! Il n’a rien à voir avec ça!\nMoi, je sais! Il y avait un garçon avec des cheveux\ntout rouges qui espionnait dehors!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Célesta",
+        "characterId": "hgss-joueuse",
+        "state": "neutre",
+        "text": "Un instant! Il n’a rien à voir avec ça!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-retour-ami-aurevoir-garcon",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/retour-orme/ami-aurevoir-garcon.yarn",
+    "beforeSha256": "389d8fe037f641634ae673db80a95fac5af2d0d4683c61a44dfb1f3fb7f06df6",
+    "beforeSource": "title: Start\n---\nCélesta: Heureusement que les soupçons sur toi se sont vite dissipés!\nAllez, à plus tard!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueuse neutre>>\nCélesta: Heureusement que les soupçons sur toi se sont vite dissipés!\nAllez, à plus tard!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Célesta",
+        "characterId": "hgss-joueuse",
+        "state": "neutre",
+        "text": "Heureusement que les soupçons sur toi se sont vite dissipés!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-retour-ami-defense-fille",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/retour-orme/ami-defense-fille.yarn",
+    "beforeSha256": "0ca09a747584b5a44da4979a6c0b00f0bb439e95c394c223bdf1b50357ea8d72",
+    "beforeSource": "title: Start\n---\nLuth: Un instant! Elle n’a rien à voir avec ça!\nJe sais, moi! Il y avait un garçon avec des cheveux\ntout rouges qui espionnait dehors!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueur neutre>>\nLuth: Un instant! Elle n’a rien à voir avec ça!\nJe sais, moi! Il y avait un garçon avec des cheveux\ntout rouges qui espionnait dehors!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luth",
+        "characterId": "hgss-joueur",
+        "state": "neutre",
+        "text": "Un instant! Elle n’a rien à voir avec ça!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-retour-ami-aurevoir-fille",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/retour-orme/ami-aurevoir-fille.yarn",
+    "beforeSha256": "8c5a26550dda89910c09f495ace935aa276c0059ef41aeb428b5d1cc3ac3a612",
+    "beforeSource": "title: Start\n---\nLuth: Heureusement que les soupçons sur toi se sont vite dissipés!\nAllez, à plus tard!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueur neutre>>\nLuth: Heureusement que les soupçons sur toi se sont vite dissipés!\nAllez, à plus tard!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luth",
+        "characterId": "hgss-joueur",
+        "state": "neutre",
+        "text": "Heureusement que les soupçons sur toi se sont vite dissipés!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r30-jean-raoul-defi",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-30/jean-raoul-defi.yarn",
+    "beforeSha256": "92a9abe3b7bc6551b49c5317ed0199d14f5dec4094b180acd0aef1c39fbf7ad5",
+    "beforeSource": "title: Start\n---\nTiens! Je cherchais des Pokémon Insecte et je trouve un Dresseur!\n===\n",
+    "source": "title: Start\n<<portrait hgss-scout neutre>>\n---\n<<portrait hgss-scout neutre>>\nTiens! Je cherchais des Pokémon Insecte et je trouve un Dresseur!\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "Tiens! Je cherchais des Pokémon Insecte et je trouve un Dresseur!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r31-ami-accueil-garcon",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-31/ami-accueil-garcon.yarn",
+    "beforeSha256": "fc2d6f9be48dc287bf323f98e8a9acb5c75ed9d4b7928b3b69455d8a8fcf22db",
+    "beforeSource": "title: Start\n---\nCélesta: J’étais sûre que c’était toi!\nT’es super rapide! Quand est-ce que tu m’as dépassée?\nTiens! Pour te récompenser, voilà un cadeau!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueuse neutre>>\nCélesta: J’étais sûre que c’était toi!\nT’es super rapide! Quand est-ce que tu m’as dépassée?\nTiens! Pour te récompenser, voilà un cadeau!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Célesta",
+        "characterId": "hgss-joueuse",
+        "state": "neutre",
+        "text": "J’étais sûre que c’était toi!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r31-ami-accueil-fille",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-31/ami-accueil-fille.yarn",
+    "beforeSha256": "b3def957c3c2c097922c064080695f2dd46ecac4f55de702c8a0f498e20587fd",
+    "beforeSource": "title: Start\n---\nLuth: J’étais sûr que c’était toi!\nT’es super rapide! Quand est-ce que tu m’as dépassé?\nTiens! Pour te récompenser, voilà un cadeau!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueur neutre>>\nLuth: J’étais sûr que c’était toi!\nT’es super rapide! Quand est-ce que tu m’as dépassé?\nTiens! Pour te récompenser, voilà un cadeau!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luth",
+        "characterId": "hgss-joueur",
+        "state": "neutre",
+        "text": "J’étais sûr que c’était toi!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r31-francis-defi",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-31/francis-defi.yarn",
+    "beforeSha256": "f5195155812c2207af3724f4a882a2822ee1f9e1d7b67b8cf04581f7bd93a246",
+    "beforeSource": "title: Start\n---\nJ’ai attrapé plein de Pokémon.  On va pouvoir faire un beau combat!\n===\n",
+    "source": "title: Start\n<<portrait hgss-scout neutre>>\n---\n<<portrait hgss-scout serieux>>\nJ’ai attrapé plein de Pokémon.  On va pouvoir faire un beau combat!\n===\n",
+    "states": [
+      "neutre",
+      "serieux"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-scout",
+        "state": "serieux",
+        "text": "J’ai attrapé plein de Pokémon.  On va pouvoir faire un beau combat!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-157-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/157-0.yarn",
+    "beforeSha256": "d7d6766556d5b28f57c3f14cc881e80676c72a4c14cc6a97f6f614143e4f8505",
+    "beforeSource": "title: Start\n---\nClient: Même un Pokémon faible que tu viens d’attraper deviendra fort si tu en\nClient: prends soin.\nClient: L’important, c’est ton amour pour ce Pokémon, à mon avis.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-mauville neutre>>\nClient: Même un Pokémon faible que tu viens d’attraper deviendra fort si tu en\n<<portrait hgss-habitant-mauville neutre>>\nClient: prends soin.\n<<portrait hgss-habitant-mauville serieux>>\nClient: L’important, c’est ton amour pour ce Pokémon, à mon avis.\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "serieux"
+    ],
+    "additions": [
+      {
+        "speaker": "Client",
+        "characterId": "hgss-habitant-mauville",
+        "state": "neutre",
+        "text": "Même un Pokémon faible que tu viens d’attraper deviendra fort si tu en"
+      },
+      {
+        "speaker": "Client",
+        "characterId": "hgss-habitant-mauville",
+        "state": "neutre",
+        "text": "prends soin."
+      },
+      {
+        "speaker": "Client",
+        "characterId": "hgss-habitant-mauville",
+        "state": "serieux",
+        "text": "L’important, c’est ton amour pour ce Pokémon, à mon avis."
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-157-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/157-1.yarn",
+    "beforeSha256": "55d37385cc48565aedd9bd6e5c59db9e333b260ecfe0f173a45dcd4a0548583a",
+    "beforeSource": "title: Start\n---\nCliente: Les Pokémon peuvent tenir des objets, mais ils ne savent pas se servir de\nCliente: ceux créés par les humains, comme une\nCliente: Potion ou un Antidote.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-cliente-boutique neutre>>\nCliente: Les Pokémon peuvent tenir des objets, mais ils ne savent pas se servir de\n<<portrait hgss-cliente-boutique neutre>>\nCliente: ceux créés par les humains, comme une\n<<portrait hgss-cliente-boutique neutre>>\nCliente: Potion ou un Antidote.\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Cliente",
+        "characterId": "hgss-cliente-boutique",
+        "state": "neutre",
+        "text": "Les Pokémon peuvent tenir des objets, mais ils ne savent pas se servir de"
+      },
+      {
+        "speaker": "Cliente",
+        "characterId": "hgss-cliente-boutique",
+        "state": "neutre",
+        "text": "ceux créés par les humains, comme une"
+      },
+      {
+        "speaker": "Cliente",
+        "characterId": "hgss-cliente-boutique",
+        "state": "neutre",
+        "text": "Potion ou un Antidote."
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-158-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/158-1.yarn",
+    "beforeSha256": "2d480e3b0f6dbafb7058e089e14e564cd4fc38ec393b748773f3e87dd801c8c6",
+    "beforeSource": "title: Start\n---\nGentleman: Ça doit remonter à 3 ans, maintenant...\nGentleman: Un groupe appelé la Team Rocket utilisait des Pokémon à des fins\nGentleman: criminelles.\nGentleman: Mais... Le mal est toujours puni!\nGentleman: Un enfant les a anéantis!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-gentleman-m-pokemon neutre>>\nGentleman: Ça doit remonter à 3 ans, maintenant...\n<<portrait hgss-gentleman-m-pokemon serieux>>\nGentleman: Un groupe appelé la Team Rocket utilisait des Pokémon à des fins\n<<portrait hgss-gentleman-m-pokemon serieux>>\nGentleman: criminelles.\n<<portrait hgss-gentleman-m-pokemon neutre>>\nGentleman: Mais... Le mal est toujours puni!\n<<portrait hgss-gentleman-m-pokemon neutre>>\nGentleman: Un enfant les a anéantis!\n===\n",
+    "states": [
+      "neutre",
+      "serieux",
+      "serieux",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Gentleman",
+        "characterId": "hgss-gentleman-m-pokemon",
+        "state": "neutre",
+        "text": "Ça doit remonter à 3 ans, maintenant..."
+      },
+      {
+        "speaker": "Gentleman",
+        "characterId": "hgss-gentleman-m-pokemon",
+        "state": "serieux",
+        "text": "Un groupe appelé la Team Rocket utilisait des Pokémon à des fins"
+      },
+      {
+        "speaker": "Gentleman",
+        "characterId": "hgss-gentleman-m-pokemon",
+        "state": "serieux",
+        "text": "criminelles."
+      },
+      {
+        "speaker": "Gentleman",
+        "characterId": "hgss-gentleman-m-pokemon",
+        "state": "neutre",
+        "text": "Mais... Le mal est toujours puni!"
+      },
+      {
+        "speaker": "Gentleman",
+        "characterId": "hgss-gentleman-m-pokemon",
+        "state": "neutre",
+        "text": "Un enfant les a anéantis!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-infirmiere-question",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/infirmiere-question.yarn",
+    "beforeSha256": "98d838d3347420e3874d449812cb1b9c2914b48d5ce4f2870a59a871ff38ca7b",
+    "beforeSource": "title: Start\n---\nInfirmière: Bonjour! Bienvenue au Centre Pokémon.\nInfirmière: Nous pouvons soigner vos Pokémon.\nInfirmière: Voulez-vous les soigner?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-infirmiere-centre souriant>>\nInfirmière: Bonjour! Bienvenue au Centre Pokémon.\n<<portrait hgss-infirmiere-centre neutre>>\nInfirmière: Nous pouvons soigner vos Pokémon.\n<<portrait hgss-infirmiere-centre perplexe>>\nInfirmière: Voulez-vous les soigner?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "souriant",
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "souriant",
+        "text": "Bonjour! Bienvenue au Centre Pokémon."
+      },
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "neutre",
+        "text": "Nous pouvons soigner vos Pokémon."
+      },
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "perplexe",
+        "text": "Voulez-vous les soigner?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-infirmiere-attente",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/infirmiere-attente.yarn",
+    "beforeSha256": "c5df5b2bc777b754ea1e55ce08ba0433f5795d7e009e5db2c3f0aab5e2f6f198",
+    "beforeSource": "title: Start\n---\nInfirmière: OK, je prends vos Pokémon un instant.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-infirmiere-centre neutre>>\nInfirmière: OK, je prends vos Pokémon un instant.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "neutre",
+        "text": "OK, je prends vos Pokémon un instant."
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-infirmiere-fin",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/infirmiere-fin.yarn",
+    "beforeSha256": "286aca5b66a1627a80207093a96f786bb7044f4e6acc40cb1cf207816e47bf92",
+    "beforeSource": "title: Start\n---\nInfirmière: Merci d’avoir attendu.\nInfirmière: Vos Pokémon sont en super forme maintenant.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-infirmiere-centre souriant>>\nInfirmière: Merci d’avoir attendu.\n<<portrait hgss-infirmiere-centre souriant>>\nInfirmière: Vos Pokémon sont en super forme maintenant.\n===\n",
+    "states": [
+      "souriant",
+      "souriant"
+    ],
+    "additions": [
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "souriant",
+        "text": "Merci d’avoir attendu."
+      },
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "souriant",
+        "text": "Vos Pokémon sont en super forme maintenant."
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-infirmiere-refus",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/infirmiere-refus.yarn",
+    "beforeSha256": "644a4142b0149257a1446e2d38e0bac6f9d724030903b6bed4d72c4183e9b9c0",
+    "beforeSource": "title: Start\n---\nInfirmière: A une prochaine fois peut-être!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-infirmiere-centre neutre>>\nInfirmière: A une prochaine fois peut-être!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "neutre",
+        "text": "A une prochaine fois peut-être!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-fin",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-fin.yarn",
+    "beforeSha256": "906e36fff70139b7005f851910d543b2f3f6ffcf5d790d5822dc3234cf85f29d",
+    "beforeSource": "title: Start\n---\nThéophile: Oh! Tu es un génie! Je n’ai rien à! t’apprendre.\nThéophile: Prends bien soin des Pokémon! que tu as attrapés.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Oh! Tu es un génie! Je n’ai rien à! t’apprendre.\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Prends bien soin des Pokémon! que tu as attrapés.\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Oh! Tu es un génie! Je n’ai rien à! t’apprendre."
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Prends bien soin des Pokémon! que tu as attrapés."
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-types-q",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-types-q.yarn",
+    "beforeSha256": "b094adb64e1288ef2b8197dbb0753b3f3e0a87e9a44acc958512995730b24397",
+    "beforeSource": "title: Start\n---\nThéophile: Alors! Tu veux savoir comment! faire se battre\nThéophile: tes Pokémon! efficacement?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Alors! Tu veux savoir comment! faire se battre\n<<portrait hgss-habitant-corpulent perplexe>>\nThéophile: tes Pokémon! efficacement?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Alors! Tu veux savoir comment! faire se battre"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "perplexe",
+        "text": "tes Pokémon! efficacement?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-types",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-types.yarn",
+    "beforeSha256": "55e6fb4266a1c563c14518868cc12a3d76909ae8b017cce990de2351b1c39eb6",
+    "beforeSource": "title: Start\n---\nThéophile: Alors! Je vais tout t’apprendre! Les Pokémon sont meilleurs contre\nThéophile: certains! types que d’autres.\nThéophile: Si le type n’est pas favorable, tu peux perdre même si! ton niveau est élevé.\nThéophile: C’est plus intelligent de choisir un Pokémon qui est! fort contre le type\nThéophile: de Pokémon de l’adversaire.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Alors! Je vais tout t’apprendre! Les Pokémon sont meilleurs contre\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: certains! types que d’autres.\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Si le type n’est pas favorable, tu peux perdre même si! ton niveau est élevé.\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: C’est plus intelligent de choisir un Pokémon qui est! fort contre le type\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: de Pokémon de l’adversaire.\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Alors! Je vais tout t’apprendre! Les Pokémon sont meilleurs contre"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "certains! types que d’autres."
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Si le type n’est pas favorable, tu peux perdre même si! ton niveau est élevé."
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "C’est plus intelligent de choisir un Pokémon qui est! fort contre le type"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "de Pokémon de l’adversaire."
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-explication",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-explication.yarn",
+    "beforeSha256": "99124805b08b518e6a9ab4b2d1f3ae0e9915eb3f0785f42fe18e197c40d89860",
+    "beforeSource": "title: Start\n---\nThéophile: Alors! Je vais tout t’apprendre! Dans un combat, il suffit qu’un\nThéophile: Pokémon apparaisse une fois!\nThéophile: dans un combat! pour gagner de l’expérience.\nThéophile: Tu peux te promener avec un Pokémon faible! et changer dès le début du\nThéophile: combat!\nThéophile: Du coup, le Pokémon faible deviendra beaucoup! plus fort.\nThéophile: Tu veux savoir autre! chose?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent serieux>>\nThéophile: Alors! Je vais tout t’apprendre! Dans un combat, il suffit qu’un\n<<portrait hgss-habitant-corpulent serieux>>\nThéophile: Pokémon apparaisse une fois!\n<<portrait hgss-habitant-corpulent serieux>>\nThéophile: dans un combat! pour gagner de l’expérience.\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Tu peux te promener avec un Pokémon faible! et changer dès le début du\n<<portrait hgss-habitant-corpulent serieux>>\nThéophile: combat!\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Du coup, le Pokémon faible deviendra beaucoup! plus fort.\n<<portrait hgss-habitant-corpulent perplexe>>\nThéophile: Tu veux savoir autre! chose?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "serieux",
+      "serieux",
+      "serieux",
+      "neutre",
+      "serieux",
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "serieux",
+        "text": "Alors! Je vais tout t’apprendre! Dans un combat, il suffit qu’un"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "serieux",
+        "text": "Pokémon apparaisse une fois!"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "serieux",
+        "text": "dans un combat! pour gagner de l’expérience."
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Tu peux te promener avec un Pokémon faible! et changer dès le début du"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "serieux",
+        "text": "combat!"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Du coup, le Pokémon faible deviendra beaucoup! plus fort."
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "perplexe",
+        "text": "Tu veux savoir autre! chose?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-entrainement-q",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-entrainement-q.yarn",
+    "beforeSha256": "532d4025e5d9aae4ef6cb6b3dc7ea804680aec42ff643bed52665ca07518d6c6",
+    "beforeSource": "title: Start\n---\nThéophile: Alors! Tu veux savoir comment élever des\nThéophile: Pokémon! qui sont forts?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Alors! Tu veux savoir comment élever des\n<<portrait hgss-habitant-corpulent perplexe>>\nThéophile: Pokémon! qui sont forts?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Alors! Tu veux savoir comment élever des"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "perplexe",
+        "text": "Pokémon! qui sont forts?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-ordre",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-ordre.yarn",
+    "beforeSha256": "c4295127a9e4ec66cccd6f281ef68af4ac5f5390ecc3db05b234e665fcc6a5bd",
+    "beforeSource": "title: Start\n---\nThéophile: Alors! Je vais tout t’apprendre! Dans un combat, c’est le Pokémon qui\nThéophile: est! en haut à gauche de la liste qui\nThéophile: est envoyé en premier. C’est-à-dire\nThéophile: celui qui t’accompagne!\nThéophile: Des fois, ça peut être utile de changer l’ordre! de ta liste.\nThéophile: Tu veux savoir autre! chose?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent serieux>>\nThéophile: Alors! Je vais tout t’apprendre! Dans un combat, c’est le Pokémon qui\n<<portrait hgss-habitant-corpulent serieux>>\nThéophile: est! en haut à gauche de la liste qui\n<<portrait hgss-habitant-corpulent serieux>>\nThéophile: est envoyé en premier. C’est-à-dire\n<<portrait hgss-habitant-corpulent serieux>>\nThéophile: celui qui t’accompagne!\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Des fois, ça peut être utile de changer l’ordre! de ta liste.\n<<portrait hgss-habitant-corpulent perplexe>>\nThéophile: Tu veux savoir autre! chose?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "serieux",
+      "serieux",
+      "serieux",
+      "serieux",
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "serieux",
+        "text": "Alors! Je vais tout t’apprendre! Dans un combat, c’est le Pokémon qui"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "serieux",
+        "text": "est! en haut à gauche de la liste qui"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "serieux",
+        "text": "est envoyé en premier. C’est-à-dire"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "serieux",
+        "text": "celui qui t’accompagne!"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Des fois, ça peut être utile de changer l’ordre! de ta liste."
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "perplexe",
+        "text": "Tu veux savoir autre! chose?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-cours-q",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-cours-q.yarn",
+    "beforeSha256": "df128900d9d5332433f0c7658a58d22b68d06a03aef79171db025db562b4bf87",
+    "beforeSource": "title: Start\n---\nThéophile: Je m’appelle Théophile! Les Pokémon! c’est tellement bien!\nThéophile: Je peux t’apprendre des choses! Pour devenir fort.\nThéophile: Que veux-tu savoir? Comment s’améliorer?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Je m’appelle Théophile! Les Pokémon! c’est tellement bien!\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Je peux t’apprendre des choses! Pour devenir fort.\n<<portrait hgss-habitant-corpulent perplexe>>\nThéophile: Que veux-tu savoir? Comment s’améliorer?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Je m’appelle Théophile! Les Pokémon! c’est tellement bien!"
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Je peux t’apprendre des choses! Pour devenir fort."
+      },
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "perplexe",
+        "text": "Que veux-tu savoir? Comment s’améliorer?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-question",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-question.yarn",
+    "beforeSha256": "2fb460bace27692ec829f9417d8fc5c36c02190e74bcc3724283c321f35273fa",
+    "beforeSource": "title: Start\n---\nThéophile: Hé, tu es un! Dresseur, non? Tu as battu le Champion! d’Arène?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent perplexe>>\nThéophile: Hé, tu es un! Dresseur, non? Tu as battu le Champion! d’Arène?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "perplexe",
+        "text": "Hé, tu es un! Dresseur, non? Tu as battu le Champion! d’Arène?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-oui",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-oui.yarn",
+    "beforeSha256": "f9b42dd1422c785f163308560c5e69ac2a2f99bf487ba0e231a5c2ca9ff3f9f8",
+    "beforeSource": "title: Start\n---\nThéophile: C’est très bravo!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent souriant>>\nThéophile: C’est très bravo!\n===\n",
+    "states": [
+      "souriant"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "souriant",
+        "text": "C’est très bravo!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-invitation",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-invitation.yarn",
+    "beforeSha256": "69e348883e883a061a0827f12325e5aa20c624e467bd3e3a1a243be8b6bedd56",
+    "beforeSource": "title: Start\n---\nThéophile: Ah bon! Alors il faut! étudier. Suis-moi!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Ah bon! Alors il faut! étudier. Suis-moi!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Ah bon! Alors il faut! étudier. Suis-moi!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-mauville-theophile-ecole",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/theophile-ecole.yarn",
+    "beforeSha256": "155c1a1231e2eedd65b81038994fcfff9d2f8ebb2cb945395bcb60498e3b8cf5",
+    "beforeSource": "title: Start\n---\nThéophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Je suis le professeur du coin! Tu peux étudier ici!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent neutre>>\nThéophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Je suis le professeur du coin! Tu peux étudier ici!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Théophile",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Théophile: Je suis le professeur du coin! Tu peux étudier ici!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-defi-290",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defi-290.yarn",
+    "beforeSha256": "bfb0df84d409778b28befa0076036cdba1f0737154c9e00cc17c2ff0dc616e1f",
+    "beforeSource": "title: Start\n---\nJehan: Bienvenue à toi mon enfant!\nJehan: La Tour CHETIFLOR est un lieu où humains et Pokémon s’entraînent pour\nJehan: un avenir radieux.\nJehan: Voici venue ta dernière épreuve: il te faudra me battre.\nJehan: A moi de tester le lien que tu entretiens avec ton équipe de Pokémon.\n===\n",
+    "source": "title: Start\n<<portrait hgss-ancien-chetiflor neutre>>\n---\n<<portrait hgss-ancien-chetiflor souriant>>\nJehan: Bienvenue à toi mon enfant!\n<<portrait hgss-ancien-chetiflor serieux>>\nJehan: La Tour CHETIFLOR est un lieu où humains et Pokémon s’entraînent pour\n<<portrait hgss-ancien-chetiflor serieux>>\nJehan: un avenir radieux.\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: Voici venue ta dernière épreuve: il te faudra me battre.\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: A moi de tester le lien que tu entretiens avec ton équipe de Pokémon.\n===\n",
+    "states": [
+      "neutre",
+      "souriant",
+      "serieux",
+      "serieux",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "souriant",
+        "text": "Bienvenue à toi mon enfant!"
+      },
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "serieux",
+        "text": "La Tour CHETIFLOR est un lieu où humains et Pokémon s’entraînent pour"
+      },
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "serieux",
+        "text": "un avenir radieux."
+      },
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "Voici venue ta dernière épreuve: il te faudra me battre."
+      },
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "A moi de tester le lien que tu entretiens avec ton équipe de Pokémon."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-apres-290",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/apres-290.yarn",
+    "beforeSha256": "41f14d6bdc7359266e2540df9d21bb296eb61fb5e24c900cb4305b19c0b0e03a",
+    "beforeSource": "title: Start\n---\nJehan: Je souhaite que ton voyage t’enrichisse de mille découvertes.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: Je souhaite que ton voyage t’enrichisse de mille découvertes.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "Je souhaite que ton voyage t’enrichisse de mille découvertes."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-victoire-290",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/victoire-290.yarn",
+    "beforeSha256": "f97c6f811015c5112f1dca3db7193aed5454bd0d70f5c2a299aebcd1439e34b3",
+    "beforeSource": "title: Start\n---\nJehan: Bien... Ta façon de te battre est extrêmement\nJehan: efficace.\nJehan: Avec un tel potentiel, tu parais capable de te mesurer à Albert.\nJehan: D’autre part... Tu as mérité cette CT Flash!\nJehan: Je suis sûr que tu sauras l’utiliser comme il convient!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: Bien... Ta façon de te battre est extrêmement\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: efficace.\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: Avec un tel potentiel, tu parais capable de te mesurer à Albert.\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: D’autre part... Tu as mérité cette CT Flash!\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: Je suis sûr que tu sauras l’utiliser comme il convient!\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "Bien... Ta façon de te battre est extrêmement"
+      },
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "efficace."
+      },
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "Avec un tel potentiel, tu parais capable de te mesurer à Albert."
+      },
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "D’autre part... Tu as mérité cette CT Flash!"
+      },
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "Je suis sûr que tu sauras l’utiliser comme il convient!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-ct-explication-290",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/ct-explication-290.yarn",
+    "beforeSha256": "437c9e10e744cba2c0d26599ec4ead84ebd00480f062674d7a91d27d57f3599f",
+    "beforeSource": "title: Start\n---\nJehan: Si un Pokémon apprend Flash, il pourra éclairer n’importe quel lieu obscur.\nJehan: Tu peux choisir de l’apprendre à un CHETIFLOR, par exemple...\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: Si un Pokémon apprend Flash, il pourra éclairer n’importe quel lieu obscur.\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: Tu peux choisir de l’apprendre à un CHETIFLOR, par exemple...\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "Si un Pokémon apprend Flash, il pourra éclairer n’importe quel lieu obscur."
+      },
+      {
+        "speaker": "Jehan",
+        "characterId": "hgss-ancien-chetiflor",
+        "state": "neutre",
+        "text": "Tu peux choisir de l’apprendre à un CHETIFLOR, par exemple..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-defi-50",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defi-50.yarn",
+    "beforeSha256": "7d06a338483fe7afade36c528e38cfc2293076369172b7e33a787b3a03c2a225",
+    "beforeSource": "title: Start\n---\nBen: Surprenantes, ces hauteurs, hein?\nBen: Mais il n’y a que comme ça qu’on peut comprendre les Pokémon Oiseaux.\nBen: A moi de voir si tu es digne d’affronter Albert.\n===\n",
+    "source": "title: Start\n<<portrait hgss-ornithologue neutre>>\n---\n<<portrait hgss-ornithologue surpris>>\nBen: Surprenantes, ces hauteurs, hein?\n<<portrait hgss-ornithologue neutre>>\nBen: Mais il n’y a que comme ça qu’on peut comprendre les Pokémon Oiseaux.\n<<portrait hgss-ornithologue neutre>>\nBen: A moi de voir si tu es digne d’affronter Albert.\n===\n",
+    "states": [
+      "neutre",
+      "surpris",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Ben",
+        "characterId": "hgss-ornithologue",
+        "state": "surpris",
+        "text": "Surprenantes, ces hauteurs, hein?"
+      },
+      {
+        "speaker": "Ben",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "Mais il n’y a que comme ça qu’on peut comprendre les Pokémon Oiseaux."
+      },
+      {
+        "speaker": "Ben",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "A moi de voir si tu es digne d’affronter Albert."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-apres-50",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/apres-50.yarn",
+    "beforeSha256": "40853617ab0eb1b4949010473beb9cfd7456b2c888f0412afd0f9ec933ce257d",
+    "beforeSource": "title: Start\n---\nBen: Un si jeune Dresseur, et pourtant il n’a pas le vertige.\nBen: Tu nous promets de belles surprises!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ornithologue neutre>>\nBen: Un si jeune Dresseur, et pourtant il n’a pas le vertige.\n<<portrait hgss-ornithologue neutre>>\nBen: Tu nous promets de belles surprises!\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Ben",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "Un si jeune Dresseur, et pourtant il n’a pas le vertige."
+      },
+      {
+        "speaker": "Ben",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "Tu nous promets de belles surprises!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-defaite-50",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defaite-50.yarn",
+    "beforeSha256": "5026159a43013d834bcc58dfc70bac37d5f052bbd8568e448e9c6a71417298b0",
+    "beforeSource": "title: Start\n---\nBen: Vraiment?!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ornithologue perplexe>>\nBen: Vraiment?!\n===\n",
+    "states": [
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Ben",
+        "characterId": "hgss-ornithologue",
+        "state": "perplexe",
+        "text": "Vraiment?!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-defi-29",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defi-29.yarn",
+    "beforeSha256": "1e8296a9dcfbe8d2e2417f22b9016fb8de101fc5ee5cdd7f899750b302fe6f25",
+    "beforeSource": "title: Start\n---\nElie: Boum!\nElie: Oh oh! Voilà un adversaire de valeur. Il ne trébuche même pas quand\nElie: on le bouscule.\nElie: Ici, nous visons la perfection des Pokémon Oiseaux en suivant un\nElie: entraînement spécial du matin au soir.\nElie: Viens te battre!!!\n===\n",
+    "source": "title: Start\n<<portrait hgss-ornithologue neutre>>\n---\n<<portrait hgss-ornithologue neutre>>\nElie: Boum!\n<<portrait hgss-ornithologue neutre>>\nElie: Oh oh! Voilà un adversaire de valeur. Il ne trébuche même pas quand\n<<portrait hgss-ornithologue neutre>>\nElie: on le bouscule.\n<<portrait hgss-ornithologue neutre>>\nElie: Ici, nous visons la perfection des Pokémon Oiseaux en suivant un\n<<portrait hgss-ornithologue serieux>>\nElie: entraînement spécial du matin au soir.\n<<portrait hgss-ornithologue neutre>>\nElie: Viens te battre!!!\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "serieux",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Elie",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "Boum!"
+      },
+      {
+        "speaker": "Elie",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "Oh oh! Voilà un adversaire de valeur. Il ne trébuche même pas quand"
+      },
+      {
+        "speaker": "Elie",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "on le bouscule."
+      },
+      {
+        "speaker": "Elie",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "Ici, nous visons la perfection des Pokémon Oiseaux en suivant un"
+      },
+      {
+        "speaker": "Elie",
+        "characterId": "hgss-ornithologue",
+        "state": "serieux",
+        "text": "entraînement spécial du matin au soir."
+      },
+      {
+        "speaker": "Elie",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "Viens te battre!!!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-apres-29",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/apres-29.yarn",
+    "beforeSha256": "daf2751d9846a1faa0ab769392616b696c22d42df6cf5dbc1aae2e689e825df3",
+    "beforeSource": "title: Start\n---\nElie: L’habileté d’Albert est bien réelle! Même moi, je ne lui arrive pas à la\nElie: cheville.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ornithologue neutre>>\nElie: L’habileté d’Albert est bien réelle! Même moi, je ne lui arrive pas à la\n<<portrait hgss-ornithologue neutre>>\nElie: cheville.\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Elie",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "L’habileté d’Albert est bien réelle! Même moi, je ne lui arrive pas à la"
+      },
+      {
+        "speaker": "Elie",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "cheville."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-defaite-29",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defaite-29.yarn",
+    "beforeSha256": "0353ab4b5b73189d1b3280c5f4097788d458ff6c093d3c216c5f1c499dad92c9",
+    "beforeSource": "title: Start\n---\nElie: Yaaah!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ornithologue neutre>>\nElie: Yaaah!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Elie",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "Yaaah!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-defi-20",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defi-20.yarn",
+    "beforeSha256": "90aa3987e56f05c25bb1a5ceef0c36c3f629cffbed41e61ae1a19fa43e838f86",
+    "beforeSource": "title: Start\n---\n<<portrait hgss-albert serieux>>\nAlbert: Je suis Albert, le Champion de l’Arène de Mauville!\n<<portrait hgss-albert serieux>>\nAlbert: La plupart des gens disent qu’il suffit d’une étincelle pour griller un Pokémon\n<<portrait hgss-albert enerve>>\nAlbert: de type Vol, et ils se moquent...\n<<portrait hgss-albert enerve>>\nAlbert: Mais je leur ferai ravaler ces paroles!\n<<portrait hgss-albert serieux>>\nAlbert: Tu vas bientôt voir la véritable force du vol élégant des Pokémon Oiseaux!\n===\n",
+    "source": "title: Start\n<<portrait hgss-albert neutre>>\n---\n<<portrait hgss-albert serieux>>\nAlbert: Je suis Albert, le Champion de l’Arène de Mauville!\n<<portrait hgss-albert serieux>>\nAlbert: La plupart des gens disent qu’il suffit d’une étincelle pour griller un Pokémon\n<<portrait hgss-albert enerve>>\nAlbert: de type Vol, et ils se moquent...\n<<portrait hgss-albert enerve>>\nAlbert: Mais je leur ferai ravaler ces paroles!\n<<portrait hgss-albert serieux>>\nAlbert: Tu vas bientôt voir la véritable force du vol élégant des Pokémon Oiseaux!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-albert",
+        "state": "neutre",
+        "text": "---"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-ami-chambre-garconFalse",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/bourg-geon/complet/ami-chambre-garconFalse.yarn",
+    "beforeSha256": "29025b92b4ecc6452f2bc4deddf9b12fe9f3e3d4f6a9e82fa8f863d6f1b4ebb4",
+    "beforeSource": "title: Start\n---\nCélesta: {{ player_name }}!\nLe Professeur Orme te faisait chercher, tu es déjà allé à son Laboratoire?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueuse neutre>>\nCélesta: {{ player_name }}!\nLe Professeur Orme te faisait chercher, tu es déjà allé à son Laboratoire?\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Célesta",
+        "characterId": "hgss-joueuse",
+        "state": "neutre",
+        "text": "{{ player_name }}!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-kimono-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/kimono-0.yarn",
+    "beforeSha256": "6da5bb8b6f969b6bff55a50da698353d641b167302868619cd8795b69d6ad426",
+    "beforeSource": "title: Start\n---\nDanseuse: Oh, mais, cet Oeuf...!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-danseuse-kimono neutre>>\nDanseuse: Oh, mais, cet Oeuf...!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Danseuse",
+        "characterId": "hgss-danseuse-kimono",
+        "state": "neutre",
+        "text": "Oh, mais, cet Oeuf...!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-kimono-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/kimono-1.yarn",
+    "beforeSha256": "811ef2d3aeaca6cd1006bbf93c92e7ca7f61b3490f24c453db39526a8c595bf7",
+    "beforeSource": "title: Start\n---\nDanseuse: Hoho, je comprends... De M. Pokémon au Professeur Orme,\nDanseuse: puis du Professeur Orme à toi...\nDanseuse: Je comprends...\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-danseuse-kimono neutre>>\nDanseuse: Hoho, je comprends... De M. Pokémon au Professeur Orme,\n<<portrait hgss-danseuse-kimono neutre>>\nDanseuse: puis du Professeur Orme à toi...\n<<portrait hgss-danseuse-kimono neutre>>\nDanseuse: Je comprends...\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Danseuse",
+        "characterId": "hgss-danseuse-kimono",
+        "state": "neutre",
+        "text": "Hoho, je comprends... De M. Pokémon au Professeur Orme,"
+      },
+      {
+        "speaker": "Danseuse",
+        "characterId": "hgss-danseuse-kimono",
+        "state": "neutre",
+        "text": "puis du Professeur Orme à toi..."
+      },
+      {
+        "speaker": "Danseuse",
+        "characterId": "hgss-danseuse-kimono",
+        "state": "neutre",
+        "text": "Je comprends..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-kimono-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/kimono-2.yarn",
+    "beforeSha256": "70d148c47a80f7529ffa2945ad905f00c731544433a051b2a891ccaab81fd567",
+    "beforeSource": "title: Start\n---\nDanseuse: C’est un Oeuf d’une importance rare. Prends-en un soin infini!\nDanseuse: Puis-je te faire confiance pour cela?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-danseuse-kimono neutre>>\nDanseuse: C’est un Oeuf d’une importance rare. Prends-en un soin infini!\n<<portrait hgss-danseuse-kimono perplexe>>\nDanseuse: Puis-je te faire confiance pour cela?\n===\n",
+    "states": [
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Danseuse",
+        "characterId": "hgss-danseuse-kimono",
+        "state": "neutre",
+        "text": "C’est un Oeuf d’une importance rare. Prends-en un soin infini!"
+      },
+      {
+        "speaker": "Danseuse",
+        "characterId": "hgss-danseuse-kimono",
+        "state": "perplexe",
+        "text": "Puis-je te faire confiance pour cela?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-kimono-3",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/kimono-3.yarn",
+    "beforeSha256": "6f1eb0280309ce5aad16eeee30dd28320e0226795c11fb14decf9d2b62191784",
+    "beforeSource": "title: Start\n---\nDanseuse: Parfait, alors!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-danseuse-kimono neutre>>\nDanseuse: Parfait, alors!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Danseuse",
+        "characterId": "hgss-danseuse-kimono",
+        "state": "neutre",
+        "text": "Parfait, alors!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-queue-offre",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/queue-offre.yarn",
+    "beforeSha256": "8584d6ca79219a47e7e14812ee70dfc4b97e4b9782f0ac83cead43badd514a69",
+    "beforeSource": "title: Start\n---\nVendeur de Queues de Ramoloss: Que dirais-tu d’une friandise pleine de bons éléments nutritifs?\nVendeur de Queues de Ramoloss: J’te fais un prix: 1 000 000 $! Ça te dit?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent perplexe>>\nVendeur de Queues de Ramoloss: Que dirais-tu d’une friandise pleine de bons éléments nutritifs?\n<<portrait hgss-habitant-corpulent perplexe>>\nVendeur de Queues de Ramoloss: J’te fais un prix: 1 000 000 $! Ça te dit?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "perplexe",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Vendeur de Queues de Ramoloss",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "perplexe",
+        "text": "Que dirais-tu d’une friandise pleine de bons éléments nutritifs?"
+      },
+      {
+        "speaker": "Vendeur de Queues de Ramoloss",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "perplexe",
+        "text": "J’te fais un prix: 1 000 000 $! Ça te dit?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-queue-trop-chere",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/queue-trop-chere.yarn",
+    "beforeSha256": "eb410120d9637d4cf48e20fe337bfb1c337e16ae70cb5c8282f939cbd20d0268",
+    "beforeSource": "title: Start\n---\nVendeur de Queues de Ramoloss: T’as pas assez d’argent!\nVendeur de Queues de Ramoloss: Tss! Et moi qui pensais que les enfants de nos jours étaient pleins de tunes...\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent neutre>>\nVendeur de Queues de Ramoloss: T’as pas assez d’argent!\n<<portrait hgss-habitant-corpulent neutre>>\nVendeur de Queues de Ramoloss: Tss! Et moi qui pensais que les enfants de nos jours étaient pleins de tunes...\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Vendeur de Queues de Ramoloss",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "T’as pas assez d’argent!"
+      },
+      {
+        "speaker": "Vendeur de Queues de Ramoloss",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Tss! Et moi qui pensais que les enfants de nos jours étaient pleins de tunes..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-queue-refus",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/queue-refus.yarn",
+    "beforeSha256": "349c0c4eaa842cf9254f85d368d64ccda25f9f52a015a7ed9136a5d60a9888e1",
+    "beforeSource": "title: Start\n---\nVendeur de Queues de Ramoloss: T’en veux pas? Alors dégage! Dégage!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent enerve>>\nVendeur de Queues de Ramoloss: T’en veux pas? Alors dégage! Dégage!\n===\n",
+    "states": [
+      "enerve"
+    ],
+    "additions": [
+      {
+        "speaker": "Vendeur de Queues de Ramoloss",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "enerve",
+        "text": "T’en veux pas? Alors dégage! Dégage!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-ami-chambre-garconTrue",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/bourg-geon/complet/ami-chambre-garconTrue.yarn",
+    "beforeSha256": "414bd7b80f7e594f18b0376ca93a1a49b95d72aa40458b6a1407c680a559bbb8",
+    "beforeSource": "title: Start\n---\nCélesta: Mon MARILL est absolument adorable, mais...\nJe dois avouer que ton {{ fact.fact_bourg_geon_premier_pokemon_espece }}\nest pas mal non plus!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueuse neutre>>\nCélesta: Mon MARILL est absolument adorable, mais...\nJe dois avouer que ton {{ fact.fact_bourg_geon_premier_pokemon_espece }}\nest pas mal non plus!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Célesta",
+        "characterId": "hgss-joueuse",
+        "state": "neutre",
+        "text": "Mon MARILL est absolument adorable, mais..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-27-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-27-0.yarn",
+    "beforeSha256": "fa176652a2f944f1cac838485dc448c60a88f7d92b2e858cc8c882a6cc2ca8c2",
+    "beforeSource": "title: Start\n---\nElisabeth: Oui oui... Roh, vraiment? Sérieux!\nElisabeth: Hein? Un combat? Maintenant?\nElisabeth: C’est que je suis au téléphone, là... Bon, après tout, pourquoi pas?\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-346 neutre>>\n---\n<<portrait hgss-ch7-personnage-346 perplexe>>\nElisabeth: Oui oui... Roh, vraiment? Sérieux!\n<<portrait hgss-ch7-personnage-346 surpris>>\nElisabeth: Hein? Un combat? Maintenant?\n<<portrait hgss-ch7-personnage-346 perplexe>>\nElisabeth: C’est que je suis au téléphone, là... Bon, après tout, pourquoi pas?\n===\n",
+    "states": [
+      "neutre",
+      "perplexe",
+      "surpris",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "perplexe",
+        "text": "Oui oui... Roh, vraiment? Sérieux!"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "surpris",
+        "text": "Hein? Un combat? Maintenant?"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "perplexe",
+        "text": "C’est que je suis au téléphone, là... Bon, après tout, pourquoi pas?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-27-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-27-1.yarn",
+    "beforeSha256": "76bd0f247afb940924c02c2e7d620e741c9abe5ea1a077411ecac2f320a03d91",
+    "beforeSource": "title: Start\n---\nElisabeth: Perdu avant même de m’échauffer!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: Perdu avant même de m’échauffer!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "Perdu avant même de m’échauffer!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-27-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-27-2.yarn",
+    "beforeSha256": "67c002e7e46a3de76272ec52c0157049fb6e4d9a19671053d0ca3f46621f0eca",
+    "beforeSource": "title: Start\n---\nElisabeth: J’ai plein de trucs à te raconter!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: J’ai plein de trucs à te raconter!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "J’ai plein de trucs à te raconter!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-60-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-60-0.yarn",
+    "beforeSha256": "27d6b39559861d1178f1759041388330a66fccf05294af9310f7302a07d4be8d",
+    "beforeSource": "title: Start\n---\nLoïc: Mes Pokémon? Frais pêchés du matin!\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-347 neutre>>\n---\n<<portrait hgss-ch7-personnage-347 perplexe>>\nLoïc: Mes Pokémon? Frais pêchés du matin!\n===\n",
+    "states": [
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Loïc",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "perplexe",
+        "text": "Mes Pokémon? Frais pêchés du matin!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-60-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-60-1.yarn",
+    "beforeSha256": "fc61344d6ec374820c75990819db97d8b7b77136f5962564e74acb63a7558ee9",
+    "beforeSource": "title: Start\n---\nLoïc: SPLASH!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nLoïc: SPLASH!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Loïc",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "SPLASH!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-60-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-60-2.yarn",
+    "beforeSha256": "508f9d4cc8fe7fc509ff72a3ff2cf8f4546db6dcf738d9045d1f7987fefcd72f",
+    "beforeSource": "title: Start\n---\nLoïc: Les Pokémon bien entraînés sont plus forts que ceux fraîchement attrapés.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nLoïc: Les Pokémon bien entraînés sont plus forts que ceux fraîchement attrapés.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Loïc",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Les Pokémon bien entraînés sont plus forts que ceux fraîchement attrapés."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-18-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-18-0.yarn",
+    "beforeSha256": "7e7c48a830fad6baf4dd47203cee8578df19def0354c829769745a2c5aa0df2a",
+    "beforeSource": "title: Start\n---\nCésar: Ouah!\nCésar: Tu m’as fait peur et j’ai lâché ma proie!\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-347 neutre>>\n---\n<<portrait hgss-ch7-personnage-347 surpris>>\nCésar: Ouah!\n<<portrait hgss-ch7-personnage-347 inquiet>>\nCésar: Tu m’as fait peur et j’ai lâché ma proie!\n===\n",
+    "states": [
+      "neutre",
+      "surpris",
+      "inquiet"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "César",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "surpris",
+        "text": "Ouah!"
+      },
+      {
+        "speaker": "César",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "inquiet",
+        "text": "Tu m’as fait peur et j’ai lâché ma proie!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-18-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-18-1.yarn",
+    "beforeSha256": "1cb8f334a93159d92622a45f8a4359c9ae777447758ed7f3ed1b98e4497eb386",
+    "beforeSource": "title: Start\n---\nCésar: Splash!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nCésar: Splash!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "César",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Splash!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-18-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-18-2.yarn",
+    "beforeSha256": "68e93426d2685a6bafe323ea29bb1d6762e31bdc7a63f74becdbf17944d17867",
+    "beforeSource": "title: Start\n---\nCésar: L’essence de la pêche et du combat de Pokémon, c’est le calme.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 serieux>>\nCésar: L’essence de la pêche et du combat de Pokémon, c’est le calme.\n===\n",
+    "states": [
+      "serieux"
+    ],
+    "additions": [
+      {
+        "speaker": "César",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "serieux",
+        "text": "L’essence de la pêche et du combat de Pokémon, c’est le calme."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-57-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-57-0.yarn",
+    "beforeSha256": "899b54af197d1e7649908eb846f1b7545e7abfb3d84071394f85c3ef729c2e6c",
+    "beforeSource": "title: Start\n---\nAuffray: J’suis doué pour la pêche... Et encore plus pour les Pokémon!\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-347 neutre>>\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: J’suis doué pour la pêche... Et encore plus pour les Pokémon!\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "J’suis doué pour la pêche... Et encore plus pour les Pokémon!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-57-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-57-1.yarn",
+    "beforeSha256": "49860d243511ea1f3af575918bfa10d68bcd3fba5d0207e5a812f0cab43f16bf",
+    "beforeSource": "title: Start\n---\nAuffray: J’ai été trop rapide...\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: J’ai été trop rapide...\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "J’ai été trop rapide..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-57-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-57-2.yarn",
+    "beforeSha256": "88476caade965ba92236c0d7c0c4a9b9951500fca44489449f7ce3236935d881",
+    "beforeSource": "title: Start\n---\nAuffray: La pêche, c’est la passion d’une vie. Les Pokémon, c’est des amis pour la vie.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: La pêche, c’est la passion d’une vie. Les Pokémon, c’est des amis pour la vie.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "La pêche, c’est la passion d’une vie. Les Pokémon, c’est des amis pour la vie."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-26-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-26-0.yarn",
+    "beforeSha256": "9318ac5a80ea965909cea9a4683aa8fb0855a603f975617fabaeba31386f8d34",
+    "beforeSource": "title: Start\n---\nRaymond: Ce regard... Tu m’intrigues.\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-345 neutre>>\n---\n<<portrait hgss-ch7-personnage-345 neutre>>\nRaymond: Ce regard... Tu m’intrigues.\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-345",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Raymond",
+        "characterId": "hgss-ch7-personnage-345",
+        "state": "neutre",
+        "text": "Ce regard... Tu m’intrigues."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-26-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-26-1.yarn",
+    "beforeSha256": "2c74c0e98537293a396e6cdc75ab86e84b69742d160cb464a209272c95d69e38",
+    "beforeSource": "title: Start\n---\nRaymond: Hmm, dommage.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-345 neutre>>\nRaymond: Hmm, dommage.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Raymond",
+        "characterId": "hgss-ch7-personnage-345",
+        "state": "neutre",
+        "text": "Hmm, dommage."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-26-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-26-2.yarn",
+    "beforeSha256": "5727d7c371d1aa8d65123abcc9495a9ff2e833fecb7de9ae8d4a3c7979c6bd19",
+    "beforeSource": "title: Start\n---\nRaymond: Evite les regards si tu ne veux pas te battre.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-345 neutre>>\nRaymond: Evite les regards si tu ne veux pas te battre.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Raymond",
+        "characterId": "hgss-ch7-personnage-345",
+        "state": "neutre",
+        "text": "Evite les regards si tu ne veux pas te battre."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-383-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-383-0.yarn",
+    "beforeSha256": "dec4578178816018fd0fbcad6cd33a11e70b54196aa4dcf76fd9946870685958",
+    "beforeSource": "title: Start\n---\nJoe: Ce Badge! Il vient de Mauville! T’as battu Albert?\n===\n",
+    "source": "title: Start\n<<portrait hgss-ornithologue neutre>>\n---\n<<portrait hgss-ornithologue serieux>>\nJoe: Ce Badge! Il vient de Mauville! T’as battu Albert?\n===\n",
+    "states": [
+      "neutre",
+      "serieux"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Joe",
+        "characterId": "hgss-ornithologue",
+        "state": "serieux",
+        "text": "Ce Badge! Il vient de Mauville! T’as battu Albert?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-383-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-383-1.yarn",
+    "beforeSha256": "4d8a1cc934b93916db9dbcd644313da797477b2baab81a32fd9955623a33a7c8",
+    "beforeSource": "title: Start\n---\nJoe: Hum... Je ne suis pas encore prêt.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ornithologue neutre>>\nJoe: Hum... Je ne suis pas encore prêt.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Joe",
+        "characterId": "hgss-ornithologue",
+        "state": "neutre",
+        "text": "Hum... Je ne suis pas encore prêt."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-383-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-383-2.yarn",
+    "beforeSha256": "59c16f96fbda2022db575827b5c666ce6772a75cae61a609478485ac35fcb3c6",
+    "beforeSource": "title: Start\n---\nJoe: Je vais encore m’entraîner dans l’Arène de Mauville.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ornithologue serieux>>\nJoe: Je vais encore m’entraîner dans l’Arène de Mauville.\n===\n",
+    "states": [
+      "serieux"
+    ],
+    "additions": [
+      {
+        "speaker": "Joe",
+        "characterId": "hgss-ornithologue",
+        "state": "serieux",
+        "text": "Je vais encore m’entraîner dans l’Arène de Mauville."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-auffray-contact-first",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/auffray-contact-first.yarn",
+    "beforeSha256": "7b8e6dcfae5561804605210034367547b335358ddd5b3a461683f647fd13f383",
+    "beforeSource": "title: Start\n---\nAuffray: Les jeunes ne pêchent plus, ou bien?\nAuffray: Je vais t’apprendre à aimer la pêche! Alors, ça te dirait qu’on\nAuffray: échange nos numéros?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 perplexe>>\nAuffray: Les jeunes ne pêchent plus, ou bien?\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: Je vais t’apprendre à aimer la pêche! Alors, ça te dirait qu’on\n<<portrait hgss-ch7-personnage-347 perplexe>>\nAuffray: échange nos numéros?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "perplexe",
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "perplexe",
+        "text": "Les jeunes ne pêchent plus, ou bien?"
+      },
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Je vais t’apprendre à aimer la pêche! Alors, ça te dirait qu’on"
+      },
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "perplexe",
+        "text": "échange nos numéros?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-auffray-contact-again",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/auffray-contact-again.yarn",
+    "beforeSha256": "708f74d16ff1a91c33092f1b2fd8a8ea228a475d083b6e6e8d04dff16e3d9dc5",
+    "beforeSource": "title: Start\n---\nAuffray: Ah! Je savais bien que tu voudrais mieux me connaître!\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: Ah! Je savais bien que tu voudrais mieux me connaître!\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Ah! Je savais bien que tu voudrais mieux me connaître!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-auffray-accepte",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/auffray-accepte.yarn",
+    "beforeSha256": "59eac6137dd5f5acffc2fd8e7002eb0e551d74f753f1aa6421b10d3fb9f2bd89",
+    "beforeSource": "title: Start\n---\nAuffray: Ah, je suis si content d’avoir pu fraterniser avec quelqu’un de ton âge!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 souriant>>\nAuffray: Ah, je suis si content d’avoir pu fraterniser avec quelqu’un de ton âge!\n===\n",
+    "states": [
+      "souriant"
+    ],
+    "additions": [
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "souriant",
+        "text": "Ah, je suis si content d’avoir pu fraterniser avec quelqu’un de ton âge!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-auffray-refuse",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/auffray-refuse.yarn",
+    "beforeSha256": "e48a0b2077b9a8087ff0d93b89180125b94df3ebc10c0e3d9c391057176882ef",
+    "beforeSource": "title: Start\n---\nAuffray: Oh...\nAuffray: Mes enfants non plus ne veulent pas me donner leur numéro de téléphone...\nAuffray: C’est ça la jeunesse d’aujourd’hui?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: Oh...\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: Mes enfants non plus ne veulent pas me donner leur numéro de téléphone...\n<<portrait hgss-ch7-personnage-347 perplexe>>\nAuffray: C’est ça la jeunesse d’aujourd’hui?\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Oh..."
+      },
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Mes enfants non plus ne veulent pas me donner leur numéro de téléphone..."
+      },
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "perplexe",
+        "text": "C’est ça la jeunesse d’aujourd’hui?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-appel-auffray",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/appel-auffray.yarn",
+    "beforeSha256": "dd10d70e482ee78f17a67b67d72a8da6249e787249453cc24a7bb93a7e377104",
+    "beforeSource": "title: Start\n---\nAuffray: Je passe plus de temps avec mon Poissirène qu’avec mes enfants.\nAuffray: C’est triste.\nAuffray: N’oublie pas d’appeler ta maman de temps en temps!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: Je passe plus de temps avec mon Poissirène qu’avec mes enfants.\n<<portrait hgss-ch7-personnage-347 inquiet>>\nAuffray: C’est triste.\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: N’oublie pas d’appeler ta maman de temps en temps!\n===\n",
+    "states": [
+      "neutre",
+      "inquiet",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Je passe plus de temps avec mon Poissirène qu’avec mes enfants."
+      },
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "inquiet",
+        "text": "C’est triste."
+      },
+      {
+        "speaker": "Auffray",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "N’oublie pas d’appeler ta maman de temps en temps!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-elisabeth-contact-first",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/elisabeth-contact-first.yarn",
+    "beforeSha256": "725e0c4c33081b3da4288492e00838ff60ad7ebdd5f776636b86d09d30591ed6",
+    "beforeSource": "title: Start\n---\nElisabeth: Ah! Tu voyages! Tu dois voir plein de choses!\nElisabeth: Dis, tu voudrais pas me donner ton numéro?\nElisabeth: On pourrait devenir une paire d’amis!\nElisabeth: Je veux tout savoir de ce que tu découvres!\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: Ah! Tu voyages! Tu dois voir plein de choses!\n<<portrait hgss-ch7-personnage-346 perplexe>>\nElisabeth: Dis, tu voudrais pas me donner ton numéro?\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: On pourrait devenir une paire d’amis!\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: Je veux tout savoir de ce que tu découvres!\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "neutre",
+      "perplexe",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "Ah! Tu voyages! Tu dois voir plein de choses!"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "perplexe",
+        "text": "Dis, tu voudrais pas me donner ton numéro?"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "On pourrait devenir une paire d’amis!"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "Je veux tout savoir de ce que tu découvres!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-elisabeth-contact-again",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/elisabeth-contact-again.yarn",
+    "beforeSha256": "e0cef20f3907dac94dc88ac977624cc4d8803d14d71fd2d94d95d42b34bfb9b0",
+    "beforeSource": "title: Start\n---\nElisabeth: Dis, tu voudrais pas me donner ton numéro?\nElisabeth: On pourrait devenir une paire d’amis!\nElisabeth: Je veux tout savoir de ce que tu découvres!\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-346 perplexe>>\nElisabeth: Dis, tu voudrais pas me donner ton numéro?\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: On pourrait devenir une paire d’amis!\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: Je veux tout savoir de ce que tu découvres!\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "perplexe",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "perplexe",
+        "text": "Dis, tu voudrais pas me donner ton numéro?"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "On pourrait devenir une paire d’amis!"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "Je veux tout savoir de ce que tu découvres!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-elisabeth-accepte",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/elisabeth-accepte.yarn",
+    "beforeSha256": "75ea4b8a9cf83cf036a7d170ccd0db5bd6d9bb3636adcde7d02712efbc1c9200",
+    "beforeSource": "title: Start\n---\nElisabeth: Moi aussi, si j’entends des trucs intéressants, je te téléphone!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: Moi aussi, si j’entends des trucs intéressants, je te téléphone!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "Moi aussi, si j’entends des trucs intéressants, je te téléphone!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-elisabeth-refuse",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/elisabeth-refuse.yarn",
+    "beforeSha256": "88902805843f938849402cd166061b91f1e357eec514154e6bc18a2e7513234f",
+    "beforeSource": "title: Start\n---\nElisabeth: Oh non! Zut! Pourtant, je suis sûre qu’on s’entendrait très bien!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: Oh non! Zut! Pourtant, je suis sûre qu’on s’entendrait très bien!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "Oh non! Zut! Pourtant, je suis sûre qu’on s’entendrait très bien!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-appel-elisabeth",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/appel-elisabeth.yarn",
+    "beforeSha256": "b5b3667bdfbb7f577f4ca8becb1efed50ad9b94ef6251edb42b0b7bfba54bc8d",
+    "beforeSource": "title: Start\n---\nElisabeth: J’ai un truc super à te raconter!\nElisabeth: Mon Nidoran♀, ben tu sais quoi? Il vient se frotter contre mes joues,\nElisabeth: il est trop chou!\nElisabeth: Et tu sais quoi encore?\nElisabeth: Ben j’ai gagné contre un Rattata! D’un seul coup!\nElisabeth: Le pauvre, je suis triste pour lui.\nElisabeth: Bon, je te laisse!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-346 souriant>>\nElisabeth: J’ai un truc super à te raconter!\n<<portrait hgss-ch7-personnage-346 surpris>>\nElisabeth: Mon Nidoran♀, ben tu sais quoi? Il vient se frotter contre mes joues,\n<<portrait hgss-ch7-personnage-346 surpris>>\nElisabeth: il est trop chou!\n<<portrait hgss-ch7-personnage-346 surpris>>\nElisabeth: Et tu sais quoi encore?\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: Ben j’ai gagné contre un Rattata! D’un seul coup!\n<<portrait hgss-ch7-personnage-346 inquiet>>\nElisabeth: Le pauvre, je suis triste pour lui.\n<<portrait hgss-ch7-personnage-346 neutre>>\nElisabeth: Bon, je te laisse!\n===\n",
+    "states": [
+      "souriant",
+      "surpris",
+      "surpris",
+      "surpris",
+      "neutre",
+      "inquiet",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "souriant",
+        "text": "J’ai un truc super à te raconter!"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "surpris",
+        "text": "Mon Nidoran♀, ben tu sais quoi? Il vient se frotter contre mes joues,"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "surpris",
+        "text": "il est trop chou!"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "surpris",
+        "text": "Et tu sais quoi encore?"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "Ben j’ai gagné contre un Rattata! D’un seul coup!"
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "inquiet",
+        "text": "Le pauvre, je suis triste pour lui."
+      },
+      {
+        "speaker": "Elisabeth",
+        "characterId": "hgss-ch7-personnage-346",
+        "state": "neutre",
+        "text": "Bon, je te laisse!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-soins-proposition",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/soins-proposition.yarn",
+    "beforeSha256": "98d838d3347420e3874d449812cb1b9c2914b48d5ce4f2870a59a871ff38ca7b",
+    "beforeSource": "title: Start\n---\nInfirmière: Bonjour! Bienvenue au Centre Pokémon.\nInfirmière: Nous pouvons soigner vos Pokémon.\nInfirmière: Voulez-vous les soigner?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-infirmiere-centre souriant>>\nInfirmière: Bonjour! Bienvenue au Centre Pokémon.\n<<portrait hgss-infirmiere-centre neutre>>\nInfirmière: Nous pouvons soigner vos Pokémon.\n<<portrait hgss-infirmiere-centre perplexe>>\nInfirmière: Voulez-vous les soigner?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "souriant",
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "souriant",
+        "text": "Bonjour! Bienvenue au Centre Pokémon."
+      },
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "neutre",
+        "text": "Nous pouvons soigner vos Pokémon."
+      },
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "perplexe",
+        "text": "Voulez-vous les soigner?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-soins-attente",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/soins-attente.yarn",
+    "beforeSha256": "c5df5b2bc777b754ea1e55ce08ba0433f5795d7e009e5db2c3f0aab5e2f6f198",
+    "beforeSource": "title: Start\n---\nInfirmière: OK, je prends vos Pokémon un instant.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-infirmiere-centre neutre>>\nInfirmière: OK, je prends vos Pokémon un instant.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "neutre",
+        "text": "OK, je prends vos Pokémon un instant."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-soins-fin",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/soins-fin.yarn",
+    "beforeSha256": "286aca5b66a1627a80207093a96f786bb7044f4e6acc40cb1cf207816e47bf92",
+    "beforeSource": "title: Start\n---\nInfirmière: Merci d’avoir attendu.\nInfirmière: Vos Pokémon sont en super forme maintenant.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-infirmiere-centre souriant>>\nInfirmière: Merci d’avoir attendu.\n<<portrait hgss-infirmiere-centre souriant>>\nInfirmière: Vos Pokémon sont en super forme maintenant.\n===\n",
+    "states": [
+      "souriant",
+      "souriant"
+    ],
+    "additions": [
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "souriant",
+        "text": "Merci d’avoir attendu."
+      },
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "souriant",
+        "text": "Vos Pokémon sont en super forme maintenant."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-soins-refus",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/soins-refus.yarn",
+    "beforeSha256": "644a4142b0149257a1446e2d38e0bac6f9d724030903b6bed4d72c4183e9b9c0",
+    "beforeSource": "title: Start\n---\nInfirmière: A une prochaine fois peut-être!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-infirmiere-centre neutre>>\nInfirmière: A une prochaine fois peut-être!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Infirmière",
+        "characterId": "hgss-infirmiere-centre",
+        "state": "neutre",
+        "text": "A une prochaine fois peut-être!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-canne-proposition",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/canne-proposition.yarn",
+    "beforeSha256": "80b475e616772e9ad1af99b401f185796422c4551bde69b56aba12fad52159bb",
+    "beforeSource": "title: Start\n---\nPêcheur à la Canne: C’est un célèbre coin de pêche. Tu as vu tous ces pêcheurs?\nPêcheur à la Canne: Tu veux essayer, toi aussi?\nPêcheur à la Canne: Si tu veux, je peux te donner une de mes Cannes!\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 perplexe>>\nPêcheur à la Canne: C’est un célèbre coin de pêche. Tu as vu tous ces pêcheurs?\n<<portrait hgss-ch7-personnage-347 perplexe>>\nPêcheur à la Canne: Tu veux essayer, toi aussi?\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: Si tu veux, je peux te donner une de mes Cannes!\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "perplexe",
+      "perplexe",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "perplexe",
+        "text": "C’est un célèbre coin de pêche. Tu as vu tous ces pêcheurs?"
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "perplexe",
+        "text": "Tu veux essayer, toi aussi?"
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Si tu veux, je peux te donner une de mes Cannes!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-canne-apres",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/canne-apres.yarn",
+    "beforeSha256": "feb7d51c3b48478e77dd9b1c86d7fd621cb5b13dc56419a0056a58b999aec9a8",
+    "beforeSource": "title: Start\n---\nPêcheur à la Canne: Pour pêcher, tourne-toi vers une étendue d’eau, et utilise ta Canne!\nPêcheur à la Canne: Ensuite, fixe la surface de l’eau pour calmer ton esprit.\nPêcheur à la Canne: Tu sauras tout de suite qu’un Pokémon aura mordu: un point d’exclamation\nPêcheur à la Canne: apparaîtra pour te le dire! Appuie\nPêcheur à la Canne: alors sur le bouton A pour tirer!\nPêcheur à la Canne: Tu t’y feras vite.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: Pour pêcher, tourne-toi vers une étendue d’eau, et utilise ta Canne!\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: Ensuite, fixe la surface de l’eau pour calmer ton esprit.\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: Tu sauras tout de suite qu’un Pokémon aura mordu: un point d’exclamation\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: apparaîtra pour te le dire! Appuie\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: alors sur le bouton A pour tirer!\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: Tu t’y feras vite.\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Pour pêcher, tourne-toi vers une étendue d’eau, et utilise ta Canne!"
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Ensuite, fixe la surface de l’eau pour calmer ton esprit."
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Tu sauras tout de suite qu’un Pokémon aura mordu: un point d’exclamation"
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "apparaîtra pour te le dire! Appuie"
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "alors sur le bouton A pour tirer!"
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Tu t’y feras vite."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-canne-refus",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/canne-refus.yarn",
+    "beforeSha256": "c6a88e85f5561bb005e352a233ca34b96883f793e4b0e3fa6f742ec0b04f5a22",
+    "beforeSource": "title: Start\n---\nPêcheur à la Canne: Ah bon? Quel dommage...\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 perplexe>>\nPêcheur à la Canne: Ah bon? Quel dommage...\n===\n",
+    "states": [
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "perplexe",
+        "text": "Ah bon? Quel dommage..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-canne-explication",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/canne-explication.yarn",
+    "beforeSha256": "1d72b48e1b2d960d156228adaf75f70b1e3f1994eddcf6485ac021d2a96d93a2",
+    "beforeSource": "title: Start\n---\nPêcheur à la Canne: Pour pêcher, tourne-toi vers une étendue d’eau, et utilise ta Canne!\nPêcheur à la Canne: Ensuite, fixe la surface de l’eau pour calmer ton esprit.\nPêcheur à la Canne: Tu sauras tout de suite qu’un Pokémon aura mordu: un point d’exclamation\nPêcheur à la Canne: apparaîtra pour te le dire! Appuie\nPêcheur à la Canne: alors sur le bouton A pour tirer!\nPêcheur à la Canne: Tu t’y feras vite. Tu peux le faire partout où il y a un point d’eau!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: Pour pêcher, tourne-toi vers une étendue d’eau, et utilise ta Canne!\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: Ensuite, fixe la surface de l’eau pour calmer ton esprit.\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: Tu sauras tout de suite qu’un Pokémon aura mordu: un point d’exclamation\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: apparaîtra pour te le dire! Appuie\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: alors sur le bouton A pour tirer!\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur à la Canne: Tu t’y feras vite. Tu peux le faire partout où il y a un point d’eau!\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Pour pêcher, tourne-toi vers une étendue d’eau, et utilise ta Canne!"
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Ensuite, fixe la surface de l’eau pour calmer ton esprit."
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Tu sauras tout de suite qu’un Pokémon aura mordu: un point d’exclamation"
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "apparaîtra pour te le dire! Appuie"
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "alors sur le bouton A pour tirer!"
+      },
+      {
+        "speaker": "Pêcheur à la Canne",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Tu t’y feras vite. Tu peux le faire partout où il y a un point d’eau!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-parole-165-1-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/parole-165-1-0.yarn",
+    "beforeSha256": "86ee1a4a3e1cd1dbe4a5b6d049243e1938db5173f3edc8393e6a3059a43ec8da",
+    "beforeSource": "title: Start\n---\nCliente: Le nombre de Badges qu’un Dresseur possède reflète son habileté!\nCliente: Et, en récompense, plus il a de Badges, plus il a de choix à la Boutique!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-cliente-boutique serieux>>\nCliente: Le nombre de Badges qu’un Dresseur possède reflète son habileté!\n<<portrait hgss-cliente-boutique serieux>>\nCliente: Et, en récompense, plus il a de Badges, plus il a de choix à la Boutique!\n===\n",
+    "states": [
+      "serieux",
+      "serieux"
+    ],
+    "additions": [
+      {
+        "speaker": "Cliente",
+        "characterId": "hgss-cliente-boutique",
+        "state": "serieux",
+        "text": "Le nombre de Badges qu’un Dresseur possède reflète son habileté!"
+      },
+      {
+        "speaker": "Cliente",
+        "characterId": "hgss-cliente-boutique",
+        "state": "serieux",
+        "text": "Et, en récompense, plus il a de Badges, plus il a de choix à la Boutique!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-parole-166-1-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/parole-166-1-1.yarn",
+    "beforeSha256": "caa22005f013f76f023ba1795fffd9504b8e5c171249e9b476b79c08a7dc8999",
+    "beforeSource": "title: Start\n---\nPêcheur: Le PC de Léo peut garder jusqu’à 30 Pokémon par Boîte!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nPêcheur: Le PC de Léo peut garder jusqu’à 30 Pokémon par Boîte!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Pêcheur",
+        "characterId": "hgss-ch7-personnage-347",
+        "state": "neutre",
+        "text": "Le PC de Léo peut garder jusqu’à 30 Pokémon par Boîte!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-ami-post-starter-garcon",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/bourg-geon/complet/ami-post-starter-garcon.yarn",
+    "beforeSha256": "112cde0cf249f6e16140c93bc433e6e90bd031ee57b52ce06de630a4cd019cf2",
+    "beforeSource": "title: Start\n---\nCélesta: {{ player_name }}!\nTu as reçu un... {{ fact.fact_bourg_geon_premier_pokemon_espece }}!\nC’est bien! C’est un super Pokémon!\nSi tu le promènes avec toi comme ça, il va t’aimer de plus en plus!\nRetourne-toi parfois pour lui parler! Ah! Tu dois le montrer à ta mère, aussi!\nA plus tard!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueuse neutre>>\nCélesta: {{ player_name }}!\nTu as reçu un... {{ fact.fact_bourg_geon_premier_pokemon_espece }}!\nC’est bien! C’est un super Pokémon!\nSi tu le promènes avec toi comme ça, il va t’aimer de plus en plus!\nRetourne-toi parfois pour lui parler! Ah! Tu dois le montrer à ta mère, aussi!\nA plus tard!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Célesta",
+        "characterId": "hgss-joueuse",
+        "state": "neutre",
+        "text": "{{ player_name }}!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-parole-166-2-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/parole-166-2-2.yarn",
+    "beforeSha256": "489ed866cb00762459ea35c011216711ba0b420c2d48f103380045a181274572",
+    "beforeSource": "title: Start\n---\nGentleman: Tu connais les Noigrumes?\nGentleman: Ce sont des graines, et quand on les ouvre, qu’on les vide et qu’on les\nGentleman: remplit de trucs compliqués, eh bien...\nGentleman: Ça permet d’attraper des Pokémon!\nGentleman: Tout le monde les utilisait avant l’invention des Poké Balls!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-gentleman-m-pokemon perplexe>>\nGentleman: Tu connais les Noigrumes?\n<<portrait hgss-gentleman-m-pokemon neutre>>\nGentleman: Ce sont des graines, et quand on les ouvre, qu’on les vide et qu’on les\n<<portrait hgss-gentleman-m-pokemon neutre>>\nGentleman: remplit de trucs compliqués, eh bien...\n<<portrait hgss-gentleman-m-pokemon neutre>>\nGentleman: Ça permet d’attraper des Pokémon!\n<<portrait hgss-gentleman-m-pokemon neutre>>\nGentleman: Tout le monde les utilisait avant l’invention des Poké Balls!\n===\n",
+    "states": [
+      "perplexe",
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Gentleman",
+        "characterId": "hgss-gentleman-m-pokemon",
+        "state": "perplexe",
+        "text": "Tu connais les Noigrumes?"
+      },
+      {
+        "speaker": "Gentleman",
+        "characterId": "hgss-gentleman-m-pokemon",
+        "state": "neutre",
+        "text": "Ce sont des graines, et quand on les ouvre, qu’on les vide et qu’on les"
+      },
+      {
+        "speaker": "Gentleman",
+        "characterId": "hgss-gentleman-m-pokemon",
+        "state": "neutre",
+        "text": "remplit de trucs compliqués, eh bien..."
+      },
+      {
+        "speaker": "Gentleman",
+        "characterId": "hgss-gentleman-m-pokemon",
+        "state": "neutre",
+        "text": "Ça permet d’attraper des Pokémon!"
+      },
+      {
+        "speaker": "Gentleman",
+        "characterId": "hgss-gentleman-m-pokemon",
+        "state": "neutre",
+        "text": "Tout le monde les utilisait avant l’invention des Poké Balls!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-parole-100-0-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/parole-100-0-0.yarn",
+    "beforeSha256": "55ffefcdab42bea1724f33459c913a1e1cd35f8d0d03fe16fb6973ab121c17fc",
+    "beforeSource": "title: Start\n---\nGardien: Le Bois aux Chênes est vaste! Veillez à ne pas vous perdre!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-gardien-passage-route-46 neutre>>\nGardien: Le Bois aux Chênes est vaste! Veillez à ne pas vous perdre!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Gardien",
+        "characterId": "hgss-gardien-passage-route-46",
+        "state": "neutre",
+        "text": "Le Bois aux Chênes est vaste! Veillez à ne pas vous perdre!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-384-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-384-0.yarn",
+    "beforeSha256": "a6afbd9d33993b7ac3365ab6d61b7406f1a736a3652a276ea16f8fbd4882f760",
+    "beforeSource": "title: Start\n---\nSammy: Eh bien! Quelle surprise! Je ne pensais pas rencontrer quelqu’un ici!\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-333 neutre>>\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nSammy: Eh bien! Quelle surprise! Je ne pensais pas rencontrer quelqu’un ici!\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Sammy",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Eh bien! Quelle surprise! Je ne pensais pas rencontrer quelqu’un ici!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-384-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-384-1.yarn",
+    "beforeSha256": "37c204e24fb03202366fbcba6d9a9229f82763f81b1cc0e54beaba6fe583c0c2",
+    "beforeSource": "title: Start\n---\nSammy: Eh bien! Quelle surprise! Je ne pensais pas rencontrer quelqu’un de si fort!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nSammy: Eh bien! Quelle surprise! Je ne pensais pas rencontrer quelqu’un de si fort!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Sammy",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Eh bien! Quelle surprise! Je ne pensais pas rencontrer quelqu’un de si fort!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-384-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-384-2.yarn",
+    "beforeSha256": "d3761eddb95d5c0f182594512a7165c605d4060449a41d0a50296795d9e36d6a",
+    "beforeSource": "title: Start\n---\nSammy: On m’a persuadé d’acheter une Queue de RAMOLOSS. Mais j’ai des remords...\nSammy: Pauvre Pokémon.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nSammy: On m’a persuadé d’acheter une Queue de RAMOLOSS. Mais j’ai des remords...\n<<portrait hgss-ch7-personnage-333 inquiet>>\nSammy: Pauvre Pokémon.\n===\n",
+    "states": [
+      "neutre",
+      "inquiet"
+    ],
+    "additions": [
+      {
+        "speaker": "Sammy",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "On m’a persuadé d’acheter une Queue de RAMOLOSS. Mais j’ai des remords..."
+      },
+      {
+        "speaker": "Sammy",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "inquiet",
+        "text": "Pauvre Pokémon."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-25-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-25-0.yarn",
+    "beforeSha256": "448f2d69cf1c0a7ef83e2893f287936cf0cc87a25cf01666f8c89ff5eed7dc5f",
+    "beforeSource": "title: Start\n---\nAbélard: Tu vas à Ecorcia, n’est-ce pas? Voyons si tu peux te sortir de là...\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-333 neutre>>\n---\n<<portrait hgss-ch7-personnage-333 perplexe>>\nAbélard: Tu vas à Ecorcia, n’est-ce pas? Voyons si tu peux te sortir de là...\n===\n",
+    "states": [
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Abélard",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "perplexe",
+        "text": "Tu vas à Ecorcia, n’est-ce pas? Voyons si tu peux te sortir de là..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-25-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-25-1.yarn",
+    "beforeSha256": "76b941d6378c3b2f29fe3a70a30180fa539e73bb78d53aef872bd9ff5db781b5",
+    "beforeSource": "title: Start\n---\nAbélard: Oh, oh, oh!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nAbélard: Oh, oh, oh!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Abélard",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Oh, oh, oh!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-25-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-25-2.yarn",
+    "beforeSha256": "1e6dc73f1d8e2967858dee357e8da75cb796330d52dd2f7c3a76b18e7745ee15",
+    "beforeSource": "title: Start\n---\nAbélard: C’est décidé...\nAbélard: Je ne partirai pas avant que mes Pokémon ne soient devenus très forts!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nAbélard: C’est décidé...\n<<portrait hgss-ch7-personnage-333 neutre>>\nAbélard: Je ne partirai pas avant que mes Pokémon ne soient devenus très forts!\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Abélard",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "C’est décidé..."
+      },
+      {
+        "speaker": "Abélard",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Je ne partirai pas avant que mes Pokémon ne soient devenus très forts!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-319-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-319-0.yarn",
+    "beforeSha256": "fd096d1b54da3ac8936c6976767e0fbe417e84e3eb1ae7565949eb5d0becfcaa",
+    "beforeSource": "title: Start\n---\nAndréa: L’ultrason de NOSFERAPTI n’arrête pas de rendre mes Pokémon confus.\nAndréa: Et ça commence VRAIMENT à me gonfler.\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-227 neutre>>\n---\n<<portrait hgss-ch7-personnage-227 neutre>>\nAndréa: L’ultrason de NOSFERAPTI n’arrête pas de rendre mes Pokémon confus.\n<<portrait hgss-ch7-personnage-227 neutre>>\nAndréa: Et ça commence VRAIMENT à me gonfler.\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-227",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Andréa",
+        "characterId": "hgss-ch7-personnage-227",
+        "state": "neutre",
+        "text": "L’ultrason de NOSFERAPTI n’arrête pas de rendre mes Pokémon confus."
+      },
+      {
+        "speaker": "Andréa",
+        "characterId": "hgss-ch7-personnage-227",
+        "state": "neutre",
+        "text": "Et ça commence VRAIMENT à me gonfler."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-319-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-319-1.yarn",
+    "beforeSha256": "061a96b5503bb531d5d9059cfe25d77ad2c7d1a3fd611f70f2fabd7116d87161",
+    "beforeSource": "title: Start\n---\nAndréa: Perdu, en lettres de feu!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-227 neutre>>\nAndréa: Perdu, en lettres de feu!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Andréa",
+        "characterId": "hgss-ch7-personnage-227",
+        "state": "neutre",
+        "text": "Perdu, en lettres de feu!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-319-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-319-2.yarn",
+    "beforeSha256": "c0a0a4ca208cacb9ef0821fa502bd881b2294d0db642f07f400eb28c9286dfbf",
+    "beforeSource": "title: Start\n---\nAndréa: J’me suis super entraîné pour pouvoir cracher des flammes!\nAndréa: Ne refaites pas ça chez vous les enfants!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-227 souriant>>\nAndréa: J’me suis super entraîné pour pouvoir cracher des flammes!\n<<portrait hgss-ch7-personnage-227 neutre>>\nAndréa: Ne refaites pas ça chez vous les enfants!\n===\n",
+    "states": [
+      "souriant",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Andréa",
+        "characterId": "hgss-ch7-personnage-227",
+        "state": "souriant",
+        "text": "J’me suis super entraîné pour pouvoir cracher des flammes!"
+      },
+      {
+        "speaker": "Andréa",
+        "characterId": "hgss-ch7-personnage-227",
+        "state": "neutre",
+        "text": "Ne refaites pas ça chez vous les enfants!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-390-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-390-0.yarn",
+    "beforeSha256": "e53d1c2a8b979c6d7cad3b75d5508a1831e25a030592cf1298650d14f6de3205",
+    "beforeSource": "title: Start\n---\nLuigi: Une caverne éclairée, ça fait pas peur. Avec des Pokémon forts, c’est pareil!\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-227 neutre>>\n---\n<<portrait hgss-ch7-personnage-227 inquiet>>\nLuigi: Une caverne éclairée, ça fait pas peur. Avec des Pokémon forts, c’est pareil!\n===\n",
+    "states": [
+      "neutre",
+      "inquiet"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-227",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Luigi",
+        "characterId": "hgss-ch7-personnage-227",
+        "state": "inquiet",
+        "text": "Une caverne éclairée, ça fait pas peur. Avec des Pokémon forts, c’est pareil!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-390-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-390-1.yarn",
+    "beforeSha256": "3c68db0fbee532e0ce0507c425f794ed20115f2bb029d115f95b9ab95a3d72ec",
+    "beforeSource": "title: Start\n---\nLuigi: FLASH!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-227 neutre>>\nLuigi: FLASH!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luigi",
+        "characterId": "hgss-ch7-personnage-227",
+        "state": "neutre",
+        "text": "FLASH!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-390-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-390-2.yarn",
+    "beforeSha256": "9df2cab943f72e8908932c5967e79a798026440932efdb16a020008480ba5eee",
+    "beforeSource": "title: Start\n---\nLuigi: Les flammes de mon Pokémon illuminent cette caverne!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-227 neutre>>\nLuigi: Les flammes de mon Pokémon illuminent cette caverne!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luigi",
+        "characterId": "hgss-ch7-personnage-227",
+        "state": "neutre",
+        "text": "Les flammes de mon Pokémon illuminent cette caverne!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-61-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-61-0.yarn",
+    "beforeSha256": "86997acb5a1d18248d89afc0f9be7e18c432d8245edc14c7523c0a72acb71e47",
+    "beforeSource": "title: Start\n---\nOlwen: J’ai traversé le tunnel, mais il me reste encore pas mal d’énergie.\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-333 neutre>>\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: J’ai traversé le tunnel, mais il me reste encore pas mal d’énergie.\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "J’ai traversé le tunnel, mais il me reste encore pas mal d’énergie."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-61-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-61-1.yarn",
+    "beforeSha256": "9efd46c1e4d57731733f20d0b12b35a49fe19f4319be62fc6fe554ba3285bf43",
+    "beforeSource": "title: Start\n---\nOlwen: Ah! Il te restait plus d’énergie qu’à moi!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: Ah! Il te restait plus d’énergie qu’à moi!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Ah! Il te restait plus d’énergie qu’à moi!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-61-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-61-2.yarn",
+    "beforeSha256": "dbfb3ef54eed6274379e00fe0cb3fbd32224c06c6d2227897aa0c1ce47226ec4",
+    "beforeSource": "title: Start\n---\nOlwen: Nous, les Montagnards, on est plein d’énergie dans la montagne!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: Nous, les Montagnards, on est plein d’énergie dans la montagne!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Nous, les Montagnards, on est plein d’énergie dans la montagne!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-parole-37-3-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/parole-37-3-0.yarn",
+    "beforeSha256": "39c73d16668a57b17283741ff97963e60112c23c68f0c19cca2d27b2931bfd59",
+    "beforeSource": "title: Start\n---\nRandonneur: Pfff... Pff...\nRandonneur: Enfin je sors de cette grotte!\nRandonneur: C’était vachement plus grand que je pensais!\nRandonneur: J’ai jeté l’éponge avant d’avoir pu tout explorer.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-maison-griotte neutre>>\nRandonneur: Pfff... Pff...\n<<portrait hgss-habitant-maison-griotte neutre>>\nRandonneur: Enfin je sors de cette grotte!\n<<portrait hgss-habitant-maison-griotte neutre>>\nRandonneur: C’était vachement plus grand que je pensais!\n<<portrait hgss-habitant-maison-griotte neutre>>\nRandonneur: J’ai jeté l’éponge avant d’avoir pu tout explorer.\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Randonneur",
+        "characterId": "hgss-habitant-maison-griotte",
+        "state": "neutre",
+        "text": "Pfff... Pff..."
+      },
+      {
+        "speaker": "Randonneur",
+        "characterId": "hgss-habitant-maison-griotte",
+        "state": "neutre",
+        "text": "Enfin je sors de cette grotte!"
+      },
+      {
+        "speaker": "Randonneur",
+        "characterId": "hgss-habitant-maison-griotte",
+        "state": "neutre",
+        "text": "C’était vachement plus grand que je pensais!"
+      },
+      {
+        "speaker": "Randonneur",
+        "characterId": "hgss-habitant-maison-griotte",
+        "state": "neutre",
+        "text": "J’ai jeté l’éponge avant d’avoir pu tout explorer."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-olwen-contact-first",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/olwen-contact-first.yarn",
+    "beforeSha256": "24577ae4fc8cb9b8fc8106052fd2782614004773c9f11dbee1784d23bd1c64a0",
+    "beforeSource": "title: Start\n---\nOlwen: Au fait, je suis un Montagnard. Je vais donc sur les chemins et dans\nOlwen: les grottes.\nOlwen: Mais presque jamais dans les villes. Toi par contre, tu dois y aller souvent.\nOlwen: Si on échange nos numéros, on pourra se donner\nOlwen: plein de tuyaux, hein?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: Au fait, je suis un Montagnard. Je vais donc sur les chemins et dans\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: les grottes.\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: Mais presque jamais dans les villes. Toi par contre, tu dois y aller souvent.\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: Si on échange nos numéros, on pourra se donner\n<<portrait hgss-ch7-personnage-333 surpris>>\nOlwen: plein de tuyaux, hein?\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "surpris"
+    ],
+    "additions": [
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Au fait, je suis un Montagnard. Je vais donc sur les chemins et dans"
+      },
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "les grottes."
+      },
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Mais presque jamais dans les villes. Toi par contre, tu dois y aller souvent."
+      },
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Si on échange nos numéros, on pourra se donner"
+      },
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "surpris",
+        "text": "plein de tuyaux, hein?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-olwen-contact-again",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/olwen-contact-again.yarn",
+    "beforeSha256": "54cd7f992d1c7a1b066549042ca3c8e4bf1f6967cae804bcd5d69cb1beef769b",
+    "beforeSource": "title: Start\n---\nOlwen: On échange nos numéros? Entre aventuriers, on a plein de\nOlwen: choses à se dire!\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 perplexe>>\nOlwen: On échange nos numéros? Entre aventuriers, on a plein de\n<<portrait hgss-ch7-personnage-333 perplexe>>\nOlwen: choses à se dire!\n-> Oui\n    <<outcome yes>>\n-> Non\n    <<outcome no>>\n===\n",
+    "states": [
+      "perplexe",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "perplexe",
+        "text": "On échange nos numéros? Entre aventuriers, on a plein de"
+      },
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "perplexe",
+        "text": "choses à se dire!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-olwen-accepte",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/olwen-accepte.yarn",
+    "beforeSha256": "d627e9775e2a021389b426846d1a7c4c7541576cdbc41f32b3e0e27c83d32576",
+    "beforeSource": "title: Start\n---\nOlwen: Je te rappelle si j’ai une bonne anecdote!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: Je te rappelle si j’ai une bonne anecdote!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Je te rappelle si j’ai une bonne anecdote!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-olwen-refuse",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/olwen-refuse.yarn",
+    "beforeSha256": "dec7f7734fd1eefde744ddccf02a18bb80b4dced720e8a4a135c9b6d84faa5d8",
+    "beforeSource": "title: Start\n---\nOlwen: Bon. Je retourne dans mes montagnes...\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: Bon. Je retourne dans mes montagnes...\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Bon. Je retourne dans mes montagnes..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-appel-olwen",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/appel-olwen.yarn",
+    "beforeSha256": "5763056e5a6812276598e526d8232a0a04a8bf00292379f209e8c9db7c4953a0",
+    "beforeSource": "title: Start\n---\nOlwen: L’autre jour j’ai vu un Machoc manger des Baies.\nOlwen: Il avait l’air d’aimer ça, alors\nOlwen: j’ai décidé d’y goûter.\nOlwen: Je ne sais pas si c’est bon pour la santé, mais c’est délicieux!\nOlwen: Allez hop! A la prochaine!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: L’autre jour j’ai vu un Machoc manger des Baies.\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: Il avait l’air d’aimer ça, alors\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: j’ai décidé d’y goûter.\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: Je ne sais pas si c’est bon pour la santé, mais c’est délicieux!\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: Allez hop! A la prochaine!\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "L’autre jour j’ai vu un Machoc manger des Baies."
+      },
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Il avait l’air d’aimer ça, alors"
+      },
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "j’ai décidé d’y goûter."
+      },
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Je ne sais pas si c’est bon pour la santé, mais c’est délicieux!"
+      },
+      {
+        "speaker": "Olwen",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Allez hop! A la prochaine!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-parole-74-4-8",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/parole-74-4-8.yarn",
+    "beforeSha256": "b0db5845a2984e9d3f74c5e6379e39e09a0165eea70bacf3839bf64d6fd2c17c",
+    "beforeSource": "title: Start\n---\nPromeneur: Traverse Ecorcia et tu trouveras le Bois aux Chênes.\nPromeneur: Mais de petits arbustes bloquent le passage.\nPromeneur: Heureusement, le Pokémon du charbonnier peut les couper!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-promeneur-route-29 neutre>>\nPromeneur: Traverse Ecorcia et tu trouveras le Bois aux Chênes.\n<<portrait hgss-promeneur-route-29 neutre>>\nPromeneur: Mais de petits arbustes bloquent le passage.\n<<portrait hgss-promeneur-route-29 neutre>>\nPromeneur: Heureusement, le Pokémon du charbonnier peut les couper!\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Promeneur",
+        "characterId": "hgss-promeneur-route-29",
+        "state": "neutre",
+        "text": "Traverse Ecorcia et tu trouveras le Bois aux Chênes."
+      },
+      {
+        "speaker": "Promeneur",
+        "characterId": "hgss-promeneur-route-29",
+        "state": "neutre",
+        "text": "Mais de petits arbustes bloquent le passage."
+      },
+      {
+        "speaker": "Promeneur",
+        "characterId": "hgss-promeneur-route-29",
+        "state": "neutre",
+        "text": "Heureusement, le Pokémon du charbonnier peut les couper!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-ami-chambre-filleFalse",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/bourg-geon/complet/ami-chambre-filleFalse.yarn",
+    "beforeSha256": "217d1b65ff5281b8ebd547d9393b8452e495c624f66b9bcf1825db5a9cb68c11",
+    "beforeSource": "title: Start\n---\nLuth: {{ player_name }}!\nLe Professeur Orme te faisait chercher, tu es déjà allée à son Laboratoire?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueur neutre>>\nLuth: {{ player_name }}!\nLe Professeur Orme te faisait chercher, tu es déjà allée à son Laboratoire?\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luth",
+        "characterId": "hgss-joueur",
+        "state": "neutre",
+        "text": "{{ player_name }}!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-parole-136-0-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/parole-136-0-0.yarn",
+    "beforeSha256": "58c314b356a3880fbe674d632120e6a7d54fa39205dec0f2676f5bd1c22f6e69",
+    "beforeSource": "title: Start\n---\nGuide de l’Arène: Salut, toi!\nGuide de l’Arène: Cette Arène est un gigantesque nid de Pokémon Insecte construit par Hector!\nGuide de l’Arène: Il est encore jeune, mais personne ne l’égale dans son domaine!\nGuide de l’Arène: Tu auras bien besoin de conseils! Par exemple...\nGuide de l’Arène: Les Pokémon Insecte détestent le feu! Et les capacités de type Vol sont\nGuide de l’Arène: super efficaces ici!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-guide-arene souriant>>\nGuide de l’Arène: Salut, toi!\n<<portrait hgss-guide-arene neutre>>\nGuide de l’Arène: Cette Arène est un gigantesque nid de Pokémon Insecte construit par Hector!\n<<portrait hgss-guide-arene neutre>>\nGuide de l’Arène: Il est encore jeune, mais personne ne l’égale dans son domaine!\n<<portrait hgss-guide-arene neutre>>\nGuide de l’Arène: Tu auras bien besoin de conseils! Par exemple...\n<<portrait hgss-guide-arene neutre>>\nGuide de l’Arène: Les Pokémon Insecte détestent le feu! Et les capacités de type Vol sont\n<<portrait hgss-guide-arene souriant>>\nGuide de l’Arène: super efficaces ici!\n===\n",
+    "states": [
+      "souriant",
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "souriant"
+    ],
+    "additions": [
+      {
+        "speaker": "Guide de l’Arène",
+        "characterId": "hgss-guide-arene",
+        "state": "souriant",
+        "text": "Salut, toi!"
+      },
+      {
+        "speaker": "Guide de l’Arène",
+        "characterId": "hgss-guide-arene",
+        "state": "neutre",
+        "text": "Cette Arène est un gigantesque nid de Pokémon Insecte construit par Hector!"
+      },
+      {
+        "speaker": "Guide de l’Arène",
+        "characterId": "hgss-guide-arene",
+        "state": "neutre",
+        "text": "Il est encore jeune, mais personne ne l’égale dans son domaine!"
+      },
+      {
+        "speaker": "Guide de l’Arène",
+        "characterId": "hgss-guide-arene",
+        "state": "neutre",
+        "text": "Tu auras bien besoin de conseils! Par exemple..."
+      },
+      {
+        "speaker": "Guide de l’Arène",
+        "characterId": "hgss-guide-arene",
+        "state": "neutre",
+        "text": "Les Pokémon Insecte détestent le feu! Et les capacités de type Vol sont"
+      },
+      {
+        "speaker": "Guide de l’Arène",
+        "characterId": "hgss-guide-arene",
+        "state": "souriant",
+        "text": "super efficaces ici!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-parole-136-0-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/parole-136-0-1.yarn",
+    "beforeSha256": "44214ae78bf0e88dc8120727532b0639f18a2e3199dd27f77a2e369ef90bff6e",
+    "beforeSource": "title: Start\n---\nGuide de l’Arène: Bravo! Un magnifique combat de deux jeunes\nGuide de l’Arène: Dresseurs...\nGuide de l’Arène: L’avenir du monde des Pokémon est entre de bonnes mains!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-guide-arene souriant>>\nGuide de l’Arène: Bravo! Un magnifique combat de deux jeunes\n<<portrait hgss-guide-arene souriant>>\nGuide de l’Arène: Dresseurs...\n<<portrait hgss-guide-arene neutre>>\nGuide de l’Arène: L’avenir du monde des Pokémon est entre de bonnes mains!\n===\n",
+    "states": [
+      "souriant",
+      "souriant",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Guide de l’Arène",
+        "characterId": "hgss-guide-arene",
+        "state": "souriant",
+        "text": "Bravo! Un magnifique combat de deux jeunes"
+      },
+      {
+        "speaker": "Guide de l’Arène",
+        "characterId": "hgss-guide-arene",
+        "state": "souriant",
+        "text": "Dresseurs..."
+      },
+      {
+        "speaker": "Guide de l’Arène",
+        "characterId": "hgss-guide-arene",
+        "state": "neutre",
+        "text": "L’avenir du monde des Pokémon est entre de bonnes mains!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-ami-chambre-filleTrue",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/bourg-geon/complet/ami-chambre-filleTrue.yarn",
+    "beforeSha256": "40735d74a3be932acfa0f746435f33e7cb2c105be093c4a26dacdd0d3d6a981f",
+    "beforeSource": "title: Start\n---\nLuth: Mon MARILL est vraiment bien, mais...\nJe dois avouer que ton {{ fact.fact_bourg_geon_premier_pokemon_espece }}\nest pas mal non plus!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueur neutre>>\nLuth: Mon MARILL est vraiment bien, mais...\nJe dois avouer que ton {{ fact.fact_bourg_geon_premier_pokemon_espece }}\nest pas mal non plus!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luth",
+        "characterId": "hgss-joueur",
+        "state": "neutre",
+        "text": "Mon MARILL est vraiment bien, mais..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-68-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-68-0.yarn",
+    "beforeSha256": "9699d8fc773980730965a896e133b58f479ab808e467deed31a151bb5d20b809",
+    "beforeSource": "title: Start\n---\nJean-Loïc: T’as pu traverser la toile, comme un Pokémon Insecte.\nJean-Loïc: J’vais pouvoir t’apprendre c’qui fait leur charme.\n===\n",
+    "source": "title: Start\n<<portrait hgss-scout neutre>>\n---\n<<portrait hgss-scout neutre>>\nJean-Loïc: T’as pu traverser la toile, comme un Pokémon Insecte.\n<<portrait hgss-scout neutre>>\nJean-Loïc: J’vais pouvoir t’apprendre c’qui fait leur charme.\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Jean-Loïc",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "T’as pu traverser la toile, comme un Pokémon Insecte."
+      },
+      {
+        "speaker": "Jean-Loïc",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "J’vais pouvoir t’apprendre c’qui fait leur charme."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-68-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-68-1.yarn",
+    "beforeSha256": "3fbdc32311940fe0e4725c0944e14787f33ff93529c5aa9d1ba2db92923895a7",
+    "beforeSource": "title: Start\n---\nJean-Loïc: Tu m’as montré à quel point t’étais balèze!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout neutre>>\nJean-Loïc: Tu m’as montré à quel point t’étais balèze!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Jean-Loïc",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "Tu m’as montré à quel point t’étais balèze!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-68-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-68-2.yarn",
+    "beforeSha256": "b08746e5b69f8bfd81d7c3bb2cd5bae60ffa883a70b2a8cfc8f961cf4e390e0d",
+    "beforeSource": "title: Start\n---\nJean-Loïc: On a l’impression de devenir un Pokémon Insecte en étant dans cette Arène.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout neutre>>\nJean-Loïc: On a l’impression de devenir un Pokémon Insecte en étant dans cette Arène.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Jean-Loïc",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "On a l’impression de devenir un Pokémon Insecte en étant dans cette Arène."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-67-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-67-0.yarn",
+    "beforeSha256": "dead7f987e6914fe396bbfddc1e2238ec6d83f9f91505f460401813e48317612",
+    "beforeSource": "title: Start\n---\nFoulque: Les Pokémon Insecte évoluent rapidement. Ils deviennent forts\nFoulque: plus vite.\n===\n",
+    "source": "title: Start\n<<portrait hgss-scout neutre>>\n---\n<<portrait hgss-scout neutre>>\nFoulque: Les Pokémon Insecte évoluent rapidement. Ils deviennent forts\n<<portrait hgss-scout neutre>>\nFoulque: plus vite.\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Foulque",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "Les Pokémon Insecte évoluent rapidement. Ils deviennent forts"
+      },
+      {
+        "speaker": "Foulque",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "plus vite."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-67-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-67-1.yarn",
+    "beforeSha256": "03e53eae8a522d6119b5f782e648c29e47e5c4ae9dc41a8677dc2feb1c94bb73",
+    "beforeSource": "title: Start\n---\nFoulque: Faire évoluer un Pokémon n’est pas suffisant!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout neutre>>\nFoulque: Faire évoluer un Pokémon n’est pas suffisant!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Foulque",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "Faire évoluer un Pokémon n’est pas suffisant!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-67-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-67-2.yarn",
+    "beforeSha256": "10afaece43955bac9704fc699212da23a5146d15371c3997217080458f6c022b",
+    "beforeSource": "title: Start\n---\nFoulque: Pour rencontrer le Champion, il faut bouger la toile avec les interrupteurs!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout neutre>>\nFoulque: Pour rencontrer le Champion, il faut bouger la toile avec les interrupteurs!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Foulque",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "Pour rencontrer le Champion, il faut bouger la toile avec les interrupteurs!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-69-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-69-0.yarn",
+    "beforeSha256": "e0b27fcbddacf6abe6851808164ba7125809d0da022daefeeee0857c85faa26e",
+    "beforeSource": "title: Start\n---\nArnaud: Tu as sauvé tous les RAMOLOSS? T’es super balèze toi!\nArnaud: Mais mes Pokémon aussi sont balèzes, tu vas voir.\n===\n",
+    "source": "title: Start\n<<portrait hgss-scout neutre>>\n---\n<<portrait hgss-scout souriant>>\nArnaud: Tu as sauvé tous les RAMOLOSS? T’es super balèze toi!\n<<portrait hgss-scout neutre>>\nArnaud: Mais mes Pokémon aussi sont balèzes, tu vas voir.\n===\n",
+    "states": [
+      "neutre",
+      "souriant",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Arnaud",
+        "characterId": "hgss-scout",
+        "state": "souriant",
+        "text": "Tu as sauvé tous les RAMOLOSS? T’es super balèze toi!"
+      },
+      {
+        "speaker": "Arnaud",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "Mais mes Pokémon aussi sont balèzes, tu vas voir."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-69-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-69-1.yarn",
+    "beforeSha256": "b50d5203cc675b6725fdaa0875f92154b99d2bd403774ed95d2b2e5173dc9a1f",
+    "beforeSource": "title: Start\n---\nArnaud: Aarrgggh!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout neutre>>\nArnaud: Aarrgggh!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Arnaud",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "Aarrgggh!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-69-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-69-2.yarn",
+    "beforeSha256": "935ec4627f36aa3f26e2c223244049d5acb812349613411fdbe3873886a09bdc",
+    "beforeSource": "title: Start\n---\nArnaud: En utilisant les interrupteurs, tu peux changer la trajectoire des nacelles.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout neutre>>\nArnaud: En utilisant les interrupteurs, tu peux changer la trajectoire des nacelles.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Arnaud",
+        "characterId": "hgss-scout",
+        "state": "neutre",
+        "text": "En utilisant les interrupteurs, tu peux changer la trajectoire des nacelles."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-hector-intro",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/hector-intro.yarn",
+    "beforeSha256": "940dfe8f8a8e4a6d1d6c04e776ede7759167c329ee7769ccb02e7d23ca512b51",
+    "beforeSource": "title: Start\n---\nHector: Moi, c’est Hector! Personne ne connaît mieux les\nHector: Pokémon Insecte que moi!\nHector: Et quand je serai adulte, je serai un grand Professeur expert en Pokémon\nHector: Insecte!\nHector: Prépare-toi à admirer le résultat de mes recherches!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Moi, c’est Hector! Personne ne connaît mieux les\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Pokémon Insecte que moi!\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Et quand je serai adulte, je serai un grand Professeur expert en Pokémon\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Insecte!\n<<portrait hgss-ch7-personnage-353 serieux>>\nHector: Prépare-toi à admirer le résultat de mes recherches!\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "neutre",
+      "serieux"
+    ],
+    "additions": [
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Moi, c’est Hector! Personne ne connaît mieux les"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Pokémon Insecte que moi!"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Et quand je serai adulte, je serai un grand Professeur expert en Pokémon"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Insecte!"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "serieux",
+        "text": "Prépare-toi à admirer le résultat de mes recherches!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-hector-vaincu",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/hector-vaincu.yarn",
+    "beforeSha256": "ab6e32e6cf66a43219881de063767bc9971f307b29085d1de91a4ebe2570f9a2",
+    "beforeSource": "title: Start\n---\nHector: Wha, ça alors! Tu connais vraiment bien les Pokémon!\nHector: Ah, j’ai encore beaucoup à apprendre! ... Oui, je sais!\nHector: Tu as gagné, tu mérites ce Badge!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-353 surpris>>\nHector: Wha, ça alors! Tu connais vraiment bien les Pokémon!\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Ah, j’ai encore beaucoup à apprendre! ... Oui, je sais!\n<<portrait hgss-ch7-personnage-353 serieux>>\nHector: Tu as gagné, tu mérites ce Badge!\n===\n",
+    "states": [
+      "surpris",
+      "neutre",
+      "serieux"
+    ],
+    "additions": [
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "surpris",
+        "text": "Wha, ça alors! Tu connais vraiment bien les Pokémon!"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Ah, j’ai encore beaucoup à apprendre! ... Oui, je sais!"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "serieux",
+        "text": "Tu as gagné, tu mérites ce Badge!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-essaim-effets",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/essaim-effets.yarn",
+    "beforeSha256": "f8bda615d4c68bc418041f36ffa6186ef5d42731ed1f70336fec44b44c559b78",
+    "beforeSource": "title: Start\n---\nHector: Tu sais à quoi sert le Badge Essaim?\nHector: Il te permet de te faire obéir par les Pokémon échangés jusqu’au niveau 30!\nHector: Et tu peux aussi utiliser Coupe en dehors des combats!\nHector: Tiens, je veux aussi te donner ceci.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-353 surpris>>\nHector: Tu sais à quoi sert le Badge Essaim?\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Il te permet de te faire obéir par les Pokémon échangés jusqu’au niveau 30!\n<<portrait hgss-ch7-personnage-353 serieux>>\nHector: Et tu peux aussi utiliser Coupe en dehors des combats!\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Tiens, je veux aussi te donner ceci.\n===\n",
+    "states": [
+      "surpris",
+      "neutre",
+      "serieux",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "surpris",
+        "text": "Tu sais à quoi sert le Badge Essaim?"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Il te permet de te faire obéir par les Pokémon échangés jusqu’au niveau 30!"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "serieux",
+        "text": "Et tu peux aussi utiliser Coupe en dehors des combats!"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Tiens, je veux aussi te donner ceci."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-hector-apres",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/hector-apres.yarn",
+    "beforeSha256": "ad8fb8e124f85a0440e7f7416d625fdfa206ebdd8e607e584d5ed23744aaf248",
+    "beforeSource": "title: Start\n---\nHector: Les Pokémon Insecte sont toujours pleins de surprises!\nHector: Je ne suis pas au bout de mes recherches...\nHector: Toi aussi, tu ferais bien de les étudier sérieusement!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Les Pokémon Insecte sont toujours pleins de surprises!\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Je ne suis pas au bout de mes recherches...\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Toi aussi, tu ferais bien de les étudier sérieusement!\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Les Pokémon Insecte sont toujours pleins de surprises!"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Je ne suis pas au bout de mes recherches..."
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Toi aussi, tu ferais bien de les étudier sérieusement!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-demi-tour-explication",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/demi-tour-explication.yarn",
+    "beforeSha256": "0df621e45149265d0411eccffbe08067cbd18f13754fc1289cd4dd3f36f35b0b",
+    "beforeSource": "title: Start\n---\nHector: Elle contient Demi-Tour!\nHector: Les Pokémon qui l’utilisent attaquent, puis échangent immédiatement leur place\nHector: avec un de ceux qu’il te reste!\nHector: C’est super, pas vrai?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Elle contient Demi-Tour!\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: Les Pokémon qui l’utilisent attaquent, puis échangent immédiatement leur place\n<<portrait hgss-ch7-personnage-353 neutre>>\nHector: avec un de ceux qu’il te reste!\n<<portrait hgss-ch7-personnage-353 souriant>>\nHector: C’est super, pas vrai?\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "souriant"
+    ],
+    "additions": [
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Elle contient Demi-Tour!"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "Les Pokémon qui l’utilisent attaquent, puis échangent immédiatement leur place"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "neutre",
+        "text": "avec un de ceux qu’il te reste!"
+      },
+      {
+        "speaker": "Hector",
+        "characterId": "hgss-ch7-personnage-353",
+        "state": "souriant",
+        "text": "C’est super, pas vrai?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-charbon-maitre-before",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/charbon-maitre-before.yarn",
+    "beforeSha256": "38a6133f05692e57965eedf5f88945fe4a3ecf756f04f28b7b0e1020b8b066cc",
+    "beforeSource": "title: Start\n---\nMaître charbonnier: Tous les RAMOLOSS ont disparu d’ici...\nMaître charbonnier: La divinité de la forêt serait-elle en colère?\nMaître charbonnier: En tous cas, c’est un mauvais présage. Mieux vaut se tenir tranquille...\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-344 inquiet>>\nMaître charbonnier: Tous les RAMOLOSS ont disparu d’ici...\n<<portrait hgss-ch7-personnage-344 perplexe>>\nMaître charbonnier: La divinité de la forêt serait-elle en colère?\n<<portrait hgss-ch7-personnage-344 neutre>>\nMaître charbonnier: En tous cas, c’est un mauvais présage. Mieux vaut se tenir tranquille...\n===\n",
+    "states": [
+      "inquiet",
+      "perplexe",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "inquiet",
+        "text": "Tous les RAMOLOSS ont disparu d’ici..."
+      },
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "perplexe",
+        "text": "La divinité de la forêt serait-elle en colère?"
+      },
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "neutre",
+        "text": "En tous cas, c’est un mauvais présage. Mieux vaut se tenir tranquille..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-charbon-maitre-missing",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/charbon-maitre-missing.yarn",
+    "beforeSha256": "55f02dbcd24a65807c14eab5d3df995383c93a3ef71e216af844dbd7cdd5c9ab",
+    "beforeSource": "title: Start\n---\nMaître charbonnier: Les RAMOLOSS sont de retour...\nMaître charbonnier: Mais cette fois, ce sont mes CANARTICHO qui ont disparu.\nMaître charbonnier: Mon apprenti est allé les chercher dans le Bois aux Chênes, mais il n’est\nMaître charbonnier: toujours pas rentré...\nMaître charbonnier: C’est pas vrai! On ne peut pas lui faire confiance!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-344 neutre>>\nMaître charbonnier: Les RAMOLOSS sont de retour...\n<<portrait hgss-ch7-personnage-344 inquiet>>\nMaître charbonnier: Mais cette fois, ce sont mes CANARTICHO qui ont disparu.\n<<portrait hgss-ch7-personnage-344 neutre>>\nMaître charbonnier: Mon apprenti est allé les chercher dans le Bois aux Chênes, mais il n’est\n<<portrait hgss-ch7-personnage-344 neutre>>\nMaître charbonnier: toujours pas rentré...\n<<portrait hgss-ch7-personnage-344 neutre>>\nMaître charbonnier: C’est pas vrai! On ne peut pas lui faire confiance!\n===\n",
+    "states": [
+      "neutre",
+      "inquiet",
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "neutre",
+        "text": "Les RAMOLOSS sont de retour..."
+      },
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "inquiet",
+        "text": "Mais cette fois, ce sont mes CANARTICHO qui ont disparu."
+      },
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "neutre",
+        "text": "Mon apprenti est allé les chercher dans le Bois aux Chênes, mais il n’est"
+      },
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "neutre",
+        "text": "toujours pas rentré..."
+      },
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "neutre",
+        "text": "C’est pas vrai! On ne peut pas lui faire confiance!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-charbon-maitre-after",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/charbon-maitre-after.yarn",
+    "beforeSha256": "15b1cbd893b581f3835afa18ca2e38f187090a3886c6ecf72b1a93d2fc0e4043",
+    "beforeSource": "title: Start\n---\nMaître charbonnier: Eh bien! Tu as chassé la Team Rocket et tu as pénétré dans le Bois aux Chênes\nMaître charbonnier: sans la moindre crainte! Tu me plais!\nMaître charbonnier: Ça te dirait de t’entraîner avec nous?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-344 serieux>>\nMaître charbonnier: Eh bien! Tu as chassé la Team Rocket et tu as pénétré dans le Bois aux Chênes\n<<portrait hgss-ch7-personnage-344 serieux>>\nMaître charbonnier: sans la moindre crainte! Tu me plais!\n<<portrait hgss-ch7-personnage-344 serieux>>\nMaître charbonnier: Ça te dirait de t’entraîner avec nous?\n===\n",
+    "states": [
+      "serieux",
+      "serieux",
+      "serieux"
+    ],
+    "additions": [
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "serieux",
+        "text": "Eh bien! Tu as chassé la Team Rocket et tu as pénétré dans le Bois aux Chênes"
+      },
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "serieux",
+        "text": "sans la moindre crainte! Tu me plais!"
+      },
+      {
+        "speaker": "Maître charbonnier",
+        "characterId": "hgss-ch7-personnage-344",
+        "state": "serieux",
+        "text": "Ça te dirait de t’entraîner avec nous?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "bgc-ami-post-starter-fille",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/bourg-geon/complet/ami-post-starter-fille.yarn",
+    "beforeSha256": "eab35402e513f483e00451dc7efff3ba234b79286dbed596ee3eeb79d5da6e76",
+    "beforeSource": "title: Start\n---\nLuth: {{ player_name }}!\nTu as reçu un... {{ fact.fact_bourg_geon_premier_pokemon_espece }}!\nC’est bien! C’est un super Pokémon!\nSi tu le promènes avec toi comme ça, il va t’aimer de plus en plus!\nRetourne-toi parfois pour lui parler! Ah! Tu dois le montrer à ta mère, aussi!\nA plus tard!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-joueur neutre>>\nLuth: {{ player_name }}!\nTu as reçu un... {{ fact.fact_bourg_geon_premier_pokemon_espece }}!\nC’est bien! C’est un super Pokémon!\nSi tu le promènes avec toi comme ça, il va t’aimer de plus en plus!\nRetourne-toi parfois pour lui parler! Ah! Tu dois le montrer à ta mère, aussi!\nA plus tard!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Luth",
+        "characterId": "hgss-joueur",
+        "state": "neutre",
+        "text": "{{ player_name }}!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-centre-b1-salutation-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/centres-solo/hgss-centre-b1-salutation-1.yarn",
+    "beforeSha256": "3be839c31bc4e8706f91dbde0a56251b103d8cd89d3c6300cd2779a0abfe2a4f",
+    "beforeSource": "title: Start\n---\nJ’espère vous revoir bientôt.\n===\n",
+    "source": "title: Start\n<<portrait hgss-receptionniste-centre neutre>>\n---\n<<portrait hgss-receptionniste-centre neutre>>\nJ’espère vous revoir bientôt.\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-receptionniste-centre",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-receptionniste-centre",
+        "state": "neutre",
+        "text": "J’espère vous revoir bientôt."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-centre-b1-salutation-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/centres-solo/hgss-centre-b1-salutation-2.yarn",
+    "beforeSha256": "ecbf111066b6617419c07ff944af73f1096937d9507c497bcfb2a2b0bbc5fd7d",
+    "beforeSource": "title: Start\n---\nNous attendons votre prochaine visite\navec impatience.\n===\n",
+    "source": "title: Start\n<<portrait hgss-receptionniste-centre neutre>>\n---\n<<portrait hgss-receptionniste-centre neutre>>\nNous attendons votre prochaine visite\n<<portrait hgss-receptionniste-centre neutre>>\navec impatience.\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-receptionniste-centre",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-receptionniste-centre",
+        "state": "neutre",
+        "text": "Nous attendons votre prochaine visite"
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-receptionniste-centre",
+        "state": "neutre",
+        "text": "avec impatience."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-203-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-203-0.yarn",
+    "beforeSha256": "21d2660ec9a15f4da57c0b8c4e5897976c36e52eb1a638c430e2e104de11c80b",
+    "beforeSource": "title: Start\n---\nGérard: Ça fait longtemps que je n’ai pas eu de compagnie. Un combat à l’improviste?\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-333 neutre>>\n---\n<<portrait hgss-ch7-personnage-333 serieux>>\nGérard: Ça fait longtemps que je n’ai pas eu de compagnie. Un combat à l’improviste?\n===\n",
+    "states": [
+      "neutre",
+      "serieux"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Gérard",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "serieux",
+        "text": "Ça fait longtemps que je n’ai pas eu de compagnie. Un combat à l’improviste?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-203-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-203-1.yarn",
+    "beforeSha256": "a9b530760bcf53277f41bb1a1d4e82557c1d826d30ef9a6f03a36e3ad80bf4a1",
+    "beforeSource": "title: Start\n---\nGérard: Uurggh...\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nGérard: Uurggh...\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Gérard",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Uurggh..."
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-203-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-203-2.yarn",
+    "beforeSha256": "d7c92079419f6aa30b39c839f5915ef006b631f61f82c69c209b8364d13449b3",
+    "beforeSource": "title: Start\n---\nGérard: Je suis perdu depuis longtemps!\nGérard: C’est pas trop grave mais... J’ai faim!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nGérard: Je suis perdu depuis longtemps!\n<<portrait hgss-ch7-personnage-333 neutre>>\nGérard: C’est pas trop grave mais... J’ai faim!\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Gérard",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Je suis perdu depuis longtemps!"
+      },
+      {
+        "speaker": "Gérard",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "C’est pas trop grave mais... J’ai faim!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-204-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-204-0.yarn",
+    "beforeSha256": "f2233cbea9140591402c4b6432ebaced25d55d334707995b1ad9bdc246f856f6",
+    "beforeSource": "title: Start\n---\nMichel: De la visite, ça faisait longtemps!\n===\n",
+    "source": "title: Start\n<<portrait hgss-ch7-personnage-333 neutre>>\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nMichel: De la visite, ça faisait longtemps!\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Michel",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "De la visite, ça faisait longtemps!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-204-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-204-1.yarn",
+    "beforeSha256": "aae4e9c5840d08eb7acaffcaea126c323d4294232aabd153c69b41c120405f72",
+    "beforeSource": "title: Start\n---\nMichel: Ha, ha, ha! Tu tiens la forme, toi!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nMichel: Ha, ha, ha! Tu tiens la forme, toi!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Michel",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Ha, ha, ha! Tu tiens la forme, toi!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-204-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-204-2.yarn",
+    "beforeSha256": "94b1271555d226ac9e95495fec05ecdcfffb36f24ef3769a43d9c6dd60e34e29",
+    "beforeSource": "title: Start\n---\nMichel: Je vis ici! Si l’endroit te plaît,\nMichel: repasse me voir de temps en temps!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nMichel: Je vis ici! Si l’endroit te plaît,\n<<portrait hgss-ch7-personnage-333 neutre>>\nMichel: repasse me voir de temps en temps!\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Michel",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "Je vis ici! Si l’endroit te plaît,"
+      },
+      {
+        "speaker": "Michel",
+        "characterId": "hgss-ch7-personnage-333",
+        "state": "neutre",
+        "text": "repasse me voir de temps en temps!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-205-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-205-0.yarn",
+    "beforeSha256": "873973954ec451484a7d5b23b62c4808ee2c68e0513ffdf91e7add277d7fde82",
+    "beforeSource": "title: Start\n---\nGurvan: Il existe 2 types de personnes. Celles qui ont du goût, et celles qui\nGurvan: n’en ont pas.\nGurvan: Toi... Tu appartiens à quel type?\n===\n",
+    "source": "title: Start\n<<portrait hgss-cliente-boutique neutre>>\n---\n<<portrait hgss-cliente-boutique neutre>>\nGurvan: Il existe 2 types de personnes. Celles qui ont du goût, et celles qui\n<<portrait hgss-cliente-boutique neutre>>\nGurvan: n’en ont pas.\n<<portrait hgss-cliente-boutique perplexe>>\nGurvan: Toi... Tu appartiens à quel type?\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "neutre",
+      "perplexe"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-cliente-boutique",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "Gurvan",
+        "characterId": "hgss-cliente-boutique",
+        "state": "neutre",
+        "text": "Il existe 2 types de personnes. Celles qui ont du goût, et celles qui"
+      },
+      {
+        "speaker": "Gurvan",
+        "characterId": "hgss-cliente-boutique",
+        "state": "neutre",
+        "text": "n’en ont pas."
+      },
+      {
+        "speaker": "Gurvan",
+        "characterId": "hgss-cliente-boutique",
+        "state": "perplexe",
+        "text": "Toi... Tu appartiens à quel type?"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-205-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-205-1.yarn",
+    "beforeSha256": "fd317734c16c0beab3126d4411cecac3208e91069aac028b6c1c020afc66dfba",
+    "beforeSource": "title: Start\n---\nGurvan: Eblouissant!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-cliente-boutique neutre>>\nGurvan: Eblouissant!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Gurvan",
+        "characterId": "hgss-cliente-boutique",
+        "state": "neutre",
+        "text": "Eblouissant!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-205-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-205-2.yarn",
+    "beforeSha256": "997535a8705b9627a961c8a456b6f23419a5dcc00d0bd792707d4fe8070c1bdd",
+    "beforeSource": "title: Start\n---\nGurvan: Ton goût en matière de Pokémon est indiscutable! Tu as beaucoup d’avenir!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-cliente-boutique neutre>>\nGurvan: Ton goût en matière de Pokémon est indiscutable! Tu as beaucoup d’avenir!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Gurvan",
+        "characterId": "hgss-cliente-boutique",
+        "state": "neutre",
+        "text": "Ton goût en matière de Pokémon est indiscutable! Tu as beaucoup d’avenir!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-206-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-206-0.yarn",
+    "beforeSha256": "e258c7c19f4fe7a15b07e31316a3a4fe6226f2f9258d652fcd3f09dd2517316a",
+    "beforeSource": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest souriant>>\nGerry: Je m’entraîne. Ça te tente?\n===\n",
+    "source": "title: Start\n<<portrait hgss-habitante-maison-ouest neutre>>\n---\n<<portrait hgss-habitante-maison-ouest souriant>>\nGerry: Je m’entraîne. Ça te tente?\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-habitante-maison-ouest",
+        "state": "neutre",
+        "text": "---"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-363-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-363-0.yarn",
+    "beforeSha256": "bfdda5fd91e7bc4bf412a4e0f22095e98bcc0a842773a9f8f8f78e1f2356de68",
+    "beforeSource": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest souriant>>\nEmma: J’irais n’importe où avec le Pokémon de mes rêves.\n<<portrait hgss-habitante-maison-ouest souriant>>\nEmma: C’est ça la beauté d’être Dresseur.\n===\n",
+    "source": "title: Start\n<<portrait hgss-habitante-maison-ouest neutre>>\n---\n<<portrait hgss-habitante-maison-ouest souriant>>\nEmma: J’irais n’importe où avec le Pokémon de mes rêves.\n<<portrait hgss-habitante-maison-ouest souriant>>\nEmma: C’est ça la beauté d’être Dresseur.\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-habitante-maison-ouest",
+        "state": "neutre",
+        "text": "---"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-c708-vanessa-16",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/c708-vanessa-16.yarn",
+    "beforeSha256": "99582f22b09230f71f10b8ba5842ba79fb5fb5cecac433b3f143337afa73381e",
+    "beforeSource": "title: Start\n---\nVanessa: Ouais! On est vendredi!\nJe suis Vanessa, du vendredi!\nBonjour toi!\nVoilà un Pic Venin pour toi!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-maison-griotte neutre>>\nVanessa: Ouais! On est vendredi!\nJe suis Vanessa, du vendredi!\nBonjour toi!\nVoilà un Pic Venin pour toi!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Vanessa",
+        "characterId": "hgss-habitant-maison-griotte",
+        "state": "neutre",
+        "text": "Ouais! On est vendredi!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-c708-vanessa-17",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/c708-vanessa-17.yarn",
+    "beforeSha256": "09f6e668f4afa9d389c02fe59bf2695851bcd903d2a725ca93dc7dfa917190a3",
+    "beforeSource": "title: Start\n---\nVanessa: Donne-le à un Pokémon qui a\ndes capacités du type Poison.\nOh!\nC’est terrible!\nTu verras à quel point ça peut les\naméliorer!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-maison-griotte neutre>>\nVanessa: Donne-le à un Pokémon qui a\ndes capacités du type Poison.\nOh!\nC’est terrible!\nTu verras à quel point ça peut les\naméliorer!\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Vanessa",
+        "characterId": "hgss-habitant-maison-griotte",
+        "state": "neutre",
+        "text": "Donne-le à un Pokémon qui a"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-c708-vanessa-18",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/c708-vanessa-18.yarn",
+    "beforeSha256": "04058d7915acc807e1ca9ec8504c7da8419d41a17ee3a35a15f1619c75aa65a7",
+    "beforeSource": "title: Start\n---\nVanessa: Ouais!\nQuel est le meilleur jour de la semaine?\nMoi j’aime le vendredi, hé oui!\nT’es pas d’accord?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-maison-griotte neutre>>\nVanessa: Ouais!\nQuel est le meilleur jour de la semaine?\nMoi j’aime le vendredi, hé oui!\nT’es pas d’accord?\n===\n",
+    "states": [
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "Vanessa",
+        "characterId": "hgss-habitant-maison-griotte",
+        "state": "neutre",
+        "text": "Ouais!"
+      }
+    ]
+  },
+  {
+    "dialogueId": "hgss-r29-r29-conseil-sauvegarde",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/r29-conseil-sauvegarde.yarn",
+    "beforeSha256": "37aca6247c9a6b8053b26b0b5cc70fdd17dcb93dd801d3e87d462fbfe95c1972",
+    "beforeSource": "title: Start\n---\nSi tu veux faire une pause, n’oublie pas de sauvegarder ta partie.\n===\n",
+    "source": "title: Start\n<<portrait hgss-habitant-corpulent neutre>>\n---\n<<portrait hgss-habitant-corpulent neutre>>\nSi tu veux faire une pause, n’oublie pas de sauvegarder ta partie.\n===\n",
+    "states": [
+      "neutre",
+      "neutre"
+    ],
+    "additions": [
+      {
+        "speaker": "",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "---"
+      },
+      {
+        "speaker": "",
+        "characterId": "hgss-habitant-corpulent",
+        "state": "neutre",
+        "text": "Si tu veux faire une pause, n’oublie pas de sauvegarder ta partie."
+      }
+    ]
+  }
+]

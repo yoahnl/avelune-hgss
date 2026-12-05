@@ -1,0 +1,577 @@
+{
+  "index": "user-revision-policier-expressions",
+  "model": "picsart-flux-2-klein",
+  "batch": [
+    {
+      "id": "policier-revision-souriant",
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS — souriant",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/8486b031-9405-470d-9fe0-f091b2d32237.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/7abed1a6-b1ba-4558-b57e-43cb8fde23f3.jpg"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT ADULT male police officer in the original HGSS sprite in IMAGE 1. Translate his game sprite into smooth official Pokémon HGSS illustrated character artwork. Preserve his recognizable uniform: shallow navy PEAKED POLICE CAP with a flat crown, black visor, pale trim and prominent GOLD BADGE on the front; short dark hair; navy uniform jacket with lapels over a white shirt collar and black necktie. Normal adult proportions, slender mature face, pointed nose, small alert eyes under the visor, defined jaw and restrained brows. A professional adult officer, not a child with a large round hat. The cap is modest and proportional to his head, matching the sprite silhouette. Calm neutral authoritative expression, closed mouth, clean-shaven face. Three-quarter frontal view with both eyes visible. Full cap, ears and shoulders inside the canvas with generous pure-white space around them. Clean dark ink outlines, flat colors and simple cel shading, natural adult Pokémon game-art proportions. No held flashlight, baton, hands, props, other people, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: warm happy smile, cheerful eyes and gently lifted eyebrows. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_c56e66b48305ca7730671a78",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-34",
+      "state": "souriant"
+    },
+    {
+      "id": "policier-revision-surpris",
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS — surpris",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/8486b031-9405-470d-9fe0-f091b2d32237.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/7abed1a6-b1ba-4558-b57e-43cb8fde23f3.jpg"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT ADULT male police officer in the original HGSS sprite in IMAGE 1. Translate his game sprite into smooth official Pokémon HGSS illustrated character artwork. Preserve his recognizable uniform: shallow navy PEAKED POLICE CAP with a flat crown, black visor, pale trim and prominent GOLD BADGE on the front; short dark hair; navy uniform jacket with lapels over a white shirt collar and black necktie. Normal adult proportions, slender mature face, pointed nose, small alert eyes under the visor, defined jaw and restrained brows. A professional adult officer, not a child with a large round hat. The cap is modest and proportional to his head, matching the sprite silhouette. Calm neutral authoritative expression, closed mouth, clean-shaven face. Three-quarter frontal view with both eyes visible. Full cap, ears and shoulders inside the canvas with generous pure-white space around them. Clean dark ink outlines, flat colors and simple cel shading, natural adult Pokémon game-art proportions. No held flashlight, baton, hands, props, other people, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: wide startled eyes, raised eyebrows and small round open mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_27f0a9551dd1e66faed1862b",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-34",
+      "state": "surpris"
+    },
+    {
+      "id": "policier-revision-inquiet",
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS — inquiet",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/8486b031-9405-470d-9fe0-f091b2d32237.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/7abed1a6-b1ba-4558-b57e-43cb8fde23f3.jpg"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT ADULT male police officer in the original HGSS sprite in IMAGE 1. Translate his game sprite into smooth official Pokémon HGSS illustrated character artwork. Preserve his recognizable uniform: shallow navy PEAKED POLICE CAP with a flat crown, black visor, pale trim and prominent GOLD BADGE on the front; short dark hair; navy uniform jacket with lapels over a white shirt collar and black necktie. Normal adult proportions, slender mature face, pointed nose, small alert eyes under the visor, defined jaw and restrained brows. A professional adult officer, not a child with a large round hat. The cap is modest and proportional to his head, matching the sprite silhouette. Calm neutral authoritative expression, closed mouth, clean-shaven face. Three-quarter frontal view with both eyes visible. Full cap, ears and shoulders inside the canvas with generous pure-white space around them. Clean dark ink outlines, flat colors and simple cel shading, natural adult Pokémon game-art proportions. No held flashlight, baton, hands, props, other people, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: clearly raised inner eyebrows, anxious eyes and downturned tense mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_66476b600fba5f0402ae7a32",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-34",
+      "state": "inquiet"
+    },
+    {
+      "id": "policier-revision-serieux",
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS — serieux",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/8486b031-9405-470d-9fe0-f091b2d32237.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/7abed1a6-b1ba-4558-b57e-43cb8fde23f3.jpg"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT ADULT male police officer in the original HGSS sprite in IMAGE 1. Translate his game sprite into smooth official Pokémon HGSS illustrated character artwork. Preserve his recognizable uniform: shallow navy PEAKED POLICE CAP with a flat crown, black visor, pale trim and prominent GOLD BADGE on the front; short dark hair; navy uniform jacket with lapels over a white shirt collar and black necktie. Normal adult proportions, slender mature face, pointed nose, small alert eyes under the visor, defined jaw and restrained brows. A professional adult officer, not a child with a large round hat. The cap is modest and proportional to his head, matching the sprite silhouette. Calm neutral authoritative expression, closed mouth, clean-shaven face. Three-quarter frontal view with both eyes visible. Full cap, ears and shoulders inside the canvas with generous pure-white space around them. Clean dark ink outlines, flat colors and simple cel shading, natural adult Pokémon game-art proportions. No held flashlight, baton, hands, props, other people, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: focused determined eyes, firm brows and closed mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_4a459097396145476e82445f",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-34",
+      "state": "serieux"
+    },
+    {
+      "id": "policier-revision-perplexe",
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS — perplexe",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/8486b031-9405-470d-9fe0-f091b2d32237.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/7abed1a6-b1ba-4558-b57e-43cb8fde23f3.jpg"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT ADULT male police officer in the original HGSS sprite in IMAGE 1. Translate his game sprite into smooth official Pokémon HGSS illustrated character artwork. Preserve his recognizable uniform: shallow navy PEAKED POLICE CAP with a flat crown, black visor, pale trim and prominent GOLD BADGE on the front; short dark hair; navy uniform jacket with lapels over a white shirt collar and black necktie. Normal adult proportions, slender mature face, pointed nose, small alert eyes under the visor, defined jaw and restrained brows. A professional adult officer, not a child with a large round hat. The cap is modest and proportional to his head, matching the sprite silhouette. Calm neutral authoritative expression, closed mouth, clean-shaven face. Three-quarter frontal view with both eyes visible. Full cap, ears and shoulders inside the canvas with generous pure-white space around them. Clean dark ink outlines, flat colors and simple cel shading, natural adult Pokémon game-art proportions. No held flashlight, baton, hands, props, other people, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: one eyebrow clearly raised much higher than the other and a questioning asymmetrical mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_af67bca558b9f33697ccdf07",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-34",
+      "state": "perplexe"
+    },
+    {
+      "id": "policier-revision-enerve",
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS — enerve",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/8486b031-9405-470d-9fe0-f091b2d32237.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/7abed1a6-b1ba-4558-b57e-43cb8fde23f3.jpg"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT ADULT male police officer in the original HGSS sprite in IMAGE 1. Translate his game sprite into smooth official Pokémon HGSS illustrated character artwork. Preserve his recognizable uniform: shallow navy PEAKED POLICE CAP with a flat crown, black visor, pale trim and prominent GOLD BADGE on the front; short dark hair; navy uniform jacket with lapels over a white shirt collar and black necktie. Normal adult proportions, slender mature face, pointed nose, small alert eyes under the visor, defined jaw and restrained brows. A professional adult officer, not a child with a large round hat. The cap is modest and proportional to his head, matching the sprite silhouette. Calm neutral authoritative expression, closed mouth, clean-shaven face. Three-quarter frontal view with both eyes visible. Full cap, ears and shoulders inside the canvas with generous pure-white space around them. Clean dark ink outlines, flat colors and simple cel shading, natural adult Pokémon game-art proportions. No held flashlight, baton, hands, props, other people, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: deeply furrowed eyebrows, intense narrowed eyes and gritted teeth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_174cb65d1dd9644c993e68a5",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-34",
+      "state": "enerve"
+    }
+  ],
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "3e9b7841-8035-4d52-ac73-ffd38e768f5c",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "jobs": [
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "3e9b7841-8035-4d52-ac73-ffd38e768f5c",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "8f3ff18e-66bf-47cc-a4a1-5e1a77a7f030",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "5ed72ccf-8227-4ada-82ab-167e1ff237b0",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "0a8753ab-3190-4a1b-b3aa-684643e9d273",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "d357f9e2-4877-4af4-9922-503ea05a1dd4",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "c5aec614-f43d-4e16-8f05-8fd0528ed23b",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      }
+    ],
+    "items": [
+      {
+        "index": 0,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: warm happy smile, cheerful eyes and gently lifted eyebrows. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Policier HGSS — souriant",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "3e9b7841-8035-4d52-ac73-ffd38e768f5c",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: wide startled eyes, raised eyebrows and small round open mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Policier HGSS — surpris",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "8f3ff18e-66bf-47cc-a4a1-5e1a77a7f030",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: clearly raised inner eyebrows, anxious eyes and downturned tense mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Policier HGSS — inquiet",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "5ed72ccf-8227-4ada-82ab-167e1ff237b0",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: focused determined eyes, firm brows and closed mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Policier HGSS — serieux",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "0a8753ab-3190-4a1b-b3aa-684643e9d273",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: one eyebrow clearly raised much higher than the other and a questioning asymmetrical mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Policier HGSS — perplexe",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "d357f9e2-4877-4af4-9922-503ea05a1dd4",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of the SAME ADULT HGSS police officer from image 1 and the corrected working portrait in image 2. Preserve the mature slender face, pointed nose, small alert eyes, defined adult jaw, short dark hair, shallow navy peaked cap with black visor, pale band and SIMPLE GOLD FIVE-POINT STAR, navy jacket with lapels, white shirt collar and black necktie. The badge remains a plain gold star without a shield, wreath, lettering or extra symbols. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: deeply furrowed eyebrows, intense narrowed eyes and gritted teeth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Policier HGSS — enerve",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "c5aec614-f43d-4e16-8f05-8fd0528ed23b",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      }
+    ],
+    "status": "ACCEPTED",
+    "model": "picsart-flux-2-klein",
+    "modelName": "Flux 2 Klein 4B",
+    "title": "HGSS — nouvelles expressions, policier",
+    "count": 6,
+    "summary": "6 generations submitted to Flux 2 Klein 4B for 6 prompts in one call. This call's card follows them and reports back when all finish; without a card, poll each with picsart_job_status."
+  },
+  "outputSuffix": "-user-review-v12.jpg",
+  "reviewOnly": true,
+  "quotedCredits": 0,
+  "results": [
+    {
+      "designId": "policier-revision-souriant",
+      "result": {
+        "id": "3e9b7841-8035-4d52-ac73-ffd38e768f5c",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6460cee3-2bc2-47d2-9d44-aab84ee472b0.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6460cee3-2bc2-47d2-9d44-aab84ee472b0.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/6460cee3-2bc2-47d2-9d44-aab84ee472b0.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6460cee3-2bc2-47d2-9d44-aab84ee472b0.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6460cee3-2bc2-47d2-9d44-aab84ee472b0.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "policier-revision-surpris",
+      "result": {
+        "id": "8f3ff18e-66bf-47cc-a4a1-5e1a77a7f030",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d563fade-608c-49e4-a908-069543feed48.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d563fade-608c-49e4-a908-069543feed48.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/d563fade-608c-49e4-a908-069543feed48.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d563fade-608c-49e4-a908-069543feed48.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d563fade-608c-49e4-a908-069543feed48.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "policier-revision-inquiet",
+      "result": {
+        "id": "5ed72ccf-8227-4ada-82ab-167e1ff237b0",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/76af1276-93b5-468b-93da-2b8adbdca949.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/76af1276-93b5-468b-93da-2b8adbdca949.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/76af1276-93b5-468b-93da-2b8adbdca949.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/76af1276-93b5-468b-93da-2b8adbdca949.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/76af1276-93b5-468b-93da-2b8adbdca949.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "policier-revision-serieux",
+      "result": {
+        "id": "0a8753ab-3190-4a1b-b3aa-684643e9d273",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/088b37d1-1294-4e8c-8c1d-8ebe5d3293c5.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/088b37d1-1294-4e8c-8c1d-8ebe5d3293c5.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/088b37d1-1294-4e8c-8c1d-8ebe5d3293c5.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/088b37d1-1294-4e8c-8c1d-8ebe5d3293c5.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/088b37d1-1294-4e8c-8c1d-8ebe5d3293c5.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "policier-revision-perplexe",
+      "result": {
+        "id": "d357f9e2-4877-4af4-9922-503ea05a1dd4",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/54a78d42-e5a3-416b-841f-a3e15f041049.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/54a78d42-e5a3-416b-841f-a3e15f041049.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/54a78d42-e5a3-416b-841f-a3e15f041049.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/54a78d42-e5a3-416b-841f-a3e15f041049.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/54a78d42-e5a3-416b-841f-a3e15f041049.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "policier-revision-enerve",
+      "result": {
+        "id": "c5aec614-f43d-4e16-8f05-8fd0528ed23b",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5cef5895-c6f0-4b79-a8f7-ecabe35599a6.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5cef5895-c6f0-4b79-a8f7-ecabe35599a6.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/5cef5895-c6f0-4b79-a8f7-ecabe35599a6.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5cef5895-c6f0-4b79-a8f7-ecabe35599a6.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5cef5895-c6f0-4b79-a8f7-ecabe35599a6.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    }
+  ],
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "policier-revision-souriant-expressions-user-review-v12.jpg",
+          "createdUid": "f4d6dd35-e6dd-498d-8072-43831ab4fde3",
+          "url": "https://gcdn.picsart.com/cloud-storage/48a9d353-2e09-4128-9b16-4391861d4478.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "policier-revision-surpris-expressions-user-review-v12.jpg",
+          "createdUid": "cd7710e7-7825-435e-8d46-c7c336c426da",
+          "url": "https://gcdn.picsart.com/cloud-storage/da2c6b1f-7951-45ea-9c50-c07b280f4afb.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "policier-revision-inquiet-expressions-user-review-v12.jpg",
+          "createdUid": "629c6625-69a7-4df7-886e-62fe2fa068ee",
+          "url": "https://gcdn.picsart.com/cloud-storage/adbb2ce9-73d1-41c2-bcc6-4edbb88cbcaf.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "policier-revision-serieux-expressions-user-review-v12.jpg",
+          "createdUid": "3eaf1d31-d0ea-44eb-9826-9492d672c6f5",
+          "url": "https://gcdn.picsart.com/cloud-storage/9c098c92-a857-4da3-9b6e-0a61d7914746.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "policier-revision-perplexe-expressions-user-review-v12.jpg",
+          "createdUid": "7f71a5b9-8ad7-43f6-b3cf-7e81d6d7e4a6",
+          "url": "https://gcdn.picsart.com/cloud-storage/1b0da5f6-8652-4dd5-8ecc-0064990193e6.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "policier-revision-enerve-expressions-user-review-v12.jpg",
+          "createdUid": "92edb9e9-a911-4206-b1f6-e1501c4882e9",
+          "url": "https://gcdn.picsart.com/cloud-storage/0d2e8b67-321c-4546-8604-c37492c89347.jpg",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "f4d6dd35-e6dd-498d-8072-43831ab4fde3",
+      "url": "https://gcdn.picsart.com/cloud-storage/48a9d353-2e09-4128-9b16-4391861d4478.jpg",
+      "durability": "durable",
+      "message": "Saved 6 of 6 files to Drive."
+    }
+  },
+  "reviewManifest": [
+    {
+      "id": "policier-revision-souriant",
+      "label": "Policier HGSS — souriant",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-souriant-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      ]
+    },
+    {
+      "id": "policier-revision-surpris",
+      "label": "Policier HGSS — surpris",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-surpris-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      ]
+    },
+    {
+      "id": "policier-revision-inquiet",
+      "label": "Policier HGSS — inquiet",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-inquiet-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      ]
+    },
+    {
+      "id": "policier-revision-serieux",
+      "label": "Policier HGSS — serieux",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-serieux-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      ]
+    },
+    {
+      "id": "policier-revision-perplexe",
+      "label": "Policier HGSS — perplexe",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-perplexe-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      ]
+    },
+    {
+      "id": "policier-revision-enerve",
+      "label": "Policier HGSS — enerve",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-enerve-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      ]
+    }
+  ]
+}

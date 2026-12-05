@@ -1,0 +1,29 @@
+[
+  {
+    "id": "hgss-design-286",
+    "label": "Hôtesse du Centre Pokémon",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-286-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-286-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-40",
+    "label": "Ouvrier",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-40-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-40-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-317",
+    "label": "Gamin",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-317-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-317-reference.png"
+    ]
+  }
+]

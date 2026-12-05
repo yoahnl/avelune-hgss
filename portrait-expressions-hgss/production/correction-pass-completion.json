@@ -1,0 +1,31 @@
+{
+  "designIds": [
+    "hgss-design-229",
+    "hgss-design-218",
+    "hgss-design-34",
+    "hgss-design-223",
+    "hgss-design-357",
+    "hgss-design-330",
+    "hgss-design-328",
+    "hgss-design-351",
+    "hgss-design-371",
+    "hgss-design-372",
+    "hgss-design-366"
+  ],
+  "correctedDesigns": 11,
+  "correctedPortraits": 77,
+  "extraRecoveredDesign": "hgss-design-325",
+  "extraRecoveredPortraits": 7,
+  "finalPackDesigns": 108,
+  "finalPackPortraits": 756,
+  "creditsSpentThisPass": 11,
+  "totalPicsartCreditsSpent": 120,
+  "currentPicsartBalance": 380,
+  "manifest": "selected-portraits.json",
+  "archive": "hgss-108-designs-756-portraits-v1.zip",
+  "gameWritesThisPass": 0,
+  "implementationPending": true,
+  "archiveBytes": 69905571,
+  "allArchivedHashesMatch": true,
+  "finalArianeFramingVerified": true
+}

@@ -1,0 +1,11 @@
+{
+  "sessionId": 44745,
+  "exitCode": 0,
+  "stage": "complete",
+  "mutations": 91,
+  "manifest": "import-wave-4.json",
+  "individualReceiptFile": "import-wave-4-receipts.json",
+  "individualReceiptFileCount": 36,
+  "remainingIndividualLogs": "The process completed all 91 operations. The final PTY output was truncated by the tool and the individual receipt archive is partial.",
+  "catalogWritesSuspended": true
+}

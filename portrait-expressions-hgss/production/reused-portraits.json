@@ -1,0 +1,68 @@
+[
+  {
+    "designId": "hgss-design-99",
+    "state": "neutre",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/reused/hgss-design-99/neutre.png",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/jeu/assets/characters/hgss-orme/portrait-neutre-v2.png",
+    "reusedExistingPortrait": true,
+    "dimensions": [
+      340,
+      384
+    ]
+  },
+  {
+    "designId": "hgss-design-99",
+    "state": "souriant",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/reused/hgss-design-99/souriant.png",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/jeu/assets/characters/hgss-orme/portrait-souriant-v1.png",
+    "reusedExistingPortrait": true,
+    "dimensions": [
+      340,
+      384
+    ]
+  },
+  {
+    "designId": "hgss-design-99",
+    "state": "surpris",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/reused/hgss-design-99/surpris.png",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/jeu/assets/characters/hgss-orme/portrait-surpris-v1.png",
+    "reusedExistingPortrait": true,
+    "dimensions": [
+      340,
+      384
+    ]
+  },
+  {
+    "designId": "hgss-design-99",
+    "state": "inquiet",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/reused/hgss-design-99/inquiet.png",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/jeu/assets/characters/hgss-orme/portrait-inquiet-v1.png",
+    "reusedExistingPortrait": true,
+    "dimensions": [
+      340,
+      384
+    ]
+  },
+  {
+    "designId": "hgss-design-99",
+    "state": "serieux",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/reused/hgss-design-99/serieux.png",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/jeu/assets/characters/hgss-orme/portrait-serieux-v1.png",
+    "reusedExistingPortrait": true,
+    "dimensions": [
+      340,
+      384
+    ]
+  },
+  {
+    "designId": "hgss-design-99",
+    "state": "perplexe",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/reused/hgss-design-99/perplexe.png",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/jeu/assets/characters/hgss-orme/portrait-perplexe-v1.png",
+    "reusedExistingPortrait": true,
+    "dimensions": [
+      340,
+      384
+    ]
+  }
+]

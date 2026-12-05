@@ -1,0 +1,7 @@
+{
+  "sessionId": 10756,
+  "exitCode": 0,
+  "testsPassed": 11,
+  "command": "flutter test --no-pub test/spatial_dialogue_portraits_test.dart test/dialogue_portrait_resolver_test.dart",
+  "scope": "Engine regression tests. New production catalogue not yet validated."
+}

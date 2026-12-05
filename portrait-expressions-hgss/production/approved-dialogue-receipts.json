@@ -1,0 +1,110 @@
+[
+  {
+    "stage": "applied",
+    "dialogueId": "bgc-mauville-73-11",
+    "lineCount": 4,
+    "sourceTextPreserved": true,
+    "operationId": "ef5f636b-f334-49b0-be7c-44411c2eee04",
+    "receiptId": "receipt_document_f5701fdbd4efb24e3c98ff301c71c4c1"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch6-defi-20",
+    "lineCount": 5,
+    "sourceTextPreserved": true,
+    "operationId": "12a37ac5-b03e-4405-8a7c-7af4030528a0",
+    "receiptId": "receipt_document_a3e7d312dae5a5a15fc1d07d31eb5d05"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch6-apres-20",
+    "lineCount": 5,
+    "sourceTextPreserved": true,
+    "operationId": "9bb32c8a-3265-4a6d-bf6f-4af553895269",
+    "receiptId": "receipt_document_b8374ab35eb6872e02885b7308d25aec"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch6-victoire-20",
+    "lineCount": 6,
+    "sourceTextPreserved": true,
+    "operationId": "fc26a5c4-0276-42a6-9868-905c3d936d95",
+    "receiptId": "receipt_document_575ea19acb0627a3c4f6d196190af745"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch6-badge-effets",
+    "lineCount": 4,
+    "sourceTextPreserved": true,
+    "operationId": "5c8cba87-a87b-45ba-841f-536e19c10768",
+    "receiptId": "receipt_document_6ab13fa2d26e8c3659f758ff9a9c14a1"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch6-ct-explication-20",
+    "lineCount": 8,
+    "sourceTextPreserved": true,
+    "operationId": "ab3353b3-ff73-42ee-8979-b7cf3d6b2b24",
+    "receiptId": "receipt_document_00e561341ca02ae3ab6f0e2f31604cad"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch7-parole-169-5-6",
+    "lineCount": 2,
+    "sourceTextPreserved": true,
+    "operationId": "3ac3bac9-2061-4580-a041-f11908c2c382",
+    "receiptId": "receipt_document_7202e0424c26453e1da5b35719a9a5f4"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch7-revisite-dresseur-206-0",
+    "lineCount": 1,
+    "sourceTextPreserved": true,
+    "operationId": "1eb2620c-9c1a-4370-8617-2865e45f9795",
+    "receiptId": "receipt_document_c499b93385f0ec47b97c7a952d46366c"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch7-revisite-dresseur-206-1",
+    "lineCount": 1,
+    "sourceTextPreserved": true,
+    "operationId": "da43bd9b-5e4d-4541-9899-b341b5b8f7ce",
+    "receiptId": "receipt_document_29073e1b1559a8afaaa872daa289cf31"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch7-revisite-dresseur-206-2",
+    "lineCount": 1,
+    "sourceTextPreserved": true,
+    "operationId": "52589b37-b927-4f55-828e-2ba1289a7dce",
+    "receiptId": "receipt_document_37c6ffdeb395d505e57cf88c0e08c6f8"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch7-revisite-dresseur-363-0",
+    "lineCount": 2,
+    "sourceTextPreserved": true,
+    "operationId": "a4ffae9b-4128-4e40-8aaa-65e964ea14a4",
+    "receiptId": "receipt_document_d2ca894904855c246be9c17a935b226f"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch7-revisite-dresseur-363-1",
+    "lineCount": 1,
+    "sourceTextPreserved": true,
+    "operationId": "bc033ae6-30bd-4010-96db-65e44dc09287",
+    "receiptId": "receipt_document_187d29464b407341d6bd46a31e0d88fe"
+  },
+  {
+    "stage": "applied",
+    "dialogueId": "hgss-ch7-revisite-dresseur-363-2",
+    "lineCount": 2,
+    "sourceTextPreserved": true,
+    "operationId": "d62b6ec8-4763-49f4-82f2-52617a17f4d7",
+    "receiptId": "receipt_document_e1bce5f3b6cb80110e1df28fad29f7cb"
+  },
+  {
+    "stage": "complete",
+    "dialoguesApplied": 13
+  }
+]

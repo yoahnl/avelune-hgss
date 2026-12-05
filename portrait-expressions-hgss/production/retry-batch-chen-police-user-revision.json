@@ -1,0 +1,293 @@
+{
+  "index": "chen-police-user-revision",
+  "model": "picsart-flux-2-klein",
+  "batch": [
+    {
+      "id": "chen-revision-neutral",
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen — visage corrigé",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/322d15b8-db9b-4be8-8c2b-f21e28f4b0bb.png",
+        "https://gcdn.picsart.com/picsart-mcp/b757eff4-5313-4614-8648-ce1e4877c5f9.png",
+        "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT Professor Oak / Professeur Chen in images 1 and 2. Image 1 is official FireRed/LeafGreen character art, image 2 is a close view of that exact face. Image 3 is the HGSS game sprite for his outfit. Preserve the recognizable canonical face: light-grey angular swept-back quiff with the same pointed central fringe, very THICK BLACK WEDGE-SHAPED EYEBROWS, simple black oval eyes shaped exactly like the official reference, small simple nose, full cheeks, clean-shaven chin and friendly mature face. Preserve the reference's exact face proportions and hairstyle. White laboratory coat over the HGSS mauve-purple collared shirt. Calm relaxed closed-mouth expression. Smooth Pokémon HGSS illustrated game-art style, clean dark outlines, flat colors and restrained cel shading. Use the original official face instead of inventing an elderly man. Keep skin smooth as in the illustration, with very few expression lines. Entire hair, ears and upper shoulders inside a portrait canvas with generous pure-white margins. One person, white background, no hands, books, props, text, labels, borders or grid.",
+      "prompt": "Pokémon HGSS clean illustrated character artwork, thin dark ink outlines, flat colors and restrained cel shading.\n\nDraw ONE neutral head-and-shoulders portrait of the EXACT Professor Oak / Professeur Chen in images 1 and 2. Image 1 is official FireRed/LeafGreen character art, image 2 is a close view of that exact face. Image 3 is the HGSS game sprite for his outfit. Preserve the recognizable canonical face: light-grey angular swept-back quiff with the same pointed central fringe, very THICK BLACK WEDGE-SHAPED EYEBROWS, simple black oval eyes shaped exactly like the official reference, small simple nose, full cheeks, clean-shaven chin and friendly mature face. Preserve the reference's exact face proportions and hairstyle. White laboratory coat over the HGSS mauve-purple collared shirt. Calm relaxed closed-mouth expression. Smooth Pokémon HGSS illustrated game-art style, clean dark outlines, flat colors and restrained cel shading. Use the original official face instead of inventing an elderly man. Keep skin smooth as in the illustration, with very few expression lines. Entire hair, ears and upper shoulders inside a portrait canvas with generous pure-white margins. One person, white background, no hands, books, props, text, labels, borders or grid.\n\nIMAGE 1 — Original official Professor Oak identity art.\nIMAGE 2 — Exact face and hair details from the original art.\nIMAGE 3 — Required HGSS outfit and sprite identity.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_919072d644214e16c240925c",
+      "aspectRatio": "3:4"
+    },
+    {
+      "id": "policier-revision-neutral",
+      "designId": "hgss-design-34",
+      "label": "Policier HGSS — vrai design",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/8486b031-9405-470d-9fe0-f091b2d32237.png"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT ADULT male police officer in the original HGSS sprite in IMAGE 1. Translate his game sprite into smooth official Pokémon HGSS illustrated character artwork. Preserve his recognizable uniform: shallow navy PEAKED POLICE CAP with a flat crown, black visor, pale trim and prominent GOLD BADGE on the front; short dark hair; navy uniform jacket with lapels over a white shirt collar and black necktie. Normal adult proportions, slender mature face, pointed nose, small alert eyes under the visor, defined jaw and restrained brows. A professional adult officer, not a child with a large round hat. The cap is modest and proportional to his head, matching the sprite silhouette. Calm neutral authoritative expression, closed mouth, clean-shaven face. Three-quarter frontal view with both eyes visible. Full cap, ears and shoulders inside the canvas with generous pure-white space around them. Clean dark ink outlines, flat colors and simple cel shading, natural adult Pokémon game-art proportions. No held flashlight, baton, hands, props, other people, text, labels, borders or grid.",
+      "prompt": "Pokémon HGSS clean illustrated character artwork, thin dark ink outlines, flat colors and restrained cel shading.\n\nDraw ONE neutral head-and-shoulders portrait of the EXACT ADULT male police officer in the original HGSS sprite in IMAGE 1. Translate his game sprite into smooth official Pokémon HGSS illustrated character artwork. Preserve his recognizable uniform: shallow navy PEAKED POLICE CAP with a flat crown, black visor, pale trim and prominent GOLD BADGE on the front; short dark hair; navy uniform jacket with lapels over a white shirt collar and black necktie. Normal adult proportions, slender mature face, pointed nose, small alert eyes under the visor, defined jaw and restrained brows. A professional adult officer, not a child with a large round hat. The cap is modest and proportional to his head, matching the sprite silhouette. Calm neutral authoritative expression, closed mouth, clean-shaven face. Three-quarter frontal view with both eyes visible. Full cap, ears and shoulders inside the canvas with generous pure-white space around them. Clean dark ink outlines, flat colors and simple cel shading, natural adult Pokémon game-art proportions. No held flashlight, baton, hands, props, other people, text, labels, borders or grid.\n\nIMAGE 1 — Required original HGSS police officer identity, cap and uniform.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_246c52551ce05222358890ec",
+      "aspectRatio": "3:4"
+    }
+  ],
+  "quotes": [
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/322d15b8-db9b-4be8-8c2b-f21e28f4b0bb.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 633327,
+          "width": 805,
+          "height": 1504
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/b757eff4-5313-4614-8648-ce1e4877c5f9.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 124024,
+          "width": 475,
+          "height": 490
+        },
+        {
+          "index": 3,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 3603,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/8486b031-9405-470d-9fe0-f091b2d32237.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 4877,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 0
+    }
+  ],
+  "balanceBefore": {
+    "balances": [
+      {
+        "unit": "credits",
+        "amount": "380",
+        "pools": {
+          "plan": "380",
+          "topUps": "0"
+        },
+        "resetsAt": "2026-12-03T22:08:36.756Z"
+      }
+    ]
+  },
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "4dbd6f41-736a-4a6f-b44e-f38e7c6ca7a4",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "jobs": [
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "4dbd6f41-736a-4a6f-b44e-f38e7c6ca7a4",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "955090ff-019a-4bd8-8839-90b72a632a8e",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      }
+    ],
+    "items": [
+      {
+        "index": 0,
+        "prompt": "Pokémon HGSS clean illustrated character artwork, thin dark ink outlines, flat colors and restrained cel shading.\n\nDraw ONE neutral head-and-shoulders portrait of the EXACT Professor Oak / Professeur Chen in images 1 and 2. Image 1 is official FireRed/LeafGreen character art, image 2 is a close view of that exact face. Image 3 is the HGSS game sprite for his outfit. Preserve the recognizable canonical face: light-grey angular swept-back quiff with the same pointed central fringe, very THICK BLACK WEDGE-SHAPED EYEBROWS, simple black oval eyes shaped exactly like the official reference, small simple nose, full cheeks, clean-shaven chin and friendly mature face. Preserve the reference's exact face proportions and hairstyle. White laboratory coat over the HGSS mauve-purple collared shirt. Calm relaxed closed-mouth expression. Smooth Pokémon HGSS illustrated game-art style, clean dark outlines, flat colors and restrained cel shading. Use the original official face instead of inventing an elderly man. Keep skin smooth as in the illustration, with very few expression lines. Entire hair, ears and upper shoulders inside a portrait canvas with generous pure-white margins. One person, white background, no hands, books, props, text, labels, borders or grid.\n\nIMAGE 1 — Original official Professor Oak identity art.\nIMAGE 2 — Exact face and hair details from the original art.\nIMAGE 3 — Required HGSS outfit and sprite identity.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Professeur Chen — visage corrigé",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "4dbd6f41-736a-4a6f-b44e-f38e7c6ca7a4",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "prompt": "Pokémon HGSS clean illustrated character artwork, thin dark ink outlines, flat colors and restrained cel shading.\n\nDraw ONE neutral head-and-shoulders portrait of the EXACT ADULT male police officer in the original HGSS sprite in IMAGE 1. Translate his game sprite into smooth official Pokémon HGSS illustrated character artwork. Preserve his recognizable uniform: shallow navy PEAKED POLICE CAP with a flat crown, black visor, pale trim and prominent GOLD BADGE on the front; short dark hair; navy uniform jacket with lapels over a white shirt collar and black necktie. Normal adult proportions, slender mature face, pointed nose, small alert eyes under the visor, defined jaw and restrained brows. A professional adult officer, not a child with a large round hat. The cap is modest and proportional to his head, matching the sprite silhouette. Calm neutral authoritative expression, closed mouth, clean-shaven face. Three-quarter frontal view with both eyes visible. Full cap, ears and shoulders inside the canvas with generous pure-white space around them. Clean dark ink outlines, flat colors and simple cel shading, natural adult Pokémon game-art proportions. No held flashlight, baton, hands, props, other people, text, labels, borders or grid.\n\nIMAGE 1 — Required original HGSS police officer identity, cap and uniform.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Policier HGSS — vrai design",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "955090ff-019a-4bd8-8839-90b72a632a8e",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      }
+    ],
+    "status": "ACCEPTED",
+    "model": "picsart-flux-2-klein",
+    "modelName": "Flux 2 Klein 4B",
+    "title": "HGSS — nouveaux visages de Chen et du Policier",
+    "count": 2,
+    "summary": "2 generations submitted to Flux 2 Klein 4B for 2 prompts in one call. This call's card follows them and reports back when all finish; without a card, poll each with picsart_job_status."
+  },
+  "outputSuffix": "-user-review-v10.jpg",
+  "reviewOnly": true,
+  "results": [
+    {
+      "designId": "chen-revision-neutral",
+      "result": {
+        "id": "4dbd6f41-736a-4a6f-b44e-f38e7c6ca7a4",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "policier-revision-neutral",
+      "result": {
+        "id": "955090ff-019a-4bd8-8839-90b72a632a8e",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/0afcd7f8-9e73-4f2f-b7db-5b81bd2caaab.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/0afcd7f8-9e73-4f2f-b7db-5b81bd2caaab.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/0afcd7f8-9e73-4f2f-b7db-5b81bd2caaab.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/0afcd7f8-9e73-4f2f-b7db-5b81bd2caaab.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/0afcd7f8-9e73-4f2f-b7db-5b81bd2caaab.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    }
+  ],
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "chen-revision-neutral-expressions-user-review-v10.jpg",
+          "createdUid": "dd71cfff-4a6b-48cf-9d1e-0e224ad825e9",
+          "url": "https://gcdn.picsart.com/cloud-storage/b2578aa8-598d-4aa9-b046-7a6b770b4a3f.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "policier-revision-neutral-expressions-user-review-v10.jpg",
+          "createdUid": "8ce5c488-d08f-4a16-8df1-c54e729ac599",
+          "url": "https://gcdn.picsart.com/cloud-storage/6a50a1e9-b34a-48fb-ac7f-dbef563ccec6.jpg",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "dd71cfff-4a6b-48cf-9d1e-0e224ad825e9",
+      "url": "https://gcdn.picsart.com/cloud-storage/b2578aa8-598d-4aa9-b046-7a6b770b4a3f.jpg",
+      "durability": "durable",
+      "message": "Saved 2 of 2 files to Drive."
+    }
+  },
+  "reviewManifest": [
+    {
+      "id": "chen-revision-neutral",
+      "label": "Professeur Chen — visage corrigé",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-neutral-user-review-v10.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      ]
+    },
+    {
+      "id": "policier-revision-neutral",
+      "label": "Policier HGSS — vrai design",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-neutral-user-review-v10.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+      ]
+    }
+  ]
+}

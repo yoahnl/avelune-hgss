@@ -1,0 +1,42 @@
+[
+  {
+    "id": "hgss-design-220",
+    "label": "Sage",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-220-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-220-reference.png"
+    ],
+    "pendingVisualReview": true
+  },
+  {
+    "id": "hgss-design-348",
+    "label": "Marin",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-348-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-348-reference.png"
+    ],
+    "pendingVisualReview": true
+  },
+  {
+    "id": "hgss-design-146",
+    "label": "Écolier",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-146-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-146-reference.png"
+    ],
+    "pendingVisualReview": true
+  },
+  {
+    "id": "hgss-design-236",
+    "label": "Capitaine de l’Aquaria",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-236-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-236-reference.png"
+    ],
+    "pendingVisualReview": true
+  }
+]

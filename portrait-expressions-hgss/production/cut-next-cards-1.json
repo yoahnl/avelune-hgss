@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hgss-design-382",
+    "label": "Eusine",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-382-cards-v3.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Eusine-HGSS.png"
+    ],
+    "headerFraction": 0.17
+  },
+  {
+    "id": "hgss-design-233",
+    "label": "Fargas",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-233-cards-v3.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Fargas-HGSS.png"
+    ],
+    "headerFraction": 0.11
+  },
+  {
+    "id": "hgss-design-375",
+    "label": "Blue",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-375-cards-v3.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Blue-HGSS.png"
+    ],
+    "headerFraction": 0.11
+  }
+]

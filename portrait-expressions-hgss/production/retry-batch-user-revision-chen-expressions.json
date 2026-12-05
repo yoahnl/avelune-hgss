@@ -1,0 +1,583 @@
+{
+  "index": "user-revision-chen-expressions",
+  "model": "picsart-flux-2-klein",
+  "batch": [
+    {
+      "id": "chen-revision-souriant",
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen — souriant",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/322d15b8-db9b-4be8-8c2b-f21e28f4b0bb.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg",
+        "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT Professor Oak / Professeur Chen in images 1 and 2. Image 1 is official FireRed/LeafGreen character art, image 2 is a close view of that exact face. Image 3 is the HGSS game sprite for his outfit. Preserve the recognizable canonical face: light-grey angular swept-back quiff with the same pointed central fringe, very THICK BLACK WEDGE-SHAPED EYEBROWS, simple black oval eyes shaped exactly like the official reference, small simple nose, full cheeks, clean-shaven chin and friendly mature face. Preserve the reference's exact face proportions and hairstyle. White laboratory coat over the HGSS mauve-purple collared shirt. Calm relaxed closed-mouth expression. Smooth Pokémon HGSS illustrated game-art style, clean dark outlines, flat colors and restrained cel shading. Use the original official face instead of inventing an elderly man. Keep skin smooth as in the illustration, with very few expression lines. Entire hair, ears and upper shoulders inside a portrait canvas with generous pure-white margins. One person, white background, no hands, books, props, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: warm happy smile, cheerful eyes and gently lifted eyebrows. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_6d2b79e91c593605ff5279ec",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-366",
+      "state": "souriant"
+    },
+    {
+      "id": "chen-revision-surpris",
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen — surpris",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/322d15b8-db9b-4be8-8c2b-f21e28f4b0bb.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg",
+        "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT Professor Oak / Professeur Chen in images 1 and 2. Image 1 is official FireRed/LeafGreen character art, image 2 is a close view of that exact face. Image 3 is the HGSS game sprite for his outfit. Preserve the recognizable canonical face: light-grey angular swept-back quiff with the same pointed central fringe, very THICK BLACK WEDGE-SHAPED EYEBROWS, simple black oval eyes shaped exactly like the official reference, small simple nose, full cheeks, clean-shaven chin and friendly mature face. Preserve the reference's exact face proportions and hairstyle. White laboratory coat over the HGSS mauve-purple collared shirt. Calm relaxed closed-mouth expression. Smooth Pokémon HGSS illustrated game-art style, clean dark outlines, flat colors and restrained cel shading. Use the original official face instead of inventing an elderly man. Keep skin smooth as in the illustration, with very few expression lines. Entire hair, ears and upper shoulders inside a portrait canvas with generous pure-white margins. One person, white background, no hands, books, props, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: wide startled eyes, raised eyebrows and small round open mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_fd8151f08ee51f149e6b16cb",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-366",
+      "state": "surpris"
+    },
+    {
+      "id": "chen-revision-inquiet",
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen — inquiet",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/322d15b8-db9b-4be8-8c2b-f21e28f4b0bb.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg",
+        "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT Professor Oak / Professeur Chen in images 1 and 2. Image 1 is official FireRed/LeafGreen character art, image 2 is a close view of that exact face. Image 3 is the HGSS game sprite for his outfit. Preserve the recognizable canonical face: light-grey angular swept-back quiff with the same pointed central fringe, very THICK BLACK WEDGE-SHAPED EYEBROWS, simple black oval eyes shaped exactly like the official reference, small simple nose, full cheeks, clean-shaven chin and friendly mature face. Preserve the reference's exact face proportions and hairstyle. White laboratory coat over the HGSS mauve-purple collared shirt. Calm relaxed closed-mouth expression. Smooth Pokémon HGSS illustrated game-art style, clean dark outlines, flat colors and restrained cel shading. Use the original official face instead of inventing an elderly man. Keep skin smooth as in the illustration, with very few expression lines. Entire hair, ears and upper shoulders inside a portrait canvas with generous pure-white margins. One person, white background, no hands, books, props, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: clearly raised inner eyebrows, anxious eyes and downturned tense mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_c95ea6a8b1957e88e0b6653e",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-366",
+      "state": "inquiet"
+    },
+    {
+      "id": "chen-revision-serieux",
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen — serieux",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/322d15b8-db9b-4be8-8c2b-f21e28f4b0bb.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg",
+        "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT Professor Oak / Professeur Chen in images 1 and 2. Image 1 is official FireRed/LeafGreen character art, image 2 is a close view of that exact face. Image 3 is the HGSS game sprite for his outfit. Preserve the recognizable canonical face: light-grey angular swept-back quiff with the same pointed central fringe, very THICK BLACK WEDGE-SHAPED EYEBROWS, simple black oval eyes shaped exactly like the official reference, small simple nose, full cheeks, clean-shaven chin and friendly mature face. Preserve the reference's exact face proportions and hairstyle. White laboratory coat over the HGSS mauve-purple collared shirt. Calm relaxed closed-mouth expression. Smooth Pokémon HGSS illustrated game-art style, clean dark outlines, flat colors and restrained cel shading. Use the original official face instead of inventing an elderly man. Keep skin smooth as in the illustration, with very few expression lines. Entire hair, ears and upper shoulders inside a portrait canvas with generous pure-white margins. One person, white background, no hands, books, props, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: focused determined eyes, firm brows and closed mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_c9af38f81ecc42cdb0f920d1",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-366",
+      "state": "serieux"
+    },
+    {
+      "id": "chen-revision-perplexe",
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen — perplexe",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/322d15b8-db9b-4be8-8c2b-f21e28f4b0bb.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg",
+        "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT Professor Oak / Professeur Chen in images 1 and 2. Image 1 is official FireRed/LeafGreen character art, image 2 is a close view of that exact face. Image 3 is the HGSS game sprite for his outfit. Preserve the recognizable canonical face: light-grey angular swept-back quiff with the same pointed central fringe, very THICK BLACK WEDGE-SHAPED EYEBROWS, simple black oval eyes shaped exactly like the official reference, small simple nose, full cheeks, clean-shaven chin and friendly mature face. Preserve the reference's exact face proportions and hairstyle. White laboratory coat over the HGSS mauve-purple collared shirt. Calm relaxed closed-mouth expression. Smooth Pokémon HGSS illustrated game-art style, clean dark outlines, flat colors and restrained cel shading. Use the original official face instead of inventing an elderly man. Keep skin smooth as in the illustration, with very few expression lines. Entire hair, ears and upper shoulders inside a portrait canvas with generous pure-white margins. One person, white background, no hands, books, props, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: one eyebrow clearly raised much higher than the other and a questioning asymmetrical mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_eed2ff2dd9e9f3261f72a595",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-366",
+      "state": "perplexe"
+    },
+    {
+      "id": "chen-revision-enerve",
+      "designId": "hgss-design-366",
+      "label": "Professeur Chen — enerve",
+      "reference": {
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      },
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/322d15b8-db9b-4be8-8c2b-f21e28f4b0bb.png",
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/4334d567-aed8-46d8-b3de-5ddd12db107a.jpg",
+        "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+      ],
+      "scene": "Draw ONE neutral head-and-shoulders portrait of the EXACT Professor Oak / Professeur Chen in images 1 and 2. Image 1 is official FireRed/LeafGreen character art, image 2 is a close view of that exact face. Image 3 is the HGSS game sprite for his outfit. Preserve the recognizable canonical face: light-grey angular swept-back quiff with the same pointed central fringe, very THICK BLACK WEDGE-SHAPED EYEBROWS, simple black oval eyes shaped exactly like the official reference, small simple nose, full cheeks, clean-shaven chin and friendly mature face. Preserve the reference's exact face proportions and hairstyle. White laboratory coat over the HGSS mauve-purple collared shirt. Calm relaxed closed-mouth expression. Smooth Pokémon HGSS illustrated game-art style, clean dark outlines, flat colors and restrained cel shading. Use the original official face instead of inventing an elderly man. Keep skin smooth as in the illustration, with very few expression lines. Entire hair, ears and upper shoulders inside a portrait canvas with generous pure-white margins. One person, white background, no hands, books, props, text, labels, borders or grid.",
+      "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: deeply furrowed eyebrows, intense narrowed eyes and gritted teeth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_aa683ec834d15656d209a326",
+      "aspectRatio": "3:4",
+      "actualDesignId": "hgss-design-366",
+      "state": "enerve"
+    }
+  ],
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "78cfeb29-3755-4b97-b7fe-785d560ebacf",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "jobs": [
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "78cfeb29-3755-4b97-b7fe-785d560ebacf",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "a70a9590-2095-47e9-bee8-911de2cc8f9e",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "8ef32f53-bc43-4b4c-80fb-df517407486c",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "b934dda9-26af-41fa-854d-77e98dfe1ef7",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "f96ac279-7737-4b9a-a847-27158f7838d4",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "b4982929-385f-4983-b70c-a710b429cbe1",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      }
+    ],
+    "items": [
+      {
+        "index": 0,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: warm happy smile, cheerful eyes and gently lifted eyebrows. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Professeur Chen — souriant",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "78cfeb29-3755-4b97-b7fe-785d560ebacf",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: wide startled eyes, raised eyebrows and small round open mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Professeur Chen — surpris",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "a70a9590-2095-47e9-bee8-911de2cc8f9e",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: clearly raised inner eyebrows, anxious eyes and downturned tense mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Professeur Chen — inquiet",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "8ef32f53-bc43-4b4c-80fb-df517407486c",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: focused determined eyes, firm brows and closed mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Professeur Chen — serieux",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "b934dda9-26af-41fa-854d-77e98dfe1ef7",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: one eyebrow clearly raised much higher than the other and a questioning asymmetrical mouth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Professeur Chen — perplexe",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "f96ac279-7737-4b9a-a847-27158f7838d4",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "prompt": "Official Pokémon HGSS illustrated character artwork, clean dark ink lines, flat colors and restrained cel shading.\n\nDraw ONE head-and-shoulders portrait of Professor Oak / Professeur Chen, EXACTLY the canonical face in image 1 and the corrected working face in image 2. Preserve the light-grey angular swept-back quiff with the same pointed middle fringe, very thick BLACK wedge-shaped eyebrows, simple black oval Pokémon eyes, small simple nose, full cheeks, smooth clean-shaven face and recognizable official proportions. White lab coat and the mauve-purple HGSS collared shirt from image 3. Preserve the face of the official art without adding age wrinkles. Keep precisely the same face identity, hairstyle, head angle, framing, scale and costume as the corrected working portrait in image 2. EXPRESSION: deeply furrowed eyebrows, intense narrowed eyes and gritted teeth. Change only eyes, eyebrows and mouth to convey that expression. Complete hair and all headwear fully inside the image, with generous pure-white margins on all sides. Smooth official Pokémon HGSS illustrated game artwork, clean dark outlines, flat colors and restrained cel shading. Pure-white background. One person only. No hands, props, books, scenery, text, labels, borders or grid.\n\nIMAGE 1 — Required original character identity reference.\nIMAGE 2 — Corrected working face, proportions and outfit to preserve.\nIMAGE 3 — Required original HGSS outfit reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Professeur Chen — enerve",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "b4982929-385f-4983-b70c-a710b429cbe1",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      }
+    ],
+    "status": "ACCEPTED",
+    "model": "picsart-flux-2-klein",
+    "modelName": "Flux 2 Klein 4B",
+    "title": "HGSS — nouvelles expressions, chen",
+    "count": 6,
+    "summary": "6 generations submitted to Flux 2 Klein 4B for 6 prompts in one call. This call's card follows them and reports back when all finish; without a card, poll each with picsart_job_status."
+  },
+  "outputSuffix": "-user-review-v12.jpg",
+  "reviewOnly": true,
+  "quotedCredits": 0,
+  "results": [
+    {
+      "designId": "chen-revision-souriant",
+      "result": {
+        "id": "78cfeb29-3755-4b97-b7fe-785d560ebacf",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/71c548c2-61a8-4be3-8aad-8888022cadd2.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/71c548c2-61a8-4be3-8aad-8888022cadd2.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/71c548c2-61a8-4be3-8aad-8888022cadd2.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/71c548c2-61a8-4be3-8aad-8888022cadd2.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/71c548c2-61a8-4be3-8aad-8888022cadd2.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "chen-revision-surpris",
+      "result": {
+        "id": "a70a9590-2095-47e9-bee8-911de2cc8f9e",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6950714b-e0fc-46c2-b10b-2ac94738309f.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6950714b-e0fc-46c2-b10b-2ac94738309f.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/6950714b-e0fc-46c2-b10b-2ac94738309f.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6950714b-e0fc-46c2-b10b-2ac94738309f.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6950714b-e0fc-46c2-b10b-2ac94738309f.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "chen-revision-inquiet",
+      "result": {
+        "id": "8ef32f53-bc43-4b4c-80fb-df517407486c",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/86c27bb0-3d8d-4ced-a3c3-9593fefcef96.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/86c27bb0-3d8d-4ced-a3c3-9593fefcef96.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/86c27bb0-3d8d-4ced-a3c3-9593fefcef96.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/86c27bb0-3d8d-4ced-a3c3-9593fefcef96.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/86c27bb0-3d8d-4ced-a3c3-9593fefcef96.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "chen-revision-serieux",
+      "result": {
+        "id": "b934dda9-26af-41fa-854d-77e98dfe1ef7",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5895ac69-4f86-41f9-8ab3-bae0513c9874.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5895ac69-4f86-41f9-8ab3-bae0513c9874.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/5895ac69-4f86-41f9-8ab3-bae0513c9874.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5895ac69-4f86-41f9-8ab3-bae0513c9874.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5895ac69-4f86-41f9-8ab3-bae0513c9874.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "chen-revision-perplexe",
+      "result": {
+        "id": "f96ac279-7737-4b9a-a847-27158f7838d4",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/dd6d264d-a99c-4d9f-a9fc-300a8a1972ee.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/dd6d264d-a99c-4d9f-a9fc-300a8a1972ee.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/dd6d264d-a99c-4d9f-a9fc-300a8a1972ee.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/dd6d264d-a99c-4d9f-a9fc-300a8a1972ee.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/dd6d264d-a99c-4d9f-a9fc-300a8a1972ee.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "chen-revision-enerve",
+      "result": {
+        "id": "b4982929-385f-4983-b70c-a710b429cbe1",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9a7d6d2a-0ab6-40b0-829c-29bbffd440e9.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9a7d6d2a-0ab6-40b0-829c-29bbffd440e9.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/9a7d6d2a-0ab6-40b0-829c-29bbffd440e9.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9a7d6d2a-0ab6-40b0-829c-29bbffd440e9.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9a7d6d2a-0ab6-40b0-829c-29bbffd440e9.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    }
+  ],
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "chen-revision-souriant-expressions-user-review-v12.jpg",
+          "createdUid": "87b0295d-ffdb-4718-b107-2314b83cb68c",
+          "url": "https://gcdn.picsart.com/cloud-storage/0503b8e8-5f20-418a-8c9c-936f62fd9c65.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "chen-revision-surpris-expressions-user-review-v12.jpg",
+          "createdUid": "0837b259-8d41-43f5-9cbc-bf395ec0420d",
+          "url": "https://gcdn.picsart.com/cloud-storage/17ea9825-b45e-4b91-b997-ba9111c7d153.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "chen-revision-inquiet-expressions-user-review-v12.jpg",
+          "createdUid": "c4479182-0baf-4dee-b7ae-46f041a4312d",
+          "url": "https://gcdn.picsart.com/cloud-storage/ca9c2ecd-f7be-48c7-8ded-79946faecb5c.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "chen-revision-serieux-expressions-user-review-v12.jpg",
+          "createdUid": "1f4533fb-f52c-4766-8289-659ce663fb52",
+          "url": "https://gcdn.picsart.com/cloud-storage/a6b3d27b-05ca-4b6a-93bd-bb6d9895ff37.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "chen-revision-perplexe-expressions-user-review-v12.jpg",
+          "createdUid": "bb050739-77c4-4d95-b65d-f4169a39b11e",
+          "url": "https://gcdn.picsart.com/cloud-storage/f83a3ac0-4c43-4ba6-9cc7-9d2550d96566.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "chen-revision-enerve-expressions-user-review-v12.jpg",
+          "createdUid": "1c72c5f2-a8db-423a-a277-8c3f4c8bb273",
+          "url": "https://gcdn.picsart.com/cloud-storage/881bf601-d4f9-4e64-9a87-5fdd73e5f250.jpg",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "87b0295d-ffdb-4718-b107-2314b83cb68c",
+      "url": "https://gcdn.picsart.com/cloud-storage/0503b8e8-5f20-418a-8c9c-936f62fd9c65.jpg",
+      "durability": "durable",
+      "message": "Saved 6 of 6 files to Drive."
+    }
+  },
+  "reviewManifest": [
+    {
+      "id": "chen-revision-souriant",
+      "label": "Professeur Chen — souriant",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-souriant-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      ]
+    },
+    {
+      "id": "chen-revision-surpris",
+      "label": "Professeur Chen — surpris",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-surpris-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      ]
+    },
+    {
+      "id": "chen-revision-inquiet",
+      "label": "Professeur Chen — inquiet",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-inquiet-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      ]
+    },
+    {
+      "id": "chen-revision-serieux",
+      "label": "Professeur Chen — serieux",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-serieux-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      ]
+    },
+    {
+      "id": "chen-revision-perplexe",
+      "label": "Professeur Chen — perplexe",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-perplexe-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      ]
+    },
+    {
+      "id": "chen-revision-enerve",
+      "label": "Professeur Chen — enerve",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-enerve-user-review-v12.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+      ]
+    }
+  ]
+}

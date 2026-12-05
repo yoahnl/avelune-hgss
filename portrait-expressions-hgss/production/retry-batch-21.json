@@ -1,0 +1,480 @@
+{
+  "index": 21,
+  "model": "muse-image-1.0",
+  "batch": [
+    {
+      "id": "hgss-design-63",
+      "label": "Dame élégante",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours, simple cel shading.\n\nSTYLE — Official Pokémon HeartGold SoulSilver 2D illustrated character artwork, thin dark outlines, flat restrained colours and simple cel shading.\n\nIMAGE 1 is the exact original HGSS character Dame élégante (Rich Lady). Draw this SAME female character in ONE facial expression sheet. Preserve the original face, age, hairstyle, headwear and costume shown in the supplied picture. A single person in each portrait. Keep precisely the accessories visible in the reference.\n\nIMAGE 1 — Required original HGSS identity and costume reference. If pixelated, its pixels give the original design, which must be redrawn as clean illustrated Pokémon game artwork.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nExactly NINE front-facing head-and-shoulders portraits in a THREE-COLUMN by THREE-ROW grid on a portrait canvas. Fill all nine cells. Same pose, face size and costume in every cell. Entire hair and shoulders inside each cell with generous white space between portraits.\n\nRead left to right: top row calm neutral expression with straight closed mouth; warm cheerful smile; startled wide eyes and open round mouth. Middle row worried upward inner eyebrows; serious determined look; confused asymmetrical eyebrows and sideways glance. Bottom row very angry with furrowed brows and gritted teeth; sad downcast eyes; confident proud smile.\n\nOnly eyebrows, eyes and mouth change. Pure-white background. No writing, labels, frames, extra accessories, body turnarounds, side views, back views or extra people.\nEach cell contains exactly one human head and shoulders against a completely blank pure-white background. Omit hands, held objects, vehicles, Pokemon creatures, scenery, other people and visual effects.\nKeep the original natural age, depicted facial features and costume. Use the natural human bust proportions of official HGSS artwork. The sprite supplies identity and costume, not tiny overworld body proportions. The neutral expression has relaxed eyebrows and a calm closed mouth. The happy expression has a visibly cheerful smile.\nLeave at least 8 percent of each cell height completely white above the highest hair or hat point. The complete hairstyle fits well inside the canvas. Keep generous white gaps between all portraits.",
+      "promptToken": "pfc1_06454ca096d3169484b4ef9c",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/76f0dff2-a14f-4173-977a-3cb335626fb6.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-63-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hgss-design-385",
+      "label": "Giovanni",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours, simple cel shading.\n\nSTYLE — Official Pokémon HeartGold SoulSilver 2D illustrated character artwork, thin dark outlines, flat restrained colours and simple cel shading.\n\nIMAGE 1 is the exact original HGSS character Giovanni (Rocket Boss Giovanni). Draw this SAME male character in ONE facial expression sheet. Preserve the original face, age, hairstyle, headwear and costume shown in the supplied picture. A single person in each portrait. Keep precisely the accessories visible in the reference.\n\nIMAGE 1 — Required original HGSS identity and costume reference. If pixelated, its pixels give the original design, which must be redrawn as clean illustrated Pokémon game artwork.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nExactly NINE front-facing head-and-shoulders portraits in a THREE-COLUMN by THREE-ROW grid on a portrait canvas. Fill all nine cells. Same pose, face size and costume in every cell. Entire hair and shoulders inside each cell with generous white space between portraits.\n\nRead left to right: top row calm neutral expression with straight closed mouth; warm cheerful smile; startled wide eyes and open round mouth. Middle row worried upward inner eyebrows; serious determined look; confused asymmetrical eyebrows and sideways glance. Bottom row very angry with furrowed brows and gritted teeth; sad downcast eyes; confident proud smile.\n\nOnly eyebrows, eyes and mouth change. Pure-white background. No writing, labels, frames, extra accessories, body turnarounds, side views, back views or extra people.\nEach cell contains exactly one human head and shoulders against a completely blank pure-white background. Omit hands, held objects, vehicles, Pokemon creatures, scenery, other people and visual effects.\nKeep the original natural age, depicted facial features and costume. Use the natural human bust proportions of official HGSS artwork. The sprite supplies identity and costume, not tiny overworld body proportions. The neutral expression has relaxed eyebrows and a calm closed mouth. The happy expression has a visibly cheerful smile.\nLeave at least 8 percent of each cell height completely white above the highest hair or hat point. The complete hairstyle fits well inside the canvas. Keep generous white gaps between all portraits.",
+      "promptToken": "pfc1_5188ebc15597c0ec316f5441",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/cb72da75-cb0d-42a8-8c03-994bd739022f.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "vs",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-385-reference.png",
+        "nativeDimensions": [
+          96,
+          64
+        ]
+      }
+    },
+    {
+      "id": "hgss-design-224",
+      "label": "Amos",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours, simple cel shading.\n\nSTYLE — Official Pokémon HeartGold SoulSilver 2D illustrated character artwork, thin dark outlines, flat restrained colours and simple cel shading.\n\nIMAGE 1 is the exact original HGSS character Amos (Rocket Executive Archer). Draw this SAME male character in ONE facial expression sheet. Preserve the original face, age, hairstyle, headwear and costume shown in the supplied picture. A single person in each portrait. Keep precisely the accessories visible in the reference.\n\nIMAGE 1 — Required original HGSS identity and costume reference. If pixelated, its pixels give the original design, which must be redrawn as clean illustrated Pokémon game artwork.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nExactly NINE front-facing head-and-shoulders portraits in a THREE-COLUMN by THREE-ROW grid on a portrait canvas. Fill all nine cells. Same pose, face size and costume in every cell. Entire hair and shoulders inside each cell with generous white space between portraits.\n\nRead left to right: top row calm neutral expression with straight closed mouth; warm cheerful smile; startled wide eyes and open round mouth. Middle row worried upward inner eyebrows; serious determined look; confused asymmetrical eyebrows and sideways glance. Bottom row very angry with furrowed brows and gritted teeth; sad downcast eyes; confident proud smile.\n\nOnly eyebrows, eyes and mouth change. Pure-white background. No writing, labels, frames, extra accessories, body turnarounds, side views, back views or extra people.\nEach cell contains exactly one human head and shoulders against a completely blank pure-white background. Omit hands, held objects, vehicles, Pokemon creatures, scenery, other people and visual effects.\nKeep the original natural age, depicted facial features and costume. Use the natural human bust proportions of official HGSS artwork. The sprite supplies identity and costume, not tiny overworld body proportions. The neutral expression has relaxed eyebrows and a calm closed mouth. The happy expression has a visibly cheerful smile.\nLeave at least 8 percent of each cell height completely white above the highest hair or hat point. The complete hairstyle fits well inside the canvas. Keep generous white gaps between all portraits.",
+      "promptToken": "pfc1_bd64b4c3ea26abe7756ea04c",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/7afbcd72-9858-4916-8666-6732245419ee.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Amos-HGSS.png"
+      }
+    },
+    {
+      "id": "hgss-design-223",
+      "label": "Ariane",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours, simple cel shading.\n\nSTYLE — Official Pokémon HeartGold SoulSilver 2D illustrated character artwork, thin dark outlines, flat restrained colours and simple cel shading.\n\nIMAGE 1 is the exact original HGSS character Ariane (Rocket Executive Ariana). Draw this SAME female character in ONE facial expression sheet. Preserve the original face, age, hairstyle, headwear and costume shown in the supplied picture. A single person in each portrait. Keep precisely the accessories visible in the reference.\n\nIMAGE 1 — Required original HGSS identity and costume reference. If pixelated, its pixels give the original design, which must be redrawn as clean illustrated Pokémon game artwork.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nExactly NINE front-facing head-and-shoulders portraits in a THREE-COLUMN by THREE-ROW grid on a portrait canvas. Fill all nine cells. Same pose, face size and costume in every cell. Entire hair and shoulders inside each cell with generous white space between portraits.\n\nRead left to right: top row calm neutral expression with straight closed mouth; warm cheerful smile; startled wide eyes and open round mouth. Middle row worried upward inner eyebrows; serious determined look; confused asymmetrical eyebrows and sideways glance. Bottom row very angry with furrowed brows and gritted teeth; sad downcast eyes; confident proud smile.\n\nOnly eyebrows, eyes and mouth change. Pure-white background. No writing, labels, frames, extra accessories, body turnarounds, side views, back views or extra people.\nEach cell contains exactly one human head and shoulders against a completely blank pure-white background. Omit hands, held objects, vehicles, Pokemon creatures, scenery, other people and visual effects.\nKeep the original natural age, depicted facial features and costume. Use the natural human bust proportions of official HGSS artwork. The sprite supplies identity and costume, not tiny overworld body proportions. The neutral expression has relaxed eyebrows and a calm closed mouth. The happy expression has a visibly cheerful smile.\nLeave at least 8 percent of each cell height completely white above the highest hair or hat point. The complete hairstyle fits well inside the canvas. Keep generous white gaps between all portraits.",
+      "promptToken": "pfc1_144c49f713c11c0a2bcd6494",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/76f0dff2-a14f-4173-977a-3cb335626fb6.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5359,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/cb72da75-cb0d-42a8-8c03-994bd739022f.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5287,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/7afbcd72-9858-4916-8666-6732245419ee.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 311338,
+          "width": 435,
+          "height": 1196
+        }
+      ],
+      "credits": 1
+    },
+    {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 371750,
+          "width": 518,
+          "height": 1173
+        }
+      ],
+      "credits": 1
+    }
+  ],
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "meta/v1/images/generations",
+      "id": "4e6ba55e-2947-4baa-b469-504b6a9416a3",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "jobs": [
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "4e6ba55e-2947-4baa-b469-504b6a9416a3",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "f268ca23-97e9-4fb6-97df-01df9976048c",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "e46c2e67-1596-47e9-8321-9da14c3517fe",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "ac7be9a3-0c8d-4ffd-a02c-3cc7f9ebfb85",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      }
+    ],
+    "items": [
+      {
+        "index": 0,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours, simple cel shading.\n\nSTYLE — Official Pokémon HeartGold SoulSilver 2D illustrated character artwork, thin dark outlines, flat restrained colours and simple cel shading.\n\nIMAGE 1 is the exact original HGSS character Dame élégante (Rich Lady). Draw this SAME female character in ONE facial expression sheet. Preserve the original face, age, hairstyle, headwear and costume shown in the supplied picture. A single person in each portrait. Keep precisely the accessories visible in the reference.\n\nIMAGE 1 — Required original HGSS identity and costume reference. If pixelated, its pixels give the original design, which must be redrawn as clean illustrated Pokémon game artwork.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nExactly NINE front-facing head-and-shoulders portraits in a THREE-COLUMN by THREE-ROW grid on a portrait canvas. Fill all nine cells. Same pose, face size and costume in every cell. Entire hair and shoulders inside each cell with generous white space between portraits.\n\nRead left to right: top row calm neutral expression with straight closed mouth; warm cheerful smile; startled wide eyes and open round mouth. Middle row worried upward inner eyebrows; serious determined look; confused asymmetrical eyebrows and sideways glance. Bottom row very angry with furrowed brows and gritted teeth; sad downcast eyes; confident proud smile.\n\nOnly eyebrows, eyes and mouth change. Pure-white background. No writing, labels, frames, extra accessories, body turnarounds, side views, back views or extra people.\nEach cell contains exactly one human head and shoulders against a completely blank pure-white background. Omit hands, held objects, vehicles, Pokemon creatures, scenery, other people and visual effects.\nKeep the original natural age, depicted facial features and costume. Use the natural human bust proportions of official HGSS artwork. The sprite supplies identity and costume, not tiny overworld body proportions. The neutral expression has relaxed eyebrows and a calm closed mouth. The happy expression has a visibly cheerful smile.\nLeave at least 8 percent of each cell height completely white above the highest hair or hat point. The complete hairstyle fits well inside the canvas. Keep generous white gaps between all portraits.",
+        "label": "Dame élégante",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "4e6ba55e-2947-4baa-b469-504b6a9416a3",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours, simple cel shading.\n\nSTYLE — Official Pokémon HeartGold SoulSilver 2D illustrated character artwork, thin dark outlines, flat restrained colours and simple cel shading.\n\nIMAGE 1 is the exact original HGSS character Giovanni (Rocket Boss Giovanni). Draw this SAME male character in ONE facial expression sheet. Preserve the original face, age, hairstyle, headwear and costume shown in the supplied picture. A single person in each portrait. Keep precisely the accessories visible in the reference.\n\nIMAGE 1 — Required original HGSS identity and costume reference. If pixelated, its pixels give the original design, which must be redrawn as clean illustrated Pokémon game artwork.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nExactly NINE front-facing head-and-shoulders portraits in a THREE-COLUMN by THREE-ROW grid on a portrait canvas. Fill all nine cells. Same pose, face size and costume in every cell. Entire hair and shoulders inside each cell with generous white space between portraits.\n\nRead left to right: top row calm neutral expression with straight closed mouth; warm cheerful smile; startled wide eyes and open round mouth. Middle row worried upward inner eyebrows; serious determined look; confused asymmetrical eyebrows and sideways glance. Bottom row very angry with furrowed brows and gritted teeth; sad downcast eyes; confident proud smile.\n\nOnly eyebrows, eyes and mouth change. Pure-white background. No writing, labels, frames, extra accessories, body turnarounds, side views, back views or extra people.\nEach cell contains exactly one human head and shoulders against a completely blank pure-white background. Omit hands, held objects, vehicles, Pokemon creatures, scenery, other people and visual effects.\nKeep the original natural age, depicted facial features and costume. Use the natural human bust proportions of official HGSS artwork. The sprite supplies identity and costume, not tiny overworld body proportions. The neutral expression has relaxed eyebrows and a calm closed mouth. The happy expression has a visibly cheerful smile.\nLeave at least 8 percent of each cell height completely white above the highest hair or hat point. The complete hairstyle fits well inside the canvas. Keep generous white gaps between all portraits.",
+        "label": "Giovanni",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "f268ca23-97e9-4fb6-97df-01df9976048c",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours, simple cel shading.\n\nSTYLE — Official Pokémon HeartGold SoulSilver 2D illustrated character artwork, thin dark outlines, flat restrained colours and simple cel shading.\n\nIMAGE 1 is the exact original HGSS character Amos (Rocket Executive Archer). Draw this SAME male character in ONE facial expression sheet. Preserve the original face, age, hairstyle, headwear and costume shown in the supplied picture. A single person in each portrait. Keep precisely the accessories visible in the reference.\n\nIMAGE 1 — Required original HGSS identity and costume reference. If pixelated, its pixels give the original design, which must be redrawn as clean illustrated Pokémon game artwork.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nExactly NINE front-facing head-and-shoulders portraits in a THREE-COLUMN by THREE-ROW grid on a portrait canvas. Fill all nine cells. Same pose, face size and costume in every cell. Entire hair and shoulders inside each cell with generous white space between portraits.\n\nRead left to right: top row calm neutral expression with straight closed mouth; warm cheerful smile; startled wide eyes and open round mouth. Middle row worried upward inner eyebrows; serious determined look; confused asymmetrical eyebrows and sideways glance. Bottom row very angry with furrowed brows and gritted teeth; sad downcast eyes; confident proud smile.\n\nOnly eyebrows, eyes and mouth change. Pure-white background. No writing, labels, frames, extra accessories, body turnarounds, side views, back views or extra people.\nEach cell contains exactly one human head and shoulders against a completely blank pure-white background. Omit hands, held objects, vehicles, Pokemon creatures, scenery, other people and visual effects.\nKeep the original natural age, depicted facial features and costume. Use the natural human bust proportions of official HGSS artwork. The sprite supplies identity and costume, not tiny overworld body proportions. The neutral expression has relaxed eyebrows and a calm closed mouth. The happy expression has a visibly cheerful smile.\nLeave at least 8 percent of each cell height completely white above the highest hair or hat point. The complete hairstyle fits well inside the canvas. Keep generous white gaps between all portraits.",
+        "label": "Amos",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "e46c2e67-1596-47e9-8321-9da14c3517fe",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin dark outlines, flat colours, simple cel shading.\n\nSTYLE — Official Pokémon HeartGold SoulSilver 2D illustrated character artwork, thin dark outlines, flat restrained colours and simple cel shading.\n\nIMAGE 1 is the exact original HGSS character Ariane (Rocket Executive Ariana). Draw this SAME female character in ONE facial expression sheet. Preserve the original face, age, hairstyle, headwear and costume shown in the supplied picture. A single person in each portrait. Keep precisely the accessories visible in the reference.\n\nIMAGE 1 — Required original HGSS identity and costume reference. If pixelated, its pixels give the original design, which must be redrawn as clean illustrated Pokémon game artwork.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.\n\nExactly NINE front-facing head-and-shoulders portraits in a THREE-COLUMN by THREE-ROW grid on a portrait canvas. Fill all nine cells. Same pose, face size and costume in every cell. Entire hair and shoulders inside each cell with generous white space between portraits.\n\nRead left to right: top row calm neutral expression with straight closed mouth; warm cheerful smile; startled wide eyes and open round mouth. Middle row worried upward inner eyebrows; serious determined look; confused asymmetrical eyebrows and sideways glance. Bottom row very angry with furrowed brows and gritted teeth; sad downcast eyes; confident proud smile.\n\nOnly eyebrows, eyes and mouth change. Pure-white background. No writing, labels, frames, extra accessories, body turnarounds, side views, back views or extra people.\nEach cell contains exactly one human head and shoulders against a completely blank pure-white background. Omit hands, held objects, vehicles, Pokemon creatures, scenery, other people and visual effects.\nKeep the original natural age, depicted facial features and costume. Use the natural human bust proportions of official HGSS artwork. The sprite supplies identity and costume, not tiny overworld body proportions. The neutral expression has relaxed eyebrows and a calm closed mouth. The happy expression has a visibly cheerful smile.\nLeave at least 8 percent of each cell height completely white above the highest hair or hat point. The complete hairstyle fits well inside the canvas. Keep generous white gaps between all portraits.",
+        "label": "Ariane",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "ac7be9a3-0c8d-4ffd-a02c-3cc7f9ebfb85",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      }
+    ],
+    "status": "ACCEPTED",
+    "model": "muse-image-1.0",
+    "modelName": "Muse Image 1.0",
+    "title": "HGSS — expressions, lot 21",
+    "count": 4,
+    "summary": "4 generations submitted to Muse Image 1.0 for 4 prompts in one call. This call's card follows them and reports back when all finish; without a card, poll each with picsart_job_status."
+  },
+  "results": [
+    {
+      "designId": "hgss-design-63",
+      "result": {
+        "id": "4e6ba55e-2947-4baa-b469-504b6a9416a3",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/db326000-4345-49e1-b9cb-f98897bfaf26.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/db326000-4345-49e1-b9cb-f98897bfaf26.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/db326000-4345-49e1-b9cb-f98897bfaf26.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/db326000-4345-49e1-b9cb-f98897bfaf26.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/db326000-4345-49e1-b9cb-f98897bfaf26.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-385",
+      "result": {
+        "id": "f268ca23-97e9-4fb6-97df-01df9976048c",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/dc75ffd9-0fc8-4b7f-bdde-2197282f5470.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/dc75ffd9-0fc8-4b7f-bdde-2197282f5470.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/dc75ffd9-0fc8-4b7f-bdde-2197282f5470.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/dc75ffd9-0fc8-4b7f-bdde-2197282f5470.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/dc75ffd9-0fc8-4b7f-bdde-2197282f5470.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-224",
+      "result": {
+        "id": "e46c2e67-1596-47e9-8321-9da14c3517fe",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/a6506baa-0558-43a9-89f4-40cec67f8d23.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/a6506baa-0558-43a9-89f4-40cec67f8d23.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/a6506baa-0558-43a9-89f4-40cec67f8d23.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/a6506baa-0558-43a9-89f4-40cec67f8d23.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/a6506baa-0558-43a9-89f4-40cec67f8d23.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-223",
+      "result": {
+        "id": "ac7be9a3-0c8d-4ffd-a02c-3cc7f9ebfb85",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/8118435f-88a6-45ec-8299-778904ee702c.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/8118435f-88a6-45ec-8299-778904ee702c.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/8118435f-88a6-45ec-8299-778904ee702c.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/8118435f-88a6-45ec-8299-778904ee702c.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/8118435f-88a6-45ec-8299-778904ee702c.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    }
+  ],
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "hgss-design-63-expressions-muse-v1.webp",
+          "createdUid": "deae2429-1c21-4c3b-a2f0-12c6b6ce9cf6",
+          "url": "https://gcdn.picsart.com/editing-temp/db326000-4345-49e1-b9cb-f98897bfaf26.webp",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-385-expressions-muse-v1.webp",
+          "createdUid": "35dda883-c277-4b75-91a3-bfa59ea96d5b",
+          "url": "https://gcdn.picsart.com/editing-temp/dc75ffd9-0fc8-4b7f-bdde-2197282f5470.webp",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-224-expressions-muse-v1.webp",
+          "createdUid": "1e4c0d1e-6a86-4831-ac9c-845caa574063",
+          "url": "https://gcdn.picsart.com/editing-temp/a6506baa-0558-43a9-89f4-40cec67f8d23.webp",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-223-expressions-muse-v1.webp",
+          "createdUid": "0c857ef0-70e7-44b0-89a6-a44f3ae84dd3",
+          "url": "https://gcdn.picsart.com/editing-temp/8118435f-88a6-45ec-8299-778904ee702c.webp",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "deae2429-1c21-4c3b-a2f0-12c6b6ce9cf6",
+      "url": "https://gcdn.picsart.com/editing-temp/db326000-4345-49e1-b9cb-f98897bfaf26.webp",
+      "durability": "durable",
+      "message": "Saved 4 of 4 files to Drive."
+    }
+  },
+  "reviewManifest": [
+    {
+      "id": "hgss-design-63",
+      "label": "Dame élégante",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-63-muse-v1.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-63-reference.png"
+      ]
+    },
+    {
+      "id": "hgss-design-385",
+      "label": "Giovanni",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-385-muse-v1.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-385-reference.png"
+      ]
+    },
+    {
+      "id": "hgss-design-224",
+      "label": "Amos",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-224-muse-v1.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Amos-HGSS.png"
+      ]
+    },
+    {
+      "id": "hgss-design-223",
+      "label": "Ariane",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-muse-v1.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      ]
+    }
+  ],
+  "visualReview": {
+    "selected": [
+      "hgss-design-63",
+      "hgss-design-385",
+      "hgss-design-224"
+    ],
+    "excluded": [],
+    "cutFailures": [
+      {
+        "id": "hgss-design-223",
+        "error": "Traceback (most recent call last):\n  File \"/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/cut-expression-batch.py\", line 54, in <module>\n    raise ValueError(\"Hair touches upper cell edge: \" + item[\"id\"] + \" \" + state)\nValueError: Hair touches upper cell edge: hgss-design-223 neutre\n"
+      }
+    ]
+  }
+}

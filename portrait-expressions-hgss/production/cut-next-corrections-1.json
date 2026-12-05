@@ -1,0 +1,22 @@
+[
+  {
+    "id": "hgss-design-34",
+    "label": "Policier",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-34-cards-v4.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-34-reference.png"
+    ],
+    "headerFraction": 0.11
+  },
+  {
+    "id": "hgss-design-223",
+    "label": "Ariane",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-cards-v4.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+    ],
+    "headerFraction": 0.11
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "dialogueId": "hgss-r29-r29-conseil-talus",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/r29-conseil-talus.yarn",
+    "beforeSha256": "9974716067c45ef0daa0e78f03a2485a3c3de6cb20f99699d0e6d3085f899fc0",
+    "beforeSource": "title: Start\n<<portrait hgss-promeneuse-route-29 neutre>>\n---\n<<portrait hgss-promeneuse-route-29 perplexe>>\nTu vois ce mur?\n<<portrait hgss-promeneuse-route-29 neutre>>\nC’est un peu effrayant de sauter de là, mais ça permet d’aller au Bourg Geon\n<<portrait hgss-promeneuse-route-29 neutre>>\nsans marcher dans l’herbe!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-promeneuse-route-29 perplexe>>\nTu vois ce mur?\n<<portrait hgss-promeneuse-route-29 neutre>>\nC’est un peu effrayant de sauter de là, mais ça permet d’aller au Bourg Geon\n<<portrait hgss-promeneuse-route-29 neutre>>\nsans marcher dans l’herbe!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-r29-r29-passage-gardien",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/r29-passage-gardien.yarn",
+    "beforeSha256": "f92c31e9f090b0edd9459705f698950110b2bace63c017699eb68cee18e5b53f",
+    "beforeSource": "title: Start\n<<portrait hgss-gardien-passage-route-46 neutre>>\n---\n<<portrait hgss-gardien-passage-route-46 neutre>>\nOn ne peut pas escalader les bords.\n<<portrait hgss-gardien-passage-route-46 neutre>>\nMais on peut sauter par-dessus quand on descend pour aller plus vite!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-gardien-passage-route-46 neutre>>\nOn ne peut pas escalader les bords.\n<<portrait hgss-gardien-passage-route-46 neutre>>\nMais on peut sauter par-dessus quand on descend pour aller plus vite!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-r30-jean-raoul-defi",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-30/jean-raoul-defi.yarn",
+    "beforeSha256": "c9cc4e0d9de43b61a0d8ac3d1032cd2728e1df33eb47ac7aace954e09952ec47",
+    "beforeSource": "title: Start\n<<portrait hgss-scout neutre>>\n---\n<<portrait hgss-scout neutre>>\nTiens! Je cherchais des Pokémon Insecte et je trouve un Dresseur!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout neutre>>\nTiens! Je cherchais des Pokémon Insecte et je trouve un Dresseur!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-r31-francis-defi",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-31/francis-defi.yarn",
+    "beforeSha256": "0fe6e116c8863f614672b9a4516c1cee8435e41886a2bc9e2a4264a7854720d2",
+    "beforeSource": "title: Start\n<<portrait hgss-scout neutre>>\n---\n<<portrait hgss-scout serieux>>\nJ’ai attrapé plein de Pokémon.  On va pouvoir faire un beau combat!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout serieux>>\nJ’ai attrapé plein de Pokémon.  On va pouvoir faire un beau combat!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch6-defi-290",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defi-290.yarn",
+    "beforeSha256": "bda06f4a4ef9f949dc53b7eac5af718fe7f0ba0f556a0e5a69ba5578e7ff307e",
+    "beforeSource": "title: Start\n<<portrait hgss-ancien-chetiflor neutre>>\n---\n<<portrait hgss-ancien-chetiflor souriant>>\nJehan: Bienvenue à toi mon enfant!\n<<portrait hgss-ancien-chetiflor serieux>>\nJehan: La Tour CHETIFLOR est un lieu où humains et Pokémon s’entraînent pour\n<<portrait hgss-ancien-chetiflor serieux>>\nJehan: un avenir radieux.\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: Voici venue ta dernière épreuve: il te faudra me battre.\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: A moi de tester le lien que tu entretiens avec ton équipe de Pokémon.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ancien-chetiflor souriant>>\nJehan: Bienvenue à toi mon enfant!\n<<portrait hgss-ancien-chetiflor serieux>>\nJehan: La Tour CHETIFLOR est un lieu où humains et Pokémon s’entraînent pour\n<<portrait hgss-ancien-chetiflor serieux>>\nJehan: un avenir radieux.\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: Voici venue ta dernière épreuve: il te faudra me battre.\n<<portrait hgss-ancien-chetiflor neutre>>\nJehan: A moi de tester le lien que tu entretiens avec ton équipe de Pokémon.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch6-defi-50",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defi-50.yarn",
+    "beforeSha256": "04c420a9c6f26d4dc285c25ed0a0788e45c859e08aedb1d14c871c7df4e4fd3c",
+    "beforeSource": "title: Start\n<<portrait hgss-ornithologue neutre>>\n---\n<<portrait hgss-ornithologue surpris>>\nBen: Surprenantes, ces hauteurs, hein?\n<<portrait hgss-ornithologue neutre>>\nBen: Mais il n’y a que comme ça qu’on peut comprendre les Pokémon Oiseaux.\n<<portrait hgss-ornithologue neutre>>\nBen: A moi de voir si tu es digne d’affronter Albert.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ornithologue surpris>>\nBen: Surprenantes, ces hauteurs, hein?\n<<portrait hgss-ornithologue neutre>>\nBen: Mais il n’y a que comme ça qu’on peut comprendre les Pokémon Oiseaux.\n<<portrait hgss-ornithologue neutre>>\nBen: A moi de voir si tu es digne d’affronter Albert.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch6-defi-29",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defi-29.yarn",
+    "beforeSha256": "1a9e0302719c2d8a70b92a76eb55902ffdbbb0abb3b1b73c7e2a7de66b42d9eb",
+    "beforeSource": "title: Start\n<<portrait hgss-ornithologue neutre>>\n---\n<<portrait hgss-ornithologue neutre>>\nElie: Boum!\n<<portrait hgss-ornithologue neutre>>\nElie: Oh oh! Voilà un adversaire de valeur. Il ne trébuche même pas quand\n<<portrait hgss-ornithologue neutre>>\nElie: on le bouscule.\n<<portrait hgss-ornithologue neutre>>\nElie: Ici, nous visons la perfection des Pokémon Oiseaux en suivant un\n<<portrait hgss-ornithologue serieux>>\nElie: entraînement spécial du matin au soir.\n<<portrait hgss-ornithologue neutre>>\nElie: Viens te battre!!!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ornithologue neutre>>\nElie: Boum!\n<<portrait hgss-ornithologue neutre>>\nElie: Oh oh! Voilà un adversaire de valeur. Il ne trébuche même pas quand\n<<portrait hgss-ornithologue neutre>>\nElie: on le bouscule.\n<<portrait hgss-ornithologue neutre>>\nElie: Ici, nous visons la perfection des Pokémon Oiseaux en suivant un\n<<portrait hgss-ornithologue serieux>>\nElie: entraînement spécial du matin au soir.\n<<portrait hgss-ornithologue neutre>>\nElie: Viens te battre!!!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch6-defi-20",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defi-20.yarn",
+    "beforeSha256": "4064d467e8bc576c7b572bfaf4d65199fcad11ff96ceeac1c3196cc8a4b8398c",
+    "beforeSource": "title: Start\n<<portrait hgss-albert neutre>>\n---\n<<portrait hgss-albert serieux>>\nAlbert: Je suis Albert, le Champion de l’Arène de Mauville!\n<<portrait hgss-albert serieux>>\nAlbert: La plupart des gens disent qu’il suffit d’une étincelle pour griller un Pokémon\n<<portrait hgss-albert enerve>>\nAlbert: de type Vol, et ils se moquent...\n<<portrait hgss-albert enerve>>\nAlbert: Mais je leur ferai ravaler ces paroles!\n<<portrait hgss-albert serieux>>\nAlbert: Tu vas bientôt voir la véritable force du vol élégant des Pokémon Oiseaux!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-albert serieux>>\nAlbert: Je suis Albert, le Champion de l’Arène de Mauville!\n<<portrait hgss-albert serieux>>\nAlbert: La plupart des gens disent qu’il suffit d’une étincelle pour griller un Pokémon\n<<portrait hgss-albert enerve>>\nAlbert: de type Vol, et ils se moquent...\n<<portrait hgss-albert enerve>>\nAlbert: Mais je leur ferai ravaler ces paroles!\n<<portrait hgss-albert serieux>>\nAlbert: Tu vas bientôt voir la véritable force du vol élégant des Pokémon Oiseaux!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-27-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-27-0.yarn",
+    "beforeSha256": "2157c4c5ebbffe895f5ce2674a5617d02d9f6884ac189d42a5c0c5a99bb1857c",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-346 neutre>>\n---\n<<portrait hgss-ch7-personnage-346 perplexe>>\nElisabeth: Oui oui... Roh, vraiment? Sérieux!\n<<portrait hgss-ch7-personnage-346 surpris>>\nElisabeth: Hein? Un combat? Maintenant?\n<<portrait hgss-ch7-personnage-346 perplexe>>\nElisabeth: C’est que je suis au téléphone, là... Bon, après tout, pourquoi pas?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-346 perplexe>>\nElisabeth: Oui oui... Roh, vraiment? Sérieux!\n<<portrait hgss-ch7-personnage-346 surpris>>\nElisabeth: Hein? Un combat? Maintenant?\n<<portrait hgss-ch7-personnage-346 perplexe>>\nElisabeth: C’est que je suis au téléphone, là... Bon, après tout, pourquoi pas?\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-60-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-60-0.yarn",
+    "beforeSha256": "143f83ec7249f110c1464024ca893a364d75b0fe3690e17259f456d6a467c597",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-347 neutre>>\n---\n<<portrait hgss-ch7-personnage-347 perplexe>>\nLoïc: Mes Pokémon? Frais pêchés du matin!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 perplexe>>\nLoïc: Mes Pokémon? Frais pêchés du matin!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-18-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-18-0.yarn",
+    "beforeSha256": "7582ee9fbb21b028f7af6669c325e7864de2cab3f357024d6fa589c87368c07d",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-347 neutre>>\n---\n<<portrait hgss-ch7-personnage-347 surpris>>\nCésar: Ouah!\n<<portrait hgss-ch7-personnage-347 inquiet>>\nCésar: Tu m’as fait peur et j’ai lâché ma proie!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 surpris>>\nCésar: Ouah!\n<<portrait hgss-ch7-personnage-347 inquiet>>\nCésar: Tu m’as fait peur et j’ai lâché ma proie!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-57-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-57-0.yarn",
+    "beforeSha256": "4f566e5836e30327be80bffa1375f289ef803dd4509f7a8dd70f10fadef9a467",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-347 neutre>>\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: J’suis doué pour la pêche... Et encore plus pour les Pokémon!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-347 neutre>>\nAuffray: J’suis doué pour la pêche... Et encore plus pour les Pokémon!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-26-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-26-0.yarn",
+    "beforeSha256": "d2940ffce7c804c854578521f02cffdf0397871e5a60d18df35721e936bc6d8d",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-345 neutre>>\n---\n<<portrait hgss-ch7-personnage-345 neutre>>\nRaymond: Ce regard... Tu m’intrigues.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-345 neutre>>\nRaymond: Ce regard... Tu m’intrigues.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-383-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-383-0.yarn",
+    "beforeSha256": "64c4f23ffb356bae4a3b5b217c4dc814ca0501344b293b53bcdc669645fbcd77",
+    "beforeSource": "title: Start\n<<portrait hgss-ornithologue neutre>>\n---\n<<portrait hgss-ornithologue serieux>>\nJoe: Ce Badge! Il vient de Mauville! T’as battu Albert?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ornithologue serieux>>\nJoe: Ce Badge! Il vient de Mauville! T’as battu Albert?\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-384-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-384-0.yarn",
+    "beforeSha256": "a5c9438bd4f38ec93611fc8b5068ed4047721b16f1620e469356e3eb74ccb131",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-333 neutre>>\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nSammy: Eh bien! Quelle surprise! Je ne pensais pas rencontrer quelqu’un ici!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nSammy: Eh bien! Quelle surprise! Je ne pensais pas rencontrer quelqu’un ici!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-25-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-25-0.yarn",
+    "beforeSha256": "796866daa7cb62465f9f5d28e4bd067dbd6aef06f6dd2f0d2930078121eba36a",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-333 neutre>>\n---\n<<portrait hgss-ch7-personnage-333 perplexe>>\nAbélard: Tu vas à Ecorcia, n’est-ce pas? Voyons si tu peux te sortir de là...\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 perplexe>>\nAbélard: Tu vas à Ecorcia, n’est-ce pas? Voyons si tu peux te sortir de là...\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-319-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-319-0.yarn",
+    "beforeSha256": "5e50d4398e17295f547fa30fbebc69b8fed5d8971fac605774802b588dcada2c",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-227 neutre>>\n---\n<<portrait hgss-ch7-personnage-227 neutre>>\nAndréa: L’ultrason de NOSFERAPTI n’arrête pas de rendre mes Pokémon confus.\n<<portrait hgss-ch7-personnage-227 neutre>>\nAndréa: Et ça commence VRAIMENT à me gonfler.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-227 neutre>>\nAndréa: L’ultrason de NOSFERAPTI n’arrête pas de rendre mes Pokémon confus.\n<<portrait hgss-ch7-personnage-227 neutre>>\nAndréa: Et ça commence VRAIMENT à me gonfler.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-390-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-390-0.yarn",
+    "beforeSha256": "1fef24a5f8c60c1059fb9be6380530b3517f47b77e903a412e71ca5e4945d20e",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-227 neutre>>\n---\n<<portrait hgss-ch7-personnage-227 inquiet>>\nLuigi: Une caverne éclairée, ça fait pas peur. Avec des Pokémon forts, c’est pareil!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-227 inquiet>>\nLuigi: Une caverne éclairée, ça fait pas peur. Avec des Pokémon forts, c’est pareil!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-61-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-61-0.yarn",
+    "beforeSha256": "751ed55f47e8155d52b80d0d2cd967c111b5fdfdeafc407a5fd95bb466d5404c",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-333 neutre>>\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: J’ai traversé le tunnel, mais il me reste encore pas mal d’énergie.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nOlwen: J’ai traversé le tunnel, mais il me reste encore pas mal d’énergie.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-68-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-68-0.yarn",
+    "beforeSha256": "681ec9489a43d2651614d4b3b0b6cc94c3b4f39292bcf78e6c02670c84256ceb",
+    "beforeSource": "title: Start\n<<portrait hgss-scout neutre>>\n---\n<<portrait hgss-scout neutre>>\nJean-Loïc: T’as pu traverser la toile, comme un Pokémon Insecte.\n<<portrait hgss-scout neutre>>\nJean-Loïc: J’vais pouvoir t’apprendre c’qui fait leur charme.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout neutre>>\nJean-Loïc: T’as pu traverser la toile, comme un Pokémon Insecte.\n<<portrait hgss-scout neutre>>\nJean-Loïc: J’vais pouvoir t’apprendre c’qui fait leur charme.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-67-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-67-0.yarn",
+    "beforeSha256": "130a3a383b45cb7e4dd7b4a7bbeb1b28ff071d9f1693b4543aadd0ce829da621",
+    "beforeSource": "title: Start\n<<portrait hgss-scout neutre>>\n---\n<<portrait hgss-scout neutre>>\nFoulque: Les Pokémon Insecte évoluent rapidement. Ils deviennent forts\n<<portrait hgss-scout neutre>>\nFoulque: plus vite.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout neutre>>\nFoulque: Les Pokémon Insecte évoluent rapidement. Ils deviennent forts\n<<portrait hgss-scout neutre>>\nFoulque: plus vite.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-dresseur-69-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/dresseur-69-0.yarn",
+    "beforeSha256": "4b3b32b588b183396363d0b1ba87f40f3390b594a36e59c1a7b2d65722067a02",
+    "beforeSource": "title: Start\n<<portrait hgss-scout neutre>>\n---\n<<portrait hgss-scout souriant>>\nArnaud: Tu as sauvé tous les RAMOLOSS? T’es super balèze toi!\n<<portrait hgss-scout neutre>>\nArnaud: Mais mes Pokémon aussi sont balèzes, tu vas voir.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-scout souriant>>\nArnaud: Tu as sauvé tous les RAMOLOSS? T’es super balèze toi!\n<<portrait hgss-scout neutre>>\nArnaud: Mais mes Pokémon aussi sont balèzes, tu vas voir.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-centre-b1-salutation-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/centres-solo/hgss-centre-b1-salutation-1.yarn",
+    "beforeSha256": "078a2d07ff14cfbbb15c54155ad398be3983522acc22ddf0ad8869411d7417b2",
+    "beforeSource": "title: Start\n<<portrait hgss-receptionniste-centre neutre>>\n---\n<<portrait hgss-receptionniste-centre neutre>>\nJ’espère vous revoir bientôt.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-receptionniste-centre neutre>>\nJ’espère vous revoir bientôt.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-centre-b1-salutation-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/centres-solo/hgss-centre-b1-salutation-2.yarn",
+    "beforeSha256": "aca14e6b9925c52c353e775edf28473c5e3d99c0ae2becd82f1af1bd738e1f96",
+    "beforeSource": "title: Start\n<<portrait hgss-receptionniste-centre neutre>>\n---\n<<portrait hgss-receptionniste-centre neutre>>\nNous attendons votre prochaine visite\n<<portrait hgss-receptionniste-centre neutre>>\navec impatience.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-receptionniste-centre neutre>>\nNous attendons votre prochaine visite\n<<portrait hgss-receptionniste-centre neutre>>\navec impatience.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-203-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-203-0.yarn",
+    "beforeSha256": "43fbb811b6073bf836276bcaedcb0a36bea63b5291011d98b083d814350e289c",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-333 neutre>>\n---\n<<portrait hgss-ch7-personnage-333 serieux>>\nGérard: Ça fait longtemps que je n’ai pas eu de compagnie. Un combat à l’improviste?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 serieux>>\nGérard: Ça fait longtemps que je n’ai pas eu de compagnie. Un combat à l’improviste?\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-204-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-204-0.yarn",
+    "beforeSha256": "51896e572b73ea6fb86f22d84e7d2e620a70fb8e8ab3450db6b5bfaba260a849",
+    "beforeSource": "title: Start\n<<portrait hgss-ch7-personnage-333 neutre>>\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nMichel: De la visite, ça faisait longtemps!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-ch7-personnage-333 neutre>>\nMichel: De la visite, ça faisait longtemps!\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-205-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-205-0.yarn",
+    "beforeSha256": "a22ac1957dbdd05bc415e91244983e3f04dc0b2fa1c9586823a1db3f05c55d12",
+    "beforeSource": "title: Start\n<<portrait hgss-cliente-boutique neutre>>\n---\n<<portrait hgss-cliente-boutique neutre>>\nGurvan: Il existe 2 types de personnes. Celles qui ont du goût, et celles qui\n<<portrait hgss-cliente-boutique neutre>>\nGurvan: n’en ont pas.\n<<portrait hgss-cliente-boutique perplexe>>\nGurvan: Toi... Tu appartiens à quel type?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-cliente-boutique neutre>>\nGurvan: Il existe 2 types de personnes. Celles qui ont du goût, et celles qui\n<<portrait hgss-cliente-boutique neutre>>\nGurvan: n’en ont pas.\n<<portrait hgss-cliente-boutique perplexe>>\nGurvan: Toi... Tu appartiens à quel type?\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-206-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-206-0.yarn",
+    "beforeSha256": "a6aea246a34daf32b5097785a668d9ce8de37001f90e89e7608ccd8d1846938a",
+    "beforeSource": "title: Start\n<<portrait hgss-habitante-maison-ouest neutre>>\n---\n<<portrait hgss-habitante-maison-ouest souriant>>\nGerry: Je m’entraîne. Ça te tente?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest souriant>>\nGerry: Je m’entraîne. Ça te tente?\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-363-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-363-0.yarn",
+    "beforeSha256": "ef67d9764ea85320e45cd7465473bf2388b50c2a31add8e951b8c02636f014b2",
+    "beforeSource": "title: Start\n<<portrait hgss-habitante-maison-ouest neutre>>\n---\n<<portrait hgss-habitante-maison-ouest souriant>>\nEmma: J’irais n’importe où avec le Pokémon de mes rêves.\n<<portrait hgss-habitante-maison-ouest souriant>>\nEmma: C’est ça la beauté d’être Dresseur.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest souriant>>\nEmma: J’irais n’importe où avec le Pokémon de mes rêves.\n<<portrait hgss-habitante-maison-ouest souriant>>\nEmma: C’est ça la beauté d’être Dresseur.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  },
+  {
+    "dialogueId": "hgss-r29-r29-conseil-sauvegarde",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/route-29/r29-conseil-sauvegarde.yarn",
+    "beforeSha256": "fa14907166ec3fe6a59fd5813087518d297f15377492a76f5f110591c6607ba3",
+    "beforeSource": "title: Start\n<<portrait hgss-habitant-corpulent neutre>>\n---\n<<portrait hgss-habitant-corpulent neutre>>\nSi tu veux faire une pause, n’oublie pas de sauvegarder ta partie.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitant-corpulent neutre>>\nSi tu veux faire une pause, n’oublie pas de sauvegarder ta partie.\n===\n",
+    "states": [],
+    "additions": [],
+    "removedMetadataCommands": 1
+  }
+]

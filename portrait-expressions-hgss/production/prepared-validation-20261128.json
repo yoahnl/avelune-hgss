@@ -1,0 +1,24 @@
+{
+  "engineRegressionTestsPassed": 11,
+  "preparedDialogueTestPassed": true,
+  "preparedDialogueCount": 236,
+  "annotatedSpokenLines": 496,
+  "localImages": {
+    "portraitFiles": 672,
+    "completeDesigns": 96,
+    "failures": [],
+    "dimensions": [
+      340,
+      384
+    ]
+  },
+  "gallery": {
+    "designs": 108,
+    "images": 672,
+    "missingImageFiles": 0,
+    "scriptsCompile": true
+  },
+  "actualProjectValidationPending": true,
+  "nativeStudioValidationPending": true,
+  "newPlayerExportCreated": false
+}

@@ -1,0 +1,89 @@
+{
+  "status": "paused_by_user",
+  "userRequest": "Je suis désolé il faut que je reboot mon pc tu peux faire une pause ?",
+  "date": "2026-11-28",
+  "spentCredits": 93,
+  "balance": [
+    {
+      "unit": "credits",
+      "amount": "407",
+      "pools": {
+        "plan": "407",
+        "topUps": "0"
+      },
+      "resetsAt": "2026-12-03T22:08:36.756Z"
+    }
+  ],
+  "proposedSpendCeiling": 110,
+  "importedNewUniqueFiles": 211,
+  "importOperations": [
+    63,
+    98,
+    57
+  ],
+  "dialogueWave1Applied": 60,
+  "dialogueWave1Target": 156,
+  "dialogueWave1Failure": "authorization.rate_limited during pokemap_plan, before the next apply; process exited with code 1 and closed its workspace.",
+  "activeLocalTaskProcesses": 0,
+  "selectedRetryPortraits": 498,
+  "selectedRetrySheetRecords": 72,
+  "selected218InvalidReference": true,
+  "lastSubmittedBatch": 23,
+  "lastBatchStates": [
+    {
+      "id": "hgss-design-220",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "hgss-design-348",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "hgss-design-146",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "hgss-design-236",
+      "status": "COMPLETED"
+    }
+  ],
+  "remainingUnsubmittedDesignIds": [
+    "hgss-design-334",
+    "hgss-design-148",
+    "hgss-design-33",
+    "hgss-design-338",
+    "hgss-design-343",
+    "hgss-design-342",
+    "hgss-design-329",
+    "hgss-design-316",
+    "hgss-design-286",
+    "hgss-design-325",
+    "hgss-design-40",
+    "hgss-design-317",
+    "hgss-design-guitariste",
+    "hgss-design-prof",
+    "hgss-design-jeune-couple-homme",
+    "hgss-design-jeune-couple-femme",
+    "hgss-design-377"
+  ],
+  "regenerationOrRecut": [
+    "hgss-design-330",
+    "hgss-design-229",
+    "hgss-design-218",
+    "hgss-design-328",
+    "hgss-design-233",
+    "hgss-design-382",
+    "hgss-design-375",
+    "hgss-design-371",
+    "hgss-design-372",
+    "hgss-design-34",
+    "hgss-design-366",
+    "hgss-design-351",
+    "hgss-design-357",
+    "hgss-design-223"
+  ],
+  "cards1": "Three visually good sheets with full heads, labels and grid. Cutter is incorrectly flagging upper-edge contact after cropping; inspect actual failed crops before regenerating anything.",
+  "newRuntimeValidationPerformed": false,
+  "newPlayerExportCreated": false,
+  "gitWritesPerformed": false
+}

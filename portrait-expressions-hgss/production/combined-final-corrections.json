@@ -1,0 +1,296 @@
+{
+  "ids": [
+    "hgss-design-357",
+    "hgss-design-218",
+    "hgss-design-328",
+    "hgss-design-366"
+  ],
+  "items": [
+    {
+      "id": "hgss-design-357",
+      "label": "Jasmine",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Jasmine: Jasmine, a young adult woman with very long straight light-brown hair and two tall angular side ponytails attached with orange beads, a pale blue and white upper dress and orange bow. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_cebcb0753e0b48be70a9f76c",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/55a343ea-0f11-4c44-bfb9-634edfd19511.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jasmine-HGSS.png"
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/55a343ea-0f11-4c44-bfb9-634edfd19511.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 335909,
+            "width": 459,
+            "height": 1280
+          }
+        ],
+        "credits": 1
+      }
+    },
+    {
+      "id": "hgss-design-218",
+      "label": "Pillard",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Pillard: an adult man in a slate-grey flat cap and dark grey zipped coat with a tall raised collar partly hiding his lower face. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_95e8fed5ac06127875a5ef16",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          5,
+          2
+        ]
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5312,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      }
+    },
+    {
+      "id": "hgss-design-328",
+      "label": "Pokéfan (homme)",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Pokéfan (homme): the stocky adult FATHER ONLY, with short dark green hair, a dark green shirt and yellow bag strap; omit the child and all held objects. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_4636fcba11186683c09a5f49",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/0ddbe584-e25f-4319-9bc6-6dbed1a083b5.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-328-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          5,
+          1
+        ]
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/0ddbe584-e25f-4319-9bc6-6dbed1a083b5.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5320,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      }
+    },
+    {
+      "id": "hgss-design-366",
+      "label": "Professeur Chen",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Professeur Chen: Professor Oak, an elderly CLEAN-SHAVEN man with short swept-back grey hair, thick dark eyebrows, smooth unbearded chin, white laboratory coat over a mauve-purple polo shirt. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_8f677f5cc7d7cf310ded6c4c",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "field",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-366-reference.png",
+        "nativeDimensions": [
+          32,
+          32
+        ]
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 3603,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      }
+    }
+  ],
+  "model": "seedream-5.0-flash",
+  "params": {
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork. Smooth clean dark linework, flat colors, simple cel shading.\n\nCreate FOUR independent illustrated Pokémon HGSS facial-expression sheets arranged as a 2 by 2 set on one portrait canvas. There are exactly SIX portrait columns and SIX portrait rows overall. Each quadrant is an independent THREE-COLUMN by THREE-ROW sheet for ONE character. TOP LEFT: Jasmine, identity and costume exactly from IMAGE 1, including long light-brown hair, both high pointed ponytails, orange ties, mint outfit and orange bow. TOP RIGHT: the male Pillard trainer from IMAGE 2, exact slate-blue cap, dark coat and raised grey collar covering his lower face. Preserve the original lower-face coverage; expressions read through the eyes and eyebrows, with no facial features printed on clothing. BOTTOM LEFT: ONLY the adult Pokéfan father from IMAGE 3, stocky mature man with swept-up dark green-black hair and dark green shirt with yellow Pikachu motif; omit the child and all other people. BOTTOM RIGHT: Professor Samuel Oak / Professeur Chen from IMAGE 4, the recognizable canonical Pokémon professor with short swept-back spiky grey hair, broad angular mature face, thick dark eyebrows, CLEAN SHAVEN chin, white lab coat and purple polo. Every portrait must be smooth high-resolution illustrated official HGSS game artwork, thin clean dark ink outlines, flat colors, restrained cel shading, natural adult or canonical proportions. Pixel references give design only; NEVER draw pixel art. In EACH quadrant, exactly nine white cards in 3 columns by 3 rows, separated by thin pale grey borders. Each has a small WHITE HEADER above a complete frontal head-and-shoulders portrait with generous space above all hair or hats. Reading order within EACH quadrant: NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Each label and facial expression must correspond. Neutral calm closed mouth; happy cheerful smile; surprised wide eyes and round open mouth; worried raised inner brows; serious focused gaze; confused asymmetrical brows; angry deeply furrowed brows and gritted teeth where mouth is visible; sad downcast eyes; confident proud smile. For the collar-covered character, keep the cloth unchanged and use expressive eyes and brows. Keep each character identity, head size, outfit and frontal pose identical across its nine cards. No hands, held objects, creatures, scenery, extra accessories or additional people. Blank pure white backgrounds.\n\nIMAGE 1 — Jasmine — original HGSS identity and costume, required reference.\nIMAGE 2 — Pillard — original HGSS identity and costume, required reference.\nIMAGE 3 — Pokéfan (homme) — original HGSS identity and costume, required reference.\nIMAGE 4 — Professeur Chen — original HGSS identity and costume, required reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/55a343ea-0f11-4c44-bfb9-634edfd19511.png",
+      "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+      "https://gcdn.picsart.com/picsart-mcp/0ddbe584-e25f-4319-9bc6-6dbed1a083b5.png",
+      "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+    ],
+    "aspectRatio": "3:4",
+    "resolution": "2K",
+    "count": 1
+  },
+  "promptToken": "pfc1_0837253f81a63c02aaa0dfcf",
+  "quote": {
+    "model": "seedream-5.0-flash",
+    "valid": true,
+    "images": [
+      {
+        "index": 1,
+        "role": "imageUrls",
+        "url": "https://gcdn.picsart.com/picsart-mcp/55a343ea-0f11-4c44-bfb9-634edfd19511.png",
+        "probed": true,
+        "contentType": "image/png",
+        "bytes": 335909,
+        "width": 459,
+        "height": 1280
+      },
+      {
+        "index": 2,
+        "role": "imageUrls",
+        "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+        "probed": true,
+        "contentType": "image/png",
+        "bytes": 5312,
+        "width": 640,
+        "height": 640
+      },
+      {
+        "index": 3,
+        "role": "imageUrls",
+        "url": "https://gcdn.picsart.com/picsart-mcp/0ddbe584-e25f-4319-9bc6-6dbed1a083b5.png",
+        "probed": true,
+        "contentType": "image/png",
+        "bytes": 5320,
+        "width": 640,
+        "height": 640
+      },
+      {
+        "index": 4,
+        "role": "imageUrls",
+        "url": "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png",
+        "probed": true,
+        "contentType": "image/png",
+        "bytes": 3603,
+        "width": 640,
+        "height": 640
+      }
+    ],
+    "credits": 1
+  },
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "seedream",
+      "id": "6d5debff-4ba2-46cc-bc30-767c1b9455a5",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "status": "ACCEPTED",
+    "model": "seedream-5.0-flash",
+    "modelName": "Seedream 5.0 Flash",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork. Smooth clean dark linework, flat colors, simple cel shading.\n\nCreate FOUR independent illustrated Pokémon HGSS facial-expression sheets arranged as a 2 by 2 set on one portrait canvas. There are exactly SIX portrait columns and SIX portrait rows overall. Each quadrant is an independent THREE-COLUMN by THREE-ROW sheet for ONE character. TOP LEFT: Jasmine, identity and costume exactly from IMAGE 1, including long light-brown hair, both high pointed ponytails, orange ties, mint outfit and orange bow. TOP RIGHT: the male Pillard trainer from IMAGE 2, exact slate-blue cap, dark coat and raised grey collar covering his lower face. Preserve the original lower-face coverage; expressions read through the eyes and eyebrows, with no facial features printed on clothing. BOTTOM LEFT: ONLY the adult Pokéfan father from IMAGE 3, stocky mature man with swept-up dark green-black hair and dark green shirt with yellow Pikachu motif; omit the child and all other people. BOTTOM RIGHT: Professor Samuel Oak / Professeur Chen from IMAGE 4, the recognizable canonical Pokémon professor with short swept-back spiky grey hair, broad angular mature face, thick dark eyebrows, CLEAN SHAVEN chin, white lab coat and purple polo. Every portrait must be smooth high-resolution illustrated official HGSS game artwork, thin clean dark ink outlines, flat colors, restrained cel shading, natural adult or canonical proportions. Pixel references give design only; NEVER draw pixel art. In EACH quadrant, exactly nine white cards in 3 columns by 3 rows, separated by thin pale grey borders. Each has a small WHITE HEADER above a complete frontal head-and-shoulders portrait with generous space above all hair or hats. Reading order within EACH quadrant: NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Each label and facial expression must correspond. Neutral calm closed mouth; happy cheerful smile; surprised wide eyes and round open mouth; worried raised inner brows; serious focused gaze; confused asymmetrical brows; angry deeply furrowed brows and gritted teeth where mouth is visible; sad downcast eyes; confident proud smile. For the collar-covered character, keep the cloth unchanged and use expressive eyes and brows. Keep each character identity, head size, outfit and frontal pose identical across its nine cards. No hands, held objects, creatures, scenery, extra accessories or additional people. Blank pure white backgrounds.\n\nIMAGE 1 — Jasmine — original HGSS identity and costume, required reference.\nIMAGE 2 — Pillard — original HGSS identity and costume, required reference.\nIMAGE 3 — Pokéfan (homme) — original HGSS identity and costume, required reference.\nIMAGE 4 — Professeur Chen — original HGSS identity and costume, required reference.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+    "title": "HGSS — quatre corrections finales",
+    "summary": "Generation submitted to Seedream 5.0 Flash. This call's card follows it and reports back when it finishes; without a card, poll picsart_job_status with this job handle."
+  },
+  "result": {
+    "id": "6d5debff-4ba2-46cc-bc30-767c1b9455a5",
+    "tool": "picsart_job_status",
+    "model": "seedream-5.0-flash",
+    "summary": "Image generated with Seedream 5.0 Flash",
+    "why_relevant": "Generated to match your prompt.",
+    "url": "https://gcdn.picsart.com/editing-temp/21120451-72ff-4b78-bca1-f0da37249305.jpeg",
+    "results": [
+      {
+        "url": "https://gcdn.picsart.com/editing-temp/21120451-72ff-4b78-bca1-f0da37249305.jpeg"
+      }
+    ],
+    "status": "COMPLETED",
+    "urls": [
+      "https://gcdn.picsart.com/editing-temp/21120451-72ff-4b78-bca1-f0da37249305.jpeg"
+    ],
+    "assets": [
+      {
+        "id": "asset-1",
+        "type": "image",
+        "url": "https://gcdn.picsart.com/editing-temp/21120451-72ff-4b78-bca1-f0da37249305.jpeg",
+        "downloadUrl": "https://gcdn.picsart.com/editing-temp/21120451-72ff-4b78-bca1-f0da37249305.jpeg?download=true&download_file_name=seedream-5.0-flash.jpeg",
+        "mimeType": "image/jpeg",
+        "model": "seedream-5.0-flash",
+        "summary": "Image generated with Seedream 5.0 Flash"
+      }
+    ],
+    "state": {
+      "phase": "completed",
+      "terminal": true
+    }
+  },
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "hgss-four-final-corrections-v6.jpg",
+          "createdUid": "4949709e-4bc7-49af-b448-a61f6bfc1d3e",
+          "url": "https://gcdn.picsart.com/editing-temp/21120451-72ff-4b78-bca1-f0da37249305.jpeg",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "4949709e-4bc7-49af-b448-a61f6bfc1d3e",
+      "url": "https://gcdn.picsart.com/editing-temp/21120451-72ff-4b78-bca1-f0da37249305.jpeg",
+      "durability": "durable",
+      "message": "Saved 1 of 1 files to Drive."
+    }
+  },
+  "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/combined-final-corrections-v6.jpg"
+}

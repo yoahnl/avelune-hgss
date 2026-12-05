@@ -1,0 +1,3038 @@
+{
+  "records": [
+    {
+      "id": "hgss-design-327",
+      "label": "Topdresseuse",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-327-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            2,
+            4
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-327-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-327-source.png"
+    },
+    {
+      "id": "hgss-design-324",
+      "label": "Topdresseur (homme)",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-324-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            2,
+            3
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-324-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-324-source.png"
+    },
+    {
+      "id": "hgss-design-315",
+      "label": "Petit garçon",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-315-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-315-source.png"
+    },
+    {
+      "id": "hgss-design-326",
+      "label": "Canon",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-326-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            1,
+            1
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-326-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-326-source.png"
+    },
+    {
+      "id": "hgss-design-229",
+      "label": "Motard",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-229-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            9
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-229-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-229-source.png"
+    },
+    {
+      "id": "hgss-design-235",
+      "label": "Léo",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-235-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-235-source.png"
+    },
+    {
+      "id": "hgss-design-344",
+      "label": "Karatéka",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-344-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            6,
+            3
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-344-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-344-source.png"
+    },
+    {
+      "id": "hgss-design-225",
+      "label": "Snowboarder",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-225-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            4,
+            10
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-225-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-225-source.png"
+    },
+    {
+      "id": "hgss-design-318",
+      "label": "Scout",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-318-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            0,
+            9
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-318-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-318-source.png"
+    },
+    {
+      "id": "hgss-design-218",
+      "label": "Pillard",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-218-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            2
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-218-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-218-source.png"
+    },
+    {
+      "id": "hgss-design-345",
+      "label": "Campeur",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-345-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            0,
+            7
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-345-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-345-source.png"
+    },
+    {
+      "id": "hgss-design-422",
+      "label": "Cynthia",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-422-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-422-source.png"
+    },
+    {
+      "id": "hgss-design-364",
+      "label": "Peter — Maître de la Ligue",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-364-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Peter-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-364-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-364-source.png"
+    },
+    {
+      "id": "hgss-design-421",
+      "label": "Pierre Rochard",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-421-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-421-source.png"
+    },
+    {
+      "id": "hgss-design-392",
+      "label": "Nina Chen",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-392-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-392-source.png"
+    },
+    {
+      "id": "hgss-design-193",
+      "label": "Livreur (vert)",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-193-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-193-source.png"
+    },
+    {
+      "id": "hgss-design-299",
+      "label": "Livreur (orange)",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-299-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-299-source.png"
+    },
+    {
+      "id": "hgss-design-394",
+      "label": "Livreur (rouge)",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-394-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-394-source.png"
+    },
+    {
+      "id": "hgss-design-427",
+      "label": "Vendeuse du centre commercial",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-427-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-427-source.png"
+    },
+    {
+      "id": "hgss-design-389",
+      "label": "Lula — animatrice radio",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-389-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-389-source.png"
+    },
+    {
+      "id": "hgss-design-387",
+      "label": "Ancien de la Tour Chétiflor",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-387-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            0
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-387-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-387-source.png"
+    },
+    {
+      "id": "hgss-design-362",
+      "label": "Aldo",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-362-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Aldo-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-362-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-362-source.png"
+    },
+    {
+      "id": "hgss-design-363",
+      "label": "Marion",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-363-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Marion-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-363-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-363-source.png"
+    },
+    {
+      "id": "hgss-design-361",
+      "label": "Koga",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-361-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Koga-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-361-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-361-source.png"
+    },
+    {
+      "id": "hgss-design-360",
+      "label": "Clément",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-360-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Clément-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-360-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-360-source.png"
+    },
+    {
+      "id": "hgss-design-0",
+      "label": "Luth",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-0-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Luth-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-0-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-0-source.png"
+    },
+    {
+      "id": "hgss-design-382",
+      "label": "Eusine",
+      "references": [
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Eusine-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-382-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-382-source.png"
+    },
+    {
+      "id": "hgss-design-227",
+      "label": "Crache-feu",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-227-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            8
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-227-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-227-source.png"
+    },
+    {
+      "id": "hgss-design-347",
+      "label": "Pêcheur",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-347-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            1,
+            2
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-347-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-347-source.png"
+    },
+    {
+      "id": "hgss-design-341",
+      "label": "Gentleman / M. Pokémon",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-341-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            3,
+            1
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-341-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-341-source.png"
+    },
+    {
+      "id": "hgss-design-321",
+      "label": "Jeune fille",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-321-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-321-source.png"
+    },
+    {
+      "id": "hgss-design-320",
+      "label": "Fille aux couettes",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-320-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-320-source.png"
+    },
+    {
+      "id": "hgss-design-323",
+      "label": "Ornithologue",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-323-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            11
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-323-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-323-source.png"
+    },
+    {
+      "id": "hgss-design-168",
+      "label": "Guide des Arènes",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-168-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-168-source.png"
+    },
+    {
+      "id": "hgss-design-367",
+      "label": "Garçon avec une console",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-367-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-367-source.png"
+    },
+    {
+      "id": "hgss-design-333",
+      "label": "Montagnard",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-333-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            1,
+            0
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-333-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-333-source.png"
+    },
+    {
+      "id": "hgss-design-378",
+      "label": "Jongleur",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-378-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            5
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-378-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-378-source.png"
+    },
+    {
+      "id": "hgss-design-232",
+      "label": "Danseuse en Kimono",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-232-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            6
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-232-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-232-source.png"
+    },
+    {
+      "id": "hgss-design-233",
+      "label": "Fargas",
+      "references": [
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Fargas-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-233-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-233-source.png"
+    },
+    {
+      "id": "hgss-design-332",
+      "label": "Homme corpulent / Maître des Capacités",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-332-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-332-source.png"
+    },
+    {
+      "id": "hgss-design-319",
+      "label": "Fillette",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-319-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            0,
+            6
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-319-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-319-source.png"
+    },
+    {
+      "id": "hgss-design-374",
+      "label": "Auguste",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-374-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Auguste-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-374-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-374-source.png"
+    },
+    {
+      "id": "hgss-design-375",
+      "label": "Blue",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-375-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Blue-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-375-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-375-source.png"
+    },
+    {
+      "id": "hgss-design-353",
+      "label": "Hector",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-353-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Hector-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-353-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-353-source.png"
+    },
+    {
+      "id": "hgss-design-356",
+      "label": "Chuck",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-356-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Chuck-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-356-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-356-source.png"
+    },
+    {
+      "id": "hgss-design-359",
+      "label": "Sandra",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-359-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Sandra-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-359-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-359-source.png"
+    },
+    {
+      "id": "hgss-design-128",
+      "label": "Lovis",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-128-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-128-source.png"
+    },
+    {
+      "id": "hgss-design-371",
+      "label": "Erika",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-371-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Erika-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-371-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-371-source.png"
+    },
+    {
+      "id": "hgss-design-352",
+      "label": "Albert",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-352-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Albert-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-352-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-352-source.png"
+    },
+    {
+      "id": "hgss-design-372",
+      "label": "Jeannine",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-372-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jeannine-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-372-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-372-source.png"
+    },
+    {
+      "id": "hgss-design-357",
+      "label": "Jasmine",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-357-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jasmine-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-357-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-357-source.png"
+    },
+    {
+      "id": "hgss-design-368",
+      "label": "Major Bob",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-368-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Major_Bob-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-368-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-368-source.png"
+    },
+    {
+      "id": "hgss-design-129",
+      "label": "Mélina",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-129-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-129-source.png"
+    },
+    {
+      "id": "hgss-design-370",
+      "label": "Ondine",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-370-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ondine-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-370-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-370-source.png"
+    },
+    {
+      "id": "hgss-design-355",
+      "label": "Mortimer",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-355-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Mortimer-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-355-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-355-source.png"
+    },
+    {
+      "id": "hgss-design-358",
+      "label": "Frédo",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-358-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Frédo-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-358-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-358-source.png"
+    },
+    {
+      "id": "hgss-design-369",
+      "label": "Morgane",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-369-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Morgane-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-369-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-369-source.png"
+    },
+    {
+      "id": "hgss-design-354",
+      "label": "Blanche",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-354-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Blanche-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-354-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-354-source.png"
+    },
+    {
+      "id": "hgss-design-97",
+      "label": "Célesta",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-97-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Célesta-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-97-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-97-source.png"
+    },
+    {
+      "id": "hgss-design-383",
+      "label": "Castor — propriétaire du Pokéathlon",
+      "references": [
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Castor.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-383-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-383-source.png"
+    },
+    {
+      "id": "hgss-design-322",
+      "label": "Habitant adulte",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-322-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-322-source.png"
+    },
+    {
+      "id": "hgss-design-219",
+      "label": "Exorciste",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-219-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            6,
+            7
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-219-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-219-source.png"
+    },
+    {
+      "id": "hgss-design-386",
+      "label": "M. Jeu / Homme en costume",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-386-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-386-source.png"
+    },
+    {
+      "id": "hgss-design-335",
+      "label": "Infirmière du Centre Pokémon",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-335-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-335-source.png"
+    },
+    {
+      "id": "hgss-design-330",
+      "label": "Homme âgé / Guide de Griotte",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-330-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-330-source.png"
+    },
+    {
+      "id": "hgss-design-331",
+      "label": "Femme âgée",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-331-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-331-source.png"
+    },
+    {
+      "id": "hgss-design-346",
+      "label": "Pique-Nique",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-346-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            0,
+            8
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-346-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-346-source.png"
+    },
+    {
+      "id": "hgss-design-365",
+      "label": "Mère de Luth / Célesta",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-365-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-365-source.png"
+    },
+    {
+      "id": "hgss-design-328",
+      "label": "Pokéfan (homme)",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-328-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            1
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-328-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-328-source.png"
+    },
+    {
+      "id": "hgss-design-377",
+      "label": "Pokémaniac",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-377-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            10
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-377-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-377-source.png"
+    },
+    {
+      "id": "hgss-design-337",
+      "label": "Employée du Centre Pokémon (cheveux bleus)",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-337-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-337-source.png"
+    },
+    {
+      "id": "hgss-design-336",
+      "label": "Employée du Centre Pokémon (cheveux bruns)",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-336-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-336-source.png"
+    },
+    {
+      "id": "hgss-design-34",
+      "label": "Policier",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-34-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            3
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-34-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-34-source.png"
+    },
+    {
+      "id": "hgss-design-384",
+      "label": "Primo",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-384-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-384-source.png"
+    },
+    {
+      "id": "hgss-design-99",
+      "label": "Professeur Orme",
+      "references": [
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Professeur_Orme-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-99-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-99-source.png"
+    },
+    {
+      "id": "hgss-design-366",
+      "label": "Professeur Chen",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-366-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-366-source.png"
+    },
+    {
+      "id": "hgss-design-351",
+      "label": "Kinésiste — design HGSS",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-351-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            4,
+            4
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-351-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-351-source.png"
+    },
+    {
+      "id": "hgss-design-211",
+      "label": "Red",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-211-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            13,
+            3
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-211-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-211-source.png"
+    },
+    {
+      "id": "hgss-design-393",
+      "label": "Mère de Red",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-393-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-393-source.png"
+    },
+    {
+      "id": "hgss-design-63",
+      "label": "Dame élégante",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-63-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            3,
+            0
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-63-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-63-source.png"
+    },
+    {
+      "id": "hgss-design-385",
+      "label": "Giovanni",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-385-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-385-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-385-source.png"
+    },
+    {
+      "id": "hgss-design-224",
+      "label": "Amos",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-224-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Amos-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-224-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-224-source.png"
+    },
+    {
+      "id": "hgss-design-223",
+      "label": "Ariane",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-223-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-223-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-223-source.png"
+    },
+    {
+      "id": "hgss-design-293",
+      "label": "Lambda",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-293-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Lambda-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-293-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-293-source.png"
+    },
+    {
+      "id": "hgss-design-294",
+      "label": "Lance — Commandant Rocket (Proton)",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-294-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Lance-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-294-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-294-source.png"
+    },
+    {
+      "id": "hgss-design-221",
+      "label": "Sbire Rocket (femme)",
+      "references": [
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-221-artwork.png"
+        },
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-221-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            14,
+            1
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-221-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-221-source.png"
+    },
+    {
+      "id": "hgss-design-222",
+      "label": "Sbire Rocket (homme)",
+      "references": [
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-222-artwork.png"
+        },
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-222-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            14,
+            0
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-222-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-222-source.png"
+    },
+    {
+      "id": "hgss-design-220",
+      "label": "Sage",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-220-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            7,
+            1
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-220-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-220-source.png"
+    },
+    {
+      "id": "hgss-design-348",
+      "label": "Marin",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-348-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            4,
+            2
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-348-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-348-source.png"
+    },
+    {
+      "id": "hgss-design-146",
+      "label": "Écolier",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-146-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            5,
+            4
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-146-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-146-source.png"
+    },
+    {
+      "id": "hgss-design-29",
+      "label": "Scientifique / Assistant de laboratoire",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-29-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            7,
+            2
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-29-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-29-source.png"
+    },
+    {
+      "id": "hgss-design-236",
+      "label": "Capitaine de l’Aquaria",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-236-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-236-source.png"
+    },
+    {
+      "id": "hgss-design-334",
+      "label": "Vendeur de Boutique Pokémon",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-334-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-334-source.png"
+    },
+    {
+      "id": "hgss-design-148",
+      "label": "Silver",
+      "references": [
+        {
+          "kind": "vs",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-148-reference.png",
+          "nativeDimensions": [
+            96,
+            64
+          ]
+        },
+        {
+          "kind": "artwork",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Silver-HGSS.png"
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-148-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-148-source.png"
+    },
+    {
+      "id": "hgss-design-33",
+      "label": "Skieuse",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-33-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            4,
+            11
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-33-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-33-source.png"
+    },
+    {
+      "id": "hgss-design-338",
+      "label": "Intello",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-338-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            6,
+            2
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-338-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-338-source.png"
+    },
+    {
+      "id": "hgss-design-343",
+      "label": "Nageuse",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-343-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            3,
+            11
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-343-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-343-source.png"
+    },
+    {
+      "id": "hgss-design-342",
+      "label": "Nageur",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-342-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            3,
+            9
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-342-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-342-source.png"
+    },
+    {
+      "id": "hgss-design-329",
+      "label": "Pokéfan (femme)",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-329-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            2,
+            0
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-329-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-329-source.png"
+    },
+    {
+      "id": "hgss-design-316",
+      "label": "Petite fille / Jumelle",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-316-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            0,
+            11
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-316-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-316-source.png"
+    },
+    {
+      "id": "hgss-design-286",
+      "label": "Hôtesse du Centre Pokémon",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-286-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-286-source.png"
+    },
+    {
+      "id": "hgss-design-325",
+      "label": "Habitante",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-325-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-325-source.png"
+    },
+    {
+      "id": "hgss-design-40",
+      "label": "Ouvrier",
+      "references": [
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-40-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-40-source.png"
+    },
+    {
+      "id": "hgss-design-317",
+      "label": "Gamin",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-317-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            0,
+            5
+          ]
+        },
+        {
+          "kind": "field",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-317-reference.png",
+          "nativeDimensions": [
+            32,
+            32
+          ]
+        }
+      ],
+      "fieldSource": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-317-source.png"
+    },
+    {
+      "id": "hgss-design-guitariste",
+      "label": "Guitariste",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-guitariste-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-prof",
+      "label": "Prof",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-prof-reference.png",
+          "nativeDimensions": [
+            80,
+            80
+          ],
+          "sourceCell": [
+            6,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-jeune-couple-homme",
+      "label": "Jeune Couple — homme",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-jeune-couple-homme-reference.png",
+          "nativeDimensions": [
+            20,
+            37
+          ],
+          "sourceCell": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hgss-design-jeune-couple-femme",
+      "label": "Jeune Couple — femme",
+      "references": [
+        {
+          "kind": "battle",
+          "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-jeune-couple-femme-reference.png",
+          "nativeDimensions": [
+            23,
+            34
+          ],
+          "sourceCell": [
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "characterMatches": [
+    {
+      "characterId": "hgss-albert",
+      "matches": [
+        {
+          "designId": "hgss-design-352",
+          "textureName": "gsleader1.5"
+        },
+        {
+          "designId": "hgss-design-352",
+          "textureName": "gsleader1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-ancien-chetiflor",
+      "matches": [
+        {
+          "designId": "hgss-design-387",
+          "textureName": "chourou.5"
+        },
+        {
+          "designId": "hgss-design-387",
+          "textureName": "chourou.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-assistant-orme",
+      "matches": [
+        {
+          "designId": "hgss-design-29",
+          "textureName": "assistantm.5"
+        },
+        {
+          "designId": "hgss-design-29",
+          "textureName": "assistantm.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-centre-b1-hotesse-286",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-221",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-222",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-227",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-233",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-294",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-316",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-329",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-333",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-344",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-345",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-346",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-347",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-353",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-ch7-personnage-377",
+      "matches": []
+    },
+    {
+      "characterId": "hgss-cliente-boutique",
+      "matches": [
+        {
+          "designId": "hgss-design-324",
+          "textureName": "gsman3.5"
+        },
+        {
+          "designId": "hgss-design-324",
+          "textureName": "gsman3.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-danseuse-kimono",
+      "matches": [
+        {
+          "designId": "hgss-design-232",
+          "textureName": "dancer.5"
+        },
+        {
+          "designId": "hgss-design-232",
+          "textureName": "dancer.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-ecoliere-mauville",
+      "matches": [
+        {
+          "designId": "hgss-design-367",
+          "textureName": "gsdsboy.5"
+        },
+        {
+          "designId": "hgss-design-367",
+          "textureName": "gsdsboy.6"
+        },
+        {
+          "designId": "hgss-design-367",
+          "textureName": "gsdsboy.7"
+        },
+        {
+          "designId": "hgss-design-367",
+          "textureName": "gsdsboy.8"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-fils-orme",
+      "matches": [
+        {
+          "designId": "hgss-design-317",
+          "textureName": "gsboy2.5"
+        },
+        {
+          "designId": "hgss-design-317",
+          "textureName": "gsboy2.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-garcon-maison-griotte",
+      "matches": [
+        {
+          "designId": "hgss-design-315",
+          "textureName": "gsbabyboy1.5"
+        },
+        {
+          "designId": "hgss-design-315",
+          "textureName": "gsbabyboy1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-garcon-passage-route-46",
+      "matches": [
+        {
+          "designId": "hgss-design-146",
+          "textureName": "gsboy1.5"
+        },
+        {
+          "designId": "hgss-design-146",
+          "textureName": "gsboy1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-gardien-passage-route-46",
+      "matches": [
+        {
+          "designId": "hgss-design-394",
+          "textureName": "counterm.5"
+        },
+        {
+          "designId": "hgss-design-394",
+          "textureName": "counterm.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-gentleman-m-pokemon",
+      "matches": [
+        {
+          "designId": "hgss-design-341",
+          "textureName": "gsgentleman.5"
+        },
+        {
+          "designId": "hgss-design-341",
+          "textureName": "gsgentleman.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-guide-arene",
+      "matches": [
+        {
+          "designId": "hgss-design-168",
+          "textureName": "sunglasses.5"
+        },
+        {
+          "designId": "hgss-design-168",
+          "textureName": "sunglasses.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-guide-griotte",
+      "matches": [
+        {
+          "designId": "hgss-design-330",
+          "textureName": "gsoldman1.5"
+        },
+        {
+          "designId": "hgss-design-330",
+          "textureName": "gsoldman1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-habitant-corpulent",
+      "matches": [
+        {
+          "designId": "hgss-design-332",
+          "textureName": "gsbigman.5"
+        },
+        {
+          "designId": "hgss-design-332",
+          "textureName": "gsbigman.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-habitant-maison-griotte",
+      "matches": [
+        {
+          "designId": "hgss-design-319",
+          "textureName": "gsgirl1.5"
+        },
+        {
+          "designId": "hgss-design-319",
+          "textureName": "gsgirl1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-habitant-mauville",
+      "matches": [
+        {
+          "designId": "hgss-design-331",
+          "textureName": "gsoldwoman1.5"
+        },
+        {
+          "designId": "hgss-design-331",
+          "textureName": "gsoldwoman1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-habitante",
+      "matches": [
+        {
+          "designId": "hgss-design-325",
+          "textureName": "gswoman1.5"
+        },
+        {
+          "designId": "hgss-design-325",
+          "textureName": "gswoman1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-habitante-maison-ouest",
+      "matches": [
+        {
+          "designId": "hgss-design-327",
+          "textureName": "gswoman3.5"
+        },
+        {
+          "designId": "hgss-design-327",
+          "textureName": "gswoman3.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-habitante-mauville",
+      "matches": [
+        {
+          "designId": "hgss-design-321",
+          "textureName": "gsgirl3.5"
+        },
+        {
+          "designId": "hgss-design-321",
+          "textureName": "gsgirl3.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-habitante-r30",
+      "matches": [
+        {
+          "designId": "hgss-design-320",
+          "textureName": "gsgirl2.5"
+        },
+        {
+          "designId": "hgss-design-320",
+          "textureName": "gsgirl2.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-infirmiere-centre",
+      "matches": [
+        {
+          "designId": "hgss-design-335",
+          "textureName": "pcwoman1.5"
+        },
+        {
+          "designId": "hgss-design-335",
+          "textureName": "pcwoman1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-joueur",
+      "matches": [
+        {
+          "designId": "hgss-design-0",
+          "textureName": "hero.5"
+        },
+        {
+          "designId": "hgss-design-0",
+          "textureName": "hero.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-joueuse",
+      "matches": [
+        {
+          "designId": "hgss-design-97",
+          "textureName": "heroine.5"
+        },
+        {
+          "designId": "hgss-design-97",
+          "textureName": "heroine.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-mere",
+      "matches": [
+        {
+          "designId": "hgss-design-365",
+          "textureName": "gsmama.5"
+        },
+        {
+          "designId": "hgss-design-365",
+          "textureName": "gsmama.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-moine",
+      "matches": [
+        {
+          "designId": "hgss-design-220",
+          "textureName": "bozu.5"
+        },
+        {
+          "designId": "hgss-design-220",
+          "textureName": "bozu.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-orme",
+      "matches": [
+        {
+          "designId": "hgss-design-99",
+          "textureName": "doctor.5"
+        },
+        {
+          "designId": "hgss-design-99",
+          "textureName": "doctor.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-ornithologue",
+      "matches": [
+        {
+          "designId": "hgss-design-323",
+          "textureName": "gsman2.5"
+        },
+        {
+          "designId": "hgss-design-323",
+          "textureName": "gsman2.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-parent-ami",
+      "matches": [
+        {
+          "designId": "hgss-design-328",
+          "textureName": "gsmiddleman1.5"
+        },
+        {
+          "designId": "hgss-design-328",
+          "textureName": "gsmiddleman1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-policier",
+      "matches": [
+        {
+          "designId": "hgss-design-34",
+          "textureName": "policeman.5"
+        },
+        {
+          "designId": "hgss-design-34",
+          "textureName": "policeman.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-professeur-chen",
+      "matches": [
+        {
+          "designId": "hgss-design-366",
+          "textureName": "ookido.5"
+        },
+        {
+          "designId": "hgss-design-366",
+          "textureName": "ookido.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-promeneur-adulte-r30",
+      "matches": [
+        {
+          "designId": "hgss-design-322",
+          "textureName": "gsman1.5"
+        },
+        {
+          "designId": "hgss-design-322",
+          "textureName": "gsman1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-promeneur-route-29",
+      "matches": [
+        {
+          "designId": "hgss-design-322",
+          "textureName": "gsman1.5"
+        },
+        {
+          "designId": "hgss-design-322",
+          "textureName": "gsman1.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-promeneuse-mauville",
+      "matches": [
+        {
+          "designId": "hgss-design-327",
+          "textureName": "gswoman3.5"
+        },
+        {
+          "designId": "hgss-design-327",
+          "textureName": "gswoman3.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-promeneuse-route-29",
+      "matches": [
+        {
+          "designId": "hgss-design-326",
+          "textureName": "gswoman2.5"
+        },
+        {
+          "designId": "hgss-design-326",
+          "textureName": "gswoman2.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-receptionniste-centre",
+      "matches": [
+        {
+          "designId": "hgss-design-336",
+          "textureName": "pcwoman2.5"
+        },
+        {
+          "designId": "hgss-design-336",
+          "textureName": "pcwoman2.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-revisite-assistant-338",
+      "matches": [
+        {
+          "designId": "hgss-design-338",
+          "textureName": "gsassistantm.5"
+        },
+        {
+          "designId": "hgss-design-338",
+          "textureName": "gsassistantm.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-scout",
+      "matches": [
+        {
+          "designId": "hgss-design-318",
+          "textureName": "gsboy3.5"
+        },
+        {
+          "designId": "hgss-design-318",
+          "textureName": "gsboy3.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-silver",
+      "matches": [
+        {
+          "designId": "hgss-design-148",
+          "textureName": "gsrivel.5"
+        },
+        {
+          "designId": "hgss-design-148",
+          "textureName": "gsrivel.7"
+        }
+      ]
+    },
+    {
+      "characterId": "hgss-vendeur-boutique",
+      "matches": [
+        {
+          "designId": "hgss-design-334",
+          "textureName": "shopm1.5"
+        },
+        {
+          "designId": "hgss-design-334",
+          "textureName": "shopm1.7"
+        }
+      ]
+    }
+  ],
+  "boardPath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/design-reference-board.png"
+}

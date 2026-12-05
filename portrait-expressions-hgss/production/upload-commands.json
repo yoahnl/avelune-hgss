@@ -1,0 +1,1078 @@
+[
+  {
+    "ids": [
+      "hgss-design-327",
+      "hgss-design-324",
+      "hgss-design-315",
+      "hgss-design-326",
+      "hgss-design-229",
+      "hgss-design-235",
+      "hgss-design-344",
+      "hgss-design-225",
+      "hgss-design-318",
+      "hgss-design-218"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-327-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-324-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-315-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-326-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-229-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-235-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-344-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-225-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-318-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-218-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  },
+  {
+    "ids": [
+      "hgss-design-345",
+      "hgss-design-422",
+      "hgss-design-364",
+      "hgss-design-421",
+      "hgss-design-392",
+      "hgss-design-193",
+      "hgss-design-299",
+      "hgss-design-394",
+      "hgss-design-427",
+      "hgss-design-389"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-345-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-422-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Peter-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-421-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-392-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-193-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-299-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-394-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-427-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-389-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  },
+  {
+    "ids": [
+      "hgss-design-387",
+      "hgss-design-362",
+      "hgss-design-363",
+      "hgss-design-361",
+      "hgss-design-360",
+      "hgss-design-0",
+      "hgss-design-382",
+      "hgss-design-227",
+      "hgss-design-347",
+      "hgss-design-341"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-387-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Aldo-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Marion-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Koga-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Clément-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Luth-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Eusine-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-227-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-347-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-341-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  },
+  {
+    "ids": [
+      "hgss-design-321",
+      "hgss-design-320",
+      "hgss-design-323",
+      "hgss-design-168",
+      "hgss-design-367",
+      "hgss-design-333",
+      "hgss-design-378",
+      "hgss-design-232",
+      "hgss-design-233",
+      "hgss-design-332"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-321-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-320-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-323-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-168-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-367-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-333-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-378-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-232-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Fargas-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-332-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  },
+  {
+    "ids": [
+      "hgss-design-319",
+      "hgss-design-374",
+      "hgss-design-375",
+      "hgss-design-353",
+      "hgss-design-356",
+      "hgss-design-359",
+      "hgss-design-128",
+      "hgss-design-371",
+      "hgss-design-372"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-319-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Auguste-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Blue-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Hector-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Chuck-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Sandra-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-128-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Erika-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jeannine-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  },
+  {
+    "ids": [
+      "hgss-design-357",
+      "hgss-design-368",
+      "hgss-design-129",
+      "hgss-design-370",
+      "hgss-design-355",
+      "hgss-design-358",
+      "hgss-design-369",
+      "hgss-design-354",
+      "hgss-design-97",
+      "hgss-design-383"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jasmine-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Major_Bob-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-129-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ondine-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Mortimer-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Frédo-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Morgane-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Blanche-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Célesta-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Castor.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  },
+  {
+    "ids": [
+      "hgss-design-322",
+      "hgss-design-219",
+      "hgss-design-386",
+      "hgss-design-335",
+      "hgss-design-330",
+      "hgss-design-331",
+      "hgss-design-346",
+      "hgss-design-365",
+      "hgss-design-328",
+      "hgss-design-377"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-322-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-219-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-386-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-335-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-330-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-331-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-346-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-365-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-328-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-377-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  },
+  {
+    "ids": [
+      "hgss-design-337",
+      "hgss-design-336",
+      "hgss-design-34",
+      "hgss-design-384",
+      "hgss-design-99",
+      "hgss-design-366",
+      "hgss-design-351",
+      "hgss-design-211",
+      "hgss-design-393",
+      "hgss-design-63"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-337-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-336-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-34-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-384-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/portraits/orme-neutre.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-366-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-351-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-211-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-393-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-63-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  },
+  {
+    "ids": [
+      "hgss-design-385",
+      "hgss-design-224",
+      "hgss-design-223",
+      "hgss-design-293",
+      "hgss-design-294",
+      "hgss-design-221",
+      "hgss-design-222",
+      "hgss-design-220",
+      "hgss-design-348",
+      "hgss-design-146"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-385-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Amos-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Lambda-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Lance-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-221-artwork.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-222-artwork.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-220-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-348-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-146-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  },
+  {
+    "ids": [
+      "hgss-design-29",
+      "hgss-design-236",
+      "hgss-design-334",
+      "hgss-design-148",
+      "hgss-design-33",
+      "hgss-design-338",
+      "hgss-design-343",
+      "hgss-design-342",
+      "hgss-design-329",
+      "hgss-design-316"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-29-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-236-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-334-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Silver-HGSS.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-33-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-338-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-343-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-342-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-329-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-316-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  },
+  {
+    "ids": [
+      "hgss-design-286",
+      "hgss-design-325",
+      "hgss-design-40",
+      "hgss-design-317",
+      "hgss-design-guitariste",
+      "hgss-design-prof",
+      "hgss-design-jeune-couple-homme",
+      "hgss-design-jeune-couple-femme"
+    ],
+    "data": {
+      "files": [
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-286-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-325-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-40-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-317-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-guitariste-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-prof-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-jeune-couple-homme-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        },
+        {
+          "name": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-jeune-couple-femme-reference.png",
+          "kind": "image",
+          "bytes": 0,
+          "mimeType": "image/png",
+          "command": "curl -sS --fail-with-body -F 'file=@-;filename=upload.png;type=image/png' -F 'type=picsart-mcp' 'https://upload.picsart.com/v2/files' < '{path}'"
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "url": "https://upload.picsart.com/v2/files",
+        "fileField": "file",
+        "fields": {
+          "type": "picsart-mcp"
+        }
+      },
+      "urlPath": "response.url",
+      "temporary": true,
+      "maxBytes": 104857600
+    },
+    "error": null
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "hgss-design-229",
+    "label": "Motard",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Motard: a stocky middle-aged man with dark brown hair tied into two low braids, sideburns and stubble, a brown sleeveless vest with a pale fur collar over a black shirt. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_421b5e6ff5572516a312b84d",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/da1d5ef0-5618-485a-98cc-743343ab636e.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "battle",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-229-reference.png",
+      "nativeDimensions": [
+        80,
+        80
+      ],
+      "sourceCell": [
+        5,
+        9
+      ]
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/da1d5ef0-5618-485a-98cc-743343ab636e.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 7464,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    }
+  },
+  {
+    "id": "hgss-design-218",
+    "label": "Pillard",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Pillard: an adult man in a slate-grey flat cap and dark grey zipped coat with a tall raised collar partly hiding his lower face. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_95e8fed5ac06127875a5ef16",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "battle",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png",
+      "nativeDimensions": [
+        80,
+        80
+      ],
+      "sourceCell": [
+        5,
+        2
+      ]
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5312,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    }
+  },
+  {
+    "id": "hgss-design-34",
+    "label": "Policier",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Policier: an adult MALE police officer in the original dark cap and navy uniform, with uncovered eyes and no spectacles. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_a10714a40a56c0ddbd32daf4",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/fae42e8d-b630-4dda-9400-0b83ea91d4f1.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "battle",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-34-reference.png",
+      "nativeDimensions": [
+        80,
+        80
+      ],
+      "sourceCell": [
+        5,
+        3
+      ]
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/fae42e8d-b630-4dda-9400-0b83ea91d4f1.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 4861,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    }
+  },
+  {
+    "id": "hgss-design-223",
+    "label": "Ariane",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Ariane: an adult woman with long scarlet hair, tall pointed fringe, outward shoulder curls, long yellow earrings and white Team Rocket jacket over black clothing with a RED R emblem. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_c1e889d12ce2a0d95263d998",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "artwork",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 371750,
+          "width": 518,
+          "height": 1173
+        }
+      ],
+      "credits": 1
+    }
+  },
+  {
+    "id": "hgss-design-357",
+    "label": "Jasmine",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Jasmine: Jasmine, a young adult woman with very long straight light-brown hair and two tall angular side ponytails attached with orange beads, a pale blue and white upper dress and orange bow. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_cebcb0753e0b48be70a9f76c",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/55a343ea-0f11-4c44-bfb9-634edfd19511.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "artwork",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jasmine-HGSS.png"
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/55a343ea-0f11-4c44-bfb9-634edfd19511.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 335909,
+          "width": 459,
+          "height": 1280
+        }
+      ],
+      "credits": 1
+    }
+  },
+  {
+    "id": "hgss-design-330",
+    "label": "Homme âgé / Guide de Griotte",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Homme âgé / Guide de Griotte: an elderly bald man with flaring white side hair, very thick WHITE eyebrows, a white moustache and short pointed white beard, wearing a green traditional jacket. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_b6496543e3cab6ddfeab8e40",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/6009f5d0-caee-45eb-b396-7e91c13d6576.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "field",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-330-reference.png",
+      "nativeDimensions": [
+        32,
+        32
+      ]
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/6009f5d0-caee-45eb-b396-7e91c13d6576.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 3694,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    }
+  },
+  {
+    "id": "hgss-design-328",
+    "label": "Pokéfan (homme)",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Pokéfan (homme): the stocky adult FATHER ONLY, with short dark green hair, a dark green shirt and yellow bag strap; omit the child and all held objects. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_4636fcba11186683c09a5f49",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/0ddbe584-e25f-4319-9bc6-6dbed1a083b5.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "battle",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-328-reference.png",
+      "nativeDimensions": [
+        80,
+        80
+      ],
+      "sourceCell": [
+        5,
+        1
+      ]
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/0ddbe584-e25f-4319-9bc6-6dbed1a083b5.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5320,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    }
+  },
+  {
+    "id": "hgss-design-351",
+    "label": "Kinésiste — design HGSS",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Kinésiste — design HGSS: an adult MALE Psychic trainer, with the original dark green upswept hairstyle, narrow eyes and purple martial-arts clothing over a white undershirt; use the male battle design in the original image. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_2171774859fcf301ea130f9b",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/4b7b1578-012c-48d6-961e-aeec39b901c9.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "battle",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-351-reference.png",
+      "nativeDimensions": [
+        80,
+        80
+      ],
+      "sourceCell": [
+        4,
+        4
+      ]
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/4b7b1578-012c-48d6-961e-aeec39b901c9.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5141,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    }
+  },
+  {
+    "id": "hgss-design-371",
+    "label": "Erika",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Erika: a young adult woman with a short straight black bob, blunt bangs, patterned red headband and yellow kimono with a pale collar. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_48cf4dfc25f7a446c2bb867f",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/8e24dc9d-8225-428f-a11f-201f1c3bc7e8.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "artwork",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Erika-HGSS.png"
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/8e24dc9d-8225-428f-a11f-201f1c3bc7e8.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 374687,
+          "width": 371,
+          "height": 1280
+        }
+      ],
+      "credits": 1
+    }
+  },
+  {
+    "id": "hgss-design-372",
+    "label": "Jeannine",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Jeannine: a young adult woman with spiky purple hair, yellow headband, pink scarf and dark ninja costume. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_7a363d839498d1c644d8ae17",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/b5a6f6b5-c7f5-47b7-9b24-9e0c648cb088.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "artwork",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jeannine-HGSS.png"
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/b5a6f6b5-c7f5-47b7-9b24-9e0c648cb088.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 473296,
+          "width": 874,
+          "height": 1163
+        }
+      ],
+      "credits": 1
+    }
+  },
+  {
+    "id": "hgss-design-366",
+    "label": "Professeur Chen",
+    "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Professeur Chen: Professor Oak, an elderly CLEAN-SHAVEN man with short swept-back grey hair, thick dark eyebrows, smooth unbearded chin, white laboratory coat over a mauve-purple polo shirt. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+    "promptToken": "pfc1_8f677f5cc7d7cf310ded6c4c",
+    "imageUrls": [
+      "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+    ],
+    "aspectRatio": "3:4",
+    "reference": {
+      "kind": "field",
+      "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-366-reference.png",
+      "nativeDimensions": [
+        32,
+        32
+      ]
+    },
+    "headerFraction": 0.11,
+    "quote": {
+      "model": "muse-image-1.0",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 3603,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 1
+    }
+  }
+]

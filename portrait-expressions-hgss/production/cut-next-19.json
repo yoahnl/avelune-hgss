@@ -1,0 +1,36 @@
+[
+  {
+    "id": "hgss-design-336",
+    "label": "Employée du Centre Pokémon (cheveux bruns)",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-336-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-336-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-384",
+    "label": "Primo",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-384-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-384-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-99",
+    "label": "Professeur Orme",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-99-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/portraits/orme-neutre.png"
+    ],
+    "singlePortrait": true,
+    "states": [
+      "enerve"
+    ],
+    "cells": [
+      0
+    ]
+  }
+]

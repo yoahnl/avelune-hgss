@@ -1,0 +1,1021 @@
+{
+  "index": "pillard-individual",
+  "model": "picsart-flux-2-klein",
+  "batch": [
+    {
+      "id": "hgss-design-218-neutre",
+      "label": "Pillard — neutre",
+      "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Calm neutral expression, relaxed open eyes and relaxed level eyebrows. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_9dc3dd71f1a5b505984d2d2b",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+        "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          5,
+          2
+        ]
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5312,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-218",
+      "state": "neutre"
+    },
+    {
+      "id": "hgss-design-218-souriant",
+      "label": "Pillard — souriant",
+      "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Warm happy expression in the eyes: gently closed smiling eyes with curved lower eyelids, gently lifted relaxed eyebrows. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_340684a114f52cf16bc440a9",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+        "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          5,
+          2
+        ]
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5312,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-218",
+      "state": "souriant"
+    },
+    {
+      "id": "hgss-design-218-surpris",
+      "label": "Pillard — surpris",
+      "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Strong surprised expression: wide round eyes, clearly raised eyebrows and forehead. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_d4f2d983110c6debd17c06a7",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+        "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          5,
+          2
+        ]
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5312,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-218",
+      "state": "surpris"
+    },
+    {
+      "id": "hgss-design-218-inquiet",
+      "label": "Pillard — inquiet",
+      "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Clearly worried expression: raised INNER ends of both eyebrows, anxious eyes looking slightly inward, small worry creases in forehead. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_238193198e210412ce4683f3",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+        "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          5,
+          2
+        ]
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5312,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-218",
+      "state": "inquiet"
+    },
+    {
+      "id": "hgss-design-218-serieux",
+      "label": "Pillard — serieux",
+      "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Serious focused expression: steady narrowed eyes looking straight ahead, firmly level brows and calm determined gaze. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_ab1af6f67145772f7388ec17",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+        "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          5,
+          2
+        ]
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5312,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-218",
+      "state": "serieux"
+    },
+    {
+      "id": "hgss-design-218-perplexe",
+      "label": "Pillard — perplexe",
+      "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Clearly puzzled expression: ONE eyebrow visibly raised much higher than the other, asymmetrical questioning eyes. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_5c1895f30fc5e12c0e08ae72",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+        "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          5,
+          2
+        ]
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5312,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-218",
+      "state": "perplexe"
+    },
+    {
+      "id": "hgss-design-218-enerve",
+      "label": "Pillard — enerve",
+      "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Very angry expression: eyebrows deeply furrowed and sloping strongly downward toward the nose, intense narrowed glaring eyes, strong vertical forehead creases. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_d461ad8d34abc2e33f9fb4fe",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+        "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          5,
+          2
+        ]
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5312,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-218",
+      "state": "enerve"
+    }
+  ],
+  "quotes": [
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5312,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 236065,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5312,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 236065,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5312,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 236065,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5312,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 236065,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5312,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 236065,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5312,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 236065,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/fe6e9826-9f60-4cb5-8103-acdee3a77aa9.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 5312,
+          "width": 640,
+          "height": 640
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/f58d5baf-f81e-4d25-a468-b0262f868b4c.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 236065,
+          "width": 640,
+          "height": 640
+        }
+      ],
+      "credits": 0
+    }
+  ],
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "0aff7563-32c4-46cd-9602-9ce3dfc1e446",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "jobs": [
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "0aff7563-32c4-46cd-9602-9ce3dfc1e446",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "bf8ea89b-de62-4932-b8c4-7f3ed589542e",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "8dfd989e-30f9-45e1-87c7-059cacf2983e",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "23caf2e8-22e9-45d1-a49f-723945c49f02",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "eb255fef-8fda-4733-b892-de034f60c41c",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "1e3bf0cb-11cf-4b98-8772-94d042ea8a8d",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "0df438cf-e5b9-4012-98f1-c5eb22da11e3",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      }
+    ],
+    "items": [
+      {
+        "index": 0,
+        "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Calm neutral expression, relaxed open eyes and relaxed level eyebrows. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Pillard — neutre",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "0aff7563-32c4-46cd-9602-9ce3dfc1e446",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Warm happy expression in the eyes: gently closed smiling eyes with curved lower eyelids, gently lifted relaxed eyebrows. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Pillard — souriant",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "bf8ea89b-de62-4932-b8c4-7f3ed589542e",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Strong surprised expression: wide round eyes, clearly raised eyebrows and forehead. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Pillard — surpris",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "8dfd989e-30f9-45e1-87c7-059cacf2983e",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Clearly worried expression: raised INNER ends of both eyebrows, anxious eyes looking slightly inward, small worry creases in forehead. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Pillard — inquiet",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "23caf2e8-22e9-45d1-a49f-723945c49f02",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Serious focused expression: steady narrowed eyes looking straight ahead, firmly level brows and calm determined gaze. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Pillard — serieux",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "eb255fef-8fda-4733-b892-de034f60c41c",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Clearly puzzled expression: ONE eyebrow visibly raised much higher than the other, asymmetrical questioning eyes. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Pillard — perplexe",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "1e3bf0cb-11cf-4b98-8772-94d042ea8a8d",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "prompt": "Official Pokémon HGSS smooth illustrated character artwork, clean thin ink outlines, flat colors and simple cel shading.\n\nDraw ONE single frontal head-and-shoulders portrait of the exact same man shown in the supplied reference images. Image 1 is the original HGSS design; image 2 is a working illustrated face of this same character. Preserve the adult male face, dark slate-blue flat cap, dark navy coat, and large folded slate-grey raised collar. The solid opaque grey collar covers the entire lower half of his face from the nose downward, exactly as in image 2. The visible collar fabric is completely plain and uninterrupted. Only his eyes, eyebrows and forehead are visible above the raised collar. Keep collar shape and coverage fixed. EXPRESSION: Very angry expression: eyebrows deeply furrowed and sloping strongly downward toward the nose, intense narrowed glaring eyes, strong vertical forehead creases. Convey the expression ONLY with the visible eyes, eyebrows and forehead. Same frontal pose and head scale as image 2. Smooth clean anime-style HGSS illustration. One full head and shoulders safely inside a portrait canvas, generous pure-white space above and around the complete cap. Pure-white background. Keep the fabric over the lower face as plain unmarked grey cloth. No text, no labels, no grid, no hands, no props, no extra people, no scenery. No pixel art.\n\nIMAGE 1 — Required original HGSS identity and outfit.\nIMAGE 2 — Same man's clean illustrated face and raised-collar geometry.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Pillard — enerve",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "0df438cf-e5b9-4012-98f1-c5eb22da11e3",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      }
+    ],
+    "status": "ACCEPTED",
+    "model": "picsart-flux-2-klein",
+    "modelName": "Flux 2 Klein 4B",
+    "title": "HGSS — expressions du Pillard",
+    "count": 7,
+    "summary": "7 generations submitted to Flux 2 Klein 4B for 7 prompts in one call. This call's card follows them and reports back when all finish; without a card, poll each with picsart_job_status."
+  },
+  "outputSuffix": "-individual-v8.jpg",
+  "results": [
+    {
+      "designId": "hgss-design-218-neutre",
+      "result": {
+        "id": "0aff7563-32c4-46cd-9602-9ce3dfc1e446",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/859c43ac-7f9c-4a1c-9f31-7af3589de38e.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/859c43ac-7f9c-4a1c-9f31-7af3589de38e.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/859c43ac-7f9c-4a1c-9f31-7af3589de38e.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/859c43ac-7f9c-4a1c-9f31-7af3589de38e.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/859c43ac-7f9c-4a1c-9f31-7af3589de38e.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-218-souriant",
+      "result": {
+        "id": "bf8ea89b-de62-4932-b8c4-7f3ed589542e",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/14aa61da-9f6a-4b5d-9883-0c9fbfaff226.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/14aa61da-9f6a-4b5d-9883-0c9fbfaff226.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/14aa61da-9f6a-4b5d-9883-0c9fbfaff226.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/14aa61da-9f6a-4b5d-9883-0c9fbfaff226.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/14aa61da-9f6a-4b5d-9883-0c9fbfaff226.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-218-surpris",
+      "result": {
+        "id": "8dfd989e-30f9-45e1-87c7-059cacf2983e",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/156195c0-2eba-4e47-81e8-e1b6d7731e49.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/156195c0-2eba-4e47-81e8-e1b6d7731e49.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/156195c0-2eba-4e47-81e8-e1b6d7731e49.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/156195c0-2eba-4e47-81e8-e1b6d7731e49.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/156195c0-2eba-4e47-81e8-e1b6d7731e49.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-218-inquiet",
+      "result": {
+        "id": "23caf2e8-22e9-45d1-a49f-723945c49f02",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/198f7356-6acb-4327-9594-68615452b579.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/198f7356-6acb-4327-9594-68615452b579.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/198f7356-6acb-4327-9594-68615452b579.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/198f7356-6acb-4327-9594-68615452b579.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/198f7356-6acb-4327-9594-68615452b579.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-218-serieux",
+      "result": {
+        "id": "eb255fef-8fda-4733-b892-de034f60c41c",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a32eee39-f6ad-4d0d-bcd6-30c77b1fd785.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a32eee39-f6ad-4d0d-bcd6-30c77b1fd785.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/a32eee39-f6ad-4d0d-bcd6-30c77b1fd785.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a32eee39-f6ad-4d0d-bcd6-30c77b1fd785.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a32eee39-f6ad-4d0d-bcd6-30c77b1fd785.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-218-perplexe",
+      "result": {
+        "id": "1e3bf0cb-11cf-4b98-8772-94d042ea8a8d",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/fc6b33c7-cede-4d4c-840b-6591e6ed2660.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/fc6b33c7-cede-4d4c-840b-6591e6ed2660.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/fc6b33c7-cede-4d4c-840b-6591e6ed2660.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/fc6b33c7-cede-4d4c-840b-6591e6ed2660.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/fc6b33c7-cede-4d4c-840b-6591e6ed2660.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-218-enerve",
+      "result": {
+        "id": "0df438cf-e5b9-4012-98f1-c5eb22da11e3",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/48a3fe4b-20c9-4bb9-a308-341602c27bb2.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/48a3fe4b-20c9-4bb9-a308-341602c27bb2.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/48a3fe4b-20c9-4bb9-a308-341602c27bb2.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/48a3fe4b-20c9-4bb9-a308-341602c27bb2.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/48a3fe4b-20c9-4bb9-a308-341602c27bb2.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    }
+  ],
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "hgss-design-218-neutre-expressions-individual-v8.jpg",
+          "createdUid": "5d7be639-4b08-41d7-a1bd-593115ceb798",
+          "url": "https://gcdn.picsart.com/cloud-storage/8ca06dff-4fab-4600-a65c-4ce39cba47c0.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-218-souriant-expressions-individual-v8.jpg",
+          "createdUid": "d5b8b39d-15cc-4a6e-b99e-039d46373eb8",
+          "url": "https://gcdn.picsart.com/cloud-storage/e2212f12-c275-4c86-966a-0c80078dc749.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-218-surpris-expressions-individual-v8.jpg",
+          "createdUid": "09a09a0c-4169-4214-a8ab-b5820e5e0eb8",
+          "url": "https://gcdn.picsart.com/cloud-storage/09080908-7163-412b-8efc-bf1047377d81.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-218-inquiet-expressions-individual-v8.jpg",
+          "createdUid": "ec41678b-704d-4680-9b03-17b47068c20d",
+          "url": "https://gcdn.picsart.com/cloud-storage/2a9f887d-1e34-4ec8-8798-396fe8553e1b.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-218-serieux-expressions-individual-v8.jpg",
+          "createdUid": "6f803e45-48dd-4f0f-83a5-dbaf8560c4e9",
+          "url": "https://gcdn.picsart.com/cloud-storage/ec3775b2-773b-4105-9c63-a013212175bd.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-218-perplexe-expressions-individual-v8.jpg",
+          "createdUid": "ce202af3-ff94-4bfb-a879-76739ec46838",
+          "url": "https://gcdn.picsart.com/cloud-storage/90d52fee-d87f-49e8-add2-234f4bf419c9.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-218-enerve-expressions-individual-v8.jpg",
+          "createdUid": "7ae1358f-468e-4ff9-a7b4-0ba32604957d",
+          "url": "https://gcdn.picsart.com/cloud-storage/f097ccc2-d7b7-45d2-b2bd-750cebec4261.jpg",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "5d7be639-4b08-41d7-a1bd-593115ceb798",
+      "url": "https://gcdn.picsart.com/cloud-storage/8ca06dff-4fab-4600-a65c-4ce39cba47c0.jpg",
+      "durability": "durable",
+      "message": "Saved 7 of 7 files to Drive."
+    }
+  },
+  "reviewManifest": [
+    {
+      "id": "hgss-design-218-neutre",
+      "label": "Pillard — neutre",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-neutre-individual-v8.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+      ]
+    },
+    {
+      "id": "hgss-design-218-souriant",
+      "label": "Pillard — souriant",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-souriant-individual-v8.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+      ]
+    },
+    {
+      "id": "hgss-design-218-surpris",
+      "label": "Pillard — surpris",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-surpris-individual-v8.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+      ]
+    },
+    {
+      "id": "hgss-design-218-inquiet",
+      "label": "Pillard — inquiet",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-inquiet-individual-v8.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+      ]
+    },
+    {
+      "id": "hgss-design-218-serieux",
+      "label": "Pillard — serieux",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-serieux-individual-v8.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+      ]
+    },
+    {
+      "id": "hgss-design-218-perplexe",
+      "label": "Pillard — perplexe",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-perplexe-individual-v8.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+      ]
+    },
+    {
+      "id": "hgss-design-218-enerve",
+      "label": "Pillard — enerve",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-enerve-individual-v8.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+      ]
+    }
+  ]
+}

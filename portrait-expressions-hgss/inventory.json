@@ -1,0 +1,1316 @@
+{
+  "schemaVersion": 1,
+  "recordedOn": "2026-11-27",
+  "status": "orme_integrated_remaining_characters_pending",
+  "sourceCatalogSha256": "ffc2ddf297d69db78bac8d63373598ec5de8aa9382ee1b8e4e8c2c88b0bcaf11",
+  "dialogueSourceCount": 620,
+  "catalogCharacterRecords": [
+    {
+      "kind": "character",
+      "id": "brendan-oras",
+      "name": "Brendan",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "HGSS",
+        "ROM"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-albert",
+      "name": "Albert — Champion de Mauville",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ancien-chetiflor",
+      "name": "Ancien de la Tour Chétiflor",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-assistant-orme",
+      "name": "Assistant du Professeur Orme",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-centre-b1-hotesse-286",
+      "name": "Hôtesse du Centre Pokémon",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "solo",
+        "source-sprite-286"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-1015",
+      "name": "Ramoloss — habitant",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-1017",
+      "name": "Canarticho — Four à charbon",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-221",
+      "name": "Sbire Rocket",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-222",
+      "name": "Sbire Rocket",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-227",
+      "name": "Crache-feu",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-233",
+      "name": "Fargas",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-294",
+      "name": "Lance — Commandant Rocket",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-316",
+      "name": "Petite fille · variante 1",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-329",
+      "name": "Femme adulte · variante 1_2",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-333",
+      "name": "Mount 2",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-344",
+      "name": "Gsfighter",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-345",
+      "name": "Campboy 2",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-346",
+      "name": "Picnicgirl 2",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-347",
+      "name": "Fishing 2",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-353",
+      "name": "Hector — Champion d’Écorcia",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-377",
+      "name": "Mania",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ch7-personnage-414",
+      "name": "Ramoloss — Puits",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-cliente-boutique",
+      "name": "Cliente de la Boutique Pokémon",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-bayleef",
+      "name": "Macronium — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-beedrill",
+      "name": "Dardargnan — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-bellsprout",
+      "name": "Chetiflor — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-caterpie",
+      "name": "Chenipan — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-chikorita",
+      "name": "Germignon — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-croconaw",
+      "name": "Crocrodil — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-cyndaquil",
+      "name": "Héricendre — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-ekans",
+      "name": "Abo — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-gastly",
+      "name": "Fantominus — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-geodude",
+      "name": "Racaillou — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-goldeen",
+      "name": "Poissirene — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-hoothoot",
+      "name": "Hoothoot — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-hoppip",
+      "name": "Granivol — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-kakuna",
+      "name": "Coconfort — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-koffing",
+      "name": "Smogo — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-ledyba",
+      "name": "Coxy — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-machop",
+      "name": "Machoc — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-magikarp",
+      "name": "Magicarpe — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-mareep",
+      "name": "Wattouat — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-metapod",
+      "name": "Chrysacier — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-nidoran_f",
+      "name": "Nidoran♀ — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-nidoran_m",
+      "name": "Nidoran♂ — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-onix",
+      "name": "Onix — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-paras",
+      "name": "Paras — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-pidgeotto",
+      "name": "Roucoups — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-pidgey",
+      "name": "Roucool — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-poliwag",
+      "name": "Ptitard — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-quilava",
+      "name": "Feurisson — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-rattata",
+      "name": "Rattata — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-sandshrew",
+      "name": "Sabelette — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-scyther",
+      "name": "Insecateur — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-sentret",
+      "name": "Fouinette — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-slowpoke",
+      "name": "Ramoloss — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-spearow",
+      "name": "Piafabec — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-spinarak",
+      "name": "Mimigal — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-tentacool",
+      "name": "Tentacool — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-togepi",
+      "name": "Togepi — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-totodile",
+      "name": "Kaiminus — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-vulpix",
+      "name": "Goupix — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-weedle",
+      "name": "Aspicot — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-wooper",
+      "name": "Axoloto — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-compagnon-zubat",
+      "name": "Nosferapti — compagnon d’équipe",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "ecorcia-chapitre7",
+        "compagnon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-danseuse-kimono",
+      "name": "Danseuse en Kimono",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ecoliere-mauville",
+      "name": "Élève de Mauville",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-fils-orme",
+      "name": "Fils du Professeur Orme",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-garcon-maison-griotte",
+      "name": "Garçon de Ville Griotte",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-garcon-passage-route-46",
+      "name": "Garçon — passage Route 29 / Route 46",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-gardien-passage-route-46",
+      "name": "Gardien — passage Route 29 / Route 46",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-gentleman-m-pokemon",
+      "name": "Gentleman — M. Pokémon",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-guide-arene",
+      "name": "Guide des Arènes",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-guide-griotte",
+      "name": "Guide de Ville Griotte",
+      "section": "characters",
+      "portraits": [
+        {
+          "assetId": "guide-griotte-neutre",
+          "fitMode": "contain",
+          "portraitStateId": "neutre"
+        },
+        {
+          "assetId": "guide-griotte-souriant",
+          "fitMode": "contain",
+          "portraitStateId": "souriant"
+        }
+      ],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-habitant-corpulent",
+      "name": "Habitant corpulent de Bourg Geon",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-habitant-maison-griotte",
+      "name": "Habitant de Ville Griotte",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-habitant-mauville",
+      "name": "Habitant de Mauville",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-habitante",
+      "name": "Habitante de Bourg Geon",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-habitante-maison-ouest",
+      "name": "Habitante de la maison au sud-ouest",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-habitante-mauville",
+      "name": "Habitante de Mauville",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-habitante-r30",
+      "name": "Habitante — Route 30",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-infirmiere-centre",
+      "name": "Infirmière du Centre Pokémon",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-joueur",
+      "name": "Joueur",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "HGSS",
+        "ROM"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-joueuse",
+      "name": "Joueuse",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "HGSS",
+        "ROM"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-marill",
+      "name": "Marill — compagnon du voisin",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-mere",
+      "name": "Mère du joueur",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-moine",
+      "name": "Moine de la Tour Chétiflor",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-orme",
+      "name": "Professeur Orme",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-ornithologue",
+      "name": "Ornithologue",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-parent-ami",
+      "name": "Parent de Célesta ou Luth",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-policier",
+      "name": "Policier de Bourg Geon",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-professeur-chen",
+      "name": "Professeur Chen",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-promeneur-adulte-r30",
+      "name": "Promeneur adulte — Route 30",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-promeneur-route-29",
+      "name": "Promeneur — Route 29",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-promeneuse-mauville",
+      "name": "Promeneuse de Mauville",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "mauville"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-promeneuse-route-29",
+      "name": "Promeneuse — Route 29",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "route-29"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-receptionniste-centre",
+      "name": "Réceptionniste du Centre Pokémon",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-revisite-assistant-338",
+      "name": "Habitant du Puits Ramoloss",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "revisites",
+        "source-sprite-338"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-revisite-lokhlass-390",
+      "name": "Lokhlass",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "c708"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-scout",
+      "name": "Scout — tenue HGSS GSBOY3",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "route-30"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-silver",
+      "name": "Silver — rival",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "bourg-geon"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "hgss-vendeur-boutique",
+      "name": "Vendeur de la Boutique Pokémon",
+      "section": "characters",
+      "portraits": [],
+      "tags": [
+        "hgss",
+        "johto",
+        "griotte-route-30"
+      ]
+    },
+    {
+      "kind": "characterStudioDefinition",
+      "id": "[\"characterPortraitState\",\"neutre\"]",
+      "name": null,
+      "section": "characterStudioCatalog.portraitStates",
+      "portraits": [],
+      "tags": []
+    },
+    {
+      "kind": "characterStudioDefinition",
+      "id": "[\"characterPortraitState\",\"souriant\"]",
+      "name": null,
+      "section": "characterStudioCatalog.portraitStates",
+      "portraits": [],
+      "tags": []
+    }
+  ],
+  "scope": "Portraits et expressions de dialogue HGSS; designs des artworks de reference; aucune modification des sprites, maps ou mecaniques.",
+  "integrationStatus": "orme_complete",
+  "completedCharacterIds": ["hgss-orme"],
+  "integrationReceipt": "integration-receipt.json",
+  "generationAttempts": [
+    {
+      "subject": "Professeur Orme",
+      "mode": "built_in_image_gen",
+      "result": "moderation_blocked",
+      "requestId": "4a0fff47-b4a2-443e-adb3-c22465ab932b"
+    },
+    {
+      "subject": "Professeur Orme",
+      "mode": "built_in_image_gen",
+      "result": "moderation_blocked",
+      "requestId": "a5ff3a65-390a-46ca-ab2c-0b88e5806eda"
+    }
+  ]
+}

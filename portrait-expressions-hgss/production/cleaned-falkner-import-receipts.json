@@ -1,0 +1,69 @@
+[
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-352-neutre-v2",
+    "operationId": "3bce18fe-43a6-4390-8e2c-9dffa78578b1",
+    "receiptId": "receipt_document_c4627dd974f6a76ac0fe6916202dabc4"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-352-souriant-v2",
+    "operationId": "1d666d8b-0f23-4ce1-bb76-4f3ab058ca03",
+    "receiptId": "receipt_document_94ea8ce604344ebeebc94fa4d256f673"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-352-surpris-v2",
+    "operationId": "2b81b541-2697-42eb-9b52-1e18a8bc5254",
+    "receiptId": "receipt_document_0766fed6a854685ba215b0e661ec96ce"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-352-inquiet-v2",
+    "operationId": "b06bea33-5d9a-4a59-8861-9499b1fbb635",
+    "receiptId": "receipt_document_719db2fb94cfadb3e9d38bd691c24703"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-352-serieux-v2",
+    "operationId": "aa8dbf6b-69ee-498f-85d3-b71a9abd7a79",
+    "receiptId": "receipt_document_c6feef0b36cd01cfca22f35fcf847057"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-352-perplexe-v2",
+    "operationId": "b139f700-9d67-4db9-83fd-902cdcbc1228",
+    "receiptId": "receipt_document_e997c591500b9a218adcb4d99ee66e5b"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-352-enerve-v2",
+    "operationId": "10f56aac-6bc3-43c4-b0b1-4d2501ea83aa",
+    "receiptId": "receipt_document_a2b872d54a9648fe19c401497575ddbb"
+  },
+  {
+    "stage": "complete",
+    "mutations": 7
+  }
+]

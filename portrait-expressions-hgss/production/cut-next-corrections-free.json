@@ -1,0 +1,30 @@
+[
+  {
+    "id": "hgss-design-328",
+    "label": "Pokéfan (homme)",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-328-free-v7.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-328-reference.png"
+    ],
+    "headerFraction": 0.11,
+    "rows": 4,
+    "cells": [
+      0,
+      1,
+      2,
+      4,
+      3,
+      10,
+      9
+    ],
+    "isolateSilhouette": true,
+    "rowBoundaries": [
+      0,
+      291,
+      512,
+      733,
+      1024
+    ]
+  }
+]

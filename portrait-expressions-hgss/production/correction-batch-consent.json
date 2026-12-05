@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-28",
+  "scope": "Eleven prepared design corrections, one sheet each. Habitante 325 not included.",
+  "quotedCredits": 11,
+  "userWords": "Bah écoute, let's go faire les 11 designs à corriger et enfin finis, et après on pourra faire l'implémentation directement dans le jeu.",
+  "balanceBefore": {
+    "balances": [
+      {
+        "unit": "credits",
+        "amount": "391",
+        "pools": {
+          "plan": "391",
+          "topUps": "0"
+        },
+        "resetsAt": "2026-12-03T22:08:36.756Z"
+      }
+    ]
+  },
+  "plannedTaskTotal": 120,
+  "status": "authorized",
+  "designIds": [
+    "hgss-design-229",
+    "hgss-design-218",
+    "hgss-design-34",
+    "hgss-design-223",
+    "hgss-design-357",
+    "hgss-design-330",
+    "hgss-design-328",
+    "hgss-design-351",
+    "hgss-design-371",
+    "hgss-design-372",
+    "hgss-design-366"
+  ]
+}

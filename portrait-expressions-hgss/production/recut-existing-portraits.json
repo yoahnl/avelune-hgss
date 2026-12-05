@@ -1,0 +1,18 @@
+[
+  {
+    "designId": "hgss-design-99",
+    "state": "souriant",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-99/souriant.png",
+    "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/../orme-hgss-six-expressions-v1.jpg",
+    "sourceBounds": [
+      0,
+      0,
+      342,
+      390
+    ],
+    "replacesPath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/reused/hgss-design-99/souriant.png",
+    "reason": "The inherited smile cut contained pieces of two different cells. Recut the complete original happy expression without new generation.",
+    "pendingReimport": true,
+    "reusedExistingPortrait": true
+  }
+]

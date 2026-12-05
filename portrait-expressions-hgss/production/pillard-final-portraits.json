@@ -1,0 +1,100 @@
+[
+  {
+    "designId": "hgss-design-218",
+    "state": "neutre",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/neutre.png",
+    "sourceCell": 0,
+    "sourceBounds": [
+      0,
+      73,
+      768,
+      1024
+    ],
+    "model": "picsart-flux-2-klein",
+    "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-neutre-individual-v8.jpg"
+  },
+  {
+    "designId": "hgss-design-218",
+    "state": "souriant",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/souriant.png",
+    "sourceCell": 0,
+    "sourceBounds": [
+      0,
+      86,
+      768,
+      1024
+    ],
+    "model": "picsart-flux-2-klein",
+    "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-souriant-individual-v8.jpg"
+  },
+  {
+    "designId": "hgss-design-218",
+    "state": "surpris",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/surpris.png",
+    "sourceCell": 0,
+    "sourceBounds": [
+      0,
+      88,
+      768,
+      1024
+    ],
+    "model": "picsart-flux-2-klein",
+    "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-surpris-individual-v8.jpg"
+  },
+  {
+    "designId": "hgss-design-218",
+    "state": "inquiet",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/inquiet.png",
+    "sourceCell": 0,
+    "sourceBounds": [
+      0,
+      81,
+      768,
+      1024
+    ],
+    "model": "picsart-flux-2-klein",
+    "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-inquiet-individual-v8.jpg"
+  },
+  {
+    "designId": "hgss-design-218",
+    "state": "serieux",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/serieux.png",
+    "sourceCell": 0,
+    "sourceBounds": [
+      0,
+      77,
+      768,
+      1024
+    ],
+    "model": "picsart-flux-2-klein",
+    "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-serieux-individual-v8.jpg"
+  },
+  {
+    "designId": "hgss-design-218",
+    "state": "perplexe",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/perplexe.png",
+    "sourceCell": 0,
+    "sourceBounds": [
+      0,
+      72,
+      768,
+      1024
+    ],
+    "model": "picsart-flux-2-klein",
+    "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-perplexe-individual-v8.jpg"
+  },
+  {
+    "designId": "hgss-design-218",
+    "state": "enerve",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/approved/portraits/hgss-design-218/enerve.png",
+    "sourceCell": 0,
+    "sourceBounds": [
+      0,
+      72,
+      768,
+      1024
+    ],
+    "model": "picsart-flux-2-klein",
+    "sourceSheet": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-enerve-individual-v8.jpg"
+  }
+]

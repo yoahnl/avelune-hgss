@@ -1,0 +1,174 @@
+[
+  {
+    "dialogueId": "bgc-mauville-73-11",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/73-11.yarn",
+    "characterId": "hgss-promeneuse-mauville",
+    "beforeSha256": "9b7c290cca8306747fd0c077c6ec3df7fdd57e204cca713f07b578e6fcefd1db",
+    "beforeSource": "title: Start\n---\nPromeneuse — toitures: Ici l’on prend grand soin du panorama urbain...\nPromeneuse — toitures: Donc on a changé les toitures du Centre Pokémon et de la Boutique Pokémon\nPromeneuse — toitures: pour qu’elles se fondent mieux\nPromeneuse — toitures: dans le décor.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-promeneuse-mauville souriant>>\nPromeneuse — toitures: Ici l’on prend grand soin du panorama urbain...\n<<portrait hgss-promeneuse-mauville neutre>>\nPromeneuse — toitures: Donc on a changé les toitures du Centre Pokémon et de la Boutique Pokémon\n<<portrait hgss-promeneuse-mauville neutre>>\nPromeneuse — toitures: pour qu’elles se fondent mieux\n<<portrait hgss-promeneuse-mauville souriant>>\nPromeneuse — toitures: dans le décor.\n===\n",
+    "states": [
+      "souriant",
+      "neutre",
+      "neutre",
+      "souriant"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-defi-20",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/defi-20.yarn",
+    "characterId": "hgss-albert",
+    "beforeSha256": "2712127224fcf8103179db85fe8ca05da4cac631e955466c76b9dd1c84094e24",
+    "beforeSource": "title: Start\n---\nAlbert: Je suis Albert, le Champion de l’Arène de Mauville!\nAlbert: La plupart des gens disent qu’il suffit d’une étincelle pour griller un Pokémon\nAlbert: de type Vol, et ils se moquent...\nAlbert: Mais je leur ferai ravaler ces paroles!\nAlbert: Tu vas bientôt voir la véritable force du vol élégant des Pokémon Oiseaux!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-albert serieux>>\nAlbert: Je suis Albert, le Champion de l’Arène de Mauville!\n<<portrait hgss-albert serieux>>\nAlbert: La plupart des gens disent qu’il suffit d’une étincelle pour griller un Pokémon\n<<portrait hgss-albert enerve>>\nAlbert: de type Vol, et ils se moquent...\n<<portrait hgss-albert enerve>>\nAlbert: Mais je leur ferai ravaler ces paroles!\n<<portrait hgss-albert serieux>>\nAlbert: Tu vas bientôt voir la véritable force du vol élégant des Pokémon Oiseaux!\n===\n",
+    "states": [
+      "serieux",
+      "serieux",
+      "enerve",
+      "enerve",
+      "serieux"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-apres-20",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/apres-20.yarn",
+    "characterId": "hgss-albert",
+    "beforeSha256": "6464103fc528e5b3e78c59b71a10ffb3795f62451673ebb13a5bc3cd70d8ab13",
+    "beforeSource": "title: Start\n---\nAlbert: Il te reste encore beaucoup d’Arènes à visiter, et de Champions\nAlbert: à qui te mesurer...\nAlbert: La prochaine devrait être... Ecorcia, j’imagine.\nAlbert: Quant à moi, je vais continuer à m’entraîner avec mes Pokémon pour être\nAlbert: le meilleur Ornithologue du monde!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-albert neutre>>\nAlbert: Il te reste encore beaucoup d’Arènes à visiter, et de Champions\n<<portrait hgss-albert neutre>>\nAlbert: à qui te mesurer...\n<<portrait hgss-albert perplexe>>\nAlbert: La prochaine devrait être... Ecorcia, j’imagine.\n<<portrait hgss-albert serieux>>\nAlbert: Quant à moi, je vais continuer à m’entraîner avec mes Pokémon pour être\n<<portrait hgss-albert souriant>>\nAlbert: le meilleur Ornithologue du monde!\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "perplexe",
+      "serieux",
+      "souriant"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-victoire-20",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/victoire-20.yarn",
+    "characterId": "hgss-albert",
+    "beforeSha256": "db3591952aa9b97be73bca98419bd694f967ef3daca9ca2a2798fa585c0b1855",
+    "beforeSource": "title: Start\n---\nAlbert: Comment est-ce possible... Mon père avait pourtant tant pris soin\nAlbert: de ces Pokémon, et ils sont...\nAlbert: Mais je reconnais ma défaite. En tant que Champion vaincu de cette\nAlbert: Arène, c’est mon rôle, devant la Ligue\nAlbert: Pokémon, de te donner le Badge Zéphyr\nAlbert: pour célébrer ta victoire!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-albert surpris>>\nAlbert: Comment est-ce possible... Mon père avait pourtant tant pris soin\n<<portrait hgss-albert inquiet>>\nAlbert: de ces Pokémon, et ils sont...\n<<portrait hgss-albert serieux>>\nAlbert: Mais je reconnais ma défaite. En tant que Champion vaincu de cette\n<<portrait hgss-albert serieux>>\nAlbert: Arène, c’est mon rôle, devant la Ligue\n<<portrait hgss-albert souriant>>\nAlbert: Pokémon, de te donner le Badge Zéphyr\n<<portrait hgss-albert souriant>>\nAlbert: pour célébrer ta victoire!\n===\n",
+    "states": [
+      "surpris",
+      "inquiet",
+      "serieux",
+      "serieux",
+      "souriant",
+      "souriant"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-badge-effets",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/badge-effets.yarn",
+    "characterId": "hgss-albert",
+    "beforeSha256": "726ff739c48afabecc7103211eafef6f8c647fa267cc0ef8ca4b35d007fa3655",
+    "beforeSource": "title: Start\n---\nAlbert: Avec ce Badge, les Pokémon échangés avec d’autres Dresseurs\nAlbert: t’obéiront jusqu’au niveau 20.\nAlbert: D’autre part, tu pourras utiliser la capacité Eclate-Roc hors d’un combat.\nAlbert: Et enfin, laisse moi t’offrir cette CT!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-albert neutre>>\nAlbert: Avec ce Badge, les Pokémon échangés avec d’autres Dresseurs\n<<portrait hgss-albert neutre>>\nAlbert: t’obéiront jusqu’au niveau 20.\n<<portrait hgss-albert serieux>>\nAlbert: D’autre part, tu pourras utiliser la capacité Eclate-Roc hors d’un combat.\n<<portrait hgss-albert souriant>>\nAlbert: Et enfin, laisse moi t’offrir cette CT!\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "serieux",
+      "souriant"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch6-ct-explication-20",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/mauville/chapitre6/ct-explication-20.yarn",
+    "characterId": "hgss-albert",
+    "beforeSha256": "f2464d6bcff6d620f8f4c89df0189e364d82173e4b1673ad671ecd78adb377e0",
+    "beforeSource": "title: Start\n---\nAlbert: Une Capsule Technique permet d’apprendre instantanément une\nAlbert: capacité à un Pokémon!\nAlbert: Mais elles sont à usage unique, alors réfléchis bien avant de les utiliser.\nAlbert: Cette CT51 contient Atterrissage. Cela permet de regagner la moitié de\nAlbert: tes PV maximums!\nAlbert: Il te reste encore beaucoup d’Arènes à visiter, je suis sûr que ça te sera\nAlbert: très utile! La prochaine devrait être...\nAlbert: Ah, ça devrait être Ecorcia, j’imagine?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-albert neutre>>\nAlbert: Une Capsule Technique permet d’apprendre instantanément une\n<<portrait hgss-albert neutre>>\nAlbert: capacité à un Pokémon!\n<<portrait hgss-albert serieux>>\nAlbert: Mais elles sont à usage unique, alors réfléchis bien avant de les utiliser.\n<<portrait hgss-albert neutre>>\nAlbert: Cette CT51 contient Atterrissage. Cela permet de regagner la moitié de\n<<portrait hgss-albert souriant>>\nAlbert: tes PV maximums!\n<<portrait hgss-albert neutre>>\nAlbert: Il te reste encore beaucoup d’Arènes à visiter, je suis sûr que ça te sera\n<<portrait hgss-albert souriant>>\nAlbert: très utile! La prochaine devrait être...\n<<portrait hgss-albert perplexe>>\nAlbert: Ah, ça devrait être Ecorcia, j’imagine?\n===\n",
+    "states": [
+      "neutre",
+      "neutre",
+      "serieux",
+      "neutre",
+      "souriant",
+      "neutre",
+      "souriant",
+      "perplexe"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-parole-169-5-6",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/parole-169-5-6.yarn",
+    "characterId": "hgss-habitante-maison-ouest",
+    "beforeSha256": "9cceb87cf4b7f73a1a59cc0c3631787b359ffbc8c36442193968d431ede94071",
+    "beforeSource": "title: Start\n---\nVoyageur: Que dois-je faire porter à mon Pokémon? J’hésite... Hmmm...\nVoyageur: Peut-être un objet qui augmente son Attaque...?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest perplexe>>\nVoyageur: Que dois-je faire porter à mon Pokémon? J’hésite... Hmmm...\n<<portrait hgss-habitante-maison-ouest perplexe>>\nVoyageur: Peut-être un objet qui augmente son Attaque...?\n===\n",
+    "states": [
+      "perplexe",
+      "perplexe"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-206-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-206-0.yarn",
+    "characterId": "hgss-habitante-maison-ouest",
+    "beforeSha256": "ed151780fdd0704e27d8b0947848cfffff21a3a4cf180007a668b2446a32d289",
+    "beforeSource": "title: Start\n---\nGerry: Je m’entraîne. Ça te tente?\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest souriant>>\nGerry: Je m’entraîne. Ça te tente?\n===\n",
+    "states": [
+      "souriant"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-206-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-206-1.yarn",
+    "characterId": "hgss-habitante-maison-ouest",
+    "beforeSha256": "4950cb0ab4889b694eec5bc92597d3b80c1c6a9531632e37dc70e3641ffae05f",
+    "beforeSource": "title: Start\n---\nGerry: Aaah, ça suffit! T’es trop balèze pour moi!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest surpris>>\nGerry: Aaah, ça suffit! T’es trop balèze pour moi!\n===\n",
+    "states": [
+      "surpris"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-206-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-206-2.yarn",
+    "characterId": "hgss-habitante-maison-ouest",
+    "beforeSha256": "95c97ad7dbf2944ed007b18db2f8f7453d52d7067112b4bd9485758d59a1bb56",
+    "beforeSource": "title: Start\n---\nGerry: Je vais continuer à m’entraîner seule!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest serieux>>\nGerry: Je vais continuer à m’entraîner seule!\n===\n",
+    "states": [
+      "serieux"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-363-0",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-363-0.yarn",
+    "characterId": "hgss-habitante-maison-ouest",
+    "beforeSha256": "f5948e3626c2db42cd5c5977e0fc542ba5849ef723bf06e40427509aa997b171",
+    "beforeSource": "title: Start\n---\nEmma: J’irais n’importe où avec le Pokémon de mes rêves.\nEmma: C’est ça la beauté d’être Dresseur.\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest souriant>>\nEmma: J’irais n’importe où avec le Pokémon de mes rêves.\n<<portrait hgss-habitante-maison-ouest souriant>>\nEmma: C’est ça la beauté d’être Dresseur.\n===\n",
+    "states": [
+      "souriant",
+      "souriant"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-363-1",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-363-1.yarn",
+    "characterId": "hgss-habitante-maison-ouest",
+    "beforeSha256": "854a109af86fce3bf941bdd0816798be04603fc39ce6a7b5dba80a1193a50cd8",
+    "beforeSource": "title: Start\n---\nEmma: Je préfère câliner mes Pokémon plutôt que me battre en fin de compte!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest perplexe>>\nEmma: Je préfère câliner mes Pokémon plutôt que me battre en fin de compte!\n===\n",
+    "states": [
+      "perplexe"
+    ]
+  },
+  {
+    "dialogueId": "hgss-ch7-revisite-dresseur-363-2",
+    "path": "/Users/karim/Project/avelune/avelune-hgss/jeu/dialogues/johto/ecorcia/chapitre7/revisite-dresseur-363-2.yarn",
+    "characterId": "hgss-habitante-maison-ouest",
+    "beforeSha256": "63d9876d9bc582cc2f5baa3b4a8147347f1c1d708bf5c7b2f009dd5e98f0ff96",
+    "beforeSource": "title: Start\n---\nEmma: Une fois par semaine, un Pokémon vient au bord de l’eau.\nEmma: Je veux le voir, ce Pokémon!!!\n===\n",
+    "source": "title: Start\n---\n<<portrait hgss-habitante-maison-ouest perplexe>>\nEmma: Une fois par semaine, un Pokémon vient au bord de l’eau.\n<<portrait hgss-habitante-maison-ouest surpris>>\nEmma: Je veux le voir, ce Pokémon!!!\n===\n",
+    "states": [
+      "perplexe",
+      "surpris"
+    ]
+  }
+]

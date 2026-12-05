@@ -1,0 +1,965 @@
+{
+  "index": "ariane-individual",
+  "model": "picsart-flux-2-klein",
+  "batch": [
+    {
+      "id": "hgss-design-223-neutre",
+      "label": "Ariane — neutre",
+      "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: calm relaxed eyes, relaxed brows and closed mouth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_fad89e8ef521ce7cd4b0f43a",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+        "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 371750,
+            "width": 518,
+            "height": 1173
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-223",
+      "state": "neutre"
+    },
+    {
+      "id": "hgss-design-223-souriant",
+      "label": "Ariane — souriant",
+      "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: a warm happy smile with cheerful eyes. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_6dbdde36645f6617120db269",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+        "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 371750,
+            "width": 518,
+            "height": 1173
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-223",
+      "state": "souriant"
+    },
+    {
+      "id": "hgss-design-223-surpris",
+      "label": "Ariane — surpris",
+      "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: wide startled eyes, raised eyebrows and round open mouth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_a5e29011e1b41dccef6116a0",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+        "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 371750,
+            "width": 518,
+            "height": 1173
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-223",
+      "state": "surpris"
+    },
+    {
+      "id": "hgss-design-223-inquiet",
+      "label": "Ariane — inquiet",
+      "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: raised inner eyebrows, anxious eyes and downturned mouth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_fa46996efa8487ca839d2f18",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+        "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 371750,
+            "width": 518,
+            "height": 1173
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-223",
+      "state": "inquiet"
+    },
+    {
+      "id": "hgss-design-223-serieux",
+      "label": "Ariane — serieux",
+      "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: focused eyes, firm brows and closed mouth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_58d4a8d995c628428980c2df",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+        "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 371750,
+            "width": 518,
+            "height": 1173
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-223",
+      "state": "serieux"
+    },
+    {
+      "id": "hgss-design-223-perplexe",
+      "label": "Ariane — perplexe",
+      "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: one eyebrow raised much higher than the other and an uncertain mouth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_c672dfaa84e28fc5e458a9a0",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+        "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 371750,
+            "width": 518,
+            "height": 1173
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-223",
+      "state": "perplexe"
+    },
+    {
+      "id": "hgss-design-223-enerve",
+      "label": "Ariane — enerve",
+      "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: deeply furrowed brows, narrowed glaring eyes and gritted teeth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+      "promptToken": "pfc1_c2ae4f95a931eada2d3bf644",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+        "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      },
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 371750,
+            "width": 518,
+            "height": 1173
+          }
+        ],
+        "credits": 1
+      },
+      "actualDesignId": "hgss-design-223",
+      "state": "enerve"
+    }
+  ],
+  "quotes": [
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 371750,
+          "width": 518,
+          "height": 1173
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 101774,
+          "width": 340,
+          "height": 384
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 371750,
+          "width": 518,
+          "height": 1173
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 101774,
+          "width": 340,
+          "height": 384
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 371750,
+          "width": 518,
+          "height": 1173
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 101774,
+          "width": 340,
+          "height": 384
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 371750,
+          "width": 518,
+          "height": 1173
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 101774,
+          "width": 340,
+          "height": 384
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 371750,
+          "width": 518,
+          "height": 1173
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 101774,
+          "width": 340,
+          "height": 384
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 371750,
+          "width": 518,
+          "height": 1173
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 101774,
+          "width": 340,
+          "height": 384
+        }
+      ],
+      "credits": 0
+    },
+    {
+      "model": "picsart-flux-2-klein",
+      "valid": true,
+      "images": [
+        {
+          "index": 1,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/6708997b-7722-44e8-bca6-36e1c7725e1b.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 371750,
+          "width": 518,
+          "height": 1173
+        },
+        {
+          "index": 2,
+          "role": "imageUrls",
+          "url": "https://gcdn.picsart.com/picsart-mcp/e7e7cc66-c9de-4567-af8a-e30da3b2945a.png",
+          "probed": true,
+          "contentType": "image/png",
+          "bytes": 101774,
+          "width": 340,
+          "height": 384
+        }
+      ],
+      "credits": 0
+    }
+  ],
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "22f62c6f-968c-4009-9770-bc4e7d1fc0e4",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "jobs": [
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "22f62c6f-968c-4009-9770-bc4e7d1fc0e4",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "1c673804-b597-4e57-99f4-f37bdd8d9549",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "c4ddda0e-2eab-4e56-b97c-0b6a144a6476",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "72e780de-d0b8-4840-adce-7207f9dc0d5c",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "4a66be00-99e0-4cd8-9c68-b00173b1ed3c",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "8a9764ee-6116-43d7-ae41-8cf1ee8833c7",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "pcp/v1/flux-text-to-image",
+        "id": "1204e03f-fb86-4487-bda2-b18e64eb26c2",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      }
+    ],
+    "items": [
+      {
+        "index": 0,
+        "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: calm relaxed eyes, relaxed brows and closed mouth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Ariane — neutre",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "22f62c6f-968c-4009-9770-bc4e7d1fc0e4",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: a warm happy smile with cheerful eyes. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Ariane — souriant",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "1c673804-b597-4e57-99f4-f37bdd8d9549",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: wide startled eyes, raised eyebrows and round open mouth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Ariane — surpris",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "c4ddda0e-2eab-4e56-b97c-0b6a144a6476",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: raised inner eyebrows, anxious eyes and downturned mouth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Ariane — inquiet",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "72e780de-d0b8-4840-adce-7207f9dc0d5c",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: focused eyes, firm brows and closed mouth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Ariane — serieux",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "4a66be00-99e0-4cd8-9c68-b00173b1ed3c",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: one eyebrow raised much higher than the other and an uncertain mouth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Ariane — perplexe",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "8a9764ee-6116-43d7-ae41-8cf1ee8833c7",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "prompt": "Official Pokémon HGSS clean illustrated anime artwork, thin ink lines, flat colors and cel shading.\n\nDraw ONE head-and-shoulders portrait of Ariana / Ariane, the SAME adult female Rocket commander from image 1. Image 1 is the required original HGSS character; image 2 is a working face of the same woman. Preserve the pale face, red eyes, tall red flame hairstyle, both wide outward-flipped red side locks, long gold triangular earrings, white Rocket uniform, black neckline and red R. Same face, costume and slight three-quarter frontal angle as image 2. Expression: deeply furrowed brows, narrowed glaring eyes and gritted teeth. Only the expression changes. Keep the COMPLETE hair, including the very top and both side tips, completely inside the canvas with generous white margin on all sides. Wide enough framing to show both full side locks. Pure white background. Smooth illustration. No text, labels, frames, grid, hands, props, scenery or other people.\n\nIMAGE 1 — Original HGSS identity and complete hairstyle.\nIMAGE 2 — Same woman's working face and costume.\n\nAll references give appearance ONLY — the face, the garment, the object. Do not reproduce a reference's pose, framing, lighting, backdrop or catalogue stance.",
+        "label": "Ariane — enerve",
+        "jobs": [
+          {
+            "workflow": "pcp/v1/flux-text-to-image",
+            "id": "1204e03f-fb86-4487-bda2-b18e64eb26c2",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      }
+    ],
+    "status": "ACCEPTED",
+    "model": "picsart-flux-2-klein",
+    "modelName": "Flux 2 Klein 4B",
+    "title": "HGSS — portraits sans cadre d’Ariane",
+    "count": 7,
+    "summary": "7 generations submitted to Flux 2 Klein 4B for 7 prompts in one call. This call's card follows them and reports back when all finish; without a card, poll each with picsart_job_status."
+  },
+  "outputSuffix": "-individual-v9.jpg",
+  "results": [
+    {
+      "designId": "hgss-design-223-neutre",
+      "result": {
+        "id": "22f62c6f-968c-4009-9770-bc4e7d1fc0e4",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/55f6ca39-cf2e-419c-a814-ed293b58f98a.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/55f6ca39-cf2e-419c-a814-ed293b58f98a.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/55f6ca39-cf2e-419c-a814-ed293b58f98a.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/55f6ca39-cf2e-419c-a814-ed293b58f98a.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/55f6ca39-cf2e-419c-a814-ed293b58f98a.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-223-souriant",
+      "result": {
+        "id": "1c673804-b597-4e57-99f4-f37bdd8d9549",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8c7eae38-3d3e-4ae4-9d93-94ce74f32b91.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8c7eae38-3d3e-4ae4-9d93-94ce74f32b91.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/8c7eae38-3d3e-4ae4-9d93-94ce74f32b91.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8c7eae38-3d3e-4ae4-9d93-94ce74f32b91.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8c7eae38-3d3e-4ae4-9d93-94ce74f32b91.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-223-surpris",
+      "result": {
+        "id": "c4ddda0e-2eab-4e56-b97c-0b6a144a6476",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/ed0e6359-0ed4-4991-a74f-8307d13523eb.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/ed0e6359-0ed4-4991-a74f-8307d13523eb.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/ed0e6359-0ed4-4991-a74f-8307d13523eb.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/ed0e6359-0ed4-4991-a74f-8307d13523eb.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/ed0e6359-0ed4-4991-a74f-8307d13523eb.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-223-inquiet",
+      "result": {
+        "id": "72e780de-d0b8-4840-adce-7207f9dc0d5c",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/06a36496-babc-4481-bbe4-3e8082ba4420.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/06a36496-babc-4481-bbe4-3e8082ba4420.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/06a36496-babc-4481-bbe4-3e8082ba4420.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/06a36496-babc-4481-bbe4-3e8082ba4420.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/06a36496-babc-4481-bbe4-3e8082ba4420.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-223-serieux",
+      "result": {
+        "id": "4a66be00-99e0-4cd8-9c68-b00173b1ed3c",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/28922d7a-7511-4883-b994-7c2a24c06567.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/28922d7a-7511-4883-b994-7c2a24c06567.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/28922d7a-7511-4883-b994-7c2a24c06567.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/28922d7a-7511-4883-b994-7c2a24c06567.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/28922d7a-7511-4883-b994-7c2a24c06567.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-223-perplexe",
+      "result": {
+        "id": "8a9764ee-6116-43d7-ae41-8cf1ee8833c7",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/51a59390-195d-41fe-aee5-c478cd02c2b0.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/51a59390-195d-41fe-aee5-c478cd02c2b0.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/51a59390-195d-41fe-aee5-c478cd02c2b0.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/51a59390-195d-41fe-aee5-c478cd02c2b0.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/51a59390-195d-41fe-aee5-c478cd02c2b0.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-223-enerve",
+      "result": {
+        "id": "1204e03f-fb86-4487-bda2-b18e64eb26c2",
+        "tool": "picsart_job_status",
+        "model": "picsart-flux-2-klein",
+        "summary": "Image generated with Flux 2 Klein 4B",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8b93364d-0c0a-4915-b1f1-31ca705dde6f.jpg",
+        "results": [
+          {
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8b93364d-0c0a-4915-b1f1-31ca705dde6f.jpg"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://cdn-ai-hs.picsart.com/ai-hot-storage/8b93364d-0c0a-4915-b1f1-31ca705dde6f.jpg"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8b93364d-0c0a-4915-b1f1-31ca705dde6f.jpg",
+            "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8b93364d-0c0a-4915-b1f1-31ca705dde6f.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+            "mimeType": "image/jpeg",
+            "model": "picsart-flux-2-klein",
+            "summary": "Image generated with Flux 2 Klein 4B"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    }
+  ],
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "hgss-design-223-neutre-expressions-individual-v9.jpg",
+          "createdUid": "8d6489a2-af93-4943-b143-578f5dabea7f",
+          "url": "https://gcdn.picsart.com/cloud-storage/bdd7f022-9826-43dc-806d-dade0288369e.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-223-souriant-expressions-individual-v9.jpg",
+          "createdUid": "cb5e5ec5-ca16-45a4-951e-f402ac09b329",
+          "url": "https://gcdn.picsart.com/cloud-storage/e000bf32-f44b-422a-af2a-e5d042087479.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-223-surpris-expressions-individual-v9.jpg",
+          "createdUid": "9c416b76-9f4c-4856-9430-68d886de80c5",
+          "url": "https://gcdn.picsart.com/cloud-storage/443a792e-8292-48d2-bc6f-878d80278f53.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-223-inquiet-expressions-individual-v9.jpg",
+          "createdUid": "448df0ec-69c4-4522-84b4-cbc39e01bad7",
+          "url": "https://gcdn.picsart.com/cloud-storage/c5ca2211-f775-4306-a389-034ba8caf3cc.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-223-serieux-expressions-individual-v9.jpg",
+          "createdUid": "2ec4dd91-0266-4d3b-bb32-fb039a54f6a0",
+          "url": "https://gcdn.picsart.com/cloud-storage/5180ac2c-9df6-43db-a0a0-6283d84ff42f.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-223-perplexe-expressions-individual-v9.jpg",
+          "createdUid": "108b22ab-21b7-4a1e-8f0b-d56fca3e1b5e",
+          "url": "https://gcdn.picsart.com/cloud-storage/3392c713-3d32-4860-8144-d4e4fb10ca35.jpg",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-223-enerve-expressions-individual-v9.jpg",
+          "createdUid": "8a253f67-b289-4d33-a521-a0efc0f30772",
+          "url": "https://gcdn.picsart.com/cloud-storage/17e41d3a-9aeb-4f26-a3ac-24359cf8202a.jpg",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "8d6489a2-af93-4943-b143-578f5dabea7f",
+      "url": "https://gcdn.picsart.com/cloud-storage/bdd7f022-9826-43dc-806d-dade0288369e.jpg",
+      "durability": "durable",
+      "message": "Saved 7 of 7 files to Drive."
+    }
+  },
+  "reviewManifest": [
+    {
+      "id": "hgss-design-223-neutre",
+      "label": "Ariane — neutre",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-neutre-individual-v9.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      ]
+    },
+    {
+      "id": "hgss-design-223-souriant",
+      "label": "Ariane — souriant",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-souriant-individual-v9.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      ]
+    },
+    {
+      "id": "hgss-design-223-surpris",
+      "label": "Ariane — surpris",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-surpris-individual-v9.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      ]
+    },
+    {
+      "id": "hgss-design-223-inquiet",
+      "label": "Ariane — inquiet",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-inquiet-individual-v9.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      ]
+    },
+    {
+      "id": "hgss-design-223-serieux",
+      "label": "Ariane — serieux",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-serieux-individual-v9.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      ]
+    },
+    {
+      "id": "hgss-design-223-perplexe",
+      "label": "Ariane — perplexe",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-perplexe-individual-v9.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      ]
+    },
+    {
+      "id": "hgss-design-223-enerve",
+      "label": "Ariane — enerve",
+      "model": "picsart-flux-2-klein",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-enerve-individual-v9.jpg",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+      ]
+    }
+  ]
+}

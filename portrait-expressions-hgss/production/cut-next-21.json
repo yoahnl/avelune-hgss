@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hgss-design-63",
+    "label": "Dame élégante",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-63-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-63-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-385",
+    "label": "Giovanni",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-385-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/vs/hgss-design-385-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-224",
+    "label": "Amos",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-224-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Amos-HGSS.png"
+    ]
+  },
+  {
+    "id": "hgss-design-223",
+    "label": "Ariane",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+    ]
+  }
+]

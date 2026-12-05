@@ -1,0 +1,66 @@
+[
+  {
+    "id": "hgss-design-34",
+    "label": "Policier",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-34-cards-v4.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-34-reference.png"
+    ],
+    "headerFraction": 0.11,
+    "isolateSilhouette": true
+  },
+  {
+    "id": "hgss-design-223",
+    "label": "Ariane",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-223-cards-v4.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Ariane-HGSS.png"
+    ],
+    "headerFraction": 0.11,
+    "isolateSilhouette": true
+  },
+  {
+    "id": "hgss-design-351",
+    "label": "Kinésiste — design HGSS",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-351-cards-v4.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-351-reference.png"
+    ],
+    "headerFraction": 0.11,
+    "isolateSilhouette": true
+  },
+  {
+    "id": "hgss-design-372",
+    "label": "Jeannine",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-372-cards-v4.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jeannine-HGSS.png"
+    ],
+    "headerFraction": 0.11,
+    "isolateSilhouette": true
+  },
+  {
+    "id": "hgss-design-366",
+    "label": "Professeur Chen",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-366-free-v7.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-366-reference.png"
+    ],
+    "headerFraction": 0.11,
+    "cells": [
+      0,
+      1,
+      2,
+      7,
+      4,
+      5,
+      6
+    ],
+    "isolateSilhouette": true
+  }
+]

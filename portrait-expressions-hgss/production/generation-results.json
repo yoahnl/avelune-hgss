@@ -1,0 +1,3768 @@
+[
+  {
+    "designId": "hgss-design-327",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "f55a0440-4375-43dd-b619-c46a28dd3b26",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "f55a0440-4375-43dd-b619-c46a28dd3b26",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/035d8f10-5181-41f7-9c8a-b0cbfd13be8f.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/035d8f10-5181-41f7-9c8a-b0cbfd13be8f.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/035d8f10-5181-41f7-9c8a-b0cbfd13be8f.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/035d8f10-5181-41f7-9c8a-b0cbfd13be8f.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/035d8f10-5181-41f7-9c8a-b0cbfd13be8f.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-324",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "f7f8d528-6374-46a4-afb5-4ef0ea96f040",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "f7f8d528-6374-46a4-afb5-4ef0ea96f040",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/264113b9-725c-44d3-8c62-a192d33f6c7e.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/264113b9-725c-44d3-8c62-a192d33f6c7e.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/264113b9-725c-44d3-8c62-a192d33f6c7e.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/264113b9-725c-44d3-8c62-a192d33f6c7e.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/264113b9-725c-44d3-8c62-a192d33f6c7e.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-315",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "d8e9abe3-fc35-4074-b94a-b9552fd0eba2",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "d8e9abe3-fc35-4074-b94a-b9552fd0eba2",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/efd30ee8-2701-46b8-96ce-f0832a032e41.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/efd30ee8-2701-46b8-96ce-f0832a032e41.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/efd30ee8-2701-46b8-96ce-f0832a032e41.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/efd30ee8-2701-46b8-96ce-f0832a032e41.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/efd30ee8-2701-46b8-96ce-f0832a032e41.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-326",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "57af9f97-7d84-47df-883b-3b8d1a9d7146",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "57af9f97-7d84-47df-883b-3b8d1a9d7146",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2f21e1d1-45e1-4935-af34-ffe605ed76ea.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2f21e1d1-45e1-4935-af34-ffe605ed76ea.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/2f21e1d1-45e1-4935-af34-ffe605ed76ea.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2f21e1d1-45e1-4935-af34-ffe605ed76ea.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2f21e1d1-45e1-4935-af34-ffe605ed76ea.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-229",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "4906ba23-f5ab-477c-b746-7ea669d9b672",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "4906ba23-f5ab-477c-b746-7ea669d9b672",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a0738952-dc2f-4dc4-beb8-5e9d09777ab5.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a0738952-dc2f-4dc4-beb8-5e9d09777ab5.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/a0738952-dc2f-4dc4-beb8-5e9d09777ab5.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a0738952-dc2f-4dc4-beb8-5e9d09777ab5.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/a0738952-dc2f-4dc4-beb8-5e9d09777ab5.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-235",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "4c7e215d-73b9-430e-b6f2-e691a68bc9d3",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "4c7e215d-73b9-430e-b6f2-e691a68bc9d3",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9bd21069-318c-4000-8623-37f00fda1235.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9bd21069-318c-4000-8623-37f00fda1235.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/9bd21069-318c-4000-8623-37f00fda1235.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9bd21069-318c-4000-8623-37f00fda1235.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9bd21069-318c-4000-8623-37f00fda1235.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-344",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "be85cc5a-3e2a-4163-b28b-e3ebc53af9f6",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "be85cc5a-3e2a-4163-b28b-e3ebc53af9f6",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6c2b7fca-9d0c-44fd-8e96-9e2140c31bcf.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6c2b7fca-9d0c-44fd-8e96-9e2140c31bcf.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/6c2b7fca-9d0c-44fd-8e96-9e2140c31bcf.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6c2b7fca-9d0c-44fd-8e96-9e2140c31bcf.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6c2b7fca-9d0c-44fd-8e96-9e2140c31bcf.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-225",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "3910794b-6c61-467c-99b1-89c45c3b0bd2",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "3910794b-6c61-467c-99b1-89c45c3b0bd2",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1dd0e60f-b40b-46dd-8f38-639bdb720ab1.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1dd0e60f-b40b-46dd-8f38-639bdb720ab1.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/1dd0e60f-b40b-46dd-8f38-639bdb720ab1.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1dd0e60f-b40b-46dd-8f38-639bdb720ab1.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1dd0e60f-b40b-46dd-8f38-639bdb720ab1.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-318",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "33b96ecb-5b93-4f28-b3cd-2b6286758570",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "33b96ecb-5b93-4f28-b3cd-2b6286758570",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d8ad4904-b7b1-498c-99e7-87df19109262.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d8ad4904-b7b1-498c-99e7-87df19109262.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/d8ad4904-b7b1-498c-99e7-87df19109262.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d8ad4904-b7b1-498c-99e7-87df19109262.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d8ad4904-b7b1-498c-99e7-87df19109262.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-218",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "250ea326-4910-48fe-b300-0c26e2f02da2",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "250ea326-4910-48fe-b300-0c26e2f02da2",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/0d04edad-2d3b-4fa4-89ec-19d42edc9a24.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/0d04edad-2d3b-4fa4-89ec-19d42edc9a24.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/0d04edad-2d3b-4fa4-89ec-19d42edc9a24.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/0d04edad-2d3b-4fa4-89ec-19d42edc9a24.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/0d04edad-2d3b-4fa4-89ec-19d42edc9a24.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-345",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "8622da0d-bcde-4a1a-b1a6-b78fcd86644c",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "8622da0d-bcde-4a1a-b1a6-b78fcd86644c",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/88a4b76d-e81f-4bcb-8abc-4cee1fd8be60.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/88a4b76d-e81f-4bcb-8abc-4cee1fd8be60.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/88a4b76d-e81f-4bcb-8abc-4cee1fd8be60.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/88a4b76d-e81f-4bcb-8abc-4cee1fd8be60.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/88a4b76d-e81f-4bcb-8abc-4cee1fd8be60.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-422",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "b21a0c42-d3a8-4bad-8fc7-c6a2b422635d",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "b21a0c42-d3a8-4bad-8fc7-c6a2b422635d",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/41970a17-4566-4cff-a470-df11098cfe88.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/41970a17-4566-4cff-a470-df11098cfe88.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/41970a17-4566-4cff-a470-df11098cfe88.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/41970a17-4566-4cff-a470-df11098cfe88.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/41970a17-4566-4cff-a470-df11098cfe88.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-364",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "45c01a88-b8ac-4ae2-b1ee-2b272db8629f",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "45c01a88-b8ac-4ae2-b1ee-2b272db8629f",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1c0d0c65-27bd-41cf-b488-1b57be320eaa.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1c0d0c65-27bd-41cf-b488-1b57be320eaa.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/1c0d0c65-27bd-41cf-b488-1b57be320eaa.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1c0d0c65-27bd-41cf-b488-1b57be320eaa.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1c0d0c65-27bd-41cf-b488-1b57be320eaa.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-421",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "e323cc66-cef0-4c30-a34f-294c4497d61d",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "e323cc66-cef0-4c30-a34f-294c4497d61d",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5effe924-33b3-410d-a6da-205c9f0263b6.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5effe924-33b3-410d-a6da-205c9f0263b6.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/5effe924-33b3-410d-a6da-205c9f0263b6.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5effe924-33b3-410d-a6da-205c9f0263b6.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/5effe924-33b3-410d-a6da-205c9f0263b6.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-392",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "05e6111b-2912-4fa7-8abc-73dc5a45fdef",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "05e6111b-2912-4fa7-8abc-73dc5a45fdef",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d5d58e49-73a4-4a43-a635-6e1d8ea528fb.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d5d58e49-73a4-4a43-a635-6e1d8ea528fb.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/d5d58e49-73a4-4a43-a635-6e1d8ea528fb.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d5d58e49-73a4-4a43-a635-6e1d8ea528fb.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/d5d58e49-73a4-4a43-a635-6e1d8ea528fb.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-193",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "0ea6d850-fd7b-4c81-ad38-0a7cea303f79",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "0ea6d850-fd7b-4c81-ad38-0a7cea303f79",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/874b6743-9127-4547-b3e4-2706f1d3f125.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/874b6743-9127-4547-b3e4-2706f1d3f125.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/874b6743-9127-4547-b3e4-2706f1d3f125.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/874b6743-9127-4547-b3e4-2706f1d3f125.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/874b6743-9127-4547-b3e4-2706f1d3f125.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-299",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "f44abbc1-70a4-499a-86db-473acb1ea484",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "f44abbc1-70a4-499a-86db-473acb1ea484",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/7684ec13-ae78-4f69-ba15-c41002cadd88.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/7684ec13-ae78-4f69-ba15-c41002cadd88.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/7684ec13-ae78-4f69-ba15-c41002cadd88.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/7684ec13-ae78-4f69-ba15-c41002cadd88.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/7684ec13-ae78-4f69-ba15-c41002cadd88.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-394",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "746ee810-d011-487a-818c-199b7c9acbe1",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "746ee810-d011-487a-818c-199b7c9acbe1",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/898f6067-8a1d-4b8a-b5ba-47a49d9f5cbd.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/898f6067-8a1d-4b8a-b5ba-47a49d9f5cbd.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/898f6067-8a1d-4b8a-b5ba-47a49d9f5cbd.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/898f6067-8a1d-4b8a-b5ba-47a49d9f5cbd.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/898f6067-8a1d-4b8a-b5ba-47a49d9f5cbd.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-427",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "184eab2d-8c8f-417d-bf6e-40a587b4f122",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "184eab2d-8c8f-417d-bf6e-40a587b4f122",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/08b07e5a-d55a-4993-b7ff-457e13dbb558.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/08b07e5a-d55a-4993-b7ff-457e13dbb558.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/08b07e5a-d55a-4993-b7ff-457e13dbb558.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/08b07e5a-d55a-4993-b7ff-457e13dbb558.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/08b07e5a-d55a-4993-b7ff-457e13dbb558.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-389",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "a47d16df-8299-423e-94b4-4e3714b5e632",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "a47d16df-8299-423e-94b4-4e3714b5e632",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/ee80bc45-006b-4f27-8cb6-91b0d1a95296.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/ee80bc45-006b-4f27-8cb6-91b0d1a95296.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/ee80bc45-006b-4f27-8cb6-91b0d1a95296.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/ee80bc45-006b-4f27-8cb6-91b0d1a95296.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/ee80bc45-006b-4f27-8cb6-91b0d1a95296.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-387",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "1adaec95-e54b-40ee-b995-d8c79395b046",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "1adaec95-e54b-40ee-b995-d8c79395b046",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/db49210c-5d87-461c-82fd-43d8997d889e.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/db49210c-5d87-461c-82fd-43d8997d889e.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/db49210c-5d87-461c-82fd-43d8997d889e.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/db49210c-5d87-461c-82fd-43d8997d889e.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/db49210c-5d87-461c-82fd-43d8997d889e.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-362",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "2e06de70-0521-459a-84f9-222fadd677a3",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "2e06de70-0521-459a-84f9-222fadd677a3",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/46a78eba-ed6c-4e36-8b42-bd7ce35eda46.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/46a78eba-ed6c-4e36-8b42-bd7ce35eda46.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/46a78eba-ed6c-4e36-8b42-bd7ce35eda46.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/46a78eba-ed6c-4e36-8b42-bd7ce35eda46.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/46a78eba-ed6c-4e36-8b42-bd7ce35eda46.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-363",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "cabfaa90-e21a-4b77-bf43-9bbf601d1ce3",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "cabfaa90-e21a-4b77-bf43-9bbf601d1ce3",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/82b70dd2-4013-49d7-8014-d8b625bf58bc.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/82b70dd2-4013-49d7-8014-d8b625bf58bc.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/82b70dd2-4013-49d7-8014-d8b625bf58bc.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/82b70dd2-4013-49d7-8014-d8b625bf58bc.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/82b70dd2-4013-49d7-8014-d8b625bf58bc.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-361",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "6c8f8423-7984-4368-829a-bb2ef772ae60",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "6c8f8423-7984-4368-829a-bb2ef772ae60",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/b38e6840-db1c-4646-878a-6be741edac20.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/b38e6840-db1c-4646-878a-6be741edac20.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/b38e6840-db1c-4646-878a-6be741edac20.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/b38e6840-db1c-4646-878a-6be741edac20.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/b38e6840-db1c-4646-878a-6be741edac20.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-360",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "8e8e12cc-a664-44d1-b183-9fc055699447",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "8e8e12cc-a664-44d1-b183-9fc055699447",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/12d380a4-c90f-45c9-b78e-0003301f7878.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/12d380a4-c90f-45c9-b78e-0003301f7878.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/12d380a4-c90f-45c9-b78e-0003301f7878.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/12d380a4-c90f-45c9-b78e-0003301f7878.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/12d380a4-c90f-45c9-b78e-0003301f7878.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-0",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "c4e4192b-2899-44d7-bf5a-2c6987cd7a4b",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "c4e4192b-2899-44d7-bf5a-2c6987cd7a4b",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/26332ba6-3800-471c-9fc7-6eeaca19f82c.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/26332ba6-3800-471c-9fc7-6eeaca19f82c.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/26332ba6-3800-471c-9fc7-6eeaca19f82c.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/26332ba6-3800-471c-9fc7-6eeaca19f82c.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/26332ba6-3800-471c-9fc7-6eeaca19f82c.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-382",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "17f5f4c7-dece-44e2-878e-e2172a6ad008",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "17f5f4c7-dece-44e2-878e-e2172a6ad008",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c04a14ae-21a4-4371-a579-bc90726e4310.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c04a14ae-21a4-4371-a579-bc90726e4310.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/c04a14ae-21a4-4371-a579-bc90726e4310.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c04a14ae-21a4-4371-a579-bc90726e4310.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c04a14ae-21a4-4371-a579-bc90726e4310.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-227",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "d23793ff-3fd9-462e-8559-285d4cadddf5",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "d23793ff-3fd9-462e-8559-285d4cadddf5",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/fe2c28ca-63d9-4ae2-ba23-e417913f6018.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/fe2c28ca-63d9-4ae2-ba23-e417913f6018.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/fe2c28ca-63d9-4ae2-ba23-e417913f6018.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/fe2c28ca-63d9-4ae2-ba23-e417913f6018.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/fe2c28ca-63d9-4ae2-ba23-e417913f6018.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-347",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "6d52f4a1-cf7c-4ea6-afca-2a5f4de6d275",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "6d52f4a1-cf7c-4ea6-afca-2a5f4de6d275",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/89d8c247-2287-445c-904c-7aa8cabee626.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/89d8c247-2287-445c-904c-7aa8cabee626.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/89d8c247-2287-445c-904c-7aa8cabee626.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/89d8c247-2287-445c-904c-7aa8cabee626.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/89d8c247-2287-445c-904c-7aa8cabee626.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-341",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "ed8bb15d-a08a-4216-ac70-c634e9a8fbbc",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "ed8bb15d-a08a-4216-ac70-c634e9a8fbbc",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/27615eca-131c-49af-a925-e58db226a486.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/27615eca-131c-49af-a925-e58db226a486.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/27615eca-131c-49af-a925-e58db226a486.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/27615eca-131c-49af-a925-e58db226a486.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/27615eca-131c-49af-a925-e58db226a486.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-321",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "347fdd61-9527-457a-b71e-aec1af21598b",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "347fdd61-9527-457a-b71e-aec1af21598b",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f0b2aa69-6440-4176-a52f-e7f378120165.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f0b2aa69-6440-4176-a52f-e7f378120165.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/f0b2aa69-6440-4176-a52f-e7f378120165.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f0b2aa69-6440-4176-a52f-e7f378120165.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f0b2aa69-6440-4176-a52f-e7f378120165.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-320",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "4d3c6013-fe8f-4c0f-a67d-c963f2935cb7",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "4d3c6013-fe8f-4c0f-a67d-c963f2935cb7",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/415e6dc4-df68-4c5f-941e-fca0f3c1a909.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/415e6dc4-df68-4c5f-941e-fca0f3c1a909.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/415e6dc4-df68-4c5f-941e-fca0f3c1a909.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/415e6dc4-df68-4c5f-941e-fca0f3c1a909.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/415e6dc4-df68-4c5f-941e-fca0f3c1a909.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-323",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "af51ce4e-5135-4572-b15f-660e0c13495f",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "af51ce4e-5135-4572-b15f-660e0c13495f",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f47af232-acf4-415d-add9-3944c48cca14.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f47af232-acf4-415d-add9-3944c48cca14.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/f47af232-acf4-415d-add9-3944c48cca14.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f47af232-acf4-415d-add9-3944c48cca14.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f47af232-acf4-415d-add9-3944c48cca14.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-168",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "f1899b9e-6bac-4178-8074-98344c3e0923",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "f1899b9e-6bac-4178-8074-98344c3e0923",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1997b671-9f7e-4a2c-bbcd-6a24515610c8.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1997b671-9f7e-4a2c-bbcd-6a24515610c8.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/1997b671-9f7e-4a2c-bbcd-6a24515610c8.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1997b671-9f7e-4a2c-bbcd-6a24515610c8.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/1997b671-9f7e-4a2c-bbcd-6a24515610c8.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-367",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "cd79bc80-a13e-4b9d-97c4-386ed4e4dcaf",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "cd79bc80-a13e-4b9d-97c4-386ed4e4dcaf",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/048369ad-a5d5-48b5-ab15-e9852a5d1280.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/048369ad-a5d5-48b5-ab15-e9852a5d1280.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/048369ad-a5d5-48b5-ab15-e9852a5d1280.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/048369ad-a5d5-48b5-ab15-e9852a5d1280.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/048369ad-a5d5-48b5-ab15-e9852a5d1280.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-333",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "6bf10191-a32f-4a97-9e4f-54843f177412",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "6bf10191-a32f-4a97-9e4f-54843f177412",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8c48c311-6bb6-4761-9328-6aac3ff2f068.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8c48c311-6bb6-4761-9328-6aac3ff2f068.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/8c48c311-6bb6-4761-9328-6aac3ff2f068.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8c48c311-6bb6-4761-9328-6aac3ff2f068.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/8c48c311-6bb6-4761-9328-6aac3ff2f068.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-378",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "8e914f60-4ff5-496b-b052-10d2b5e88d27",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "8e914f60-4ff5-496b-b052-10d2b5e88d27",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/cdc5b5de-83c9-4a3a-8c07-867e5451e38e.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/cdc5b5de-83c9-4a3a-8c07-867e5451e38e.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/cdc5b5de-83c9-4a3a-8c07-867e5451e38e.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/cdc5b5de-83c9-4a3a-8c07-867e5451e38e.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/cdc5b5de-83c9-4a3a-8c07-867e5451e38e.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-232",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "a60f7215-18b3-42ae-bc8b-d6643158334a",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "a60f7215-18b3-42ae-bc8b-d6643158334a",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f85fa3d0-50df-4b42-bd72-441d0a3469df.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f85fa3d0-50df-4b42-bd72-441d0a3469df.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/f85fa3d0-50df-4b42-bd72-441d0a3469df.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f85fa3d0-50df-4b42-bd72-441d0a3469df.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f85fa3d0-50df-4b42-bd72-441d0a3469df.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-233",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "492d228d-d62a-4dd4-88a0-c1312cbc52ae",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "492d228d-d62a-4dd4-88a0-c1312cbc52ae",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/cc01d9b7-500b-4f60-a7ff-cfd0e6a7fa2f.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/cc01d9b7-500b-4f60-a7ff-cfd0e6a7fa2f.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/cc01d9b7-500b-4f60-a7ff-cfd0e6a7fa2f.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/cc01d9b7-500b-4f60-a7ff-cfd0e6a7fa2f.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/cc01d9b7-500b-4f60-a7ff-cfd0e6a7fa2f.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-332",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "c0b0c7a7-7028-4d58-b378-0c3442b4b954",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "c0b0c7a7-7028-4d58-b378-0c3442b4b954",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2e47ce33-b3b3-46fc-93f8-59d037814418.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2e47ce33-b3b3-46fc-93f8-59d037814418.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/2e47ce33-b3b3-46fc-93f8-59d037814418.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2e47ce33-b3b3-46fc-93f8-59d037814418.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2e47ce33-b3b3-46fc-93f8-59d037814418.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-319",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "71f2f70a-f1e9-4c15-a099-c49e887f84f3",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "71f2f70a-f1e9-4c15-a099-c49e887f84f3",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6deef38e-c523-4803-bb1c-205dfefd9928.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6deef38e-c523-4803-bb1c-205dfefd9928.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/6deef38e-c523-4803-bb1c-205dfefd9928.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6deef38e-c523-4803-bb1c-205dfefd9928.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/6deef38e-c523-4803-bb1c-205dfefd9928.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-374",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "c06c7fd1-c611-4e78-8194-14199b0a61af",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "c06c7fd1-c611-4e78-8194-14199b0a61af",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/da644a9f-d9fe-4204-b745-d1e38502a6eb.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/da644a9f-d9fe-4204-b745-d1e38502a6eb.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/da644a9f-d9fe-4204-b745-d1e38502a6eb.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/da644a9f-d9fe-4204-b745-d1e38502a6eb.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/da644a9f-d9fe-4204-b745-d1e38502a6eb.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-375",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "3bd37558-8d19-40d3-b39c-e3935eacf7dc",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "3bd37558-8d19-40d3-b39c-e3935eacf7dc",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/508ac397-8589-495d-8320-58047a805aa8.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/508ac397-8589-495d-8320-58047a805aa8.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/508ac397-8589-495d-8320-58047a805aa8.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/508ac397-8589-495d-8320-58047a805aa8.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/508ac397-8589-495d-8320-58047a805aa8.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-353",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "b978a460-623c-46df-85fd-f74698f08507",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-356",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "76afcc1d-5a5a-4f50-9571-6fd20628ec33",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-359",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "be85c318-5372-46bb-8bef-a21f16fedfc5",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "be85c318-5372-46bb-8bef-a21f16fedfc5",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c65129eb-71b6-4c4b-ba29-2b46bdc44219.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c65129eb-71b6-4c4b-ba29-2b46bdc44219.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/c65129eb-71b6-4c4b-ba29-2b46bdc44219.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c65129eb-71b6-4c4b-ba29-2b46bdc44219.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c65129eb-71b6-4c4b-ba29-2b46bdc44219.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-128",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "8cd07f84-8751-44ff-929b-ce6422f08a37",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "8cd07f84-8751-44ff-929b-ce6422f08a37",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/510f1884-3be8-4e3e-8ec6-467d819095ae.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/510f1884-3be8-4e3e-8ec6-467d819095ae.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/510f1884-3be8-4e3e-8ec6-467d819095ae.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/510f1884-3be8-4e3e-8ec6-467d819095ae.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/510f1884-3be8-4e3e-8ec6-467d819095ae.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-371",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "8bffa69f-5d1d-4db0-9e68-791f237f05e7",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "8bffa69f-5d1d-4db0-9e68-791f237f05e7",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f62c2100-2c6a-4cc5-be5e-8427baecb4a1.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f62c2100-2c6a-4cc5-be5e-8427baecb4a1.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/f62c2100-2c6a-4cc5-be5e-8427baecb4a1.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f62c2100-2c6a-4cc5-be5e-8427baecb4a1.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/f62c2100-2c6a-4cc5-be5e-8427baecb4a1.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-372",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "effd63d5-719f-49ab-99db-54e28e53ab91",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "effd63d5-719f-49ab-99db-54e28e53ab91",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/df2786d8-b399-41e1-96ad-447eae525f59.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/df2786d8-b399-41e1-96ad-447eae525f59.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/df2786d8-b399-41e1-96ad-447eae525f59.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/df2786d8-b399-41e1-96ad-447eae525f59.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/df2786d8-b399-41e1-96ad-447eae525f59.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-357",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "6a142ba3-5f07-40b0-beda-8d0129f610d0",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "6a142ba3-5f07-40b0-beda-8d0129f610d0",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/51d16612-974a-4812-9807-d0b8d1ee889e.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/51d16612-974a-4812-9807-d0b8d1ee889e.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/51d16612-974a-4812-9807-d0b8d1ee889e.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/51d16612-974a-4812-9807-d0b8d1ee889e.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/51d16612-974a-4812-9807-d0b8d1ee889e.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-368",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "1ce198b1-dfdd-473d-94d6-8af65e54eee7",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-129",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "310b93f2-4eeb-4aa8-8a3c-3033ac2de925",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "310b93f2-4eeb-4aa8-8a3c-3033ac2de925",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c97b0ae5-115b-4193-aefb-1327c7abf130.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c97b0ae5-115b-4193-aefb-1327c7abf130.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/c97b0ae5-115b-4193-aefb-1327c7abf130.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c97b0ae5-115b-4193-aefb-1327c7abf130.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/c97b0ae5-115b-4193-aefb-1327c7abf130.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-370",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "87c3b172-e867-4ae4-a76b-dc167c2be838",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-355",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "971e51a2-95b0-4ff9-b1c4-3f4c1341521f",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-358",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "b8c8fa1a-9d8f-41af-a270-052aef2f7225",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-369",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "9dd37e78-c4e7-4d01-a2c1-501999ac3d25",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-354",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "3f8ddb3d-7b88-4220-9370-b83c107d1263",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-97",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "8f7c3f26-05d4-4f30-9293-9255aa98b2b0",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-383",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "e24cda47-d346-4b39-aa3d-11f027ec3cc9",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "e24cda47-d346-4b39-aa3d-11f027ec3cc9",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9233f2f0-7347-44a0-9c35-cdfb04ff6542.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9233f2f0-7347-44a0-9c35-cdfb04ff6542.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/9233f2f0-7347-44a0-9c35-cdfb04ff6542.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9233f2f0-7347-44a0-9c35-cdfb04ff6542.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/9233f2f0-7347-44a0-9c35-cdfb04ff6542.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-322",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "dd26e3ae-1ea4-43c2-8e3e-b8f0b5f00cfb",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "id": "dd26e3ae-1ea4-43c2-8e3e-b8f0b5f00cfb",
+      "tool": "picsart_job_status",
+      "model": "picsart-flux-2-klein",
+      "summary": "Image generated with Flux 2 Klein 4B",
+      "why_relevant": "Generated to match your prompt.",
+      "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2459453f-8659-492e-86fe-362a4ef17f30.jpg",
+      "results": [
+        {
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2459453f-8659-492e-86fe-362a4ef17f30.jpg"
+        }
+      ],
+      "status": "COMPLETED",
+      "urls": [
+        "https://cdn-ai-hs.picsart.com/ai-hot-storage/2459453f-8659-492e-86fe-362a4ef17f30.jpg"
+      ],
+      "assets": [
+        {
+          "id": "asset-1",
+          "type": "image",
+          "url": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2459453f-8659-492e-86fe-362a4ef17f30.jpg",
+          "downloadUrl": "https://cdn-ai-hs.picsart.com/ai-hot-storage/2459453f-8659-492e-86fe-362a4ef17f30.jpg?download=true&download_file_name=picsart-flux-2-klein.jpg",
+          "mimeType": "image/jpeg",
+          "model": "picsart-flux-2-klein",
+          "summary": "Image generated with Flux 2 Klein 4B"
+        }
+      ],
+      "state": {
+        "phase": "completed",
+        "terminal": true
+      }
+    },
+    "error": null
+  },
+  {
+    "designId": "hgss-design-219",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "93918d82-cff7-4aca-aa67-960a8bb5098e",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-386",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "3c33c99a-73ec-4489-b854-eefad0341923",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-335",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "a860a776-b8bf-47d5-a160-ab868f45ec9b",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-330",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "517b7ea7-abc2-4edb-86dd-d8977820b0c4",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-331",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "ea2d041c-6d9f-4ebf-a07b-2dd6abe21613",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-346",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "59310015-52b4-49d1-8eaf-9bbf83cbdab9",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-365",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "42932172-c0fe-4d11-8971-c73b7e9e2631",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-328",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "21cb6b77-52c8-4ecb-bfdf-080eb53613c3",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-377",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "a485b9a7-623d-4aba-bac1-b490a44a4a2d",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-337",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "e5fcc034-391f-4fce-9891-17d511462aa9",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-336",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "591bdbfb-44dc-4717-8a96-ee7a9f097ff2",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-34",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "dfc3ee37-a16f-4a04-9c1b-112fc09279ec",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-384",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "c36ea72d-ef2a-45b9-adb2-b4f386034176",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-99",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "1bbe9857-e5a9-4e1e-8c1e-1a1c85f138b9",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-366",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "f7a771dd-e03c-42f1-9899-21b2576bb080",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-351",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "d5657513-87b6-4cec-8ba8-6275f00dc552",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-211",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "27a53c6e-c407-41b3-b0b3-34dd313d0602",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-393",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "b9fdf28d-b1fc-49ee-8cb3-050c4acdeed0",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-63",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "f56871c8-ed39-4fe2-a6d6-1209cc78f8db",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-385",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "eb32f243-f917-4870-b6c9-9ff766be4fa3",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-224",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "efe7a22e-2d5b-4a5f-8c00-cfc02dc17756",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-223",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "98dac0d7-38e6-49f3-91db-8aed6ecb542a",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-293",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "50176edc-8383-4676-b01b-cb28c4ede4d2",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-294",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "865676b6-201a-4c5c-99f6-07c21026e44b",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-221",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "8b03f196-76fb-4a93-b996-2a575db44a38",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-222",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "f7c2e5f0-5ff6-4f3c-9489-f5578175e2d7",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-220",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "70387757-6aac-4c3c-b6e3-0d627e61631b",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-348",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "bdc7cb3c-6d75-4eea-85b9-173610a49f43",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-146",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "fa322e8b-e33d-457b-ad14-75291745dc3d",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-29",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "08eaf9d2-a6f4-433c-944b-0e0b1857d153",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-236",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "59d8c143-d8fd-47c6-b370-6164cac39233",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-334",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "8ece9b05-e3b7-4c27-98b4-7f54f859273f",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-148",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "d3b830de-d9eb-4ea5-a636-f83ecf27b025",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-33",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "861bf983-b835-44b4-8303-4432828ec6de",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-338",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "66d127ab-65a5-4db1-aa62-e36c511dba71",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-343",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "cb852e35-73ff-48f5-9deb-e8dbb7468244",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-342",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "aeb8d92d-f889-452c-a647-2990972ccb52",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-329",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "e99c85a1-8477-4902-ae0c-d54767a0a53c",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-316",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "81f6d49d-e225-4cc2-b2f4-0d239cab9b34",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-286",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "723ccc35-6cc4-472a-afbd-0309b3b1ff11",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-325",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "b4491723-414d-480e-bb41-fa9cd9ce67f1",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-40",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "7316c481-1e44-4e95-b99f-d4cba70c6706",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-317",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "cabd5f44-2b20-4a91-a101-ce09292c533c",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-guitariste",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "96a8034b-1536-4313-b66a-79bf7d3d6e76",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-prof",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "56a7ac00-22e4-4903-9a11-969ceaa3d658",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-jeune-couple-homme",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "1c293f7b-220e-41f7-bf60-09987f4f84d8",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  },
+  {
+    "designId": "hgss-design-jeune-couple-femme",
+    "job": {
+      "workflow": "pcp/v1/flux-text-to-image",
+      "id": "dc30749b-d50c-48ef-ac7e-d7554ceb6204",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "data": {
+      "status": "FAILED",
+      "assets": [],
+      "failure": {
+        "stage": "unknown",
+        "reason": "vendor_error",
+        "terminal": true
+      },
+      "state": {
+        "phase": "failed",
+        "terminal": true
+      },
+      "error_code": "INVALID_ARGUMENT"
+    },
+    "error": [
+      {
+        "type": "text",
+        "text": "Generation failed: The job failed upstream and will not finish. Reading its status again will return the same failure. Submit it again or choose another model or input. Upstream reason: vendor_error."
+      }
+    ]
+  }
+]

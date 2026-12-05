@@ -1,0 +1,374 @@
+{
+  "index": "corrections-3",
+  "model": "muse-image-1.0",
+  "batch": [
+    {
+      "id": "hgss-design-371",
+      "label": "Erika",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Erika: a young adult woman with a short straight black bob, blunt bangs, patterned red headband and yellow kimono with a pale collar. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_48cf4dfc25f7a446c2bb867f",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/8e24dc9d-8225-428f-a11f-201f1c3bc7e8.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Erika-HGSS.png"
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/8e24dc9d-8225-428f-a11f-201f1c3bc7e8.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 374687,
+            "width": 371,
+            "height": 1280
+          }
+        ],
+        "credits": 1
+      }
+    },
+    {
+      "id": "hgss-design-372",
+      "label": "Jeannine",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Jeannine: a young adult woman with spiky purple hair, yellow headband, pink scarf and dark ninja costume. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_7a363d839498d1c644d8ae17",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/b5a6f6b5-c7f5-47b7-9b24-9e0c648cb088.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jeannine-HGSS.png"
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/b5a6f6b5-c7f5-47b7-9b24-9e0c648cb088.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 473296,
+            "width": 874,
+            "height": 1163
+          }
+        ],
+        "credits": 1
+      }
+    },
+    {
+      "id": "hgss-design-366",
+      "label": "Professeur Chen",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Professeur Chen: Professor Oak, an elderly CLEAN-SHAVEN man with short swept-back grey hair, thick dark eyebrows, smooth unbearded chin, white laboratory coat over a mauve-purple polo shirt. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_8f677f5cc7d7cf310ded6c4c",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "field",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-366-reference.png",
+        "nativeDimensions": [
+          32,
+          32
+        ]
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/34adcb08-e810-490e-8330-8b16c85c1d64.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 3603,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      }
+    }
+  ],
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "meta/v1/images/generations",
+      "id": "463e27d2-9968-4163-b727-a8d6c42f1e4b",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "jobs": [
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "463e27d2-9968-4163-b727-a8d6c42f1e4b",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "e8517fc0-75ae-4130-ac58-285cd0f2d94d",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "d2edad5d-34ee-4b22-be6a-6282171791f6",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      }
+    ],
+    "items": [
+      {
+        "index": 0,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Erika: a young adult woman with a short straight black bob, blunt bangs, patterned red headband and yellow kimono with a pale collar. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+        "label": "Erika",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "463e27d2-9968-4163-b727-a8d6c42f1e4b",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Jeannine: a young adult woman with spiky purple hair, yellow headband, pink scarf and dark ninja costume. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+        "label": "Jeannine",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "e8517fc0-75ae-4130-ac58-285cd0f2d94d",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Professeur Chen: Professor Oak, an elderly CLEAN-SHAVEN man with short swept-back grey hair, thick dark eyebrows, smooth unbearded chin, white laboratory coat over a mauve-purple polo shirt. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+        "label": "Professeur Chen",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "d2edad5d-34ee-4b22-be6a-6282171791f6",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      }
+    ],
+    "status": "ACCEPTED",
+    "model": "muse-image-1.0",
+    "modelName": "Muse Image 1.0",
+    "title": "HGSS — corrections 3/3",
+    "count": 3,
+    "summary": "3 generations submitted to Muse Image 1.0 for 3 prompts in one call. This call's card follows them and reports back when all finish; without a card, poll each with picsart_job_status."
+  },
+  "outputSuffix": "-cards-v4.webp",
+  "consentFile": "correction-batch-consent.json",
+  "results": [
+    {
+      "designId": "hgss-design-371",
+      "result": {
+        "id": "463e27d2-9968-4163-b727-a8d6c42f1e4b",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/f73743fb-fbcd-4375-b585-189e2b4c4dce.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/f73743fb-fbcd-4375-b585-189e2b4c4dce.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/f73743fb-fbcd-4375-b585-189e2b4c4dce.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/f73743fb-fbcd-4375-b585-189e2b4c4dce.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/f73743fb-fbcd-4375-b585-189e2b4c4dce.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-372",
+      "result": {
+        "id": "e8517fc0-75ae-4130-ac58-285cd0f2d94d",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/6d38337f-85b4-4039-aed0-89e09b339cd9.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/6d38337f-85b4-4039-aed0-89e09b339cd9.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/6d38337f-85b4-4039-aed0-89e09b339cd9.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/6d38337f-85b4-4039-aed0-89e09b339cd9.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/6d38337f-85b4-4039-aed0-89e09b339cd9.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-366",
+      "result": {
+        "id": "d2edad5d-34ee-4b22-be6a-6282171791f6",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/af18edef-88b5-493c-bec2-1b5c3111b219.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/af18edef-88b5-493c-bec2-1b5c3111b219.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/af18edef-88b5-493c-bec2-1b5c3111b219.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/af18edef-88b5-493c-bec2-1b5c3111b219.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/af18edef-88b5-493c-bec2-1b5c3111b219.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    }
+  ],
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "hgss-design-371-expressions-cards-v4.webp",
+          "createdUid": "0037f048-5b4c-454f-8bfe-ab50b9fd8b1a",
+          "url": "https://gcdn.picsart.com/editing-temp/f73743fb-fbcd-4375-b585-189e2b4c4dce.webp",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-372-expressions-cards-v4.webp",
+          "createdUid": "86a2dbc8-96c7-4797-ba83-c0cd09e107bd",
+          "url": "https://gcdn.picsart.com/editing-temp/6d38337f-85b4-4039-aed0-89e09b339cd9.webp",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-366-expressions-cards-v4.webp",
+          "createdUid": "84d82004-d773-4de4-a224-de2f00572901",
+          "url": "https://gcdn.picsart.com/editing-temp/af18edef-88b5-493c-bec2-1b5c3111b219.webp",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "0037f048-5b4c-454f-8bfe-ab50b9fd8b1a",
+      "url": "https://gcdn.picsart.com/editing-temp/f73743fb-fbcd-4375-b585-189e2b4c4dce.webp",
+      "durability": "durable",
+      "message": "Saved 3 of 3 files to Drive."
+    }
+  },
+  "reviewManifest": [
+    {
+      "id": "hgss-design-371",
+      "label": "Erika",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-371-cards-v4.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Erika-HGSS.png"
+      ],
+      "headerFraction": 0.11
+    },
+    {
+      "id": "hgss-design-372",
+      "label": "Jeannine",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-372-cards-v4.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jeannine-HGSS.png"
+      ],
+      "headerFraction": 0.11
+    },
+    {
+      "id": "hgss-design-366",
+      "label": "Professeur Chen",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-366-cards-v4.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-366-reference.png"
+      ],
+      "headerFraction": 0.11
+    }
+  ],
+  "visualReview": {
+    "selected": [
+      "hgss-design-371",
+      "hgss-design-372"
+    ],
+    "excluded": [
+      "hgss-design-366"
+    ],
+    "cutFailures": []
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hgss-design-guitariste",
+    "label": "Guitariste",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-guitariste-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-guitariste-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-prof",
+    "label": "Prof",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-prof-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-prof-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-jeune-couple-homme",
+    "label": "Jeune Couple — homme",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-jeune-couple-homme-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-jeune-couple-homme-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-jeune-couple-femme",
+    "label": "Jeune Couple — femme",
+    "model": "muse-image-1.0",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-jeune-couple-femme-muse-v1.webp",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-jeune-couple-femme-reference.png"
+    ]
+  }
+]

@@ -1,0 +1,519 @@
+[
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-joueuse",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-97-neutre-v1",
+    "operationId": "721b9de6-9046-43f6-be33-bc7706b93907",
+    "receiptId": "receipt_document_650bb4e94d8c98af74ab793fcbd72c55"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-joueuse",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-97-souriant-v1",
+    "operationId": "1e4019a2-4fbb-4131-9534-450fb510b349",
+    "receiptId": "receipt_document_e7da0884460880cfd6dd8b7e5f069faa"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-joueuse",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-97-surpris-v1",
+    "operationId": "db7285bd-1117-4bce-8b4c-fc4e90b05025",
+    "receiptId": "receipt_document_069186756d1f3c586355cfdbe8e322f8"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-joueuse",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-97-inquiet-v1",
+    "operationId": "a2c8ba0f-52f9-4030-b0ea-5e25e991c905",
+    "receiptId": "receipt_document_dbc4f881f629f80fc2cc8dedbbc8f8e1"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-joueuse",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-97-serieux-v1",
+    "operationId": "ae701703-717b-4328-a787-8f40f4f4785b",
+    "receiptId": "receipt_document_5dfd588fadcb38ad0420e4603f3bc132"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-joueuse",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-97-perplexe-v1",
+    "operationId": "0c636bf9-4811-433c-ae29-30b2f244e3d5",
+    "receiptId": "receipt_document_aa5934391ee20dbc5bd0ddc9899acbeb"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-joueuse",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-97-enerve-v1",
+    "operationId": "6114e330-f4f4-430b-8598-2a05941077ba",
+    "receiptId": "receipt_document_f4ff7849b2cbf82bd9e7bd0d6770e47c"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-promeneur-adulte-r30",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-322-neutre-v1",
+    "operationId": "e0dff6bd-2ac7-4896-ad70-0f2ea0bf279a",
+    "receiptId": "receipt_document_c21c481450fdf17b2ea01cbbbb25e628"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneur-route-29",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-322-neutre-v1",
+    "operationId": "173ff8b4-b659-40bf-ad98-524ec348a356",
+    "receiptId": "receipt_document_24c3e9c41ed0b03f7cf0c4abe73d7302"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-promeneur-adulte-r30",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-322-souriant-v1",
+    "operationId": "923d524a-9749-4ac3-826d-07c9eb4e4939",
+    "receiptId": "receipt_document_eed0222ad515ff46d01aa5e4d6bb3b01"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneur-route-29",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-322-souriant-v1",
+    "operationId": "27d8eee8-98d7-4801-865c-b4f9d538c51b",
+    "receiptId": "receipt_document_6b581b0d1d998c9c35e886f244f3b4ff"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-promeneur-adulte-r30",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-322-surpris-v1",
+    "operationId": "2013ba90-9faf-4e48-b124-40940ea4c4f9",
+    "receiptId": "receipt_document_bcb56d5ce383ad94373ff5e209d934c5"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneur-route-29",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-322-surpris-v1",
+    "operationId": "cc9f164a-0d14-49ff-a09c-91c75fcf5817",
+    "receiptId": "receipt_document_4d078990af0b9920c326328c42241b76"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-promeneur-adulte-r30",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-322-inquiet-v1",
+    "operationId": "1942a3c8-c59e-42ad-8179-046926dec65f",
+    "receiptId": "receipt_document_7f6431a0c7a0b31ed50cd164aa34195e"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneur-route-29",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-322-inquiet-v1",
+    "operationId": "90bf7113-2451-4b3b-8825-7cd1b1ac7ef4",
+    "receiptId": "receipt_document_91e1aa608e3cecac85c6388197a2b8e0"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-promeneur-adulte-r30",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-322-serieux-v1",
+    "operationId": "2dfa3ce5-668c-4be0-ad35-70a9cbcf8f1f",
+    "receiptId": "receipt_document_9350fd04fa2f03e2d855c60fe7ef6210"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneur-route-29",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-322-serieux-v1",
+    "operationId": "9fc9944f-2400-452c-a7a8-92c0649608a5",
+    "receiptId": "receipt_document_764ddb08d169c4559313652413862381"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-promeneur-adulte-r30",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-322-perplexe-v1",
+    "operationId": "21e02226-441d-4647-bd67-24750181464f",
+    "receiptId": "receipt_document_4ecdeaff3910321e924e2975f4f8b054"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneur-route-29",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-322-perplexe-v1",
+    "operationId": "ad147b1b-4f6c-4c35-80dd-b9ff7f83f237",
+    "receiptId": "receipt_document_313b2e7ad6f9f1f52dad6a71ff78f1ee"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-promeneur-adulte-r30",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-322-enerve-v1",
+    "operationId": "ccc15777-1fb1-48b5-aa73-4e7528dcaa12",
+    "receiptId": "receipt_document_f24ec61c6f4910f6018169d4c03ceac7"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneur-route-29",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-322-enerve-v1",
+    "operationId": "3eb1ce06-1200-4116-a5b2-bd3f9000da01",
+    "receiptId": "receipt_document_488c299a2dd2d9c46c155eea1c467a72"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-infirmiere-centre",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-335-neutre-v1",
+    "operationId": "0591fe49-7db7-4f1e-ad32-05e177a0e995",
+    "receiptId": "receipt_document_e17885f8ee3222193cf48cb842b3e8a9"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-infirmiere-centre",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-335-souriant-v1",
+    "operationId": "8505383a-9153-496f-abe3-207529d13b70",
+    "receiptId": "receipt_document_7df242c5af74830913bdef239c289e35"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-infirmiere-centre",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-335-surpris-v1",
+    "operationId": "db328742-9516-47a3-a10e-1280012a0663",
+    "receiptId": "receipt_document_78933b3a94b711fa00e7fe3e652027fa"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-infirmiere-centre",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-335-inquiet-v1",
+    "operationId": "b98fa746-dd0d-472a-a8f2-33a72afc8176",
+    "receiptId": "receipt_document_5b6edb8bb1d3c9c1272a4889242d26a3"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-infirmiere-centre",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-335-serieux-v1",
+    "operationId": "5d587bae-836d-440e-b0a6-955c530bd3a5",
+    "receiptId": "receipt_document_e6efbeec660e9dd7dbe05032eee1271d"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-infirmiere-centre",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-335-perplexe-v1",
+    "operationId": "7d508ead-00b7-4ba6-8357-8b2cc1e6fbc1",
+    "receiptId": "receipt_document_bae9e8bf0fad43d916498fa4c57a2324"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-infirmiere-centre",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-335-enerve-v1",
+    "operationId": "57a4bcf9-62d9-4e32-9545-73821a530857",
+    "receiptId": "receipt_document_c441d65eb515a9d1a668654c552c2550"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitant-mauville",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-331-neutre-v1",
+    "operationId": "67c84bd6-9620-4a54-a14e-af5177832573",
+    "receiptId": "receipt_document_064b37bed377c4b99240d4bcf4067532"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitant-mauville",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-331-souriant-v1",
+    "operationId": "0adb50a0-d6ed-491d-8984-ff128e2a8a72",
+    "receiptId": "receipt_document_f26951b2a33f4a1026e85934765cecca"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitant-mauville",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-331-surpris-v1",
+    "operationId": "b740620e-44f2-4932-a829-ec82734b8039",
+    "receiptId": "receipt_document_97c4ecee97200b2bf237be19fc85f1c3"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitant-mauville",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-331-inquiet-v1",
+    "operationId": "5c9ca9e4-c406-48f4-b65b-8e80e8872dfb",
+    "receiptId": "receipt_document_a2bb078f03fbb8ceee2118cd68241dec"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitant-mauville",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-331-serieux-v1",
+    "operationId": "46b53450-fe88-449f-8477-b770e668718f",
+    "receiptId": "receipt_document_a9398a863f783e65d7d4ee39ebb49f9a"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitant-mauville",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-331-perplexe-v1",
+    "operationId": "8691c5c3-7c6c-451c-9c00-3d8fccb44541",
+    "receiptId": "receipt_document_2b48071e9853a1f63197f2a151d3b811"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitant-mauville",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-331-enerve-v1",
+    "operationId": "324d88e6-8f64-4066-8bfb-4517f7f1709a",
+    "receiptId": "receipt_document_aff34f808ce485a8ae22f583e51fa33b"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-ch7-personnage-346",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-346-neutre-v1",
+    "operationId": "d7eb8417-d414-4e33-9e24-47d9c82162d8",
+    "receiptId": "receipt_document_eec2f0961016dc9230e91b346b644068"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-ch7-personnage-346",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-346-souriant-v1",
+    "operationId": "37d3deb9-df7e-4e8d-8d68-8cf62637c56f",
+    "receiptId": "receipt_document_7c8391b59897db8c7bf32132748accd7"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-ch7-personnage-346",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-346-surpris-v1",
+    "operationId": "30ee10ce-c86f-414c-bf27-03a1e462fdc8",
+    "receiptId": "receipt_document_ed84331299e0fb370583204a6371dc0e"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-ch7-personnage-346",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-346-inquiet-v1",
+    "operationId": "bc1b0de7-5797-4f19-96ab-f77fb8b28af3",
+    "receiptId": "receipt_document_37e00ea60f6ac2193f8b5821456b1389"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-ch7-personnage-346",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-346-serieux-v1",
+    "operationId": "39eda73e-e93e-452e-915a-ce3298b9a87c",
+    "receiptId": "receipt_document_e2ec4d9017a8843b0bf97f0e859ba564"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-ch7-personnage-346",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-346-perplexe-v1",
+    "operationId": "bb7a413b-822c-48ec-8d15-9851d5847c53",
+    "receiptId": "receipt_document_eed434a1a3463f9a80fe877cc56849c3"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-ch7-personnage-346",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-346-enerve-v1",
+    "operationId": "ae6eb6a0-06b2-4260-8eba-e35f11a40c97",
+    "receiptId": "receipt_document_d4d7733c4c57bde1150e9437a7c64533"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-mere",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-365-neutre-v1",
+    "operationId": "3fde20b7-997e-4c36-9330-9e97534af44a",
+    "receiptId": "receipt_document_6e61e16eb881769c3de911fd6806de19"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-mere",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-365-souriant-v1",
+    "operationId": "ff46dc69-9491-43a2-8cff-7938750d8bec",
+    "receiptId": "receipt_document_70b540e8bffe6fcbc38243bcc955a5a6"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-mere",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-365-surpris-v1",
+    "operationId": "7e86e2d0-f42d-4397-998e-24c3e7323c06",
+    "receiptId": "receipt_document_7d84a4e2ceded5e782cfbfc0049625fc"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-mere",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-365-inquiet-v1",
+    "operationId": "931da6a7-e66d-436c-8807-bebbbd1f3282",
+    "receiptId": "receipt_document_4831404d2706a58f56251eb668f20192"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-mere",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-365-serieux-v1",
+    "operationId": "058d509e-d273-4aaf-ad50-0069453e5510",
+    "receiptId": "receipt_document_af9d0405605d5d8272fd40f8b0ff11ff"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-mere",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-365-perplexe-v1",
+    "operationId": "e4419fb0-9c4d-4834-9c1f-3df66811c946",
+    "receiptId": "receipt_document_7bf439887b0be13d2e6a62dae6515f84"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-mere",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-365-enerve-v1",
+    "operationId": "86d2e9df-91ae-4220-95aa-0168779658fd",
+    "receiptId": "receipt_document_977ac839d7864390262eafe289c3d93e"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-receptionniste-centre",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-336-neutre-v1",
+    "operationId": "a07085a0-9fb0-4777-b1d5-9564ff2490d9",
+    "receiptId": "receipt_document_32558ea812a756902e63bfbdc172903d"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-receptionniste-centre",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-336-souriant-v1",
+    "operationId": "876fc163-7361-4f87-8516-d23679295579",
+    "receiptId": "receipt_document_a69cb13f45e89dcf6e6ef323cc029945"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-receptionniste-centre",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-336-surpris-v1",
+    "operationId": "43c8543a-944d-47f5-97c4-7140369069c2",
+    "receiptId": "receipt_document_d366d26837d556110bd2569d2f80cf53"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-receptionniste-centre",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-336-inquiet-v1",
+    "operationId": "26ae5f52-2633-4101-a310-b5e67e069b02",
+    "receiptId": "receipt_document_3dedb880bf71c59d395c8f7b1996110c"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-receptionniste-centre",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-336-serieux-v1",
+    "operationId": "d318f910-5c15-418d-96ab-4df937515fa1",
+    "receiptId": "receipt_document_0bb545c5483e7003d21acb300a88ad6a"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-receptionniste-centre",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-336-perplexe-v1",
+    "operationId": "58d565ba-4a99-4bb8-9711-a2b576a2d0be",
+    "receiptId": "receipt_document_0552a23c8750b9b9fcd15ee9a8c6de1c"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-receptionniste-centre",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-336-enerve-v1",
+    "operationId": "0c18d504-c521-46a8-aa60-26d4bacf8b6c",
+    "receiptId": "receipt_document_3d3fd063217aef0b9ea14dd0c560fe98"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-orme",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-99-enerve-v1",
+    "operationId": "5a05c516-82ee-4e1c-b5d7-246f861e79d5",
+    "receiptId": "receipt_document_d23a2072bc3e1834199b877d7a4e2736"
+  },
+  {
+    "stage": "complete",
+    "mutations": 57
+  }
+]

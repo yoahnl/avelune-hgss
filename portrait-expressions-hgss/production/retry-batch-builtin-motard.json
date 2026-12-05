@@ -1,0 +1,25 @@
+{
+  "index": "builtin-motard",
+  "model": "built-in-imagegen",
+  "prompt": "Use case: stylized-concept. Asset type: illustrated facial expression sheet for Pokémon HeartGold SoulSilver dialogue portraits. Use the attached HGSS Biker battle sprite ONLY as the exact character identity and costume reference. Redraw this adult man as smooth, clean, high resolution, official Pokémon HGSS anime character artwork: thin dark ink outlines, flat colors, restrained cel shading, natural human bust proportions. Absolutely no pixel art, no low resolution texture. Preserve his stocky middle-aged face, dark brown slicked-back hair tied into two short low braids, strong dark brows, sideburns and short dark stubble, broad shoulders, brown sleeveless vest with pale grey fur collar over a black shirt. Omit the motorcycle, hands and Poké Ball. Create a PORTRAIT sheet, aspect ratio 3:4, with exactly THREE columns and THREE rows of nine separated white cards. Thin pale grey borders and small uppercase expression labels in WHITE HEADERS above each portrait. Every full head including all hair, braids and shoulders must fit entirely BELOW the header with clear white margins. Identical frontal pose, scale, clothing and face across all nine cards; vary only face muscles. Top row labels NEUTRAL, HAPPY, SURPRISED. Middle WORRIED, SERIOUS, CONFUSED. Bottom ANGRY, SAD, CONFIDENT. The neutral mouth is relaxed and closed. Happy is a warm open smile. Surprised has widened eyes and an open round mouth. Worried has raised inner brows and a tense mouth. Serious has focused eyes and firm mouth. Confused has asymmetrical brows. ANGRY must be clearly enraged, furrowed brows and gritted teeth. Sad has downcast eyes; confident has a proud smirk. Blank pure white behind every portrait. Keep the same exact identity throughout. No extra people, no props, no scenery, no effects. This is a clean illustrated character sheet, not a pixel sprite sheet.",
+  "referencePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-229-reference.png",
+  "reviewManifest": [
+    {
+      "id": "hgss-design-229",
+      "label": "Motard",
+      "model": "built-in-imagegen",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-229-built-in-v5.png",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-229-reference.png"
+      ],
+      "headerFraction": 0.11
+    }
+  ],
+  "visualReview": {
+    "selected": [
+      "hgss-design-229"
+    ],
+    "excluded": [],
+    "cutFailures": []
+  }
+}

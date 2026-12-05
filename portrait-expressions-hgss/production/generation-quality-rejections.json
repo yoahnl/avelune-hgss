@@ -1,0 +1,51 @@
+{
+  "rejectedCombinedSheet": {
+    "file": "combined-final-corrections-v6.jpg",
+    "reason": "Mixed character identities, incorrect hair and nearly identical expressions. No portrait from this sheet is selected.",
+    "credits": 1
+  },
+  "replacedMuseDesigns": [
+    {
+      "id": "hgss-design-229",
+      "reason": "Pixel rendering, replaced by built-in illustrated sheet."
+    },
+    {
+      "id": "hgss-design-218",
+      "reason": "Pixel rendering and facial features drawn onto covering cloth."
+    },
+    {
+      "id": "hgss-design-328",
+      "reason": "Pixel rendering."
+    },
+    {
+      "id": "hgss-design-366",
+      "reason": "Generic face and hairstyle instead of intended professor design."
+    },
+    {
+      "id": "hgss-design-223",
+      "reason": "Hair touched card edge and labels remained connected to the silhouette. Replaced with seven individual full-hair portraits."
+    }
+  ],
+  "unchargedMuseFailure": {
+    "id": "hgss-design-357",
+    "reason": "Provider content filter."
+  },
+  "builtInFailures": [
+    {
+      "id": "hgss-design-218",
+      "requestId": "e6ecf503-d7fa-43fb-a4da-f474b83b615e",
+      "reason": "Output moderation rejection."
+    },
+    {
+      "id": "hgss-design-357",
+      "requestId": "98ff4448-2280-4917-9792-5bbfc1821bd5",
+      "reason": "Output moderation rejection."
+    },
+    {
+      "id": "hgss-design-328",
+      "requestId": "9f69312f-5543-4d39-bd99-4aea6f10ca1e",
+      "reason": "Output moderation rejection."
+    }
+  ],
+  "finalResolution": "Selected free sheets with visual cell remapping, one built-in Motard sheet, and seven individual portraits each for Pillard and Ariane. Labels, frames, full hairstyles and final crops were reviewed."
+}

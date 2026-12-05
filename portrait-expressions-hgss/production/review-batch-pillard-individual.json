@@ -1,0 +1,65 @@
+[
+  {
+    "id": "hgss-design-218-neutre",
+    "label": "Pillard — neutre",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-neutre-individual-v8.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-218-souriant",
+    "label": "Pillard — souriant",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-souriant-individual-v8.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-218-surpris",
+    "label": "Pillard — surpris",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-surpris-individual-v8.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-218-inquiet",
+    "label": "Pillard — inquiet",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-inquiet-individual-v8.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-218-serieux",
+    "label": "Pillard — serieux",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-serieux-individual-v8.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-218-perplexe",
+    "label": "Pillard — perplexe",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-perplexe-individual-v8.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+    ]
+  },
+  {
+    "id": "hgss-design-218-enerve",
+    "label": "Pillard — enerve",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-218-enerve-individual-v8.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-218-reference.png"
+    ]
+  }
+]

@@ -1,0 +1,459 @@
+{
+  "index": "corrections-2",
+  "model": "muse-image-1.0",
+  "batch": [
+    {
+      "id": "hgss-design-357",
+      "label": "Jasmine",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Jasmine: Jasmine, a young adult woman with very long straight light-brown hair and two tall angular side ponytails attached with orange beads, a pale blue and white upper dress and orange bow. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_cebcb0753e0b48be70a9f76c",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/55a343ea-0f11-4c44-bfb9-634edfd19511.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "artwork",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/references/internet/Jasmine-HGSS.png"
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/55a343ea-0f11-4c44-bfb9-634edfd19511.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 335909,
+            "width": 459,
+            "height": 1280
+          }
+        ],
+        "credits": 1
+      }
+    },
+    {
+      "id": "hgss-design-330",
+      "label": "Homme âgé / Guide de Griotte",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Homme âgé / Guide de Griotte: an elderly bald man with flaring white side hair, very thick WHITE eyebrows, a white moustache and short pointed white beard, wearing a green traditional jacket. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_b6496543e3cab6ddfeab8e40",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/6009f5d0-caee-45eb-b396-7e91c13d6576.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "field",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-330-reference.png",
+        "nativeDimensions": [
+          32,
+          32
+        ]
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/6009f5d0-caee-45eb-b396-7e91c13d6576.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 3694,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      }
+    },
+    {
+      "id": "hgss-design-328",
+      "label": "Pokéfan (homme)",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Pokéfan (homme): the stocky adult FATHER ONLY, with short dark green hair, a dark green shirt and yellow bag strap; omit the child and all held objects. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_4636fcba11186683c09a5f49",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/0ddbe584-e25f-4319-9bc6-6dbed1a083b5.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-328-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          5,
+          1
+        ]
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/0ddbe584-e25f-4319-9bc6-6dbed1a083b5.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5320,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      }
+    },
+    {
+      "id": "hgss-design-351",
+      "label": "Kinésiste — design HGSS",
+      "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Kinésiste — design HGSS: an adult MALE Psychic trainer, with the original dark green upswept hairstyle, narrow eyes and purple martial-arts clothing over a white undershirt; use the male battle design in the original image. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+      "promptToken": "pfc1_2171774859fcf301ea130f9b",
+      "imageUrls": [
+        "https://gcdn.picsart.com/picsart-mcp/4b7b1578-012c-48d6-961e-aeec39b901c9.png"
+      ],
+      "aspectRatio": "3:4",
+      "reference": {
+        "kind": "battle",
+        "path": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-351-reference.png",
+        "nativeDimensions": [
+          80,
+          80
+        ],
+        "sourceCell": [
+          4,
+          4
+        ]
+      },
+      "headerFraction": 0.11,
+      "quote": {
+        "model": "muse-image-1.0",
+        "valid": true,
+        "images": [
+          {
+            "index": 1,
+            "role": "imageUrls",
+            "url": "https://gcdn.picsart.com/picsart-mcp/4b7b1578-012c-48d6-961e-aeec39b901c9.png",
+            "probed": true,
+            "contentType": "image/png",
+            "bytes": 5141,
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "credits": 1
+      }
+    }
+  ],
+  "receipt": {
+    "dispatch": "async",
+    "assets": [],
+    "job": {
+      "workflow": "meta/v1/images/generations",
+      "id": "2fca1284-2802-43c8-a6e2-82e39a5fa42b",
+      "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+      "saveToDrive": false
+    },
+    "jobs": [
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "2fca1284-2802-43c8-a6e2-82e39a5fa42b",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "4a9f143b-4e52-48eb-84b1-80598cb29ce6",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "1606b96a-24b2-49aa-a471-64324b06755d",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      },
+      {
+        "workflow": "meta/v1/images/generations",
+        "id": "02a0a383-3cf7-4c0c-9f8a-2a486fc09c9b",
+        "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+        "saveToDrive": false
+      }
+    ],
+    "items": [
+      {
+        "index": 0,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Jasmine: Jasmine, a young adult woman with very long straight light-brown hair and two tall angular side ponytails attached with orange beads, a pale blue and white upper dress and orange bow. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+        "label": "Jasmine",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "2fca1284-2802-43c8-a6e2-82e39a5fa42b",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Homme âgé / Guide de Griotte: an elderly bald man with flaring white side hair, very thick WHITE eyebrows, a white moustache and short pointed white beard, wearing a green traditional jacket. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+        "label": "Homme âgé / Guide de Griotte",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "4a9f143b-4e52-48eb-84b1-80598cb29ce6",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Pokéfan (homme): the stocky adult FATHER ONLY, with short dark green hair, a dark green shirt and yellow bag strap; omit the child and all held objects. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+        "label": "Pokéfan (homme)",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "1606b96a-24b2-49aa-a471-64324b06755d",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "prompt": "Official Pokémon HeartGold SoulSilver illustrated character artwork, thin outlines, flat colours and simple cel shading.\n\nCreate an expression contact sheet of the SAME original HGSS character Kinésiste — design HGSS: an adult MALE Psychic trainer, with the original dark green upswept hairstyle, narrow eyes and purple martial-arts clothing over a white undershirt; use the male battle design in the original image. Image 1 is the required original game identity and costume. Preserve its exact visible design. Use a PORTRAIT canvas with THREE COLUMNS and THREE ROWS of nine white cards. Each card has a thin pale-grey border and one small expression label in a white header. Place the full head-and-shoulders portrait BELOW the header, with white space above the highest hair or hat point. Complete hair fits inside each card. Same person, outfit, frontal pose and head size in all cards. Reading left to right, labels and expressions are NEUTRAL, HAPPY, SURPRISED; WORRIED, SERIOUS, CONFUSED; ANGRY, SAD, CONFIDENT. Neutral has relaxed brows and calm closed mouth, happy a cheerful smile, surprised wide eyes and round open mouth, worried raised inner eyebrows, serious focused eyes, confused one eyebrow raised, angry deeply furrowed brows and gritted teeth, sad downcast eyes, confident a proud smile. All cards show a single human head and shoulders on pure white. Omit hands, held objects, vehicles, Pokemon creatures, other people and scenery.",
+        "label": "Kinésiste — design HGSS",
+        "jobs": [
+          {
+            "workflow": "meta/v1/images/generations",
+            "id": "02a0a383-3cf7-4c0c-9f8a-2a486fc09c9b",
+            "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+            "saveToDrive": false
+          }
+        ]
+      }
+    ],
+    "status": "ACCEPTED",
+    "model": "muse-image-1.0",
+    "modelName": "Muse Image 1.0",
+    "title": "HGSS — corrections 2/3",
+    "count": 4,
+    "summary": "4 generations submitted to Muse Image 1.0 for 4 prompts in one call. This call's card follows them and reports back when all finish; without a card, poll each with picsart_job_status."
+  },
+  "outputSuffix": "-cards-v4.webp",
+  "consentFile": "correction-batch-consent.json",
+  "results": [
+    {
+      "designId": "hgss-design-357",
+      "result": {
+        "status": "FAILED",
+        "assets": [],
+        "failure": {
+          "stage": "input",
+          "reason": "content_policy_violation",
+          "providerMessage": "Meta AI model muse-image-1.0 images/edits failed with error: The response was filtered due to the prompt triggering our content management policy.",
+          "terminal": true
+        },
+        "state": {
+          "phase": "failed",
+          "terminal": true
+        },
+        "error_code": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "designId": "hgss-design-330",
+      "result": {
+        "id": "4a9f143b-4e52-48eb-84b1-80598cb29ce6",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/e800c9a9-64a1-44f0-9343-bd5fe0e4aac2.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/e800c9a9-64a1-44f0-9343-bd5fe0e4aac2.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/e800c9a9-64a1-44f0-9343-bd5fe0e4aac2.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/e800c9a9-64a1-44f0-9343-bd5fe0e4aac2.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/e800c9a9-64a1-44f0-9343-bd5fe0e4aac2.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-328",
+      "result": {
+        "id": "1606b96a-24b2-49aa-a471-64324b06755d",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/87e088bc-0599-4a49-a1dc-5c11acff6d7c.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/87e088bc-0599-4a49-a1dc-5c11acff6d7c.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/87e088bc-0599-4a49-a1dc-5c11acff6d7c.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/87e088bc-0599-4a49-a1dc-5c11acff6d7c.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/87e088bc-0599-4a49-a1dc-5c11acff6d7c.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    },
+    {
+      "designId": "hgss-design-351",
+      "result": {
+        "id": "02a0a383-3cf7-4c0c-9f8a-2a486fc09c9b",
+        "tool": "picsart_job_status",
+        "model": "muse-image-1.0",
+        "summary": "Image generated with Muse Image 1.0",
+        "why_relevant": "Generated to match your prompt.",
+        "url": "https://gcdn.picsart.com/editing-temp/79b5dadc-f920-4f85-8ac7-4d564229835a.webp",
+        "results": [
+          {
+            "url": "https://gcdn.picsart.com/editing-temp/79b5dadc-f920-4f85-8ac7-4d564229835a.webp"
+          }
+        ],
+        "status": "COMPLETED",
+        "urls": [
+          "https://gcdn.picsart.com/editing-temp/79b5dadc-f920-4f85-8ac7-4d564229835a.webp"
+        ],
+        "assets": [
+          {
+            "id": "asset-1",
+            "type": "image",
+            "url": "https://gcdn.picsart.com/editing-temp/79b5dadc-f920-4f85-8ac7-4d564229835a.webp",
+            "downloadUrl": "https://gcdn.picsart.com/editing-temp/79b5dadc-f920-4f85-8ac7-4d564229835a.webp?download=true&download_file_name=muse-image-1.0.webp",
+            "mimeType": "image/webp",
+            "model": "muse-image-1.0",
+            "summary": "Image generated with Muse Image 1.0"
+          }
+        ],
+        "state": {
+          "phase": "completed",
+          "terminal": true
+        }
+      }
+    }
+  ],
+  "drive": {
+    "folderUid": "f42d510f-4f4c-4293-916b-a22aec9f6c79",
+    "breadcrumb": [],
+    "folders": [],
+    "files": [],
+    "page": 1,
+    "pageSize": 50,
+    "totalFiles": 0,
+    "totalPages": 1,
+    "hasPrev": false,
+    "hasNext": false,
+    "result": {
+      "action": "upload",
+      "ok": true,
+      "items": [
+        {
+          "name": "hgss-design-330-expressions-cards-v4.webp",
+          "createdUid": "65154551-5e89-4275-967e-4d4d9951f4d1",
+          "url": "https://gcdn.picsart.com/editing-temp/e800c9a9-64a1-44f0-9343-bd5fe0e4aac2.webp",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-328-expressions-cards-v4.webp",
+          "createdUid": "e9faaee8-0893-4700-83c7-0eece5741f2c",
+          "url": "https://gcdn.picsart.com/editing-temp/87e088bc-0599-4a49-a1dc-5c11acff6d7c.webp",
+          "durability": "durable"
+        },
+        {
+          "name": "hgss-design-351-expressions-cards-v4.webp",
+          "createdUid": "065c2e66-2371-4aaf-8af8-4801762a89b3",
+          "url": "https://gcdn.picsart.com/editing-temp/79b5dadc-f920-4f85-8ac7-4d564229835a.webp",
+          "durability": "durable"
+        }
+      ],
+      "createdUid": "65154551-5e89-4275-967e-4d4d9951f4d1",
+      "url": "https://gcdn.picsart.com/editing-temp/e800c9a9-64a1-44f0-9343-bd5fe0e4aac2.webp",
+      "durability": "durable",
+      "message": "Saved 3 of 3 files to Drive."
+    }
+  },
+  "reviewManifest": [
+    {
+      "id": "hgss-design-330",
+      "label": "Homme âgé / Guide de Griotte",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-330-cards-v4.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/field/hgss-design-330-reference.png"
+      ],
+      "headerFraction": 0.11
+    },
+    {
+      "id": "hgss-design-328",
+      "label": "Pokéfan (homme)",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-328-cards-v4.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/corrected/hgss-design-328-reference.png"
+      ],
+      "headerFraction": 0.11
+    },
+    {
+      "id": "hgss-design-351",
+      "label": "Kinésiste — design HGSS",
+      "model": "muse-image-1.0",
+      "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/hgss-design-351-cards-v4.webp",
+      "referencePaths": [
+        "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/battle/hgss-design-351-reference.png"
+      ],
+      "headerFraction": 0.11
+    }
+  ],
+  "visualReview": {
+    "selected": [
+      "hgss-design-330",
+      "hgss-design-351"
+    ],
+    "excluded": [
+      "hgss-design-328"
+    ],
+    "cutFailures": []
+  }
+}

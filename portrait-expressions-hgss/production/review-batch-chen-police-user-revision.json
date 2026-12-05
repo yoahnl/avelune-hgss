@@ -1,0 +1,20 @@
+[
+  {
+    "id": "chen-revision-neutral",
+    "label": "Professeur Chen — visage corrigé",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/chen-revision-neutral-user-review-v10.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/chen-official-face-reference.png"
+    ]
+  },
+  {
+    "id": "policier-revision-neutral",
+    "label": "Policier HGSS — vrai design",
+    "model": "picsart-flux-2-klein",
+    "sourcePath": "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/policier-revision-neutral-user-review-v10.jpg",
+    "referencePaths": [
+      "/Users/karim/Project/avelune/avelune-hgss/portrait-expressions-hgss/production/references/user-revision-chen-police/policier-hgss-reference.png"
+    ]
+  }
+]

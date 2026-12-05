@@ -1,0 +1,201 @@
+[
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.portraitState.create",
+    "operationId": "3d918e35-8b7f-4f65-87a7-823de5f3567f",
+    "receiptId": "receipt_document_53ea4cae0050aeb477ae12280afbad2e"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-352-neutre-v1",
+    "operationId": "ae475ec5-797a-4b56-9c61-1c19e756c1e7",
+    "receiptId": "receipt_document_330934b418e2a1fc9cb222e0bd436c12"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-352-souriant-v1",
+    "operationId": "e6c1c55b-187e-4197-ac9b-ff3d1cc4cb8e",
+    "receiptId": "receipt_document_9034372b698443e3a5633793a824a589"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-352-surpris-v1",
+    "operationId": "0a52f223-e5ed-4370-ac52-04594e607d8f",
+    "receiptId": "receipt_document_813e532c8368f7abdc4a83df4b9a1883"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-352-inquiet-v1",
+    "operationId": "55c92bd0-c6bf-495b-907a-5e4b80b4edc6",
+    "receiptId": "receipt_document_d3be7674331a3033dc48951a69b834ab"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-352-serieux-v1",
+    "operationId": "fc24c2a0-5659-4c30-a1a7-3b29deb59069",
+    "receiptId": "receipt_document_c0aaa619a197f11c146981816f2c13bf"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-352-perplexe-v1",
+    "operationId": "025aef12-5196-4ca1-8bc7-1c5291c56b0a",
+    "receiptId": "receipt_document_5967925cc0302e8b01d8ea1b230ad7b5"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-albert",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-352-enerve-v1",
+    "operationId": "b240b19c-cdaf-486c-83f2-a095772bf024",
+    "receiptId": "receipt_document_c10af06aef1060d31fed6eba7d824ba7"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitante-maison-ouest",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-327-neutre-v1",
+    "operationId": "addd8857-8a47-46d8-ad7f-ed7eb42a6373",
+    "receiptId": "receipt_document_d18d621989d01acac32835e4ffb56162"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneuse-mauville",
+    "state": "neutre",
+    "assetId": "portrait-hgss-design-327-neutre-v1",
+    "operationId": "fa3c1ca2-34db-4b42-a87f-0b797fb30d56",
+    "receiptId": "receipt_document_d6bc829043eee3ef2f1bd3c2262401b0"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitante-maison-ouest",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-327-souriant-v1",
+    "operationId": "26458fca-c643-47d9-b4c7-38dcc9581db8",
+    "receiptId": "receipt_document_d210388307bff203a72be81f7b98ea94"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneuse-mauville",
+    "state": "souriant",
+    "assetId": "portrait-hgss-design-327-souriant-v1",
+    "operationId": "4242ea4e-3176-4c9b-ada4-d330f3b5e182",
+    "receiptId": "receipt_document_e1622b7dde62b8d611751bed3edc98b1"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitante-maison-ouest",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-327-surpris-v1",
+    "operationId": "6521a6ec-4917-4737-9936-d890299a3698",
+    "receiptId": "receipt_document_33a0c9d5dc1efb4a83adff033d06e3c6"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneuse-mauville",
+    "state": "surpris",
+    "assetId": "portrait-hgss-design-327-surpris-v1",
+    "operationId": "afa11cd7-eaa0-49aa-ab34-0bf451f7d4c4",
+    "receiptId": "receipt_document_30c497450231ceb454a2aef1fda789da"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitante-maison-ouest",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-327-inquiet-v1",
+    "operationId": "de129f40-431a-4f28-aa7c-a0eea0a2bebf",
+    "receiptId": "receipt_document_f6ab41619dc5379977fe15a1ab2c9e2a"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneuse-mauville",
+    "state": "inquiet",
+    "assetId": "portrait-hgss-design-327-inquiet-v1",
+    "operationId": "5c86f905-d8fd-4db7-a4b1-0eef8941d17e",
+    "receiptId": "receipt_document_90ed04a468408a51b92f9b5920bbb334"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitante-maison-ouest",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-327-serieux-v1",
+    "operationId": "1283b71f-3de3-422a-a661-29b356330008",
+    "receiptId": "receipt_document_21b8654ad622810e0a82d785e098a674"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneuse-mauville",
+    "state": "serieux",
+    "assetId": "portrait-hgss-design-327-serieux-v1",
+    "operationId": "713bf2e0-bf2a-4e6f-bf6a-7c6f9bd753be",
+    "receiptId": "receipt_document_e3a3ad1362e976e3925edab647246c26"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitante-maison-ouest",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-327-perplexe-v1",
+    "operationId": "aa6f8f27-6d2e-413e-a12d-3a20b853c8ac",
+    "receiptId": "receipt_document_5ad53b25f91582e97005ecddd2299a07"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneuse-mauville",
+    "state": "perplexe",
+    "assetId": "portrait-hgss-design-327-perplexe-v1",
+    "operationId": "ac736b99-e512-4936-aa0c-4e575a77d729",
+    "receiptId": "receipt_document_cafcb7da7612ab3741785e1e4ddaa24d"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.asset.import",
+    "characterId": "hgss-habitante-maison-ouest",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-327-enerve-v1",
+    "operationId": "697f0015-477d-4345-b7d6-376b98400ae4",
+    "receiptId": "receipt_document_6dfecda372d2099b360f9dd80aebcd5e"
+  },
+  {
+    "stage": "applied",
+    "actionId": "characterStudio.character.portrait.assign",
+    "characterId": "hgss-promeneuse-mauville",
+    "state": "enerve",
+    "assetId": "portrait-hgss-design-327-enerve-v1",
+    "operationId": "e990e5c9-96ae-4691-bc19-c0a83a6557ca",
+    "receiptId": "receipt_document_7b42c0ec56d629194990b4a62c737d5b"
+  },
+  {
+    "stage": "complete",
+    "mutations": 22
+  }
+]
