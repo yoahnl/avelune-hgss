@@ -4618,6 +4618,24 @@
       ]
     },
     {
+      "id": "asset-hgss-joueur-bicycle-native",
+      "logicalPath": "assets/personnages/johto/velo/hgss-joueur-bicycle.png",
+      "artifact": {
+        "digest": "sha256:3a0fa3c6f5fe12d5a258b857b3df6b22782f3d75530882f5aece727ff09d29ec",
+        "handle": "artifact://sha256/3a0fa3c6f5fe12d5a258b857b3df6b22782f3d75530882f5aece727ff09d29ec",
+        "mediaType": "image/png",
+        "byteLength": 2638
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "hgss",
+        "johto",
+        "velo"
+      ]
+    },
+    {
       "id": "asset-hgss-joueur-climb",
       "logicalPath": "assets/personnages/johto/joueurs/hgss-joueur/climb.png",
       "artifact": {
@@ -4649,6 +4667,24 @@
       "usages": [],
       "tags": [
         "presentation"
+      ]
+    },
+    {
+      "id": "asset-hgss-joueuse-bicycle-native",
+      "logicalPath": "assets/personnages/johto/velo/hgss-joueuse-bicycle.png",
+      "artifact": {
+        "digest": "sha256:c48a4ea6ec6c5c46413bb098c9a60d9858d18c35e9a830cc41960c60e79a8a3b",
+        "handle": "artifact://sha256/c48a4ea6ec6c5c46413bb098c9a60d9858d18c35e9a830cc41960c60e79a8a3b",
+        "mediaType": "image/png",
+        "byteLength": 3289
+      },
+      "usages": [
+        "character_sprite"
+      ],
+      "tags": [
+        "hgss",
+        "johto",
+        "velo"
       ]
     },
     {
