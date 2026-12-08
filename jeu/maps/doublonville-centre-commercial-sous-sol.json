@@ -8497,6 +8497,125 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false
+      },
+      {
+        "id": "hgss-c08-sous-sol-objet-7052-modele",
+        "modelId": "hgss-pokeball-objet-complete",
+        "entityId": "hgss-c08-sous-sol-objet-7052",
+        "position": {
+          "x": 16.5,
+          "y": 1.0,
+          "z": 9.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": true
+      },
+      {
+        "id": "hgss-c08-sous-sol-objet-7053-modele",
+        "modelId": "hgss-pokeball-objet-complete",
+        "entityId": "hgss-c08-sous-sol-objet-7053",
+        "position": {
+          "x": 31.5,
+          "y": 1.0,
+          "z": 8.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": true
+      },
+      {
+        "id": "hgss-c08-sous-sol-objet-7054-modele",
+        "modelId": "hgss-pokeball-objet-complete",
+        "entityId": "hgss-c08-sous-sol-objet-7054",
+        "position": {
+          "x": 21.5,
+          "y": 1.0,
+          "z": 28.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": true
+      },
+      {
+        "id": "hgss-c08-sous-sol-objet-7055-modele",
+        "modelId": "hgss-pokeball-objet-complete",
+        "entityId": "hgss-c08-sous-sol-objet-7055",
+        "position": {
+          "x": 28.5,
+          "y": 1.0,
+          "z": 27.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": true
+      },
+      {
+        "id": "hgss-c08-sous-sol-objet-8052-modele",
+        "modelId": "hgss-pokeball-objet-complete",
+        "entityId": "hgss-c08-sous-sol-objet-8052",
+        "position": {
+          "x": 5.5,
+          "y": 1.0,
+          "z": 14.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": true
+      },
+      {
+        "id": "hgss-c08-sous-sol-objet-8053-modele",
+        "modelId": "hgss-pokeball-objet-complete",
+        "entityId": "hgss-c08-sous-sol-objet-8053",
+        "position": {
+          "x": 17.5,
+          "y": 1.0,
+          "z": 19.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": true
+      },
+      {
+        "id": "hgss-c08-sous-sol-objet-8067-modele",
+        "modelId": "hgss-pokeball-objet-complete",
+        "entityId": "hgss-c08-sous-sol-objet-8067",
+        "position": {
+          "x": 24.5,
+          "y": 1.0,
+          "z": 16.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": true
       }
     ],
     "camera": {
@@ -16127,13 +16246,7 @@
       "interactionMode": "front",
       "editorVisual": null,
       "blocksMovement": false,
-      "properties": {
-        "source": "heartgold-fr-rom",
-        "sourceBank": "141",
-        "sourceMap": "200",
-        "sourceScript": "7052",
-        "sourceTransform": "x+4 z+5"
-      }
+      "properties": {}
     },
     {
       "id": "hgss-c08-sous-sol-objet-7053",
@@ -16161,13 +16274,7 @@
       "interactionMode": "front",
       "editorVisual": null,
       "blocksMovement": false,
-      "properties": {
-        "source": "heartgold-fr-rom",
-        "sourceBank": "141",
-        "sourceMap": "200",
-        "sourceScript": "7053",
-        "sourceTransform": "x+4 z+5"
-      }
+      "properties": {}
     },
     {
       "id": "hgss-c08-sous-sol-objet-7054",
@@ -16195,13 +16302,7 @@
       "interactionMode": "front",
       "editorVisual": null,
       "blocksMovement": false,
-      "properties": {
-        "source": "heartgold-fr-rom",
-        "sourceBank": "141",
-        "sourceMap": "200",
-        "sourceScript": "7054",
-        "sourceTransform": "x+4 z+5"
-      }
+      "properties": {}
     },
     {
       "id": "hgss-c08-sous-sol-objet-7055",
@@ -16229,13 +16330,7 @@
       "interactionMode": "front",
       "editorVisual": null,
       "blocksMovement": false,
-      "properties": {
-        "source": "heartgold-fr-rom",
-        "sourceBank": "141",
-        "sourceMap": "200",
-        "sourceScript": "7055",
-        "sourceTransform": "x+4 z+5"
-      }
+      "properties": {}
     },
     {
       "id": "hgss-c08-sous-sol-objet-8052",
@@ -16263,13 +16358,7 @@
       "interactionMode": "front",
       "editorVisual": null,
       "blocksMovement": false,
-      "properties": {
-        "source": "heartgold-fr-rom",
-        "sourceBank": "141",
-        "sourceMap": "200",
-        "sourceScript": "8052",
-        "sourceTransform": "x+4 z+5"
-      }
+      "properties": {}
     },
     {
       "id": "hgss-c08-sous-sol-objet-8053",
@@ -16297,13 +16386,7 @@
       "interactionMode": "front",
       "editorVisual": null,
       "blocksMovement": false,
-      "properties": {
-        "source": "heartgold-fr-rom",
-        "sourceBank": "141",
-        "sourceMap": "200",
-        "sourceScript": "8053",
-        "sourceTransform": "x+4 z+5"
-      }
+      "properties": {}
     },
     {
       "id": "hgss-c08-sous-sol-objet-8067",
@@ -16331,13 +16414,7 @@
       "interactionMode": "front",
       "editorVisual": null,
       "blocksMovement": false,
-      "properties": {
-        "source": "heartgold-fr-rom",
-        "sourceBank": "141",
-        "sourceMap": "200",
-        "sourceScript": "8067",
-        "sourceTransform": "x+4 z+5"
-      }
+      "properties": {}
     }
   ],
   "connections": [],
