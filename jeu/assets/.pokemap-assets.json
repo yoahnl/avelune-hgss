@@ -83538,6 +83538,23 @@
       ]
     },
     {
+      "id": "item-icon-friend-ball",
+      "logicalPath": "data/pokemon/assets/items/friend-ball.png",
+      "artifact": {
+        "digest": "sha256:d048469b1e19d279a045f48f37cb64d8cb14dfd1a0955ed466eeabcd10e180bf",
+        "handle": "artifact://sha256/d048469b1e19d279a045f48f37cb64d8cb14dfd1a0955ed466eeabcd10e180bf",
+        "mediaType": "image/png",
+        "byteLength": 270
+      },
+      "usages": [
+        "item:friend-ball"
+      ],
+      "tags": [
+        "item-icon",
+        "source:pokebw2-decompilation"
+      ]
+    },
+    {
       "id": "item-icon-full-heal",
       "logicalPath": "data/pokemon/assets/items/full-heal.png",
       "artifact": {
@@ -83663,6 +83680,23 @@
       ]
     },
     {
+      "id": "item-icon-heavy-ball",
+      "logicalPath": "data/pokemon/assets/items/heavy-ball.png",
+      "artifact": {
+        "digest": "sha256:5db24af523d23ee7fef931aa7287f31515572906bbd485bd04b918694aad376f",
+        "handle": "artifact://sha256/5db24af523d23ee7fef931aa7287f31515572906bbd485bd04b918694aad376f",
+        "mediaType": "image/png",
+        "byteLength": 283
+      },
+      "usages": [
+        "item:heavy-ball"
+      ],
+      "tags": [
+        "item-icon",
+        "source:pokebw2-decompilation"
+      ]
+    },
+    {
       "id": "item-icon-hm01",
       "logicalPath": "data/pokemon/assets/items/hm01.png",
       "artifact": {
@@ -83771,6 +83805,40 @@
       ]
     },
     {
+      "id": "item-icon-level-ball",
+      "logicalPath": "data/pokemon/assets/items/level-ball.png",
+      "artifact": {
+        "digest": "sha256:8f065143742fa8b52490affc8458f22a3b3fe405be1db12a667256ba5d55550b",
+        "handle": "artifact://sha256/8f065143742fa8b52490affc8458f22a3b3fe405be1db12a667256ba5d55550b",
+        "mediaType": "image/png",
+        "byteLength": 270
+      },
+      "usages": [
+        "item:level-ball"
+      ],
+      "tags": [
+        "item-icon",
+        "source:pokebw2-decompilation"
+      ]
+    },
+    {
+      "id": "item-icon-love-ball",
+      "logicalPath": "data/pokemon/assets/items/love-ball.png",
+      "artifact": {
+        "digest": "sha256:2a32cb008091f7bb460ff073735d10c57f97e9808acafdbee94b51d1e5084b2c",
+        "handle": "artifact://sha256/2a32cb008091f7bb460ff073735d10c57f97e9808acafdbee94b51d1e5084b2c",
+        "mediaType": "image/png",
+        "byteLength": 272
+      },
+      "usages": [
+        "item:love-ball"
+      ],
+      "tags": [
+        "item-icon",
+        "source:pokebw2-decompilation"
+      ]
+    },
+    {
       "id": "item-icon-lure-ball",
       "logicalPath": "data/pokemon/assets/items/lure-ball.png",
       "artifact": {
@@ -83804,6 +83872,23 @@
         "ecorcia-chapitre7",
         "hgss",
         "rom-exact"
+      ]
+    },
+    {
+      "id": "item-icon-moon-ball",
+      "logicalPath": "data/pokemon/assets/items/moon-ball.png",
+      "artifact": {
+        "digest": "sha256:bb3b6163ad16896794ec55fd65187d3353a9e01346a440a100aa0b9ef01140d4",
+        "handle": "artifact://sha256/bb3b6163ad16896794ec55fd65187d3353a9e01346a440a100aa0b9ef01140d4",
+        "mediaType": "image/png",
+        "byteLength": 275
+      },
+      "usages": [
+        "item:moon-ball"
+      ],
+      "tags": [
+        "item-icon",
+        "source:pokebw2-decompilation"
       ]
     },
     {

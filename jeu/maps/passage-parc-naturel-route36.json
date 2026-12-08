@@ -7873,7 +7873,11 @@
       },
       "npc": {
         "displayName": "Guide du Concours de Capture",
-        "dialogue": null,
+        "dialogue": {
+          "dialogueId": "hgss-c08-parc-postes-guide-concours",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
         "facing": "south",
         "visualElementId": "",
         "trainerId": null,

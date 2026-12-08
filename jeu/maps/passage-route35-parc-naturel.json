@@ -5836,6 +5836,12 @@
           "z": 36.0,
           "width": 40.0,
           "depth": 4.0
+        },
+        {
+          "x": 8.0,
+          "z": 6.0,
+          "width": 1.0,
+          "depth": 1.0
         }
       ]
     }
@@ -26174,7 +26180,7 @@
     },
     {
       "id": "hgss-c09-102-0",
-      "name": "Personnage 102:0",
+      "name": "Garçon du Concours de Capture",
       "kind": "npc",
       "pos": {
         "x": 31,
@@ -26185,8 +26191,12 @@
         "height": 1
       },
       "npc": {
-        "displayName": "",
-        "dialogue": null,
+        "displayName": "Garçon du Concours de Capture",
+        "dialogue": {
+          "dialogueId": "hgss-c08-parc-postes-garcon-concours",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
         "facing": "west",
         "visualElementId": "",
         "trainerId": null,
@@ -26195,14 +26205,32 @@
         "defeatDialogueRef": null,
         "characterId": "hgss-fils-orme",
         "movement": {
-          "mode": "scriptedOnly",
+          "mode": "fixedRoute",
           "waypoints": [],
-          "routeSteps": [],
+          "routeSteps": [
+            {
+              "kind": "randomMove"
+            }
+          ],
           "suspendWhenInstanceBoolean": null,
           "loop": true,
           "pauseDurationMs": 0,
-          "pauseDurationsMs": [],
-          "stepDurationMs": 200
+          "pauseDurationsMs": [
+            1200,
+            2000,
+            2800
+          ],
+          "movementArea": {
+            "pos": {
+              "x": 30,
+              "y": 8
+            },
+            "size": {
+              "width": 3,
+              "height": 3
+            }
+          },
+          "stepDurationMs": 267
         },
         "visibilityRule": null,
         "conditionalDialogues": []
@@ -26218,7 +26246,7 @@
     },
     {
       "id": "hgss-c09-102-2",
-      "name": "Personnage 102:2",
+      "name": "Ouvrier du chantier",
       "kind": "npc",
       "pos": {
         "x": 23,
@@ -26229,8 +26257,12 @@
         "height": 1
       },
       "npc": {
-        "displayName": "",
-        "dialogue": null,
+        "displayName": "Ouvrier du chantier",
+        "dialogue": {
+          "dialogueId": "hgss-c08-parc-postes-ouvrier",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
         "facing": "east",
         "visualElementId": "",
         "trainerId": null,
@@ -26248,7 +26280,13 @@
           "pauseDurationsMs": [],
           "stepDurationMs": 200
         },
-        "visibilityRule": null,
+        "visibilityRule": {
+          "mode": "hiddenWhen",
+          "predicate": {
+            "kind": "storyFlagSet",
+            "refId": "fact_hgss_d_me_pok_athlon_ouvert"
+          }
+        },
         "conditionalDialogues": []
       },
       "sign": null,
@@ -26262,7 +26300,7 @@
     },
     {
       "id": "hgss-c09-102-3",
-      "name": "Personnage 102:3",
+      "name": "Réceptionniste du Dôme Pokéathlon",
       "kind": "npc",
       "pos": {
         "x": 23,
@@ -26273,8 +26311,12 @@
         "height": 1
       },
       "npc": {
-        "displayName": "",
-        "dialogue": null,
+        "displayName": "Réceptionniste du Dôme Pokéathlon",
+        "dialogue": {
+          "dialogueId": "hgss-c08-parc-postes-comptoir-pokeathlon",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
         "facing": "south",
         "visualElementId": "",
         "trainerId": null,
@@ -26294,7 +26336,13 @@
           "pauseDurationsMs": [],
           "stepDurationMs": 200
         },
-        "visibilityRule": null,
+        "visibilityRule": {
+          "mode": "visibleWhen",
+          "predicate": {
+            "kind": "storyFlagSet",
+            "refId": "fact_hgss_d_me_pok_athlon_ouvert"
+          }
+        },
         "conditionalDialogues": []
       },
       "sign": null,
@@ -26308,7 +26356,7 @@
     },
     {
       "id": "hgss-c09-102-4",
-      "name": "Personnage 102:4",
+      "name": "Randonneur du Pokéathlon",
       "kind": "npc",
       "pos": {
         "x": 13,
@@ -26319,8 +26367,12 @@
         "height": 1
       },
       "npc": {
-        "displayName": "",
-        "dialogue": null,
+        "displayName": "Randonneur du Pokéathlon",
+        "dialogue": {
+          "dialogueId": "hgss-c08-parc-postes-randonneur",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
         "facing": "north",
         "visualElementId": "",
         "trainerId": null,
@@ -26338,7 +26390,13 @@
           "pauseDurationsMs": [],
           "stepDurationMs": 200
         },
-        "visibilityRule": null,
+        "visibilityRule": {
+          "mode": "visibleWhen",
+          "predicate": {
+            "kind": "storyFlagSet",
+            "refId": "fact_hgss_d_me_pok_athlon_ouvert"
+          }
+        },
         "conditionalDialogues": []
       },
       "sign": null,
@@ -26352,7 +26410,7 @@
     },
     {
       "id": "hgss-c09-102-5",
-      "name": "Personnage 102:5",
+      "name": "Fille du Pokéathlon",
       "kind": "npc",
       "pos": {
         "x": 10,
@@ -26363,8 +26421,12 @@
         "height": 1
       },
       "npc": {
-        "displayName": "",
-        "dialogue": null,
+        "displayName": "Fille du Pokéathlon",
+        "dialogue": {
+          "dialogueId": "hgss-c08-parc-postes-fille-pokeathlon",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
         "facing": "south",
         "visualElementId": "",
         "trainerId": null,
@@ -26382,7 +26444,13 @@
           "pauseDurationsMs": [],
           "stepDurationMs": 200
         },
-        "visibilityRule": null,
+        "visibilityRule": {
+          "mode": "visibleWhen",
+          "predicate": {
+            "kind": "storyFlagSet",
+            "refId": "fact_hgss_d_me_pok_athlon_ouvert"
+          }
+        },
         "conditionalDialogues": []
       },
       "sign": null,
@@ -26408,7 +26476,11 @@
       },
       "npc": {
         "displayName": "Guide du Concours de Capture",
-        "dialogue": null,
+        "dialogue": {
+          "dialogueId": "hgss-c08-parc-postes-guide-concours",
+          "scriptPathRelative": "",
+          "startNode": "Start"
+        },
         "facing": "south",
         "visualElementId": "",
         "trainerId": null,
@@ -26496,7 +26568,24 @@
       }
     }
   ],
-  "triggers": [],
+  "triggers": [
+    {
+      "id": "hgss-c08-parc-postes-travaux",
+      "name": "Avertissement chantier Pokéathlon",
+      "type": "event",
+      "area": {
+        "pos": {
+          "x": 23,
+          "y": 11
+        },
+        "size": {
+          "width": 1,
+          "height": 5
+        }
+      },
+      "properties": {}
+    }
+  ],
   "gameplayZones": [],
   "mapMetadata": {
     "displayName": "",
