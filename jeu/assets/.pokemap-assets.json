@@ -83219,6 +83219,56 @@
       ]
     },
     {
+      "id": "item-capture-source-fff3d5e8355686b311947f19ba919a5f275c6cd121a03065767f4c62085ee190",
+      "logicalPath": "data/pokemon/assets/items/capture-source-fff3d5e8355686b311947f19ba919a5f275c6cd121a03065767f4c62085ee190.json",
+      "artifact": {
+        "digest": "sha256:6bcf6c48e5e1b82071fac70fbe565d4be68f578d2f3195051acb2273294237a6",
+        "handle": "artifact://sha256/6bcf6c48e5e1b82071fac70fbe565d4be68f578d2f3195051acb2273294237a6",
+        "mediaType": "application/json",
+        "byteLength": 3166
+      },
+      "usages": [],
+      "tags": [
+        "item-capture-provenance"
+      ]
+    },
+    {
+      "id": "item-capture-sprite-fast-ball",
+      "logicalPath": "data/pokemon/assets/items/fast-ball/animation.png",
+      "artifact": {
+        "digest": "sha256:09da17f341064b933f308de8dc475f1b3b1302938077c275ec3bae674be9b783",
+        "handle": "artifact://sha256/09da17f341064b933f308de8dc475f1b3b1302938077c275ec3bae674be9b783",
+        "mediaType": "image/png",
+        "byteLength": 78774
+      },
+      "usages": [
+        "item:fast-ball"
+      ],
+      "tags": [
+        "capture-item-source-sha256:8a2b2564c3a9502cd085fd9f35d1713a9e8faf7e26d6302d7a5fe2b80eb86f02",
+        "item-capture-sprite",
+        "source-sha256:dda954a0ea71e9f4ab093ebf5bcefb3d41f155bc7f0fbde32c23163893000191"
+      ]
+    },
+    {
+      "id": "item-capture-sprite-friend-ball",
+      "logicalPath": "data/pokemon/assets/items/friend-ball/animation.png",
+      "artifact": {
+        "digest": "sha256:c9329f275da0727dd6239bd5818d7ffe6cd1961ebbfb5fc835e92865d862769b",
+        "handle": "artifact://sha256/c9329f275da0727dd6239bd5818d7ffe6cd1961ebbfb5fc835e92865d862769b",
+        "mediaType": "image/png",
+        "byteLength": 80852
+      },
+      "usages": [
+        "item:friend-ball"
+      ],
+      "tags": [
+        "capture-item-source-sha256:f08f62ac21014e1e526b2d86a390efdc8c820268981df91536b698d871770314",
+        "item-capture-sprite",
+        "source-sha256:dda954a0ea71e9f4ab093ebf5bcefb3d41f155bc7f0fbde32c23163893000191"
+      ]
+    },
+    {
       "id": "item-capture-sprite-great-ball",
       "logicalPath": "data/pokemon/assets/items/great-ball/animation.png",
       "artifact": {
@@ -83231,6 +83281,96 @@
         "item:great-ball"
       ],
       "tags": [
+        "item-capture-sprite",
+        "source-sha256:dda954a0ea71e9f4ab093ebf5bcefb3d41f155bc7f0fbde32c23163893000191"
+      ]
+    },
+    {
+      "id": "item-capture-sprite-heavy-ball",
+      "logicalPath": "data/pokemon/assets/items/heavy-ball/animation.png",
+      "artifact": {
+        "digest": "sha256:be76285bb45abf90672fd99f741ae7e1edaf72c04ffda0fbfeb6d6688e460cae",
+        "handle": "artifact://sha256/be76285bb45abf90672fd99f741ae7e1edaf72c04ffda0fbfeb6d6688e460cae",
+        "mediaType": "image/png",
+        "byteLength": 59060
+      },
+      "usages": [
+        "item:heavy-ball"
+      ],
+      "tags": [
+        "capture-item-source-sha256:62bb957c0d8b8be84fc757cfbfa8cd01c791c9c6555b6303f79c94a597ff56f1",
+        "item-capture-sprite",
+        "source-sha256:dda954a0ea71e9f4ab093ebf5bcefb3d41f155bc7f0fbde32c23163893000191"
+      ]
+    },
+    {
+      "id": "item-capture-sprite-level-ball",
+      "logicalPath": "data/pokemon/assets/items/level-ball/animation.png",
+      "artifact": {
+        "digest": "sha256:5002a9aac631ffe441dc68a689f6c77355ba47b557ba29c732fb4dfba9e78292",
+        "handle": "artifact://sha256/5002a9aac631ffe441dc68a689f6c77355ba47b557ba29c732fb4dfba9e78292",
+        "mediaType": "image/png",
+        "byteLength": 78352
+      },
+      "usages": [
+        "item:level-ball"
+      ],
+      "tags": [
+        "capture-item-source-sha256:aeee541bea2ece525a2d33c48413b2b5a37014b20abba4a0d83fc4660bab6a87",
+        "item-capture-sprite",
+        "source-sha256:dda954a0ea71e9f4ab093ebf5bcefb3d41f155bc7f0fbde32c23163893000191"
+      ]
+    },
+    {
+      "id": "item-capture-sprite-love-ball",
+      "logicalPath": "data/pokemon/assets/items/love-ball/animation.png",
+      "artifact": {
+        "digest": "sha256:bfefe85818034d5e98778ea881dd7061cec0cb7429736940d2d1e4284fd3a135",
+        "handle": "artifact://sha256/bfefe85818034d5e98778ea881dd7061cec0cb7429736940d2d1e4284fd3a135",
+        "mediaType": "image/png",
+        "byteLength": 56429
+      },
+      "usages": [
+        "item:love-ball"
+      ],
+      "tags": [
+        "capture-item-source-sha256:e6ca2a83e9af2055ece48a4b899ae7507d536e56179e96ffb96b07fe8a14f33b",
+        "item-capture-sprite",
+        "source-sha256:dda954a0ea71e9f4ab093ebf5bcefb3d41f155bc7f0fbde32c23163893000191"
+      ]
+    },
+    {
+      "id": "item-capture-sprite-lure-ball",
+      "logicalPath": "data/pokemon/assets/items/lure-ball/animation.png",
+      "artifact": {
+        "digest": "sha256:ca4630ba88a52cda0f59970cdacf5ec6122b38c00c2dadb1e818fe48845c2d19",
+        "handle": "artifact://sha256/ca4630ba88a52cda0f59970cdacf5ec6122b38c00c2dadb1e818fe48845c2d19",
+        "mediaType": "image/png",
+        "byteLength": 57546
+      },
+      "usages": [
+        "item:lure-ball"
+      ],
+      "tags": [
+        "capture-item-source-sha256:fcdee1b2436602628cca7f7822c45f0583efc3a4ad070c7ccce5a9e9f52d06ca",
+        "item-capture-sprite",
+        "source-sha256:dda954a0ea71e9f4ab093ebf5bcefb3d41f155bc7f0fbde32c23163893000191"
+      ]
+    },
+    {
+      "id": "item-capture-sprite-moon-ball",
+      "logicalPath": "data/pokemon/assets/items/moon-ball/animation.png",
+      "artifact": {
+        "digest": "sha256:95ea39e469af6b9ec4fc81f79a82af326c53a2343f59a12a4ddc0a5fff925d56",
+        "handle": "artifact://sha256/95ea39e469af6b9ec4fc81f79a82af326c53a2343f59a12a4ddc0a5fff925d56",
+        "mediaType": "image/png",
+        "byteLength": 84470
+      },
+      "usages": [
+        "item:moon-ball"
+      ],
+      "tags": [
+        "capture-item-source-sha256:5a0bb93f2894f04f77cb9e905432c48007d6c09865844ea87ed19ffe7189ce4e",
         "item-capture-sprite",
         "source-sha256:dda954a0ea71e9f4ab093ebf5bcefb3d41f155bc7f0fbde32c23163893000191"
       ]
