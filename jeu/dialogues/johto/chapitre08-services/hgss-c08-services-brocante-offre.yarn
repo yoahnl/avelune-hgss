@@ -1,0 +1,13 @@
+title: Start
+---
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "Salut ! Tu cherches une bonne affaire ? Je vends des objets pour pas cher !", "speaker": "Brocanteur"}>>
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "C’est des trucs que tu ne trouveras nulle part ailleurs !", "speaker": "Brocanteur"}>>
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "Mais je n’en ai qu’un de chaque...", "speaker": "Brocanteur"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

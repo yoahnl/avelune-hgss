@@ -1,0 +1,17 @@
+title: Start
+---
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "Ah, c’est toi !", "speaker": "Hôte de la Pension"}>>
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "On a eu une surprise en élevant tes Pokémon !", "speaker": "Hôte de la Pension"}>>
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "Un beau matin, l’un d’entre eux est venu avec un Œuf !", "speaker": "Hôte de la Pension"}>>
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "On ne sait pas où il l’a trouvé, mais c’est celui de ton Pokémon.", "speaker": "Hôte de la Pension"}>>
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "Tu comptes le prendre, n’est-ce pas ?", "speaker": "Hôte de la Pension"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

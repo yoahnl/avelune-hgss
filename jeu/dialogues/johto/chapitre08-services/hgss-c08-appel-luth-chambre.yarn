@@ -1,0 +1,7 @@
+title: Start
+---
+<<speaker hgss-joueur>>
+<<line_v1 {"text": "{{ player_name }}, ça va ?", "speaker": "Luth"}>>
+<<speaker hgss-joueur>>
+<<line_v1 {"text": "C’est bizarre quand même, au téléphone, on a tendance à parler plus fort comme si la personne était loin. Mais on n’est pas sourd pourtant !", "speaker": "Luth"}>>
+===

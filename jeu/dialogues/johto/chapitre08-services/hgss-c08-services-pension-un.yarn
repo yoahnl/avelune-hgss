@@ -1,0 +1,11 @@
+title: Start
+---
+<<speaker hgss-habitant-mauville>>
+<<line_v1 {"text": "Ton Pokémon se porte bien. Que veux-tu faire ?", "speaker": "Hôtesse de la Pension"}>>
+-> En confier un autre
+    <<outcome deposit>>
+-> Le reprendre
+    <<outcome withdraw>>
+-> Revenir plus tard
+    <<outcome leave>>
+===

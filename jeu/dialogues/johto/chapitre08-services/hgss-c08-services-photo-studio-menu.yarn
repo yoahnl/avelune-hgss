@@ -1,0 +1,17 @@
+title: Start
+---
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "Oh, bonjour ! Bienvenue au studio de photos souvenir.", "speaker": "Photographe"}>>
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "Et on n’est pas un simple studio photo, figure-toi !", "speaker": "Photographe"}>>
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "Ici, tu peux te faire prendre en photo dans un déguisement de membre de la Team Rocket !", "speaker": "Photographe"}>>
+<<speaker hgss-parent-ami>>
+<<line_v1 {"text": "Alors ? Ça te dit ?", "speaker": "Photographe"}>>
+-> Prendre la photo
+    <<outcome yes>>
+-> Consulter l’album
+    <<outcome album>>
+-> Non merci
+    <<outcome no>>
+===

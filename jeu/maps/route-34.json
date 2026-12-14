@@ -4602,11 +4602,11 @@
             [
               {
                 "x": 0.0,
-                "z": 5.0
+                "z": 0.0
               },
               {
                 "x": 8.0,
-                "z": 5.0
+                "z": 0.0
               },
               {
                 "x": 8.0,
@@ -4719,7 +4719,7 @@
           "footprints": [
             [
               {
-                "x": 0.0,
+                "x": 8.0,
                 "z": 0.0
               },
               {
@@ -4731,26 +4731,8 @@
                 "z": 4.0
               },
               {
-                "x": 0.0,
-                "z": 4.0
-              }
-            ],
-            [
-              {
-                "x": 0.0,
-                "z": 4.0
-              },
-              {
                 "x": 8.0,
                 "z": 4.0
-              },
-              {
-                "x": 8.0,
-                "z": 5.0
-              },
-              {
-                "x": 0.0,
-                "z": 5.0
               }
             ],
             [
@@ -20046,6 +20028,758 @@
               }
             ]
           ]
+        },
+        {
+          "id": "route-34-rive-1",
+          "x": 0.0,
+          "z": 26.0,
+          "height": 1.0,
+          "gradientX": 0.0,
+          "gradientZ": -1.5,
+          "footprints": [
+            [
+              {
+                "x": 13.0,
+                "z": 0.0
+              },
+              {
+                "x": 13.0,
+                "z": 0.375
+              },
+              {
+                "x": 12.0,
+                "z": 0.375
+              },
+              {
+                "x": 12.0,
+                "z": 0.0
+              }
+            ],
+            [
+              {
+                "x": 14.0,
+                "z": 0.0
+              },
+              {
+                "x": 14.0,
+                "z": 0.375
+              },
+              {
+                "x": 13.0,
+                "z": 0.375
+              },
+              {
+                "x": 13.0,
+                "z": 0.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "route-34-rive-2",
+          "x": 0.0,
+          "z": 32.0,
+          "height": 1.0,
+          "gradientX": 0.0,
+          "gradientZ": -1.5,
+          "footprints": [
+            [
+              {
+                "x": 15.0,
+                "z": 0.0
+              },
+              {
+                "x": 15.0,
+                "z": 0.375
+              },
+              {
+                "x": 14.0,
+                "z": 0.375
+              },
+              {
+                "x": 14.0,
+                "z": 0.0
+              }
+            ],
+            [
+              {
+                "x": 16.0,
+                "z": 0.0
+              },
+              {
+                "x": 16.0,
+                "z": 0.375
+              },
+              {
+                "x": 15.0,
+                "z": 0.375
+              },
+              {
+                "x": 15.0,
+                "z": 0.0
+              }
+            ],
+            [
+              {
+                "x": 17.0,
+                "z": 0.0
+              },
+              {
+                "x": 17.0,
+                "z": 0.375
+              },
+              {
+                "x": 16.0,
+                "z": 0.375
+              },
+              {
+                "x": 16.0,
+                "z": 0.0
+              }
+            ],
+            [
+              {
+                "x": 18.0,
+                "z": 0.0
+              },
+              {
+                "x": 18.0,
+                "z": 0.375
+              },
+              {
+                "x": 17.0,
+                "z": 0.375
+              },
+              {
+                "x": 17.0,
+                "z": 0.0
+              }
+            ],
+            [
+              {
+                "x": 19.0,
+                "z": 0.0
+              },
+              {
+                "x": 19.0,
+                "z": 0.375
+              },
+              {
+                "x": 18.0,
+                "z": 0.375
+              },
+              {
+                "x": 18.0,
+                "z": 0.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "route-34-rive-3",
+          "x": 14.0,
+          "z": 0.0,
+          "height": 1.0,
+          "gradientX": 1.5,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 0.0,
+                "z": 27.0
+              },
+              {
+                "x": -0.375,
+                "z": 27.0
+              },
+              {
+                "x": -0.375,
+                "z": 26.0
+              },
+              {
+                "x": 0.0,
+                "z": 26.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 28.0
+              },
+              {
+                "x": -0.375,
+                "z": 28.0
+              },
+              {
+                "x": -0.375,
+                "z": 27.0
+              },
+              {
+                "x": 0.0,
+                "z": 27.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 29.0
+              },
+              {
+                "x": -0.375,
+                "z": 29.0
+              },
+              {
+                "x": -0.375,
+                "z": 28.0
+              },
+              {
+                "x": 0.0,
+                "z": 28.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 30.0
+              },
+              {
+                "x": -0.375,
+                "z": 30.0
+              },
+              {
+                "x": -0.375,
+                "z": 29.0
+              },
+              {
+                "x": 0.0,
+                "z": 29.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 31.0
+              },
+              {
+                "x": -0.375,
+                "z": 31.0
+              },
+              {
+                "x": -0.375,
+                "z": 30.0
+              },
+              {
+                "x": 0.0,
+                "z": 30.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 32.0
+              },
+              {
+                "x": -0.375,
+                "z": 32.0
+              },
+              {
+                "x": -0.375,
+                "z": 31.0
+              },
+              {
+                "x": 0.0,
+                "z": 31.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "route-34-rive-4",
+          "x": 16.0,
+          "z": 0.0,
+          "height": 1.0,
+          "gradientX": 1.5,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 0.0,
+                "z": 52.0
+              },
+              {
+                "x": -0.375,
+                "z": 52.0
+              },
+              {
+                "x": -0.375,
+                "z": 51.0
+              },
+              {
+                "x": 0.0,
+                "z": 51.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 53.0
+              },
+              {
+                "x": -0.375,
+                "z": 53.0
+              },
+              {
+                "x": -0.375,
+                "z": 52.0
+              },
+              {
+                "x": 0.0,
+                "z": 52.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 54.0
+              },
+              {
+                "x": -0.375,
+                "z": 54.0
+              },
+              {
+                "x": -0.375,
+                "z": 53.0
+              },
+              {
+                "x": 0.0,
+                "z": 53.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 55.0
+              },
+              {
+                "x": -0.375,
+                "z": 55.0
+              },
+              {
+                "x": -0.375,
+                "z": 54.0
+              },
+              {
+                "x": 0.0,
+                "z": 54.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 56.0
+              },
+              {
+                "x": -0.375,
+                "z": 56.0
+              },
+              {
+                "x": -0.375,
+                "z": 55.0
+              },
+              {
+                "x": 0.0,
+                "z": 55.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 57.0
+              },
+              {
+                "x": -0.375,
+                "z": 57.0
+              },
+              {
+                "x": -0.375,
+                "z": 56.0
+              },
+              {
+                "x": 0.0,
+                "z": 56.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 58.0
+              },
+              {
+                "x": -0.375,
+                "z": 58.0
+              },
+              {
+                "x": -0.375,
+                "z": 57.0
+              },
+              {
+                "x": 0.0,
+                "z": 57.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 59.0
+              },
+              {
+                "x": -0.375,
+                "z": 59.0
+              },
+              {
+                "x": -0.375,
+                "z": 58.0
+              },
+              {
+                "x": 0.0,
+                "z": 58.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 82.0
+              },
+              {
+                "x": -0.375,
+                "z": 82.0
+              },
+              {
+                "x": -0.375,
+                "z": 81.0
+              },
+              {
+                "x": 0.0,
+                "z": 81.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 83.0
+              },
+              {
+                "x": -0.375,
+                "z": 83.0
+              },
+              {
+                "x": -0.375,
+                "z": 82.0
+              },
+              {
+                "x": 0.0,
+                "z": 82.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "route-34-rive-5",
+          "x": 19.0,
+          "z": 0.0,
+          "height": 1.0,
+          "gradientX": 1.5,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 0.0,
+                "z": 33.0
+              },
+              {
+                "x": -0.375,
+                "z": 33.0
+              },
+              {
+                "x": -0.375,
+                "z": 32.0
+              },
+              {
+                "x": 0.0,
+                "z": 32.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 34.0
+              },
+              {
+                "x": -0.375,
+                "z": 34.0
+              },
+              {
+                "x": -0.375,
+                "z": 33.0
+              },
+              {
+                "x": 0.0,
+                "z": 33.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 36.0
+              },
+              {
+                "x": -0.375,
+                "z": 36.0
+              },
+              {
+                "x": -0.375,
+                "z": 35.0
+              },
+              {
+                "x": 0.0,
+                "z": 35.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 37.0
+              },
+              {
+                "x": -0.375,
+                "z": 37.0
+              },
+              {
+                "x": -0.375,
+                "z": 36.0
+              },
+              {
+                "x": 0.0,
+                "z": 36.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 38.0
+              },
+              {
+                "x": -0.375,
+                "z": 38.0
+              },
+              {
+                "x": -0.375,
+                "z": 37.0
+              },
+              {
+                "x": 0.0,
+                "z": 37.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 39.0
+              },
+              {
+                "x": -0.375,
+                "z": 39.0
+              },
+              {
+                "x": -0.375,
+                "z": 38.0
+              },
+              {
+                "x": 0.0,
+                "z": 38.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 40.0
+              },
+              {
+                "x": -0.375,
+                "z": 40.0
+              },
+              {
+                "x": -0.375,
+                "z": 39.0
+              },
+              {
+                "x": 0.0,
+                "z": 39.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 41.0
+              },
+              {
+                "x": -0.375,
+                "z": 41.0
+              },
+              {
+                "x": -0.375,
+                "z": 40.0
+              },
+              {
+                "x": 0.0,
+                "z": 40.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 43.0
+              },
+              {
+                "x": -0.375,
+                "z": 43.0
+              },
+              {
+                "x": -0.375,
+                "z": 42.0
+              },
+              {
+                "x": 0.0,
+                "z": 42.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 44.0
+              },
+              {
+                "x": -0.375,
+                "z": 44.0
+              },
+              {
+                "x": -0.375,
+                "z": 43.0
+              },
+              {
+                "x": 0.0,
+                "z": 43.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 45.0
+              },
+              {
+                "x": -0.375,
+                "z": 45.0
+              },
+              {
+                "x": -0.375,
+                "z": 44.0
+              },
+              {
+                "x": 0.0,
+                "z": 44.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 46.0
+              },
+              {
+                "x": -0.375,
+                "z": 46.0
+              },
+              {
+                "x": -0.375,
+                "z": 45.0
+              },
+              {
+                "x": 0.0,
+                "z": 45.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 47.0
+              },
+              {
+                "x": -0.375,
+                "z": 47.0
+              },
+              {
+                "x": -0.375,
+                "z": 46.0
+              },
+              {
+                "x": 0.0,
+                "z": 46.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 48.0
+              },
+              {
+                "x": -0.375,
+                "z": 48.0
+              },
+              {
+                "x": -0.375,
+                "z": 47.0
+              },
+              {
+                "x": 0.0,
+                "z": 47.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 49.0
+              },
+              {
+                "x": -0.375,
+                "z": 49.0
+              },
+              {
+                "x": -0.375,
+                "z": 48.0
+              },
+              {
+                "x": 0.0,
+                "z": 48.0
+              }
+            ],
+            [
+              {
+                "x": 0.0,
+                "z": 50.0
+              },
+              {
+                "x": -0.375,
+                "z": 50.0
+              },
+              {
+                "x": -0.375,
+                "z": 49.0
+              },
+              {
+                "x": 0.0,
+                "z": 49.0
+              }
+            ]
+          ]
         }
       ]
     },
@@ -21063,6 +21797,7 @@
       {
         "id": "route-34-arbre-18",
         "modelId": "hgss-route34-doublonville-johto",
+        "entityId": "headbutt_route-34-arbre-18",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21079,6 +21814,7 @@
       {
         "id": "route-34-arbre-19",
         "modelId": "hgss-route34-doublonville-johto",
+        "entityId": "headbutt_route-34-arbre-19",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21095,6 +21831,7 @@
       {
         "id": "route-34-arbre-20",
         "modelId": "hgss-route34-doublonville-johto",
+        "entityId": "headbutt_route-34-arbre-20",
         "position": {
           "x": 11.0,
           "y": 1.0,
@@ -21703,6 +22440,7 @@
       {
         "id": "route-34-arbre-58",
         "modelId": "hgss-route34-doublonville-johto",
+        "entityId": "headbutt_route-34-arbre-58",
         "position": {
           "x": 17.0,
           "y": 1.0,
@@ -22007,6 +22745,7 @@
       {
         "id": "route-34-arbre-77",
         "modelId": "hgss-route34-doublonville-johto",
+        "entityId": "headbutt_route-34-arbre-77",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22071,6 +22810,7 @@
       {
         "id": "route-34-arbre-81",
         "modelId": "hgss-route34-doublonville-foret-dense",
+        "entityId": "headbutt_route-34-arbre-81",
         "position": {
           "x": 21.0,
           "y": 1.0,
@@ -22503,6 +23243,7 @@
       {
         "id": "route-34-arbre-108",
         "modelId": "hgss-route34-doublonville-foret-dense",
+        "entityId": "headbutt_route-34-arbre-108",
         "position": {
           "x": 23.0,
           "y": 1.0,
@@ -22903,6 +23644,7 @@
       {
         "id": "route-34-arbre-133",
         "modelId": "hgss-route34-doublonville-foret-dense",
+        "entityId": "headbutt_route-34-arbre-133",
         "position": {
           "x": 25.0,
           "y": 1.0,
@@ -22999,6 +23741,7 @@
       {
         "id": "route-34-arbre-139",
         "modelId": "hgss-route34-doublonville-johto",
+        "entityId": "headbutt_route-34-arbre-139",
         "position": {
           "x": 27.0,
           "y": 1.0,
@@ -23095,6 +23838,7 @@
       {
         "id": "route-34-arbre-145",
         "modelId": "hgss-route34-doublonville-foret-dense",
+        "entityId": "headbutt_route-34-arbre-145",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23319,6 +24063,7 @@
       {
         "id": "route-34-arbre-159",
         "modelId": "hgss-route34-doublonville-johto",
+        "entityId": "headbutt_route-34-arbre-159",
         "position": {
           "x": 29.0,
           "y": 1.0,
@@ -23367,6 +24112,7 @@
       {
         "id": "route-34-arbre-162",
         "modelId": "hgss-route34-doublonville-johto",
+        "entityId": "headbutt_route-34-arbre-162",
         "position": {
           "x": 31.0,
           "y": 1.0,
@@ -24487,6 +25233,7 @@
       {
         "id": "route-34-arbre-232",
         "modelId": "hgss-route34-doublonville-foret-dense",
+        "entityId": "headbutt_route-34-arbre-232",
         "position": {
           "x": 35.0,
           "y": 1.0,
@@ -25719,6 +26466,7 @@
       {
         "id": "route-34-arbre-309",
         "modelId": "hgss-route34-doublonville-johto",
+        "entityId": "headbutt_route-34-arbre-309",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -25847,6 +26595,7 @@
       {
         "id": "route-34-arbre-317",
         "modelId": "hgss-route34-doublonville-johto",
+        "entityId": "headbutt_route-34-arbre-317",
         "position": {
           "x": 39.0,
           "y": 1.0,
@@ -30789,6 +31538,1398 @@
           "x": 21.5,
           "y": 1.0,
           "z": 59.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "route-34-boisement-4100-556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 5.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 5.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 7.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 7.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 9.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-1156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 11.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-1356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 13.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-1556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 15.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-1756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 17.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-1956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 19.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-2156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 21.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-2356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 23.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-2556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 25.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-2756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 27.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-2756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 27.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-2956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 29.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-2956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 29.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-3156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 31.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-3156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 31.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-3356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 33.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-3556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 35.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-3756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 37.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-3956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 39.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-3956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 39.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-4156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 41.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-4156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 41.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-4356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 43.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-4356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 43.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-4556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 45.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-4556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 45.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-4756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 47.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-4756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 47.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-4956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 49.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-4956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 49.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-5156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 51.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-5156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 51.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-5356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 53.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-5356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 53.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-5556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 55.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-5556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 55.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-5756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 57.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-5756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 57.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-5956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 59.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-5956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 59.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-6156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 61.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-6156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 61.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-6356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 63.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-6356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 63.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-6556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 65.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-6556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 65.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-6756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 67.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-6756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 67.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-6956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 69.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-7156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 71.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-7356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 73.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-7556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 75.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-7756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 77.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-7956",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 79.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-8156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 81.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-8356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 83.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-8556",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 85.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-8756",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 87.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-900-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 9.0,
+          "y": 1.0,
+          "z": 1.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-1100-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 11.0,
+          "y": 1.0,
+          "z": 1.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-900-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 9.0,
+          "y": 1.0,
+          "z": 3.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-1100-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 11.0,
+          "y": 1.0,
+          "z": 3.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-1900-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 15.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-2100-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 17.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-2300-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 19.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-2500-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 21.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-2700-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 23.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-2900-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 25.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-1900-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 27.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-2100-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 29.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-2300-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 31.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-2500-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 33.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-2700-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 35.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-2900-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 37.0,
+          "y": 1.0,
+          "z": 101.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-3900-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 39.0,
+          "y": 1.0,
+          "z": 1.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 1.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-156",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 1.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-3900-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 39.0,
+          "y": 1.0,
+          "z": 3.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4100-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 41.18,
+          "y": 1.0,
+          "z": 3.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.05,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-boisement-4300-356",
+        "modelId": "hgss-route34-doublonville-foret-dense",
+        "position": {
+          "x": 43.39,
+          "y": 1.0,
+          "z": 3.5625
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-34-facade-sud-0",
+        "modelId": "hgss-johto-898ae9ee78c40b09f9e3",
+        "position": {
+          "x": 26.0,
+          "y": 1.1875,
+          "z": 2.05
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": true
+      },
+      {
+        "id": "hgss-c08-services-objet-7047-modele",
+        "modelId": "hgss-pokeball-objet-complete",
+        "entityId": "hgss-c08-services-objet-7047",
+        "position": {
+          "x": 20.5,
+          "y": 1.0,
+          "z": 58.5
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
+      },
+      {
+        "id": "hgss-c08-services-objet-7048-modele",
+        "modelId": "hgss-pokeball-objet-complete",
+        "entityId": "hgss-c08-services-objet-7048",
+        "position": {
+          "x": 28.5,
+          "y": 1.0,
+          "z": 10.5
         },
         "rotationDegrees": 0.0,
         "scale": 1.0,
@@ -39236,6 +41377,14 @@
       ],
       "field": {
         "semanticCells": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -39272,6 +41421,14 @@
           0,
           0,
           0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -39308,6 +41465,14 @@
           0,
           0,
           0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -39344,6 +41509,14 @@
           0,
           0,
           0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -39380,46 +41553,14 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -43834,6 +45975,14 @@
       ],
       "field": {
         "semanticCells": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -43870,6 +46019,14 @@
           0,
           0,
           0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -43906,6 +46063,14 @@
           0,
           0,
           0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -43942,6 +46107,14 @@
           0,
           0,
           0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -43978,46 +46151,14 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -57815,7 +59956,7 @@
           0,
           0,
           0,
-          0,
+          4,
           0,
           0,
           0,
@@ -62381,18 +64522,18 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
           7,
           8,
           10,
@@ -62425,18 +64566,18 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          7,
+          8,
+          9,
+          7,
+          8,
+          9,
+          7,
+          8,
+          9,
+          7,
+          8,
+          9,
           7,
           8,
           10,
@@ -85999,7 +88140,6 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "rotatingGates": [],
   "entities": [
     {
       "id": "hgss-c08-38-10",
@@ -86404,7 +88544,17 @@
           "pauseDurationsMs": [],
           "stepDurationMs": 200
         },
-        "visibilityRule": null,
+        "visibilityRule": {
+          "mode": "visibleWhen",
+          "predicate": {
+            "kind": "localTimeWindow",
+            "refId": "",
+            "timeWindow": {
+              "startMinute": 1200,
+              "endMinute": 240
+            }
+          }
+        },
         "conditionalDialogues": []
       },
       "sign": null,
@@ -86552,7 +88702,17 @@
           "pauseDurationsMs": [],
           "stepDurationMs": 200
         },
-        "visibilityRule": null,
+        "visibilityRule": {
+          "mode": "visibleWhen",
+          "predicate": {
+            "kind": "localTimeWindow",
+            "refId": "",
+            "timeWindow": {
+              "startMinute": 240,
+              "endMinute": 1200
+            }
+          }
+        },
         "conditionalDialogues": []
       },
       "sign": null,
@@ -86566,7 +88726,7 @@
     },
     {
       "id": "hgss-c08-38-5",
-      "name": "Habitante de la maison au sud-ouest",
+      "name": "Amy",
       "kind": "npc",
       "pos": {
         "x": 31,
@@ -86577,7 +88737,7 @@
         "height": 1
       },
       "npc": {
-        "displayName": "Habitante de la maison au sud-ouest",
+        "displayName": "Amy",
         "dialogue": null,
         "facing": "west",
         "visualElementId": "",
@@ -86610,7 +88770,7 @@
     },
     {
       "id": "hgss-c08-38-6",
-      "name": "Habitante de la maison au sud-ouest",
+      "name": "Maria",
       "kind": "npc",
       "pos": {
         "x": 21,
@@ -86621,7 +88781,7 @@
         "height": 1
       },
       "npc": {
-        "displayName": "Habitante de la maison au sud-ouest",
+        "displayName": "Maria",
         "dialogue": null,
         "facing": "east",
         "visualElementId": "",
@@ -86740,6 +88900,1088 @@
       "interactionMode": "front",
       "editorVisual": null,
       "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-services-objet-7047",
+      "name": "Pépite",
+      "kind": "item",
+      "pos": {
+        "x": 20,
+        "y": 58
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": {
+        "gameItemId": "nugget",
+        "quantity": 1,
+        "pickupMode": "once",
+        "respawnPolicy": "none",
+        "visibility": "visible"
+      },
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-services-objet-7048",
+      "name": "CT63",
+      "kind": "item",
+      "pos": {
+        "x": 28,
+        "y": 10
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": {
+        "gameItemId": "tm63",
+        "quantity": 1,
+        "pickupMode": "once",
+        "respawnPolicy": "none",
+        "visibility": "visible"
+      },
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-services-objet-8007",
+      "name": "Super Bonbon",
+      "kind": "item",
+      "pos": {
+        "x": 19,
+        "y": 56
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": {
+        "gameItemId": "rare-candy",
+        "quantity": 1,
+        "pickupMode": "once",
+        "respawnPolicy": "none",
+        "visibility": "hidden"
+      },
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-services-objet-8008",
+      "name": "Super Potion",
+      "kind": "item",
+      "pos": {
+        "x": 37,
+        "y": 37
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": {
+        "gameItemId": "super-potion",
+        "quantity": 1,
+        "pickupMode": "once",
+        "respawnPolicy": "none",
+        "visibility": "hidden"
+      },
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-20",
+      "name": "Route 34 et Doublonville — arbre entier johto",
+      "kind": "custom",
+      "pos": {
+        "x": 11,
+        "y": 25
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": 0,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": 0,
+            "y": -1
+          }
+        ],
+        "tableIdsBySlot": [
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-19",
+      "name": "Route 34 et Doublonville — arbre entier johto",
+      "kind": "custom",
+      "pos": {
+        "x": 11,
+        "y": 23
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": 0,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": 0,
+            "y": -1
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-18",
+      "name": "Route 34 et Doublonville — arbre entier johto",
+      "kind": "custom",
+      "pos": {
+        "x": 11,
+        "y": 21
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": 0,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": 0,
+            "y": -1
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-145",
+      "name": "Route 34 et Doublonville — arbre entier foret-dense",
+      "kind": "custom",
+      "pos": {
+        "x": 29,
+        "y": 17
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": -1,
+          "y": -2
+        },
+        "additionalContactOffsets": [
+          {
+            "x": 0,
+            "y": -2
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-81",
+      "name": "Route 34 et Doublonville — arbre entier foret-dense",
+      "kind": "custom",
+      "pos": {
+        "x": 21,
+        "y": 63
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": 0,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": 0,
+            "y": -1
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          null
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-317",
+      "name": "Route 34 et Doublonville — arbre entier johto",
+      "kind": "custom",
+      "pos": {
+        "x": 39,
+        "y": 61
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": -1,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": -1,
+            "y": -1
+          }
+        ],
+        "tableIdsBySlot": [
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-309",
+      "name": "Route 34 et Doublonville — arbre entier johto",
+      "kind": "custom",
+      "pos": {
+        "x": 39,
+        "y": 45
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": -1,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": -1,
+            "y": -1
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-232",
+      "name": "Route 34 et Doublonville — arbre entier foret-dense",
+      "kind": "custom",
+      "pos": {
+        "x": 35,
+        "y": 37
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": -1,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-139",
+      "name": "Route 34 et Doublonville — arbre entier johto",
+      "kind": "custom",
+      "pos": {
+        "x": 27,
+        "y": 33
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": -1,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": -1,
+            "y": -1
+          },
+          {
+            "x": -1,
+            "y": -2
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-77",
+      "name": "Route 34 et Doublonville — arbre entier johto",
+      "kind": "custom",
+      "pos": {
+        "x": 21,
+        "y": 21
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": -1,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": -1,
+            "y": -1
+          },
+          {
+            "x": -1,
+            "y": -2
+          },
+          {
+            "x": 0,
+            "y": -2
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          null
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-162",
+      "name": "Route 34 et Doublonville — arbre entier johto",
+      "kind": "custom",
+      "pos": {
+        "x": 31,
+        "y": 11
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": -1,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": -1,
+            "y": -1
+          }
+        ],
+        "tableIdsBySlot": [
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-159",
+      "name": "Route 34 et Doublonville — arbre entier johto",
+      "kind": "custom",
+      "pos": {
+        "x": 29,
+        "y": 91
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": -1,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-58",
+      "name": "Route 34 et Doublonville — arbre entier johto",
+      "kind": "custom",
+      "pos": {
+        "x": 17,
+        "y": 93
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": 0,
+          "y": 0
+        },
+        "additionalContactOffsets": [
+          {
+            "x": 0,
+            "y": -1
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-133",
+      "name": "Route 34 et Doublonville — arbre entier foret-dense",
+      "kind": "custom",
+      "pos": {
+        "x": 25,
+        "y": 99
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": -1,
+          "y": -2
+        },
+        "additionalContactOffsets": [
+          {
+            "x": 0,
+            "y": -2
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare"
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "headbutt_route-34-arbre-108",
+      "name": "Route 34 et Doublonville — arbre entier foret-dense",
+      "kind": "custom",
+      "pos": {
+        "x": 23,
+        "y": 87
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": null,
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "interactiveEncounter": {
+        "trigger": "headbutt",
+        "spatialContactOffset": {
+          "x": -1,
+          "y": -2
+        },
+        "additionalContactOffsets": [
+          {
+            "x": 0,
+            "y": -2
+          }
+        ],
+        "tableIdsBySlot": [
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-common",
+          null,
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          "hgss-c08-arbres-38-rare",
+          "hgss-c08-arbres-38-common",
+          null
+        ],
+        "encounterTableId": "hgss-c08-arbres-38-common",
+        "reusePolicy": "repeatable",
+        "conditions": [],
+        "presentation": {
+          "encounterTableId": "hgss-c08-arbres-38-common",
+          "encounterKind": "headbutt",
+          "battleBackgroundRelativePath": null,
+          "battleMusicPath": null,
+          "encounterMusicPath": null,
+          "battleTransitionIds": []
+        }
+      },
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": false,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-38-15",
+      "name": "F. Otto",
+      "kind": "npc",
+      "pos": {
+        "x": 19,
+        "y": 34
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "F. Otto",
+        "dialogue": null,
+        "facing": "south",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-parent-ami",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-38-7",
+      "name": "Irène",
+      "kind": "npc",
+      "pos": {
+        "x": 26,
+        "y": 96
+      },
+      "size": {
+        "width": 1,
+        "height": 1
+      },
+      "npc": {
+        "displayName": "Irène",
+        "dialogue": null,
+        "facing": "north",
+        "visualElementId": "",
+        "trainerId": null,
+        "lineOfSightRange": 0,
+        "counterInteractionSides": [],
+        "defeatDialogueRef": null,
+        "characterId": "hgss-c08-cloture-personnage-327",
+        "movement": {
+          "mode": "scriptedOnly",
+          "waypoints": [],
+          "routeSteps": [],
+          "suspendWhenInstanceBoolean": null,
+          "loop": true,
+          "pauseDurationMs": 0,
+          "pauseDurationsMs": [],
+          "stepDurationMs": 200
+        },
+        "visibilityRule": null,
+        "conditionalDialogues": []
+      },
+      "sign": null,
+      "item": null,
+      "spawn": null,
+      "counterInteractionSides": [],
+      "interactionMode": "front",
+      "editorVisual": null,
+      "blocksMovement": true,
       "properties": {}
     }
   ],
@@ -87212,6 +90454,38 @@
         "pos": {
           "x": 25,
           "y": 33
+        },
+        "size": {
+          "width": 1,
+          "height": 1
+        }
+      },
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-rive-passage-5",
+      "name": "Route 34 · le défi d’Amy et Maria",
+      "type": "event",
+      "area": {
+        "pos": {
+          "x": 26,
+          "y": 92
+        },
+        "size": {
+          "width": 1,
+          "height": 1
+        }
+      },
+      "properties": {}
+    },
+    {
+      "id": "hgss-c08-rive-passage-6",
+      "name": "Route 34 · le défi d’Irène",
+      "type": "event",
+      "area": {
+        "pos": {
+          "x": 26,
+          "y": 93
         },
         "size": {
           "width": 1,
@@ -96044,6 +99318,702 @@
         "battleTransitionIds": []
       },
       "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-0",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 8,
+          "y": 10
+        },
+        "size": {
+          "width": 2,
+          "height": 18
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-1",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 12,
+          "y": 26
+        },
+        "size": {
+          "width": 2,
+          "height": 18
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-2",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 11,
+          "y": 27
+        },
+        "size": {
+          "width": 1,
+          "height": 13
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-3",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 8,
+          "y": 28
+        },
+        "size": {
+          "width": 1,
+          "height": 2
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-4",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 10,
+          "y": 29
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-5",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 8,
+          "y": 32
+        },
+        "size": {
+          "width": 1,
+          "height": 2
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-6",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 14,
+          "y": 32
+        },
+        "size": {
+          "width": 2,
+          "height": 51
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-7",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 16,
+          "y": 32
+        },
+        "size": {
+          "width": 3,
+          "height": 18
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-8",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 10,
+          "y": 33
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-9",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 8,
+          "y": 36
+        },
+        "size": {
+          "width": 1,
+          "height": 26
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-10",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 9,
+          "y": 40
+        },
+        "size": {
+          "width": 1,
+          "height": 8
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-11",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 10,
+          "y": 44
+        },
+        "size": {
+          "width": 1,
+          "height": 2
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-12",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 13,
+          "y": 44
+        },
+        "size": {
+          "width": 1,
+          "height": 38
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-13",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 12,
+          "y": 45
+        },
+        "size": {
+          "width": 1,
+          "height": 37
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-14",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 11,
+          "y": 47
+        },
+        "size": {
+          "width": 1,
+          "height": 5
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-15",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 9,
+          "y": 52
+        },
+        "size": {
+          "width": 1,
+          "height": 4
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-16",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 11,
+          "y": 55
+        },
+        "size": {
+          "width": 1,
+          "height": 11
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-17",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 10,
+          "y": 61
+        },
+        "size": {
+          "width": 1,
+          "height": 5
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-18",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 8,
+          "y": 66
+        },
+        "size": {
+          "width": 1,
+          "height": 22
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-19",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 9,
+          "y": 66
+        },
+        "size": {
+          "width": 1,
+          "height": 2
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-20",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 11,
+          "y": 67
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-21",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 9,
+          "y": 70
+        },
+        "size": {
+          "width": 1,
+          "height": 2
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-22",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 11,
+          "y": 71
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-23",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 9,
+          "y": 74
+        },
+        "size": {
+          "width": 1,
+          "height": 2
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-24",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 11,
+          "y": 75
+        },
+        "size": {
+          "width": 1,
+          "height": 5
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-25",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 9,
+          "y": 80
+        },
+        "size": {
+          "width": 1,
+          "height": 8
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-26",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 10,
+          "y": 82
+        },
+        "size": {
+          "width": 2,
+          "height": 6
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-27",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 12,
+          "y": 84
+        },
+        "size": {
+          "width": 2,
+          "height": 4
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
+      "special": null
+    },
+    {
+      "id": "hgss-c08-route-34-eau-mouvement-28",
+      "name": "Eau — déplacement et pêche",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 14,
+          "y": 87
+        },
+        "size": {
+          "width": 2,
+          "height": 1
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
       "movementEffect": null,
       "hazard": null,
       "special": null

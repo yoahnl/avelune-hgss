@@ -1,0 +1,11 @@
+title: Start
+---
+<<speaker hgss-ch7-personnage-346>>
+<<line_v1 {"text": "Je te donnerai ce que je trouve.", "speaker": "Albertine"}>>
+<<speaker hgss-ch7-personnage-346>>
+<<line_v1 {"text": "Tu me donnes ton numéro alors ?", "speaker": "Albertine"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

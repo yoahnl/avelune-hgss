@@ -1,0 +1,13 @@
+title: Start
+---
+<<speaker hgss-habitant-mauville>>
+<<line_v1 {"text": "Je suis l’Hôtesse de la Pension.", "speaker": "Hôtesse de la Pension"}>>
+<<speaker hgss-habitant-mauville>>
+<<line_v1 {"text": "Nous pouvons élever des Pokémon pour toi.", "speaker": "Hôtesse de la Pension"}>>
+<<speaker hgss-habitant-mauville>>
+<<line_v1 {"text": "Tu veux qu’on en élève un ?", "speaker": "Hôtesse de la Pension"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

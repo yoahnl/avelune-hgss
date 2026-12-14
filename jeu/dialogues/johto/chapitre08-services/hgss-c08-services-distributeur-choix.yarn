@@ -1,0 +1,12 @@
+title: Start
+---
+C’est un Distributeur. Quelle boisson vous fait envie ?
+-> Eau Fraîche · 200 ₽
+    <<outcome fresh-water>>
+-> Soda Cool · 300 ₽
+    <<outcome soda-pop>>
+-> Limonade · 350 ₽
+    <<outcome lemonade>>
+-> Rien
+    <<outcome leave>>
+===

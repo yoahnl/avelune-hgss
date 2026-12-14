@@ -1,0 +1,9 @@
+title: Start
+---
+<<speaker hgss-habitant-mauville>>
+<<line_v1 {"text": "Veux-tu également récupérer l’autre ?", "speaker": "Hôtesse de la Pension"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

@@ -1,0 +1,9 @@
+title: Start
+---
+<<speaker hgss-joueur>>
+<<line_v1 {"text": "C’est bien pratique de pouvoir soigner gratuitement les Pokémon au Centre !", "speaker": "Luth"}>>
+<<speaker hgss-joueur>>
+<<line_v1 {"text": "Quand on arrive dans une ville, il faut commencer par chercher le Centre Pokémon !", "speaker": "Luth"}>>
+<<speaker hgss-joueur>>
+<<line_v1 {"text": "Bon ben... Fais attention {{ player_name }} !", "speaker": "Luth"}>>
+===

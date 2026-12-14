@@ -1,0 +1,11 @@
+title: Start
+---
+<<speaker hgss-habitant-corpulent>>
+<<line_v1 {"text": "Moi, je collectionne les Pokémon ! Tu as un SOPORIFIK ?", "speaker": "Devon"}>>
+<<speaker hgss-habitant-corpulent>>
+<<line_v1 {"text": "Tu me l’échanges contre mon MACHOC ?", "speaker": "Devon"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

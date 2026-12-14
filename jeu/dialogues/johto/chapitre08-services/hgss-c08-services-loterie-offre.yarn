@@ -1,0 +1,13 @@
+title: Start
+---
+<<speaker hgss-c08-personnage-427>>
+<<line_v1 {"text": "Bienvenue au fameux coin de la chance du Centre Commercial de Doublonville !", "speaker": "Hôtesse de la loterie"}>>
+<<speaker hgss-c08-personnage-427>>
+<<line_v1 {"text": "Pour 300 $, vous pouvez gagner un joli quelque chose, différent selon le jour de la semaine !", "speaker": "Hôtesse de la loterie"}>>
+<<speaker hgss-c08-personnage-427>>
+<<line_v1 {"text": "Voulez-vous essayer ?", "speaker": "Hôtesse de la loterie"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

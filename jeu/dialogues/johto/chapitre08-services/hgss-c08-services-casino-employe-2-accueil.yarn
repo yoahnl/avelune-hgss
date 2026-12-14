@@ -1,0 +1,13 @@
+title: Start
+---
+<<speaker hgss-c08-cloture-casino-employe-2>>
+<<line_v1 {"text": "Ici, vous pouvez échanger vos Jetons contre de beaux Pokémon !", "speaker": "Échangeur de Pokémon"}>>
+-> Abra · 200 J
+    <<outcome abra>>
+-> Abo · 700 J
+    <<outcome ekans>>
+-> Minidraco · 2100 J
+    <<outcome dratini>>
+-> Annuler
+    <<outcome leave>>
+===

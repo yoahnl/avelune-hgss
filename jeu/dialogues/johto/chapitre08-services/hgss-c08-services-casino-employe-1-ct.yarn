@@ -1,0 +1,19 @@
+title: Start
+---
+<<speaker hgss-c08-cloture-casino-employe-1>>
+<<line_v1 {"text": "Quel lot vous ferait plaisir ?", "speaker": "Échangeur de lots"}>>
+-> Clonage · 2 000 J
+    <<outcome tm90>>
+-> Danse-Lames · 4 000 J
+    <<outcome tm75>>
+-> Repos · 6 000 J
+    <<outcome tm44>>
+-> Lance-Flamme · 10 000 J
+    <<outcome tm35>>
+-> Laser Glace · 10 000 J
+    <<outcome tm13>>
+-> Tonnerre · 10 000 J
+    <<outcome tm24>>
+-> Annuler
+    <<outcome leave>>
+===

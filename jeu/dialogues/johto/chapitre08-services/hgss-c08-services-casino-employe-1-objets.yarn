@@ -1,0 +1,15 @@
+title: Start
+---
+<<speaker hgss-c08-cloture-casino-employe-1>>
+<<line_v1 {"text": "Quel lot vous ferait plaisir ?", "speaker": "Échangeur de lots"}>>
+-> Mouch. Soie · 1 000 J
+    <<outcome silk-scarf>>
+-> Loupe · 1 000 J
+    <<outcome wide-lens>>
+-> Lentil. Zoom · 1 000 J
+    <<outcome zoom-lens>>
+-> Métronome · 1 000 J
+    <<outcome metronome>>
+-> Annuler
+    <<outcome leave>>
+===

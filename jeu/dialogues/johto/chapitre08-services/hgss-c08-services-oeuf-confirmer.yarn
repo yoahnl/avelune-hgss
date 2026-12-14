@@ -1,0 +1,9 @@
+title: Start
+---
+<<speaker hgss-guide-griotte>>
+<<line_v1 {"text": "Je vais vraiment le garder. Tu le veux, ou pas ?", "speaker": "Hôte de la Pension"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===

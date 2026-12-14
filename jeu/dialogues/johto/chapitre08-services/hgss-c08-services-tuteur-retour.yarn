@@ -1,0 +1,9 @@
+title: Start
+---
+<<speaker hgss-habitant-corpulent>>
+<<line_v1 {"text": "Je peux apprendre Coup d’Boule à un Pokémon si tu veux...", "speaker": "Maître des capacités"}>>
+-> Oui
+    <<outcome yes>>
+-> Non
+    <<outcome no>>
+===
