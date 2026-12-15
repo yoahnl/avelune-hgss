@@ -15132,7 +15132,7 @@
       },
       {
         "id": "parc-naturel-concours-objet-8",
-        "modelId": "hgss-johto-5fb22b4ac2741ae862ac",
+        "modelId": "hgss-c08-anime-fontaine-parc",
         "position": {
           "x": 55.5,
           "y": 1.0,
@@ -15140,7 +15140,7 @@
         },
         "rotationDegrees": 0.0,
         "scale": 1.0,
-        "animationIndex": null,
+        "animationIndex": 0,
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
@@ -15276,7 +15276,7 @@
       },
       {
         "id": "parc-naturel-concours-objet-17",
-        "modelId": "hgss-johto-7d13928c16182e178753",
+        "modelId": "hgss-c08-anime-jet-parc",
         "position": {
           "x": 55.0,
           "y": 1.0,
@@ -15284,7 +15284,7 @@
         },
         "rotationDegrees": 0.0,
         "scale": 1.0,
-        "animationIndex": null,
+        "animationIndex": 0,
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,

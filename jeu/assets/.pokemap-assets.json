@@ -939094,6 +939094,18 @@
       "tags": []
     },
     {
+      "id": "model3d_johto-fontaine-rosalia-animee",
+      "logicalPath": "assets/models3d/johto-fontaine-rosalia-animee.glb",
+      "artifact": {
+        "digest": "sha256:38f67d527a7b276eef302abe24b4b73dac07e21f435774e5be5d3a2ed6a20a04",
+        "handle": "artifact://sha256/38f67d527a7b276eef302abe24b4b73dac07e21f435774e5be5d3a2ed6a20a04",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 18228
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
       "id": "model3d_johto-nez-plancher-bois",
       "logicalPath": "assets/models3d/johto-nez-plancher-bois.glb",
       "artifact": {

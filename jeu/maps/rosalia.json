@@ -6284,7 +6284,7 @@
       },
       {
         "id": "rosalia-objet-source-5",
-        "modelId": "rp_d3c20c500eb134a5_b7316316d9b2219310254f7d",
+        "modelId": "johto-fontaine-rosalia-animee",
         "position": {
           "x": 53.0,
           "y": 2.5,
@@ -6292,7 +6292,7 @@
         },
         "rotationDegrees": 0.0,
         "scale": 1.0,
-        "animationIndex": null,
+        "animationIndex": 0,
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
