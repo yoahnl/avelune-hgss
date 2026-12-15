@@ -11958,7 +11958,7 @@
       },
       {
         "id": "route-45-objet-source-2",
-        "modelId": "hgss-restants-modele-f78c2d30070694044b3a",
+        "modelId": "johto-cascade-gabarit-route45",
         "position": {
           "x": 17.5,
           "y": 4.0,
@@ -11966,7 +11966,7 @@
         },
         "rotationDegrees": 0.0,
         "scale": 1.0,
-        "animationIndex": null,
+        "animationIndex": 0,
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
@@ -11974,7 +11974,7 @@
       },
       {
         "id": "route-45-objet-source-3",
-        "modelId": "hgss-restants-modele-f78c2d30070694044b3a",
+        "modelId": "johto-cascade-gabarit-route45",
         "position": {
           "x": 18.5,
           "y": 2.0,
@@ -11982,7 +11982,7 @@
         },
         "rotationDegrees": 0.0,
         "scale": 1.0,
-        "animationIndex": null,
+        "animationIndex": 0,
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
@@ -11990,7 +11990,7 @@
       },
       {
         "id": "route-45-objet-source-4",
-        "modelId": "hgss-restants-modele-f78c2d30070694044b3a",
+        "modelId": "johto-cascade-gabarit-route45",
         "position": {
           "x": 16.5,
           "y": 3.0,
@@ -11998,7 +11998,7 @@
         },
         "rotationDegrees": 0.0,
         "scale": 1.0,
-        "animationIndex": null,
+        "animationIndex": 0,
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
