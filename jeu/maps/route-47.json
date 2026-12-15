@@ -10290,6 +10290,62 @@
               }
             ]
           ]
+        },
+        {
+          "id": "route-47-liaison-47-48-support-dry",
+          "x": 0.0,
+          "z": 0.0,
+          "height": 13.0,
+          "gradientX": 0.0,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 41.0,
+                "z": 0.0
+              },
+              {
+                "x": 41.0,
+                "z": 4.0
+              },
+              {
+                "x": 44.0,
+                "z": 4.0
+              },
+              {
+                "x": 44.0,
+                "z": 0.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "route-47-liaison-47-48-support-surf",
+          "x": 0.0,
+          "z": 0.0,
+          "height": 10.5,
+          "gradientX": -0.0,
+          "gradientZ": -0.0,
+          "footprints": [
+            [
+              {
+                "x": 31.0,
+                "z": 0.0
+              },
+              {
+                "x": 31.0,
+                "z": 4.0
+              },
+              {
+                "x": 34.0,
+                "z": 4.0
+              },
+              {
+                "x": 34.0,
+                "z": 0.0
+              }
+            ]
+          ]
         }
       ]
     },
@@ -32785,7 +32841,19 @@
         {
           "x": 0.0,
           "z": 0.0,
-          "width": 104.0,
+          "width": 31.0,
+          "depth": 4.0
+        },
+        {
+          "x": 34,
+          "z": 0.0,
+          "width": 7,
+          "depth": 4.0
+        },
+        {
+          "x": 44,
+          "z": 0.0,
+          "width": 60.0,
           "depth": 4.0
         },
         {
@@ -119051,6 +119119,9 @@
           0,
           0,
           0,
+          1,
+          2,
+          1,
           0,
           0,
           0,
@@ -119152,6 +119223,9 @@
           0,
           0,
           0,
+          1,
+          2,
+          1,
           0,
           0,
           0,
@@ -119253,6 +119327,9 @@
           0,
           0,
           0,
+          1,
+          2,
+          1,
           0,
           0,
           0,
@@ -119354,18 +119431,9 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          1,
+          2,
+          1,
           0,
           0,
           0,
@@ -307601,7 +307669,13 @@
   "rotatingGates": [],
   "movingProps": [],
   "entities": [],
-  "connections": [],
+  "connections": [
+    {
+      "targetMapId": "route-48",
+      "direction": "north",
+      "offset": 0
+    }
+  ],
   "warps": [
     {
       "id": "hgss-restants-frontiere-151-152-91-352",
@@ -307609,15 +307683,13 @@
         "x": 31,
         "y": 4
       },
-      "targetMapId": "route-48",
+      "targetMapId": "route-47",
       "targetPos": {
         "x": 31,
-        "y": 34
+        "y": 4
       },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [
-        "south"
-      ],
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
       "triggerPadding": {
         "top": 0,
         "right": 0,
@@ -307625,7 +307697,7 @@
         "left": 0
       },
       "transition": {
-        "type": "hgss",
+        "type": "fade",
         "durationSeconds": 0.2
       }
     },
@@ -307635,15 +307707,13 @@
         "x": 32,
         "y": 4
       },
-      "targetMapId": "route-48",
+      "targetMapId": "route-47",
       "targetPos": {
         "x": 32,
-        "y": 34
+        "y": 4
       },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [
-        "south"
-      ],
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
       "triggerPadding": {
         "top": 0,
         "right": 0,
@@ -307651,7 +307721,7 @@
         "left": 0
       },
       "transition": {
-        "type": "hgss",
+        "type": "fade",
         "durationSeconds": 0.2
       }
     },
@@ -307661,15 +307731,13 @@
         "x": 33,
         "y": 4
       },
-      "targetMapId": "route-48",
+      "targetMapId": "route-47",
       "targetPos": {
         "x": 33,
-        "y": 34
+        "y": 4
       },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [
-        "south"
-      ],
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
       "triggerPadding": {
         "top": 0,
         "right": 0,
@@ -307677,7 +307745,7 @@
         "left": 0
       },
       "transition": {
-        "type": "hgss",
+        "type": "fade",
         "durationSeconds": 0.2
       }
     },
@@ -307687,15 +307755,13 @@
         "x": 34,
         "y": 4
       },
-      "targetMapId": "route-48",
+      "targetMapId": "route-47",
       "targetPos": {
         "x": 34,
-        "y": 34
+        "y": 4
       },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [
-        "south"
-      ],
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
       "triggerPadding": {
         "top": 0,
         "right": 0,
@@ -307703,7 +307769,7 @@
         "left": 0
       },
       "transition": {
-        "type": "hgss",
+        "type": "fade",
         "durationSeconds": 0.2
       }
     },
@@ -307713,15 +307779,13 @@
         "x": 41,
         "y": 4
       },
-      "targetMapId": "route-48",
+      "targetMapId": "route-47",
       "targetPos": {
         "x": 41,
-        "y": 34
+        "y": 4
       },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [
-        "south"
-      ],
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
       "triggerPadding": {
         "top": 0,
         "right": 0,
@@ -307729,7 +307793,7 @@
         "left": 0
       },
       "transition": {
-        "type": "hgss",
+        "type": "fade",
         "durationSeconds": 0.2
       }
     },
@@ -307739,15 +307803,13 @@
         "x": 42,
         "y": 4
       },
-      "targetMapId": "route-48",
+      "targetMapId": "route-47",
       "targetPos": {
         "x": 42,
-        "y": 34
+        "y": 4
       },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [
-        "south"
-      ],
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
       "triggerPadding": {
         "top": 0,
         "right": 0,
@@ -307755,7 +307817,7 @@
         "left": 0
       },
       "transition": {
-        "type": "hgss",
+        "type": "fade",
         "durationSeconds": 0.2
       }
     },
@@ -307765,15 +307827,13 @@
         "x": 43,
         "y": 4
       },
-      "targetMapId": "route-48",
+      "targetMapId": "route-47",
       "targetPos": {
         "x": 43,
-        "y": 34
+        "y": 4
       },
-      "triggerMode": "on_enter",
-      "allowedApproachFacings": [
-        "south"
-      ],
+      "triggerMode": "scene_only",
+      "allowedApproachFacings": [],
       "triggerPadding": {
         "top": 0,
         "right": 0,
@@ -307781,7 +307841,7 @@
         "left": 0
       },
       "transition": {
-        "type": "hgss",
+        "type": "fade",
         "durationSeconds": 0.2
       }
     },
@@ -310342,6 +310402,30 @@
           "requiresSurf": true
         }
       },
+      "special": null
+    },
+    {
+      "id": "route-47-liaison-47-48-surf",
+      "name": "Eau HGSS — Surf requis",
+      "kind": "movement",
+      "area": {
+        "pos": {
+          "x": 31,
+          "y": 0
+        },
+        "size": {
+          "width": 3,
+          "height": 4
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": {
+        "requiredMode": "surf",
+        "allowedModes": []
+      },
+      "movementEffect": null,
+      "hazard": null,
       "special": null
     }
   ],
