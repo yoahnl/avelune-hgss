@@ -67875,6 +67875,20 @@
       "tags": []
     },
     {
+      "artifact": {
+        "byteLength": 4731,
+        "digest": "sha256:c85309fca21ad5d6cba5f26f421124d18551e8924dd83c1c0349fb41b4a57346",
+        "handle": "artifact://sha256/c85309fca21ad5d6cba5f26f421124d18551e8924dd83c1c0349fb41b4a57346",
+        "mediaType": "image/png"
+      },
+      "id": "image_hgss-johto-mares-peu-profondes-animees",
+      "logicalPath": "assets/studio/hgss-johto-mares-peu-profondes-animees.png",
+      "tags": [],
+      "usages": [
+        "tileset"
+      ]
+    },
+    {
       "id": "image_hgss-johto-paroi-relief",
       "logicalPath": "assets/studio/hgss-johto-paroi-relief.png",
       "artifact": {
