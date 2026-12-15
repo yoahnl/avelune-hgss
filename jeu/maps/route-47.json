@@ -10490,7 +10490,7 @@
       },
       {
         "id": "route-47-objet-source-0",
-        "modelId": "hgss-restants-modele-13c84896199b5c539d11",
+        "modelId": "johto-cascade-ecoulement",
         "position": {
           "x": 65.0,
           "y": 1.0,
@@ -10498,7 +10498,7 @@
         },
         "rotationDegrees": 0.0,
         "scale": 1.0,
-        "animationIndex": null,
+        "animationIndex": 0,
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
@@ -10506,7 +10506,7 @@
       },
       {
         "id": "route-47-objet-source-1",
-        "modelId": "hgss-restants-modele-13c84896199b5c539d11",
+        "modelId": "johto-cascade-ecoulement",
         "position": {
           "x": 40.0,
           "y": 1.0,
@@ -10514,7 +10514,7 @@
         },
         "rotationDegrees": 0.0,
         "scale": 1.0,
-        "animationIndex": null,
+        "animationIndex": 0,
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false,
