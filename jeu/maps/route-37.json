@@ -13153,7 +13153,7 @@
       "name": "Route 37 — flower01",
       "isVisible": true,
       "opacity": 1.0,
-      "presetId": "rp_d3c20c500eb134a5_d195b98b33110588533ecdc7",
+      "presetId": "rp_d3c20c500eb134a5_d195b98b33110588533ecdc7-anime",
       "usage": "terrain",
       "materialPalette": [
         "",
@@ -14775,7 +14775,7 @@
       "name": "Route 37 — flower02",
       "isVisible": true,
       "opacity": 1.0,
-      "presetId": "rp_d3c20c500eb134a5_8c0e58269a2b35aade3521f2",
+      "presetId": "rp_d3c20c500eb134a5_8c0e58269a2b35aade3521f2-anime",
       "usage": "terrain",
       "materialPalette": [
         "",
@@ -31331,6 +31331,7 @@
   ],
   "placedElements": [],
   "movingPlatforms": [],
+  "rotatingGates": [],
   "movingProps": [],
   "entities": [],
   "connections": [],

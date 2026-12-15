@@ -84213,6 +84213,20 @@
       "tags": []
     },
     {
+      "id": "image_johto-fleurs-animees",
+      "logicalPath": "assets/studio/johto-fleurs-animees.png",
+      "artifact": {
+        "digest": "sha256:7c458cc1bbfad05dd2103b0cb3536d1ba2dabc72c6b75618b5b36c78f6b402b4",
+        "handle": "artifact://sha256/7c458cc1bbfad05dd2103b0cb3536d1ba2dabc72c6b75618b5b36c78f6b402b4",
+        "mediaType": "image/png",
+        "byteLength": 1006
+      },
+      "usages": [
+        "tileset"
+      ],
+      "tags": []
+    },
+    {
       "id": "item-capture-source-46f3510c643da1af182d8194d2bb7fb54618e85f8be6fdac3d5a9b62fbdd1f05",
       "logicalPath": "data/pokemon/assets/items/capture-source-46f3510c643da1af182d8194d2bb7fb54618e85f8be6fdac3d5a9b62fbdd1f05.json",
       "artifact": {
