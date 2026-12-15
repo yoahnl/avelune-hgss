@@ -10206,6 +10206,90 @@
               }
             ]
           ]
+        },
+        {
+          "id": "route47-mise-a-leau-bas-grotte",
+          "x": 68.375,
+          "z": 44.0,
+          "height": 0.5,
+          "gradientX": 0.8,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 0.0,
+                "z": 0.0
+              },
+              {
+                "x": 0.6350000000000051,
+                "z": 0.0
+              },
+              {
+                "x": 0.6350000000000051,
+                "z": 2.0
+              },
+              {
+                "x": 0.0,
+                "z": 2.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "route47-berge-hautes-herbes",
+          "x": 67.375,
+          "z": 17.0,
+          "height": 10.5,
+          "gradientX": 0.8,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 0.0,
+                "z": 0.0
+              },
+              {
+                "x": 0.6350000000000051,
+                "z": 0.0
+              },
+              {
+                "x": 0.6350000000000051,
+                "z": 4.0
+              },
+              {
+                "x": 0.0,
+                "z": 4.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "route47-berge-prairie-flute",
+          "x": 21.99,
+          "z": 22.0,
+          "height": 11.008,
+          "gradientX": -0.8,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 0.0,
+                "z": 0.0
+              },
+              {
+                "x": 0.6350000000000016,
+                "z": 0.0
+              },
+              {
+                "x": 0.6350000000000016,
+                "z": 3.0
+              },
+              {
+                "x": 0.0,
+                "z": 3.0
+              }
+            ]
+          ]
         }
       ]
     },
@@ -300004,6 +300088,7 @@
   ],
   "placedElements": [],
   "movingPlatforms": [],
+  "rotatingGates": [],
   "movingProps": [],
   "entities": [],
   "connections": [],
@@ -302243,6 +302328,510 @@
       },
       "movementEffect": null,
       "hazard": null,
+      "special": null
+    },
+    {
+      "id": "r47-cascade-flute-37-montee",
+      "name": "Cascade : flute",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 37,
+          "y": 34
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 2
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 0
+          },
+          "direction": "north",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-flute-38-montee",
+      "name": "Cascade : flute",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 38,
+          "y": 34
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 2
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 0
+          },
+          "direction": "north",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-flute-39-montee",
+      "name": "Cascade : flute",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 39,
+          "y": 34
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 2
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 0
+          },
+          "direction": "north",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-flute-40-descente",
+      "name": "Cascade : flute",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 40,
+          "y": 34
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 0
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 2
+          },
+          "direction": "south",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-flute-41-descente",
+      "name": "Cascade : flute",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 41,
+          "y": 34
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 0
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 2
+          },
+          "direction": "south",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-flute-42-descente",
+      "name": "Cascade : flute",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 42,
+          "y": 34
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 0
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 2
+          },
+          "direction": "south",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-hautes-herbes-62-montee",
+      "name": "Cascade : hautes-herbes",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 62,
+          "y": 30
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 2
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 0
+          },
+          "direction": "north",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-hautes-herbes-63-montee",
+      "name": "Cascade : hautes-herbes",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 63,
+          "y": 30
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 2
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 0
+          },
+          "direction": "north",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-hautes-herbes-64-montee",
+      "name": "Cascade : hautes-herbes",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 64,
+          "y": 30
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 2
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 0
+          },
+          "direction": "north",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-hautes-herbes-65-descente",
+      "name": "Cascade : hautes-herbes",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 65,
+          "y": 30
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 0
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 2
+          },
+          "direction": "south",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-hautes-herbes-66-descente",
+      "name": "Cascade : hautes-herbes",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 66,
+          "y": 30
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 0
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 2
+          },
+          "direction": "south",
+          "requiresSurf": true
+        }
+      },
+      "special": null
+    },
+    {
+      "id": "r47-cascade-hautes-herbes-67-descente",
+      "name": "Cascade : hautes-herbes",
+      "kind": "fieldAction",
+      "area": {
+        "pos": {
+          "x": 67,
+          "y": 30
+        },
+        "size": {
+          "width": 1,
+          "height": 3
+        }
+      },
+      "priority": 0,
+      "encounter": null,
+      "movement": null,
+      "movementEffect": null,
+      "hazard": null,
+      "fieldAction": {
+        "actionKind": "waterfall",
+        "waterfall": {
+          "entry": {
+            "x": 0,
+            "y": 0
+          },
+          "path": [
+            {
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "exit": {
+            "x": 0,
+            "y": 2
+          },
+          "direction": "south",
+          "requiresSurf": true
+        }
+      },
       "special": null
     }
   ],
