@@ -3414,6 +3414,62 @@
               }
             ]
           ]
+        },
+        {
+          "id": "route-46-jonction-45-46-14",
+          "x": 36,
+          "z": 14,
+          "height": 2,
+          "gradientX": 0.25,
+          "gradientZ": 0,
+          "footprints": [
+            [
+              {
+                "x": 0,
+                "z": 0
+              },
+              {
+                "x": 4,
+                "z": 0
+              },
+              {
+                "x": 4,
+                "z": 3
+              },
+              {
+                "x": 0,
+                "z": 3
+              }
+            ]
+          ]
+        },
+        {
+          "id": "route-46-jonction-45-46-24",
+          "x": 36,
+          "z": 24,
+          "height": 7,
+          "gradientX": 0,
+          "gradientZ": 0,
+          "footprints": [
+            [
+              {
+                "x": 0,
+                "z": 0
+              },
+              {
+                "x": 4,
+                "z": 0
+              },
+              {
+                "x": 4,
+                "z": 4
+              },
+              {
+                "x": 0,
+                "z": 4
+              }
+            ]
+          ]
         }
       ]
     },
@@ -20756,6 +20812,396 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-north-36-niveau-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 36.5,
+          "y": 7,
+          "z": 24
+        },
+        "rotationDegrees": -90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-north-36-niveau-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 36.5,
+          "y": 4,
+          "z": 21
+        },
+        "rotationDegrees": -90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-south-36-niveau-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 36.5,
+          "y": 7,
+          "z": 28
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-south-36-niveau-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 36.5,
+          "y": 4,
+          "z": 31
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-north-37-niveau-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 37.5,
+          "y": 7,
+          "z": 24
+        },
+        "rotationDegrees": -90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-north-37-niveau-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 37.5,
+          "y": 4,
+          "z": 21
+        },
+        "rotationDegrees": -90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-south-37-niveau-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 37.5,
+          "y": 7,
+          "z": 28
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-south-37-niveau-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 37.5,
+          "y": 4,
+          "z": 31
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-north-38-niveau-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 38.5,
+          "y": 7,
+          "z": 24
+        },
+        "rotationDegrees": -90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-north-38-niveau-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 38.5,
+          "y": 4,
+          "z": 21
+        },
+        "rotationDegrees": -90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-south-38-niveau-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 38.5,
+          "y": 7,
+          "z": 28
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-south-38-niveau-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 38.5,
+          "y": 4,
+          "z": 31
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-north-39-niveau-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 39.5,
+          "y": 7,
+          "z": 24
+        },
+        "rotationDegrees": -90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-north-39-niveau-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 39.5,
+          "y": 4,
+          "z": 21
+        },
+        "rotationDegrees": -90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-south-39-niveau-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 39.5,
+          "y": 7,
+          "z": 28
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-falaise-south-39-niveau-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 39.5,
+          "y": 4,
+          "z": 31
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-sud-33-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 33.5,
+          "y": 7,
+          "z": 28
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-sud-33-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 33.5,
+          "y": 4,
+          "z": 31
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-sud-34-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 34.5,
+          "y": 7,
+          "z": 28
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-sud-34-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 34.5,
+          "y": 4,
+          "z": 31
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-sud-35-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 35.5,
+          "y": 7,
+          "z": 28
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-sud-35-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 35.5,
+          "y": 4,
+          "z": 31
+        },
+        "rotationDegrees": 90,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-ouest-24-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 33,
+          "y": 7,
+          "z": 24.5
+        },
+        "rotationDegrees": 0,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-ouest-24-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 30,
+          "y": 4,
+          "z": 24.5
+        },
+        "rotationDegrees": 0,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-ouest-25-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 33,
+          "y": 7,
+          "z": 25.5
+        },
+        "rotationDegrees": 0,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-ouest-25-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 30,
+          "y": 4,
+          "z": 25.5
+        },
+        "rotationDegrees": 0,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-ouest-26-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 33,
+          "y": 7,
+          "z": 26.5
+        },
+        "rotationDegrees": 0,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-ouest-26-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-0",
+        "position": {
+          "x": 30,
+          "y": 4,
+          "z": 26.5
+        },
+        "rotationDegrees": 0,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-ouest-27-0",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 33,
+          "y": 7,
+          "z": 27.5
+        },
+        "rotationDegrees": 0,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "route-46-seam-45-46-heel-ouest-27-1",
+        "modelId": "falaise-johto-hauteur-3-sud-droit-phase-1",
+        "position": {
+          "x": 30,
+          "y": 4,
+          "z": 27.5
+        },
+        "rotationDegrees": 0,
+        "scale": 1,
+        "blocksMovement": false,
+        "castsShadows": false
       }
     ],
     "camera": {
@@ -21045,7 +21491,13 @@
           "x": 36.0,
           "z": 12.0,
           "width": 4.0,
-          "depth": 7.0
+          "depth": 2.0
+        },
+        {
+          "x": 36.0,
+          "z": 17,
+          "width": 4.0,
+          "depth": 2.0
         },
         {
           "x": 0.0,
@@ -21094,12 +21546,6 @@
           "z": 24.0,
           "width": 5.0,
           "depth": 1.0
-        },
-        {
-          "x": 36.0,
-          "z": 24.0,
-          "width": 4.0,
-          "depth": 4.0
         },
         {
           "x": 0.0,
@@ -111160,10 +111606,10 @@
           1,
           2,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -111200,10 +111646,10 @@
           3,
           4,
           3,
-          0,
-          0,
-          0,
-          0,
+          3,
+          3,
+          3,
+          3,
           0,
           0,
           0,
@@ -111240,10 +111686,10 @@
           1,
           2,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -111280,10 +111726,10 @@
           3,
           4,
           3,
-          0,
-          0,
-          0,
-          0,
+          3,
+          3,
+          3,
+          3,
           0,
           0,
           0,
@@ -116717,10 +117163,10 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -116757,10 +117203,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -116797,10 +117243,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -116837,10 +117283,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -116877,10 +117323,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -116917,10 +117363,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -116957,10 +117403,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -116997,10 +117443,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117029,10 +117475,6 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
           0,
           0,
           0,
@@ -117041,6 +117483,10 @@
           0,
           0,
           0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117069,7 +117515,6 @@
           1,
           1,
           1,
-          0,
           0,
           0,
           0,
@@ -117078,9 +117523,10 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117109,10 +117555,6 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
           0,
           0,
           0,
@@ -117121,6 +117563,10 @@
           0,
           0,
           0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117149,7 +117595,6 @@
           1,
           1,
           1,
-          0,
           0,
           0,
           0,
@@ -117158,9 +117603,10 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117189,9 +117635,6 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
           0,
           0,
           0,
@@ -117200,7 +117643,10 @@
           0,
           0,
           0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117237,10 +117683,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117277,10 +117723,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117317,10 +117763,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117357,10 +117803,10 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117397,10 +117843,10 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117427,9 +117873,6 @@
           1,
           1,
           1,
-          0,
-          0,
-          0,
           0,
           0,
           0,
@@ -117440,7 +117883,10 @@
           0,
           0,
           0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117477,10 +117923,10 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -117507,8 +117953,6 @@
           1,
           1,
           1,
-          0,
-          0,
           0,
           0,
           0,
@@ -117519,8 +117963,10 @@
           0,
           0,
           0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -122037,7 +122483,13 @@
   "movingPlatforms": [],
   "movingProps": [],
   "entities": [],
-  "connections": [],
+  "connections": [
+    {
+      "direction": "east",
+      "offset": -128,
+      "targetMapId": "route-45"
+    }
+  ],
   "warps": [
     {
       "id": "hgss-restants-source-48-0",
@@ -122127,12 +122579,12 @@
         "x": 35,
         "y": 14
       },
-      "targetMapId": "route-45",
+      "targetMapId": "route-46",
       "targetPos": {
-        "x": 5,
-        "y": 142
+        "x": 35,
+        "y": 14
       },
-      "triggerMode": "on_enter",
+      "triggerMode": "scene_only",
       "allowedApproachFacings": [
         "west"
       ],
@@ -122153,12 +122605,12 @@
         "x": 35,
         "y": 15
       },
-      "targetMapId": "route-45",
+      "targetMapId": "route-46",
       "targetPos": {
-        "x": 5,
-        "y": 143
+        "x": 35,
+        "y": 15
       },
-      "triggerMode": "on_enter",
+      "triggerMode": "scene_only",
       "allowedApproachFacings": [
         "west"
       ],
@@ -122179,12 +122631,12 @@
         "x": 35,
         "y": 16
       },
-      "targetMapId": "route-45",
+      "targetMapId": "route-46",
       "targetPos": {
-        "x": 5,
-        "y": 144
+        "x": 35,
+        "y": 16
       },
-      "triggerMode": "on_enter",
+      "triggerMode": "scene_only",
       "allowedApproachFacings": [
         "west"
       ],
@@ -122205,12 +122657,12 @@
         "x": 35,
         "y": 24
       },
-      "targetMapId": "route-45",
+      "targetMapId": "route-46",
       "targetPos": {
-        "x": 5,
-        "y": 152
+        "x": 35,
+        "y": 24
       },
-      "triggerMode": "on_enter",
+      "triggerMode": "scene_only",
       "allowedApproachFacings": [
         "west"
       ],
@@ -122231,12 +122683,12 @@
         "x": 35,
         "y": 25
       },
-      "targetMapId": "route-45",
+      "targetMapId": "route-46",
       "targetPos": {
-        "x": 5,
-        "y": 153
+        "x": 35,
+        "y": 25
       },
-      "triggerMode": "on_enter",
+      "triggerMode": "scene_only",
       "allowedApproachFacings": [
         "west"
       ],
@@ -122257,12 +122709,12 @@
         "x": 35,
         "y": 26
       },
-      "targetMapId": "route-45",
+      "targetMapId": "route-46",
       "targetPos": {
-        "x": 5,
-        "y": 154
+        "x": 35,
+        "y": 26
       },
-      "triggerMode": "on_enter",
+      "triggerMode": "scene_only",
       "allowedApproachFacings": [
         "west"
       ],
@@ -122283,12 +122735,12 @@
         "x": 35,
         "y": 27
       },
-      "targetMapId": "route-45",
+      "targetMapId": "route-46",
       "targetPos": {
-        "x": 5,
-        "y": 155
+        "x": 35,
+        "y": 27
       },
-      "triggerMode": "on_enter",
+      "triggerMode": "scene_only",
       "allowedApproachFacings": [
         "west"
       ],
