@@ -14,7 +14,9 @@
     "spe": 50
   },
   "breeding": {
-    "eggGroups": [],
+    "eggGroups": [
+      "flying"
+    ],
     "genderRatio": {
       "female": 0.5,
       "male": 0.5

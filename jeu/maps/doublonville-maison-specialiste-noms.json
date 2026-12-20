@@ -11747,7 +11747,6 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "rotatingGates": [],
   "entities": [
     {
       "id": "hgss-c08-206-0",
@@ -11768,7 +11767,9 @@
         "visualElementId": "",
         "trainerId": null,
         "lineOfSightRange": 0,
-        "counterInteractionSides": [],
+        "counterInteractionSides": [
+          "south"
+        ],
         "defeatDialogueRef": null,
         "characterId": "hgss-guide-griotte",
         "movement": {

@@ -14,7 +14,9 @@
     "spe": 40
   },
   "breeding": {
-    "eggGroups": [],
+    "eggGroups": [
+      "grass"
+    ],
     "genderRatio": {
       "female": 0.5,
       "male": 0.5

@@ -14,7 +14,10 @@
     "spe": 43
   },
   "breeding": {
-    "eggGroups": [],
+    "eggGroups": [
+      "monster",
+      "water_1"
+    ],
     "genderRatio": {
       "female": 0.125,
       "male": 0.875

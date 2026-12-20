@@ -15907,7 +15907,6 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "rotatingGates": [],
   "entities": [
     {
       "id": "hgss-c08-331-0",
@@ -15928,7 +15927,9 @@
         "visualElementId": "",
         "trainerId": null,
         "lineOfSightRange": 0,
-        "counterInteractionSides": [],
+        "counterInteractionSides": [
+          "south"
+        ],
         "defeatDialogueRef": null,
         "characterId": "hgss-habitant-mauville",
         "movement": {

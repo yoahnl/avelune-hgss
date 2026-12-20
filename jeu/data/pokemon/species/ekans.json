@@ -14,7 +14,10 @@
     "spe": 55
   },
   "breeding": {
-    "eggGroups": [],
+    "eggGroups": [
+      "field",
+      "dragon"
+    ],
     "genderRatio": {
       "female": 0.5,
       "male": 0.5

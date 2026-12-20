@@ -108,7 +108,49 @@
     "dragon_rage",
     "sandstorm"
   ],
-  "tm": [],
+  "tm": [
+    {
+      "moveId": "dragon_claw",
+      "versionGroup": "heartgold-soulsilver"
+    },
+    {
+      "moveId": "facade",
+      "versionGroup": "heartgold-soulsilver"
+    },
+    {
+      "moveId": "flamethrower",
+      "versionGroup": "heartgold-soulsilver"
+    },
+    {
+      "moveId": "frustration",
+      "versionGroup": "heartgold-soulsilver"
+    },
+    {
+      "moveId": "rest",
+      "versionGroup": "heartgold-soulsilver"
+    },
+    {
+      "moveId": "return",
+      "versionGroup": "heartgold-soulsilver"
+    },
+    {
+      "moveId": "shadow_claw",
+      "versionGroup": "heartgold-soulsilver"
+    },
+    {
+      "moveId": "substitute",
+      "versionGroup": "heartgold-soulsilver"
+    },
+    {
+      "moveId": "swords_dance",
+      "versionGroup": "heartgold-soulsilver"
+    }
+  ],
   "transfer": [],
-  "tutor": []
+  "tutor": [
+    {
+      "moveId": "headbutt",
+      "versionGroup": "heartgold-soulsilver"
+    }
+  ]
 }

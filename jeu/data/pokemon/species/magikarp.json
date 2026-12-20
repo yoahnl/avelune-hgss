@@ -14,7 +14,10 @@
     "spe": 80
   },
   "breeding": {
-    "eggGroups": [],
+    "eggGroups": [
+      "water_2",
+      "dragon"
+    ],
     "genderRatio": {
       "female": 0.5,
       "male": 0.5

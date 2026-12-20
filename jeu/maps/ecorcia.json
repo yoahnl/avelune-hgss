@@ -6812,6 +6812,174 @@
               }
             ]
           ]
+        },
+        {
+          "id": "ecorcia-support-lisiere-0",
+          "x": 0.0,
+          "z": 0.0,
+          "height": 3.0,
+          "gradientX": 0.0,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 0.0,
+                "z": 0.0
+              },
+              {
+                "x": 46.0,
+                "z": 0.0
+              },
+              {
+                "x": 46.0,
+                "z": 1.0
+              },
+              {
+                "x": 0.0,
+                "z": 1.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ecorcia-support-lisiere-1",
+          "x": 0.0,
+          "z": 0.0,
+          "height": 3.0,
+          "gradientX": 0.0,
+          "gradientZ": -1.0,
+          "footprints": [
+            [
+              {
+                "x": 46.0,
+                "z": 0.0
+              },
+              {
+                "x": 56.0,
+                "z": 0.0
+              },
+              {
+                "x": 56.0,
+                "z": 1.0
+              },
+              {
+                "x": 46.0,
+                "z": 1.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ecorcia-support-lisiere-2",
+          "x": 0.0,
+          "z": 0.0,
+          "height": 3.0,
+          "gradientX": 0.0,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 56.0,
+                "z": 0.0
+              },
+              {
+                "x": 66.0,
+                "z": 0.0
+              },
+              {
+                "x": 66.0,
+                "z": 1.0
+              },
+              {
+                "x": 56.0,
+                "z": 1.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ecorcia-support-lisiere-3",
+          "x": 0.0,
+          "z": 0.0,
+          "height": 3.0,
+          "gradientX": 0.0,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 0.0,
+                "z": 1.0
+              },
+              {
+                "x": 1.0,
+                "z": 1.0
+              },
+              {
+                "x": 1.0,
+                "z": 33.0
+              },
+              {
+                "x": 0.0,
+                "z": 33.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ecorcia-support-lisiere-4",
+          "x": 0.0,
+          "z": 0.0,
+          "height": 3.0,
+          "gradientX": 0.0,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 65.0,
+                "z": 1.0
+              },
+              {
+                "x": 66.0,
+                "z": 1.0
+              },
+              {
+                "x": 66.0,
+                "z": 21.0
+              },
+              {
+                "x": 65.0,
+                "z": 21.0
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ecorcia-support-lisiere-5",
+          "x": 0.0,
+          "z": 0.0,
+          "height": 3.0,
+          "gradientX": 0.0,
+          "gradientZ": 0.0,
+          "footprints": [
+            [
+              {
+                "x": 65.0,
+                "z": 26.0
+              },
+              {
+                "x": 66.0,
+                "z": 26.0
+              },
+              {
+                "x": 66.0,
+                "z": 33.0
+              },
+              {
+                "x": 65.0,
+                "z": 33.0
+              }
+            ]
+          ]
         }
       ]
     },
@@ -11447,11 +11615,11 @@
         "modelId": "hgss-grotte-03b379d58ac4cd410de7",
         "position": {
           "x": 48.5,
-          "y": 0.0986328125,
-          "z": 4.5595703125
+          "y": 0.04,
+          "z": 4.59
         },
         "rotationDegrees": 0.0,
-        "scale": 1.0,
+        "scale": 1.09,
         "animationIndex": null,
         "animationLoop": true,
         "animationSpeed": 1.0,
@@ -11459,7 +11627,7 @@
       },
       {
         "id": "ecorcia-decor-7",
-        "modelId": "hgss-grotte-5d40c52870d97c67c1d7",
+        "modelId": "ecorcia-puits-parement-rampe",
         "position": {
           "x": 51.5,
           "y": 1.0,
@@ -13631,6 +13799,502 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false
+      },
+      {
+        "id": "ecorcia-lisiere-0",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 2.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-1",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 4.5600000000000005
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-2",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 6.5600000000000005
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-3",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 8.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-4",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 10.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-5",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 12.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-6",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 14.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-7",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 16.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-8",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 18.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-9",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 20.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-10",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 28.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-11",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 30.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-lisiere-12",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 65.93,
+          "y": 3.0,
+          "z": 32.56
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.0,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-boisement-4600-50",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 46.09,
+          "y": 2.0,
+          "z": 1.78
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.194,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-boisement-4800-50",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 48.054,
+          "y": 2.0,
+          "z": 1.65
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.17,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-boisement-5000-50",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 50.018,
+          "y": 2.0,
+          "z": 1.72
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.2029999999999998,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-boisement-5200-50",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 51.982000000000006,
+          "y": 2.0,
+          "z": 1.54
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.17,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-boisement-5400-50",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 53.946000000000005,
+          "y": 2.0,
+          "z": 1.6400000000000001
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.22,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-boisement-5600-50",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 55.910000000000004,
+          "y": 2.0,
+          "z": 1.73
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.194,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-lisiere-0-0",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 44.96,
+          "y": 3.0,
+          "z": 1.21
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.13,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-lisiere-0-1",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 45.13,
+          "y": 2.0,
+          "z": 2.62
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.16,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-lisiere-1-0",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 57.04,
+          "y": 3.0,
+          "z": 1.21
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.13,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-lisiere-1-1",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 56.87,
+          "y": 2.0,
+          "z": 2.62
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.16,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-canopee-0",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 47.08,
+          "y": 2.65,
+          "z": 0.35
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.04,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-canopee-1",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 49.03,
+          "y": 2.65,
+          "z": 0.35
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-canopee-2",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 50.98,
+          "y": 2.65,
+          "z": 0.35
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.04,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-canopee-3",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 52.93,
+          "y": 2.65,
+          "z": 0.35
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.08,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-canopee-4",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 54.879999999999995,
+          "y": 2.65,
+          "z": 0.35
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.04,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-ouest-39",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 39.0,
+          "y": 3.0,
+          "z": 0.52
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.04,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-ouest-41",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 41.0,
+          "y": 3.0,
+          "z": 0.52
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.04,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
+      },
+      {
+        "id": "ecorcia-puits-ouest-43",
+        "modelId": "hgss-arbre-entier-foret-dense",
+        "position": {
+          "x": 43.0,
+          "y": 3.0,
+          "z": 0.52
+        },
+        "rotationDegrees": 0.0,
+        "scale": 1.04,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
       }
     ],
     "camera": {
@@ -13649,6 +14313,152 @@
       },
       "allowDiagonalMovement": false,
       "ramps": [],
+      "ledges": [
+        {
+          "id": "hgss-ledge-74-13-10",
+          "x": 13,
+          "z": 9,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-14-10",
+          "x": 14,
+          "z": 9,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-15-10",
+          "x": 15,
+          "z": 9,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-17-10",
+          "x": 17,
+          "z": 9,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-18-10",
+          "x": 18,
+          "z": 9,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-19-10",
+          "x": 19,
+          "z": 9,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-20-10",
+          "x": 20,
+          "z": 9,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-47-19",
+          "x": 47,
+          "z": 18,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-48-19",
+          "x": 48,
+          "z": 18,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-49-19",
+          "x": 49,
+          "z": 18,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-50-19",
+          "x": 50,
+          "z": 18,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-52-19",
+          "x": 52,
+          "z": 18,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-53-19",
+          "x": 53,
+          "z": 18,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-54-19",
+          "x": 54,
+          "z": 18,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-55-19",
+          "x": 55,
+          "z": 18,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-74-56-19",
+          "x": 56,
+          "z": 18,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        }
+      ],
       "blockedAreas": [
         {
           "x": 0.0,
@@ -57724,73 +58534,63 @@
       ],
       "field": {
         "semanticCells": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           1,
           1,
           1,
@@ -57835,6 +58635,16 @@
           1,
           1,
           1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           0,
           0,
           0,
@@ -57855,8 +58665,7 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
           1,
           1,
           1,
@@ -57901,6 +58710,7 @@
           1,
           1,
           1,
+          1,
           0,
           0,
           0,
@@ -57921,8 +58731,7 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
           1,
           1,
           1,
@@ -57967,6 +58776,7 @@
           1,
           1,
           1,
+          1,
           0,
           0,
           0,
@@ -57987,8 +58797,7 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
           1,
           1,
           1,
@@ -58033,6 +58842,7 @@
           1,
           1,
           1,
+          1,
           0,
           0,
           0,
@@ -58053,8 +58863,7 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
           1,
           1,
           1,
@@ -58099,6 +58908,7 @@
           1,
           1,
           1,
+          1,
           0,
           0,
           0,
@@ -58119,8 +58929,7 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
           1,
           1,
           1,
@@ -58165,6 +58974,7 @@
           1,
           1,
           1,
+          1,
           0,
           0,
           0,
@@ -58185,8 +58995,8 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
+          1,
           1,
           1,
           1,
@@ -58251,8 +59061,8 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
+          1,
           1,
           1,
           1,
@@ -58317,8 +59127,8 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
+          1,
           1,
           1,
           1,
@@ -58383,8 +59193,8 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
+          1,
           1,
           1,
           1,
@@ -58449,8 +59259,8 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
+          1,
           1,
           1,
           1,
@@ -58515,8 +59325,8 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
+          1,
           1,
           1,
           1,
@@ -58581,8 +59391,8 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
+          1,
           1,
           1,
           1,
@@ -58647,8 +59457,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -58713,8 +59521,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -58779,8 +59585,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -58845,8 +59649,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -58911,8 +59713,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -58977,8 +59777,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -59043,8 +59841,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -59109,8 +59905,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -59176,7 +59970,6 @@
           1,
           1,
           1,
-          0,
           1,
           1,
           1,
@@ -59242,7 +60035,6 @@
           1,
           1,
           1,
-          0,
           1,
           1,
           1,
@@ -59308,7 +60100,6 @@
           1,
           1,
           1,
-          0,
           1,
           1,
           1,
@@ -59374,7 +60165,6 @@
           1,
           1,
           1,
-          0,
           1,
           1,
           1,
@@ -59440,7 +60230,6 @@
           1,
           1,
           1,
-          0,
           1,
           1,
           1,
@@ -59505,8 +60294,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -59571,8 +60358,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -59637,8 +60422,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -59703,8 +60486,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -59769,8 +60550,6 @@
           1,
           1,
           1,
-          0,
-          0,
           1,
           1,
           1,
@@ -59835,8 +60614,39 @@
           1,
           1,
           1,
-          0,
-          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
           1,
           1,
           1,
@@ -59901,7 +60711,7 @@
           1,
           1,
           1,
-          0
+          1
         ],
         "kind": "cell"
       },

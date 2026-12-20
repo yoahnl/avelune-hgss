@@ -14,7 +14,10 @@
     "spe": 41
   },
   "breeding": {
-    "eggGroups": [],
+    "eggGroups": [
+      "monster",
+      "field"
+    ],
     "genderRatio": {
       "female": 1.0,
       "male": 0.0

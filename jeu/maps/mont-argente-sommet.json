@@ -33854,6 +33854,22 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false
+      },
+      {
+        "id": "brume-lointaine",
+        "modelId": "rp_d3c20c500eb134a5_412030834bf3fd7c0ed0aab0",
+        "position": {
+          "x": 36.0,
+          "y": -12.0,
+          "z": 0.0
+        },
+        "rotationDegrees": 0.0,
+        "scale": 6.6,
+        "animationIndex": null,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false,
+        "castsShadows": false
       }
     ],
     "camera": {

@@ -14,7 +14,10 @@
     "spe": 60
   },
   "breeding": {
-    "eggGroups": [],
+    "eggGroups": [
+      "monster",
+      "grass"
+    ],
     "genderRatio": {
       "female": 0.125,
       "male": 0.875

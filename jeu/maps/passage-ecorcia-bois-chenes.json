@@ -5132,7 +5132,6 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "rotatingGates": [],
   "entities": [
     {
       "id": "ch7-100-0",
@@ -5153,7 +5152,9 @@
         "visualElementId": "",
         "trainerId": null,
         "lineOfSightRange": 0,
-        "counterInteractionSides": [],
+        "counterInteractionSides": [
+          "south"
+        ],
         "defeatDialogueRef": null,
         "characterId": "hgss-gardien-passage-route-46",
         "movement": {
@@ -5241,7 +5242,9 @@
         "visualElementId": "",
         "trainerId": null,
         "lineOfSightRange": 0,
-        "counterInteractionSides": [],
+        "counterInteractionSides": [
+          "south"
+        ],
         "defeatDialogueRef": null,
         "characterId": "hgss-gardien-passage-route-46",
         "movement": {

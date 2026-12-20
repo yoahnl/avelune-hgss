@@ -41486,10 +41486,38 @@
   ],
   "placedElements": [],
   "movingPlatforms": [],
+  "rotatingGates": [],
   "movingProps": [],
   "entities": [],
   "connections": [],
-  "warps": [],
+  "warps": [
+    {
+      "id": "hgss-interieur-7-0",
+      "pos": {
+        "x": 19,
+        "y": 30
+      },
+      "targetMapId": "rosalia",
+      "targetPos": {
+        "x": 28,
+        "y": 26
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    }
+  ],
   "triggers": [],
   "gameplayZones": [],
   "mapMetadata": {

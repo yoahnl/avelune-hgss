@@ -1,10 +1,11 @@
 title: Start
 ---
-On dit qu’un arbre bizarre se trouve sur la Route 36...
-Il se mettrait à danser quand on lui verse de l’eau dessus...
-Ah! Quelle tristesse!
-Je suis fleuriste, donc j’ai des tas d’arrosoirs, mais c’est dangereux, je
-ne peux pas en prêter à n’importe qui...
-Ah, à moins que... Si tu vaincs le Champion de l’Arène de
-Doublonville, je t’en prêterai un.
+<<speaker hgss-habitante>>
+<<line_v1 {"text": "On dit qu’un arbre bizarre se trouve sur la Route 36...", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "Il se mettrait à danser quand on lui verse de l’eau dessus...", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "Ah! Quelle tristesse!", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "Je suis fleuriste, donc j’ai des tas d’arrosoirs, mais c’est dangereux, je", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "ne peux pas en prêter à n’importe qui...", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "Ah, à moins que... Si tu vaincs le Champion de l’Arène de", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "Doublonville, je t’en prêterai un.", "speaker": "Fleuriste"}>>
 ===

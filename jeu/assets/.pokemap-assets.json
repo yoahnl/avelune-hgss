@@ -67875,18 +67875,18 @@
       "tags": []
     },
     {
-      "artifact": {
-        "byteLength": 4731,
-        "digest": "sha256:c85309fca21ad5d6cba5f26f421124d18551e8924dd83c1c0349fb41b4a57346",
-        "handle": "artifact://sha256/c85309fca21ad5d6cba5f26f421124d18551e8924dd83c1c0349fb41b4a57346",
-        "mediaType": "image/png"
-      },
       "id": "image_hgss-johto-mares-peu-profondes-animees",
       "logicalPath": "assets/studio/hgss-johto-mares-peu-profondes-animees.png",
-      "tags": [],
+      "artifact": {
+        "digest": "sha256:c85309fca21ad5d6cba5f26f421124d18551e8924dd83c1c0349fb41b4a57346",
+        "handle": "artifact://sha256/c85309fca21ad5d6cba5f26f421124d18551e8924dd83c1c0349fb41b4a57346",
+        "mediaType": "image/png",
+        "byteLength": 4731
+      },
       "usages": [
         "tileset"
-      ]
+      ],
+      "tags": []
     },
     {
       "id": "image_hgss-johto-paroi-relief",
@@ -939091,6 +939091,30 @@
         "handle": "artifact://sha256/cfa453685ba83403d9d8eec6b3852ef3ac4980ef8d88a83cf050ba3bda1ff64d",
         "mediaType": "model/gltf-binary",
         "byteLength": 1632
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_johto-cascade-ecoulement",
+      "logicalPath": "assets/models3d/johto-cascade-ecoulement.glb",
+      "artifact": {
+        "digest": "sha256:d5d7229f9063da9cf7762f187ff7d729a27269d5911eca4032afe516ac2b8ef5",
+        "handle": "artifact://sha256/d5d7229f9063da9cf7762f187ff7d729a27269d5911eca4032afe516ac2b8ef5",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 82696
+      },
+      "usages": [],
+      "tags": []
+    },
+    {
+      "id": "model3d_johto-cascade-gabarit-route45",
+      "logicalPath": "assets/models3d/johto-cascade-gabarit-route45.glb",
+      "artifact": {
+        "digest": "sha256:3295116fdd6cd3e18df2dd71b1f7b6f3316fcd5fb1afddf7858d4716d8c484d1",
+        "handle": "artifact://sha256/3295116fdd6cd3e18df2dd71b1f7b6f3316fcd5fb1afddf7858d4716d8c484d1",
+        "mediaType": "model/gltf-binary",
+        "byteLength": 82848
       },
       "usages": [],
       "tags": []

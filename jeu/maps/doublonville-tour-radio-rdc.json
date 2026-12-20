@@ -9795,7 +9795,6 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "rotatingGates": [],
   "entities": [
     {
       "id": "hgss-c08-112-0",
@@ -9862,7 +9861,9 @@
         "visualElementId": "",
         "trainerId": null,
         "lineOfSightRange": 0,
-        "counterInteractionSides": [],
+        "counterInteractionSides": [
+          "north"
+        ],
         "defeatDialogueRef": null,
         "characterId": "hgss-c08-personnage-427",
         "movement": {

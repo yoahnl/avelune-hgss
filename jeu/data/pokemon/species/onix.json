@@ -14,7 +14,9 @@
     "spe": 70
   },
   "breeding": {
-    "eggGroups": [],
+    "eggGroups": [
+      "mineral"
+    ],
     "genderRatio": {
       "female": 0.5,
       "male": 0.5

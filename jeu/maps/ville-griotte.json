@@ -13866,6 +13866,21 @@
         "animationLoop": true,
         "animationSpeed": 1.0,
         "blocksMovement": false
+      },
+      {
+        "id": "lisiere-ecume-cote",
+        "modelId": "ecume-cote-native-27",
+        "position": {
+          "x": 30.5,
+          "y": 1.0,
+          "z": 31.5
+        },
+        "rotationDegrees": -270.0,
+        "scale": 1.0,
+        "animationIndex": 0,
+        "animationLoop": true,
+        "animationSpeed": 1.0,
+        "blocksMovement": false
       }
     ],
     "camera": {

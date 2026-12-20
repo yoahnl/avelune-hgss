@@ -9924,6 +9924,34 @@
                 "x": 46.0,
                 "z": 43.0
               }
+            ],
+            [
+              {
+                "x": 46.0,
+                "z": 33.0
+              },
+              {
+                "x": 47.0,
+                "z": 33.0
+              },
+              {
+                "x": 47.0,
+                "z": 32.0
+              }
+            ],
+            [
+              {
+                "x": 46.0,
+                "z": 33.0
+              },
+              {
+                "x": 47.0,
+                "z": 32.0
+              },
+              {
+                "x": 46.0,
+                "z": 32.0
+              }
             ]
           ]
         },
@@ -10017,34 +10045,6 @@
               {
                 "x": 57.0,
                 "z": 31.0
-              }
-            ],
-            [
-              {
-                "x": 46.0,
-                "z": 33.0
-              },
-              {
-                "x": 47.0,
-                "z": 33.0
-              },
-              {
-                "x": 47.0,
-                "z": 32.0
-              }
-            ],
-            [
-              {
-                "x": 46.0,
-                "z": 33.0
-              },
-              {
-                "x": 47.0,
-                "z": 32.0
-              },
-              {
-                "x": 46.0,
-                "z": 32.0
               }
             ],
             [
@@ -54419,6 +54419,278 @@
       },
       "allowDiagonalMovement": false,
       "ramps": [],
+      "ledges": [
+        {
+          "id": "hgss-ledge-176-15-10",
+          "x": 16,
+          "z": 10,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-15-11",
+          "x": 16,
+          "z": 11,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-15-12",
+          "x": 16,
+          "z": 12,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-10-13",
+          "x": 11,
+          "z": 13,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-10-14",
+          "x": 11,
+          "z": 14,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-10-15",
+          "x": 11,
+          "z": 15,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-15-18",
+          "x": 16,
+          "z": 18,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-11-19",
+          "x": 12,
+          "z": 19,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-15-19",
+          "x": 16,
+          "z": 19,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-11-20",
+          "x": 12,
+          "z": 20,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-15-20",
+          "x": 16,
+          "z": 20,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-11-21",
+          "x": 12,
+          "z": 21,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-6-22",
+          "x": 6,
+          "z": 21,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-7-22",
+          "x": 7,
+          "z": 21,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-11-22",
+          "x": 12,
+          "z": 22,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-54-26",
+          "x": 54,
+          "z": 25,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-55-26",
+          "x": 55,
+          "z": 25,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-56-26",
+          "x": 56,
+          "z": 25,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-46-31",
+          "x": 46,
+          "z": 30,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-47-31",
+          "x": 47,
+          "z": 30,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-48-31",
+          "x": 48,
+          "z": 30,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-46-40",
+          "x": 46,
+          "z": 39,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-47-40",
+          "x": 47,
+          "z": 39,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-48-40",
+          "x": 48,
+          "z": 39,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-55-44",
+          "x": 56,
+          "z": 44,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-55-45",
+          "x": 56,
+          "z": 45,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-55-46",
+          "x": 56,
+          "z": 46,
+          "direction": "west",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-49-55",
+          "x": 49,
+          "z": 54,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-50-55",
+          "x": 50,
+          "z": 54,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-176-51-55",
+          "x": 51,
+          "z": 54,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        }
+      ],
       "blockedAreas": [
         {
           "x": 0.0,

@@ -1488,10 +1488,40 @@
   ],
   "placedElements": [],
   "movingPlatforms": [],
+  "rotatingGates": [],
   "movingProps": [],
   "entities": [],
   "connections": [],
-  "warps": [],
+  "warps": [
+    {
+      "id": "hgss-interieur-531-0",
+      "pos": {
+        "x": 7,
+        "y": 9
+      },
+      "targetMapId": "acces-zone-de-combat",
+      "targetPos": {
+        "x": 8,
+        "y": 28
+      },
+      "triggerMode": "on_enter",
+      "allowedApproachFacings": [
+        "east",
+        "west",
+        "north"
+      ],
+      "triggerPadding": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "transition": {
+        "type": "hgss",
+        "durationSeconds": 0.2
+      }
+    }
+  ],
   "triggers": [],
   "gameplayZones": [],
   "mapMetadata": {

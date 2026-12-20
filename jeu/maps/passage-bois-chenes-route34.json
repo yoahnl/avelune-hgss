@@ -11168,7 +11168,6 @@
   "placedElements": [],
   "movingPlatforms": [],
   "movingProps": [],
-  "rotatingGates": [],
   "entities": [
     {
       "id": "hgss-c08-171-object-0",
@@ -11394,7 +11393,7 @@
       "targetMapId": "route-34",
       "targetPos": {
         "x": 28,
-        "y": 68
+        "y": 66
       },
       "triggerMode": "on_enter",
       "allowedApproachFacings": [

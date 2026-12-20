@@ -23748,6 +23748,35 @@
           "direction": "east"
         }
       ],
+      "ledges": [
+        {
+          "id": "hgss-ledge-153-20-15",
+          "x": 20,
+          "z": 14,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-153-21-15",
+          "x": 21,
+          "z": 14,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        },
+        {
+          "id": "hgss-ledge-153-22-15",
+          "x": 22,
+          "z": 14,
+          "direction": "south",
+          "distance": 2,
+          "durationMs": 400,
+          "height": 0.65
+        }
+      ],
       "blockedAreas": [
         {
           "x": 0.0,

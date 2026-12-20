@@ -14,7 +14,9 @@
     "spe": 105
   },
   "breeding": {
-    "eggGroups": [],
+    "eggGroups": [
+      "bug"
+    ],
     "genderRatio": {
       "female": 0.5,
       "male": 0.5

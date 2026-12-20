@@ -14,7 +14,9 @@
     "spe": 63
   },
   "breeding": {
-    "eggGroups": [],
+    "eggGroups": [
+      "water_2"
+    ],
     "genderRatio": {
       "female": 0.5,
       "male": 0.5

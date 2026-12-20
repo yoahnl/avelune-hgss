@@ -1,9 +1,10 @@
 title: Start
 ---
-On dit qu’un arbre bizarre se trouve sur la Route 36...
-Il se mettrait à danser quand on lui verse de l’eau dessus...
-Oh? C’est le Badge de l’Arène de Doublonville!
-Tu as battu Blanche?!
-Alors je n’ai plus de souci à me faire! Je peux te prêter ce CARAPUCE à O!
-Ou plutôt... je te le donne!
+<<speaker hgss-habitante>>
+<<line_v1 {"text": "On dit qu’un arbre bizarre se trouve sur la Route 36...", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "Il se mettrait à danser quand on lui verse de l’eau dessus...", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "Oh? C’est le Badge de l’Arène de Doublonville!", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "Tu as battu Blanche?!", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "Alors je n’ai plus de souci à me faire! Je peux te prêter ce CARAPUCE à O!", "speaker": "Fleuriste"}>>
+<<line_v1 {"text": "Ou plutôt... je te le donne!", "speaker": "Fleuriste"}>>
 ===
