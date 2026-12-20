@@ -2,6 +2,118 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "asset-ambience-fire-crackle",
+      "logicalPath": "assets/audio/ambience/ambience-fire-crackle.wav",
+      "artifact": {
+        "digest": "sha256:87dfa6f403a5626ceac5a1fb427bfe6f39231e16357c4493c850470ae6313355",
+        "handle": "artifact://sha256/87dfa6f403a5626ceac5a1fb427bfe6f39231e16357c4493c850470ae6313355",
+        "mediaType": "audio/wav",
+        "byteLength": 960044
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "asset-ambience-weather-rain",
+      "logicalPath": "assets/audio/ambience/ambience-weather-rain.wav",
+      "artifact": {
+        "digest": "sha256:a076ed7034c31fa33d866419a4d8c2c33cdaae2cfc287f4625601214d0ce5963",
+        "handle": "artifact://sha256/a076ed7034c31fa33d866419a4d8c2c33cdaae2cfc287f4625601214d0ce5963",
+        "mediaType": "audio/wav",
+        "byteLength": 1353916
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "asset-ambience-weather-rain-heavy",
+      "logicalPath": "assets/audio/ambience/ambience-weather-rain-heavy.wav",
+      "artifact": {
+        "digest": "sha256:0ddfe2d04e775d7cfad4cb3a037f678ad2e0903acffe8efc25a5c238123dc0e0",
+        "handle": "artifact://sha256/0ddfe2d04e775d7cfad4cb3a037f678ad2e0903acffe8efc25a5c238123dc0e0",
+        "mediaType": "audio/wav",
+        "byteLength": 1353916
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "asset-ambience-weather-thunder",
+      "logicalPath": "assets/audio/ambience/ambience-weather-thunder.wav",
+      "artifact": {
+        "digest": "sha256:6690b96a4cb7e058435d481ad7f427c762e834b5e34baf1ff25ba3e0a26582c7",
+        "handle": "artifact://sha256/6690b96a4cb7e058435d481ad7f427c762e834b5e34baf1ff25ba3e0a26582c7",
+        "mediaType": "audio/wav",
+        "byteLength": 954172
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "asset-ambience-weather-thunder-2",
+      "logicalPath": "assets/audio/ambience/ambience-weather-thunder-2.wav",
+      "artifact": {
+        "digest": "sha256:da19052f3b02f3204c59d65b698551d7e224deb766525290e39677c60cef16a7",
+        "handle": "artifact://sha256/da19052f3b02f3204c59d65b698551d7e224deb766525290e39677c60cef16a7",
+        "mediaType": "audio/wav",
+        "byteLength": 1058444
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "asset-ambience-weather-thunder-3",
+      "logicalPath": "assets/audio/ambience/ambience-weather-thunder-3.wav",
+      "artifact": {
+        "digest": "sha256:b6af8143e07f8b545f2d02956936d4802494a2270bd05fae9106c3242ec8e323",
+        "handle": "artifact://sha256/b6af8143e07f8b545f2d02956936d4802494a2270bd05fae9106c3242ec8e323",
+        "mediaType": "audio/wav",
+        "byteLength": 1058444
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "asset-ambience-weather-wind",
+      "logicalPath": "assets/audio/ambience/ambience-weather-wind.wav",
+      "artifact": {
+        "digest": "sha256:d0623d24251d416f8a91ced452ff54e56aedd5e073d2cbfebe0fc91498530c92",
+        "handle": "artifact://sha256/d0623d24251d416f8a91ced452ff54e56aedd5e073d2cbfebe0fc91498530c92",
+        "mediaType": "audio/wav",
+        "byteLength": 1353916
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "asset-ambience-weather-wind-strong",
+      "logicalPath": "assets/audio/ambience/ambience-weather-wind-strong.wav",
+      "artifact": {
+        "digest": "sha256:2798233f2f1938cdf0dd0301e80d385b5c6125f309af95ae0b5ad8a7da999b5b",
+        "handle": "artifact://sha256/2798233f2f1938cdf0dd0301e80d385b5c6125f309af95ae0b5ad8a7da999b5b",
+        "mediaType": "audio/wav",
+        "byteLength": 1353916
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
       "id": "asset-c08-audio-seq_me_pokegear_regist",
       "logicalPath": "assets/audio/johto/chapitre08/c08-audio-seq_me_pokegear_regist.wav",
       "artifact": {
