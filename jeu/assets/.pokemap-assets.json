@@ -114,6 +114,34 @@
       ]
     },
     {
+      "id": "asset-battle-status-burn",
+      "logicalPath": "assets/audio/battle/battle-status-burn.wav",
+      "artifact": {
+        "digest": "sha256:3aff1488f4930edc9963870147d2c028f7af40a1363ce2c57f7aab261068efd2",
+        "handle": "artifact://sha256/3aff1488f4930edc9963870147d2c028f7af40a1363ce2c57f7aab261068efd2",
+        "mediaType": "audio/wav",
+        "byteLength": 61782
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "asset-battle-status-poison",
+      "logicalPath": "assets/audio/battle/battle-status-poison.wav",
+      "artifact": {
+        "digest": "sha256:a5b6093d0cdad9691b252bc2925e1ddc9d452f6d13a0b6c80931ebbcc7222dca",
+        "handle": "artifact://sha256/a5b6093d0cdad9691b252bc2925e1ddc9d452f6d13a0b6c80931ebbcc7222dca",
+        "mediaType": "audio/wav",
+        "byteLength": 70604
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
       "id": "asset-c08-audio-seq_me_pokegear_regist",
       "logicalPath": "assets/audio/johto/chapitre08/c08-audio-seq_me_pokegear_regist.wav",
       "artifact": {
