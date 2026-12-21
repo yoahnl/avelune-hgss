@@ -957092,6 +957092,90 @@
       ]
     },
     {
+      "id": "provisional-status-burn-source",
+      "logicalPath": "assets/audio/battle/provisional-status-burn.wav",
+      "artifact": {
+        "digest": "sha256:71f244099525b2f57b45625da5cc4d5f91902fe40a58d394f8b66569c9695e8b",
+        "handle": "artifact://sha256/71f244099525b2f57b45625da5cc4d5f91902fe40a58d394f8b66569c9695e8b",
+        "mediaType": "audio/wav",
+        "byteLength": 31742
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "provisional-status-confusion-source",
+      "logicalPath": "assets/audio/battle/provisional-status-confusion.wav",
+      "artifact": {
+        "digest": "sha256:fb3d43d3482b3ecada3593b7ff34068bd00c2e63dc55009b9667e8c333efb814",
+        "handle": "artifact://sha256/fb3d43d3482b3ecada3593b7ff34068bd00c2e63dc55009b9667e8c333efb814",
+        "mediaType": "audio/wav",
+        "byteLength": 134148
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "provisional-status-freeze-source",
+      "logicalPath": "assets/audio/battle/provisional-status-freeze.wav",
+      "artifact": {
+        "digest": "sha256:2fc1251c790081171665a6731057d4d5f6feb21dec0c571f18f8d46bbe3a103f",
+        "handle": "artifact://sha256/2fc1251c790081171665a6731057d4d5f6feb21dec0c571f18f8d46bbe3a103f",
+        "mediaType": "audio/wav",
+        "byteLength": 95596
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "provisional-status-paralysis-source",
+      "logicalPath": "assets/audio/battle/provisional-status-paralysis.wav",
+      "artifact": {
+        "digest": "sha256:6fc54651dd2e8532a1bd938a03869e5d0d9a70ba070c7563318574765808e298",
+        "handle": "artifact://sha256/6fc54651dd2e8532a1bd938a03869e5d0d9a70ba070c7563318574765808e298",
+        "mediaType": "audio/wav",
+        "byteLength": 110756
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "provisional-status-poison-source",
+      "logicalPath": "assets/audio/battle/provisional-status-poison.wav",
+      "artifact": {
+        "digest": "sha256:c00ed581ecd59d39f881dd21f7fa2ba30f1f7a3d38f5132845e9a8cbd44e4f43",
+        "handle": "artifact://sha256/c00ed581ecd59d39f881dd21f7fa2ba30f1f7a3d38f5132845e9a8cbd44e4f43",
+        "mediaType": "audio/wav",
+        "byteLength": 81814
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
+      "id": "provisional-status-sleep-source",
+      "logicalPath": "assets/audio/battle/provisional-status-sleep.wav",
+      "artifact": {
+        "digest": "sha256:2aa3161de599beb617e86d84162238d49f80ce7af759f4c21c8ee49fbd91a7c2",
+        "handle": "artifact://sha256/2aa3161de599beb617e86d84162238d49f80ce7af759f4c21c8ee49fbd91a7c2",
+        "mediaType": "audio/wav",
+        "byteLength": 93758
+      },
+      "usages": [],
+      "tags": [
+        "presentation"
+      ]
+    },
+    {
       "id": "r29-item-media-0",
       "logicalPath": "data/pokemon/assets/items/poke-ball.png",
       "artifact": {
